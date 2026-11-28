@@ -1,0 +1,27 @@
+# German A1 — Master Study Hub (Kapitel 2–9)
+
+> Free interactive German A1 study application covering Kapitel 2 through Kapitel 9: 605 nouns with articles, plurals, Akkusativ & Dativ forms; 177 fully conjugated verbs; 81 everyday expressions; 31 grammar guides; German audio playback; mastery tracking; and a 4-mode practice & exam center.
+
+- Site URL: https://a1.deutsch.abramboutros.com/
+- Author: Abram Boutros (https://abramboutros.com/)
+- Languages: German (de) and English (en)
+- CEFR Level: A1 (Beginner)
+- Full Markdown Curriculum: https://a1.deutsch.abramboutros.com/llms-full.txt
+
+## Chapters Covered (Kapitel 2–9)
+
+- **Kapitel 2: Hobbys, Berufe & Wochentage** — Hobbies, professions, making plans, weekdays & large numbers (104 nouns, 32 verbs, 12 expressions, 4 grammar guides)
+- **Kapitel 3: In der Stadt, Jahreszeiten & Wege** — Months, seasons, city landmarks (Hamburg), transport, articles & giving directions (66 nouns, 12 verbs, 9 expressions, 3 grammar guides)
+- **Kapitel 4: Guten Appetit! Essen & Einkaufen** — Meals, food & drinks, fruits & vegetables, shops, Akkusativ & möchten (98 nouns, 14 verbs, 9 expressions, 3 grammar guides)
+- **Kapitel 5: Alltag, Uhrzeit & Familie** — Daily routine, telling time (formal & informal), temporal prepositions, family, possessive articles & modal verbs (58 nouns, 20 verbs, 10 expressions, 5 grammar guides)
+- **Kapitel 6: Feste, Datum & Im Restaurant** — Ordinal numbers & dates, separable verbs, Akkusativ pronouns (für + Akk), restaurant dialogues & Präteritum (war/hatte) (41 nouns, 28 verbs, 8 expressions, 4 grammar guides)
+- **Kapitel 7: Arbeitsalltag, Büro & Dativ** — Workday, internship, office & tech, Position-0 connectors (und/oder/aber), Dativ case & prepositions (mit, zu, bei, aus, von, in) (66 nouns, 31 verbs, 13 expressions, 4 grammar guides)
+- **Kapitel 8: Fit & Gesund, Körper & Beim Arzt** — Body parts, illnesses & remedies, doctor visits, Imperativ (du/ihr/Sie), full Modalverben matrix (sollen/dürfen) & Komposita (62 nouns, 19 verbs, 9 expressions, 4 grammar guides)
+- **Kapitel 9: Meine Wohnung, Möbel & Wechselpräpositionen** — Rooms & house types, furniture & appliances, apartment hunting, colors, Action vs. Position verbs & all 9 Wechselpräpositionen (110 nouns, 21 verbs, 11 expressions, 4 grammar guides)
+
+## Key Features
+
+- Complete Noun Reference: Nominativ (der/die/das), Plural, Akkusativ, Dativ, English translations, and example sentences with German TTS audio.
+- Verb Conjugation Tables: ich/du/er/wir/ihr/sie, Imperativ, Präteritum, case government, and separable/modal verb tags.
+- Quick Grammar Cheat-Sheet & Per-Kapitel Exam Center (96 curated grammar questions + vocabulary, verb, and listening exams).
+- Software Engineering Extra Vocabulary tailored for developers relocating to or working in Germany.
