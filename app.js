@@ -457,7 +457,7 @@
     globalEl.innerHTML = `
       <button class="nav-btn ${state.view === "all" ? "active" : ""}" data-view="all">
         <span class="nav-icon">📚</span>
-        <span class="nav-text">All Chapters (K2–K9)<span class="nav-sub">${totals.nouns.length} nouns · ${totals.verbs.length} verbs</span></span>
+        <span class="nav-text">All Chapters (K2–K11)<span class="nav-sub">${totals.nouns.length} nouns · ${totals.verbs.length} verbs</span></span>
       </button>
       <button class="nav-btn ${state.view === "practice" ? "active" : ""}" data-view="practice">
         <span class="nav-icon">⚡</span>
@@ -590,7 +590,7 @@
             <div>
               <div class="hero-kicker" style="color:#d97706">⭐ Personal Focus List</div>
               <h2>Starred Words &amp; Verbs</h2>
-              <p class="hero-desc">Click the ★ star on any noun, verb, or phrase across Kapitel 2–9 to collect tricky items here for focused drilling.</p>
+              <p class="hero-desc">Click the ★ star on any noun, verb, or phrase across Kapitel 2–11 to collect tricky items here for focused drilling.</p>
             </div>
             ${state.starred.size > 0 ? `<button class="btn-primary" id="practiceStarredBtn">⚡ Practice Starred (${state.starred.size})</button>` : ""}
           </div>
@@ -605,7 +605,7 @@
           <div class="hero-top">
             <div>
               <div class="hero-kicker">🇩🇪 German A1 Complete Reference</div>
-              <h2>Kapitel 2 – 9 Study Studio</h2>
+              <h2>Kapitel 2 – 11 Study Studio</h2>
               <p class="hero-desc">Every noun in all forms, every verb fully conjugated, translated examples with adjustable German audio, software engineering extras, mastery tracking, and complete chapter grammar.</p>
             </div>
             <div class="hero-actions">
@@ -1366,7 +1366,7 @@
         </div>
         <div class="pill-group">
           <select class="filter-select" id="pScopeSelect">
-            <option value="all" ${state.pScope === "all" ? "selected" : ""}>All Chapters (K2–K9)</option>
+            <option value="all" ${state.pScope === "all" ? "selected" : ""}>All Chapters (K2–K11)</option>
             <option value="starred" ${state.pScope === "starred" ? "selected" : ""}>⭐ Starred Only (${state.starred.size})</option>
             ${CHAPTERS.map((c) => `<option value="${c.id}" ${state.pScope === c.id ? "selected" : ""}>${esc(c.code)}: ${esc(c.title)}</option>`).join("")}
           </select>
@@ -2130,7 +2130,7 @@
     state.examSession = {
       scope,
       area,
-      scopeLabel: ch ? `${ch.code}: ${ch.title}` : "Full A1 Mock (K2–K9)",
+      scopeLabel: ch ? `${ch.code}: ${ch.title}` : "Full A1 Mock (K2–K11)",
       areaLabel: areaMeta.label,
       areaIcon: areaMeta.icon,
       questions,
@@ -2193,7 +2193,7 @@
 
     const visibleChapters =
       state.examFilterCh === "all"
-        ? [{ id: "all", code: "A1 Full Mock", title: "All Chapters (Kapitel 2–9)", icon: "🏆", color: "#1e4fd8" }, ...CHAPTERS]
+        ? [{ id: "all", code: "A1 Full Mock", title: "All Chapters (Kapitel 2–11)", icon: "🏆", color: "#1e4fd8" }, ...CHAPTERS]
         : CHAPTERS.filter((c) => c.id === state.examFilterCh);
 
     const renderCard = (ch) => {

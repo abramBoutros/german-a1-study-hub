@@ -1,6 +1,6 @@
 // =============================================================================
-// German A1 Study Hub — Per-Kapitel Curated Grammar Exam Bank (Kapitel 2–9)
-// 96 targeted exam questions (12 per chapter) aligned to every DMA A1 grammar rule.
+// German A1 Study Hub — Per-Kapitel Curated Grammar Exam Bank (Kapitel 2–11)
+// 120 targeted exam questions (12 per chapter) aligned to every DMA A1 grammar rule.
 // =============================================================================
 
 window.A1_GRAMMAR_EXAM_BANK = [
@@ -954,5 +954,244 @@ window.A1_GRAMMAR_EXAM_BANK = [
     answer: "immer lang",
     options: ["immer lang", "immer kurz", "manchmal lang, manchmal kurz", "stumm (silent)"],
     rule: "<code>eh</code> and <code>ee</code> are <strong>immer lang</strong> (always pronounced long)! Single <code>e</code> can be long (<em>neben</em>) or short (<em>hell, Bett</em>)."
+  },
+
+  // ===========================================================================
+  // KAPITEL 10 — Studium und Beruf & Das Perfekt
+  // Rules: Perfekt mit haben vs. sein (Orts-/Zustandsveränderung, sein/bleiben/passieren),
+  //        Partizip II (regelmäßig, unregelmäßig, trennbar, -ieren, untrennbar),
+  //        Perfekt vs. Präteritum, Phonetik (h am Wortanfang), Am Telefon
+  // ===========================================================================
+  {
+    chId: 10,
+    topic: "Perfekt mit haben (Akkusativobjekt)",
+    prompt: "Wir ______ heute die Präsentation geplant.",
+    en: "Today we planned the presentation.",
+    answer: "haben",
+    options: ["haben", "sind", "waren", "werden"],
+    rule: "<em>planen</em> takes an Akkusativ object (no movement A→B) → Perfekt with <strong>haben</strong>: <em>Wir haben geplant</em>."
+  },
+  {
+    chId: 10,
+    topic: "Perfekt mit sein (Ortsveränderung)",
+    prompt: "Claudia ______ früher jeden Tag zwei Stunden zur Arbeit gefahren.",
+    en: "Previously Claudia drove two hours to work every day.",
+    answer: "ist",
+    options: ["ist", "hat", "war", "hatte"],
+    rule: "<em>fahren</em> expresses movement from A → B (<em>Ortsveränderung</em>) → Perfekt with <strong>sein</strong>: <em>ist gefahren</em>."
+  },
+  {
+    chId: 10,
+    topic: "Perfekt mit sein (Zustandsveränderung)",
+    prompt: "Das Kind ______ sofort eingeschlafen.",
+    en: "The child fell asleep immediately.",
+    answer: "ist",
+    options: ["ist", "hat", "war", "wird"],
+    rule: "<em>einschlafen</em> is a change of state (<em>Zustandsveränderung</em>: awake → asleep) → Perfekt with <strong>sein</strong>: <em>ist eingeschlafen</em>."
+  },
+  {
+    chId: 10,
+    topic: "Perfekt mit sein (Big 3: bleiben)",
+    prompt: "Lea ist nach Spanien geflogen und ______ dort zwei Jahre geblieben.",
+    en: "Lea flew to Spain and stayed there for two years.",
+    answer: "ist",
+    options: ["ist", "hat", "war", "hatte"],
+    rule: "<strong>sein, bleiben, passieren</strong> ALWAYS form Perfekt with <strong>sein</strong> even without movement: <em>ist geblieben</em>!"
+  },
+  {
+    chId: 10,
+    topic: "Perfekt mit sein (Big 3: passieren)",
+    prompt: "Ein Unfall ______ passiert! Was ______ passiert?",
+    en: "An accident happened! What happened?",
+    answer: "ist ... ist",
+    options: ["ist ... ist", "hat ... hat", "war ... war", "ist ... hat"],
+    rule: "<em>passieren</em> is one of the Big 3 exceptions (<em>sein, bleiben, passieren</em>) and ALWAYS uses <strong>sein</strong>: <em>ist passiert</em>."
+  },
+  {
+    chId: 10,
+    topic: "Partizip II (Unregelmäßige Verben)",
+    prompt: "Daniel hat nach der Schule Arbeit bei einer Bank ______.",
+    en: "After school Daniel found work at a bank. (finden)",
+    answer: "gefunden",
+    options: ["gefunden", "gefindet", "gefanden", "findet"],
+    rule: "<em>finden</em> is irregular (vowel change i → u + <code>-en</code>): <code>finden → <strong>gefunden</strong></code>."
+  },
+  {
+    chId: 10,
+    topic: "Partizip II (Trennbare Verben)",
+    prompt: "Ich habe heute im Supermarkt ______.",
+    en: "I went grocery shopping at the supermarket today. (einkaufen)",
+    answer: "eingekauft",
+    options: ["eingekauft", "geeinkauft", "einkauft", "gekauft ein"],
+    rule: "For separable verbs, <code>ge-</code> goes <strong>between prefix and stem</strong>: <em>ein + ge + kauft</em> → <strong>eingekauft</strong>."
+  },
+  {
+    chId: 10,
+    topic: "Partizip II (Verben auf -ieren)",
+    prompt: "Tina hat im Unicafé für ein Seminar ______.",
+    en: "Tina researched for a seminar at the university café. (recherchieren)",
+    answer: "recherchiert",
+    options: ["recherchiert", "gerecherchiert", "recherchieren", "gerecherchieren"],
+    rule: "Verbs ending in <strong>-ieren</strong> (<em>studieren, fotografieren, recherchieren, telefonieren</em>) NEVER take <code>ge-</code> → <strong>recherchiert</strong>."
+  },
+  {
+    chId: 10,
+    topic: "Partizip II (Untrennbare Verben)",
+    prompt: "Er hat eine Bewerbung geschrieben und gestern eine Antwort ______.",
+    en: "He wrote an application and received a reply yesterday. (erhalten)",
+    answer: "erhalten",
+    options: ["erhalten", "geerhalten", "erhaltet", "ergehalten"],
+    rule: "Inseparable prefixes (<code>be-, emp-, ent-, er-, ge-, miss-, ver-, zer-</code>) NEVER take <code>ge-</code>: <em>erhalten → <strong>erhalten</strong></em> (also: <em>vergessen, besucht, erzählt</em>)."
+  },
+  {
+    chId: 10,
+    topic: "Perfekt vs. Präteritum (sein / haben)",
+    prompt: "Welche Verben verwendet man auch beim Sprechen fast immer im <strong>Präteritum</strong>?",
+    en: "Which verbs are almost always used in Präteritum even in spoken German?",
+    answer: "sein, haben und die Modalverben",
+    options: [
+      "sein, haben und die Modalverben",
+      "alle Verben auf -ieren",
+      "alle trennbaren Verben",
+      "alle Verben der Ortsveränderung"
+    ],
+    rule: "Even in everyday speech (where Perfekt dominates), <strong>sein</strong> (<em>war</em>), <strong>haben</strong> (<em>hatte</em>), and <strong>Modalverben</strong> (<em>konnte, musste, wollte</em>) are almost always used in <strong>Präteritum</strong>."
+  },
+  {
+    chId: 10,
+    topic: "Am Telefon (Abschied)",
+    prompt: "Wie verabschiedet man sich formell <strong>am Telefon</strong>?",
+    en: "How do you say goodbye formally on the phone?",
+    answer: "Auf Wiederhören!",
+    options: ["Auf Wiederhören!", "Auf Wiedersehen!", "Guten Appetit!", "Bis gestern!"],
+    rule: "On the phone, use <strong>Auf Wiederhören!</strong> (literally 'until we hear again'), not <em>Auf Wiedersehen</em>."
+  },
+  {
+    chId: 10,
+    topic: "Phonetik (Aussprache 'h')",
+    prompt: "Welches Wortpaar aus Kapitel 10 zeigt den Unterschied zwischen Vokal-Anfang und hörbarem <strong>h</strong>?",
+    en: "Which word pair from Kapitel 10 contrasts a vowel start with an audible initial 'h'?",
+    answer: "aus / Haus (und: Eis / heiß, er / her, und / Hund)",
+    options: [
+      "aus / Haus (und: Eis / heiß, er / her, und / Hund)",
+      "gehen / sehen (beide stumm)",
+      "sehr / mehr (beide lang)",
+      "hell / Bett (beide kurz)"
+    ],
+    rule: "At the start of a word, <code>h</code> is always <strong>clearly audible</strong>: <em>Eis ↔ heiß, er ↔ her, aus ↔ Haus, und ↔ Hund</em>."
+  },
+
+  // ===========================================================================
+  // KAPITEL 11 (TEIL 1) — Die Jacke gefällt mir! (Kleidung & dieser/welcher)
+  // Rules: welch- & dies- (Nom/Akk/Dat/Pl), Dativ-Verben (gefallen/stehen/passen),
+  //        gut → besser, Kleidung kaufen (im / auf dem), in + Farbe, zu + Adjektiv
+  // ===========================================================================
+  {
+    chId: 11,
+    topic: "Frageartikel welch- (Nom. Maskulin)",
+    prompt: "______ Mantel findest du toll? — Na, dieser hier!",
+    en: "Which coat do you find great? (der Mantel, Nominativ)",
+    answer: "Welcher",
+    options: ["Welcher", "Welchen", "Welches", "Welche"],
+    rule: "<code>welch-</code> mirrors the definite article: <code>der Mantel</code> (Nom. masc.) → <strong>Welcher</strong> Mantel?"
+  },
+  {
+    chId: 11,
+    topic: "Demonstrativartikel dies- (Nom. Neutrum)",
+    prompt: "Welches Kleid gefällt dir? — ______ hier!",
+    en: "Which dress do you like? — This one here! (das Kleid, Nominativ)",
+    answer: "Dieses",
+    options: ["Dieses", "Dieser", "Diese", "Diesen"],
+    rule: "Neuter <code>das Kleid</code> → <code>welches / <strong>dieses</strong></code>."
+  },
+  {
+    chId: 11,
+    topic: "Demonstrativartikel dies- (Akk. Maskulin)",
+    prompt: "Schau mal: Wie findest du ______ Hut hier?",
+    en: "Look: How do you like this hat here? (der Hut, Akkusativ)",
+    answer: "diesen",
+    options: ["diesen", "dieser", "diesem", "dieses"],
+    rule: "<em>finden</em> takes Akkusativ; masculine <code>der → den</code> gives <strong>diesen Hut</strong>."
+  },
+  {
+    chId: 11,
+    topic: "Frageartikel welch- (Akk. Maskulin)",
+    prompt: "______ Mann siehst du dort? — Ich sehe diesen Mann.",
+    en: "Which man do you see there? (der Mann, Akkusativ)",
+    answer: "Welchen",
+    options: ["Welchen", "Welcher", "Welchem", "Welches"],
+    rule: "<em>sehen</em> takes Akkusativ; masculine <code>den Mann</code> → <strong>Welchen Mann</strong>?"
+  },
+  {
+    chId: 11,
+    topic: "Frageartikel welch- (Akk. Feminin)",
+    prompt: "______ Jacke meinst du? — Diese hier daneben!",
+    en: "Which jacket do you mean? (die Jacke, Akkusativ)",
+    answer: "Welche",
+    options: ["Welche", "Welcher", "Welchen", "Welches"],
+    rule: "Feminine <code>die Jacke</code> stays <code>die</code> in Akkusativ → <strong>Welche</strong> Jacke? / <strong>Diese</strong>!"
+  },
+  {
+    chId: 11,
+    topic: "Frageartikel welch- (Dativ Maskulin)",
+    prompt: "Mit ______ Mann sprichst du? — Mit diesem Mann.",
+    en: "With which man are you speaking? (der Mann, mit + Dativ)",
+    answer: "welchem",
+    options: ["welchem", "welchen", "welcher", "welches"],
+    rule: "<code>mit</code> always governs Dativ; masculine <code>dem Mann</code> → <strong>mit welchem Mann</strong> (Answer: <em>mit diesem Mann</em>)."
+  },
+  {
+    chId: 11,
+    topic: "Demonstrativartikel dies- (Dativ Plural)",
+    prompt: "Mit welchen Freunden gehst du ins Kino? — Mit ______ Freunden.",
+    en: "With which friends are you going to the cinema? — With these friends.",
+    answer: "diesen",
+    options: ["diesen", "diese", "diesem", "dieser"],
+    rule: "Dativ Plural uses <code>den (+ -n)</code> → <strong>mit welchen / mit diesen Freunden</strong>!"
+  },
+  {
+    chId: 11,
+    topic: "Dativ-Verb (gefallen + Singular)",
+    prompt: "Die neue Jacke ______ mir wirklich sehr gut!",
+    en: "I really like the new jacket very much!",
+    answer: "gefällt",
+    options: ["gefällt", "gefallt", "gefallen", "gefalle"],
+    rule: "<em>gefallen</em> has a vowel change (<code>a → ä</code>) in 3rd person singular: <em>Die Jacke <strong>gefällt</strong> mir</em>."
+  },
+  {
+    chId: 11,
+    topic: "Dativ-Verb (stehen + Plural Subject)",
+    prompt: "Das Hemd und die Hose ______ Ihnen sehr gut!",
+    en: "The shirt and the pants look very good on you!",
+    answer: "stehen",
+    options: ["stehen", "steht", "stehst", "stehe"],
+    rule: "Two items (<em>Das Hemd und die Hose</em>) form a <strong>plural subject</strong> → <strong>stehen</strong> Ihnen sehr gut!"
+  },
+  {
+    chId: 11,
+    topic: "Komparativ (gut → besser)",
+    prompt: "Der Mantel ist okay, aber ich finde diese Jacke viel ______.",
+    en: "The coat is okay, but I find this jacket much better.",
+    answer: "besser",
+    options: ["besser", "guter", "mehr gut", "am gutsten"],
+    rule: "The comparative of <code>gut</code> is irregular: <strong>gut → besser</strong> (never <em>guter</em>!)."
+  },
+  {
+    chId: 11,
+    topic: "Wo kaufen Sie Kleidung? (Präpositionen)",
+    prompt: "Ich kaufe Kleidung oft im Kleidergeschäft oder ______ Markt.",
+    en: "I often buy clothes at the clothing store or at the market.",
+    answer: "auf dem",
+    options: ["auf dem", "im", "ins", "an dem"],
+    rule: "Indoor shops & the internet use <strong>im</strong> (<em>im Kaufhaus, im Internet</em>), but open-air market uses <strong>auf dem Markt</strong>!"
+  },
+  {
+    chId: 11,
+    topic: "Kleidung beschreiben (Passform)",
+    prompt: "Der Rock ist zu kurz und die Hose ist ______ eng.",
+    en: "The skirt is too short and the pants are too tight.",
+    answer: "zu",
+    options: ["zu", "mehr", "viel", "kein"],
+    rule: "Use <strong>zu + Adjektiv</strong> for clothes that don't fit: <em>zu eng, zu weit, zu kurz, zu lang</em>."
   }
 ];
