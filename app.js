@@ -195,22 +195,148 @@
     if (stopBtn) stopBtn.classList.remove("playing");
   }
 
+  let activeAudioEl = null;
+  let audioPlayToken = 0;
+  let cachedVoices = [];
+
+  function getVoicesList() {
+    if (!("speechSynthesis" in window)) return [];
+    const list = window.speechSynthesis.getVoices() || [];
+    if (list.length) cachedVoices = list;
+    return cachedVoices;
+  }
+
+  function pickGermanVoice() {
+    const voices = getVoicesList();
+    const deVoices = voices.filter((v) => v.lang && /^de([-_]|$)/i.test(v.lang));
+    if (!deVoices.length) return null;
+    const score = (v) => {
+      const name = (v.name || "").toLowerCase();
+      const lang = (v.lang || "").toLowerCase();
+      let s = 0;
+      if (lang === "de-de" || lang === "de_de") s += 20;
+      if (/google deutsch|katja|conrad|amala|killian|hedda|anna|markus|petra|viktor|yannick/.test(name)) s += 15;
+      if (/natural|neural|online|premium|enhanced/.test(name)) s += 10;
+      return s;
+    };
+    return deVoices.slice().sort((a, b) => score(b) - score(a))[0];
+  }
+
+  function updateVoiceStatusUI() {
+    const el = $("#audioVoiceStatus");
+    if (!el) return;
+    const v = pickGermanVoice();
+    el.textContent = v
+      ? `Voice: ${v.name} (${v.lang})`
+      : "Voice: Online German TTS (no local de-DE voice)";
+  }
+
+  function refreshVoices() {
+    getVoicesList();
+    updateVoiceStatusUI();
+  }
+
+  if ("speechSynthesis" in window) {
+    refreshVoices();
+    window.speechSynthesis.onvoiceschanged = refreshVoices;
+  }
+
+  function splitGermanChunks(text, maxLen = 180) {
+    const clean = String(text || "").replace(/\s+/g, " ").trim();
+    if (!clean) return [];
+    if (clean.length <= maxLen) return [clean];
+    const parts = clean.split(/(?<=[.!?·;:,])\s+/);
+    const chunks = [];
+    let cur = "";
+    for (const p of parts) {
+      if ((cur + " " + p).trim().length <= maxLen) {
+        cur = (cur + " " + p).trim();
+      } else {
+        if (cur) chunks.push(cur);
+        cur = p.length <= maxLen ? p : p.slice(0, maxLen);
+      }
+    }
+    if (cur) chunks.push(cur);
+    return chunks;
+  }
+
   function stopAudio() {
+    audioPlayToken++;
+    if (activeAudioEl) {
+      try {
+        activeAudioEl.pause();
+        activeAudioEl.src = "";
+      } catch (_) {}
+      activeAudioEl = null;
+    }
     if ("speechSynthesis" in window) window.speechSynthesis.cancel();
     clearSpeakingHighlight();
   }
 
-  function speakDE(text, btnEl = null) {
-    if (!("speechSynthesis" in window)) return;
-    window.speechSynthesis.cancel();
-    clearSpeakingHighlight();
+  function playOnlineGermanTTS(text, btnEl = null) {
+    const chunks = splitGermanChunks(text, 180);
+    if (!chunks.length) return;
+    const token = ++audioPlayToken;
+    const trig = $("#audioTriggerBtn");
+    const stopBtn = $("#audioStopBtn");
 
-    const u = new SpeechSynthesisUtterance(text);
-    u.lang = "de-DE";
+    const markPlaying = () => {
+      if (trig) trig.classList.add("playing");
+      if (stopBtn) stopBtn.classList.add("playing");
+      if (btnEl) {
+        btnEl.classList.add("speaking");
+        state.activeSpeakBtn = btnEl;
+      }
+    };
+
+    let idx = 0;
+    const playNext = () => {
+      if (token !== audioPlayToken) return;
+      if (idx >= chunks.length) {
+        activeAudioEl = null;
+        clearSpeakingHighlight();
+        return;
+      }
+      const q = encodeURIComponent(chunks[idx++]);
+      const url = `https://translate.googleapis.com/translate_tts?ie=UTF-8&client=gtx&tl=de&q=${q}`;
+      const audio = new Audio(url);
+      audio.playbackRate = state.speechRate;
+      activeAudioEl = audio;
+      audio.onplay = markPlaying;
+      audio.onended = playNext;
+      audio.onerror = () => {
+        if (token !== audioPlayToken) return;
+        activeAudioEl = null;
+        clearSpeakingHighlight();
+        showToast("⚠️ No German voice on this device & online German audio failed");
+      };
+      audio.play().catch(() => {
+        if (token !== audioPlayToken) return;
+        activeAudioEl = null;
+        clearSpeakingHighlight();
+        showToast("⚠️ Browser blocked German audio playback");
+      });
+    };
+
+    playNext();
+  }
+
+  function speakDE(text, btnEl = null) {
+    const clean = String(text || "").trim();
+    if (!clean) return;
+    stopAudio();
+
+    const deVoice = pickGermanVoice();
+    if (!deVoice) {
+      // Never fall back to an English system voice — use real German TTS audio instead
+      playOnlineGermanTTS(clean, btnEl);
+      return;
+    }
+
+    const u = new SpeechSynthesisUtterance(clean);
+    u.lang = deVoice.lang || "de-DE";
+    u.voice = deVoice;
     u.rate = state.speechRate;
-    const voices = window.speechSynthesis.getVoices();
-    const de = voices.find((v) => v.lang && v.lang.toLowerCase().startsWith("de"));
-    if (de) u.voice = de;
 
     const trig = $("#audioTriggerBtn");
     const stopBtn = $("#audioStopBtn");
@@ -223,7 +349,10 @@
       }
     };
     u.onend = clearSpeakingHighlight;
-    u.onerror = clearSpeakingHighlight;
+    u.onerror = () => {
+      clearSpeakingHighlight();
+      playOnlineGermanTTS(clean, btnEl);
+    };
     window.speechSynthesis.speak(u);
   }
 
@@ -234,6 +363,7 @@
     const lbl = $("#audioSpeedLabel");
     if (lbl) lbl.textContent = `${state.speechRate}×`;
     localStorage.setItem("german_a1_speed", String(state.speechRate));
+    updateVoiceStatusUI();
   }
 
   function applyTheme() {
