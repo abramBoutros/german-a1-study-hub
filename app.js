@@ -2866,6 +2866,11 @@
   // GLOBAL INITIALIZATION
   // =========================================================================
   function init() {
+    const params = new URLSearchParams(window.location.search);
+    const chParam = parseInt(params.get("chapter") || "", 10);
+    if (!Number.isNaN(chParam) && CHAPTERS.some((c) => c.id === chParam)) {
+      state.view = chParam;
+    }
     applyTheme();
     applySpeedUI();
 
