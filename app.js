@@ -21,6 +21,7 @@
     mastered: new Set(JSON.parse(localStorage.getItem("german_a1_mastered") || "[]")),
     theme: localStorage.getItem("german_a1_theme") || "light",
     speechRate: parseFloat(localStorage.getItem("german_a1_speed") || "0.85"),
+    voiceEngine: localStorage.getItem("german_a1_voice") || "online", // "online" | "os"
     activeSpeakBtn: null,
 
     // Quick Grammar Drawer
@@ -223,8 +224,15 @@
   }
 
   function updateVoiceStatusUI() {
+    document.querySelectorAll(".voice-btn").forEach((b) => {
+      b.classList.toggle("active", b.dataset.voice === state.voiceEngine);
+    });
     const el = $("#audioVoiceStatus");
     if (!el) return;
+    if (state.voiceEngine === "online") {
+      el.textContent = "Voice: Online German TTS (Default)";
+      return;
+    }
     const v = pickGermanVoice();
     el.textContent = v
       ? `Voice: ${v.name} (${v.lang})`
@@ -273,64 +281,11 @@
     clearSpeakingHighlight();
   }
 
-  function playOnlineGermanTTS(text, btnEl = null) {
-    const chunks = splitGermanChunks(text, 180);
-    if (!chunks.length) return;
-    const token = ++audioPlayToken;
-    const trig = $("#audioTriggerBtn");
-    const stopBtn = $("#audioStopBtn");
-
-    const markPlaying = () => {
-      if (trig) trig.classList.add("playing");
-      if (stopBtn) stopBtn.classList.add("playing");
-      if (btnEl) {
-        btnEl.classList.add("speaking");
-        state.activeSpeakBtn = btnEl;
-      }
-    };
-
-    let idx = 0;
-    const playNext = () => {
-      if (token !== audioPlayToken) return;
-      if (idx >= chunks.length) {
-        activeAudioEl = null;
-        clearSpeakingHighlight();
-        return;
-      }
-      const q = encodeURIComponent(chunks[idx++]);
-      const url = `https://translate.googleapis.com/translate_tts?ie=UTF-8&client=gtx&tl=de&q=${q}`;
-      const audio = new Audio(url);
-      audio.playbackRate = state.speechRate;
-      activeAudioEl = audio;
-      audio.onplay = markPlaying;
-      audio.onended = playNext;
-      audio.onerror = () => {
-        if (token !== audioPlayToken) return;
-        activeAudioEl = null;
-        clearSpeakingHighlight();
-        showToast("⚠️ No German voice on this device & online German audio failed");
-      };
-      audio.play().catch(() => {
-        if (token !== audioPlayToken) return;
-        activeAudioEl = null;
-        clearSpeakingHighlight();
-        showToast("⚠️ Browser blocked German audio playback");
-      });
-    };
-
-    playNext();
-  }
-
-  function speakDE(text, btnEl = null) {
-    const clean = String(text || "").trim();
-    if (!clean) return;
-    stopAudio();
-
+  function playOSGermanVoice(clean, btnEl = null, allowOnlineFallback = true) {
     const deVoice = pickGermanVoice();
     if (!deVoice) {
-      // Never fall back to an English system voice — use real German TTS audio instead
-      playOnlineGermanTTS(clean, btnEl);
-      return;
+      if (allowOnlineFallback) playOnlineGermanTTS(clean, btnEl, false);
+      return false;
     }
 
     const u = new SpeechSynthesisUtterance(clean);
@@ -351,13 +306,74 @@
     u.onend = clearSpeakingHighlight;
     u.onerror = () => {
       clearSpeakingHighlight();
-      playOnlineGermanTTS(clean, btnEl);
+      if (allowOnlineFallback) playOnlineGermanTTS(clean, btnEl, false);
     };
     window.speechSynthesis.speak(u);
+    return true;
+  }
+
+  function playOnlineGermanTTS(text, btnEl = null, allowOSFallback = true) {
+    const chunks = splitGermanChunks(text, 180);
+    if (!chunks.length) return;
+    const token = ++audioPlayToken;
+    const trig = $("#audioTriggerBtn");
+    const stopBtn = $("#audioStopBtn");
+
+    const markPlaying = () => {
+      if (trig) trig.classList.add("playing");
+      if (stopBtn) stopBtn.classList.add("playing");
+      if (btnEl) {
+        btnEl.classList.add("speaking");
+        state.activeSpeakBtn = btnEl;
+      }
+    };
+
+    const handleFailure = (msg) => {
+      if (token !== audioPlayToken) return;
+      activeAudioEl = null;
+      clearSpeakingHighlight();
+      if (allowOSFallback && playOSGermanVoice(text, btnEl, false)) return;
+      showToast(msg);
+    };
+
+    let idx = 0;
+    const playNext = () => {
+      if (token !== audioPlayToken) return;
+      if (idx >= chunks.length) {
+        activeAudioEl = null;
+        clearSpeakingHighlight();
+        return;
+      }
+      const q = encodeURIComponent(chunks[idx++]);
+      const url = `https://translate.googleapis.com/translate_tts?ie=UTF-8&client=gtx&tl=de&q=${q}`;
+      const audio = new Audio(url);
+      audio.playbackRate = state.speechRate;
+      activeAudioEl = audio;
+      audio.onplay = markPlaying;
+      audio.onended = playNext;
+      audio.onerror = () => handleFailure("⚠️ Online German audio failed & no local German voice found");
+      audio.play().catch(() => handleFailure("⚠️ Browser blocked German audio playback"));
+    };
+
+    playNext();
+  }
+
+  function speakDE(text, btnEl = null) {
+    const clean = String(text || "").trim();
+    if (!clean) return;
+    stopAudio();
+
+    if (state.voiceEngine === "os") {
+      playOSGermanVoice(clean, btnEl, true);
+      return;
+    }
+
+    // Default: Online German TTS (more natural), falling back to a local de-DE voice if offline/unavailable
+    playOnlineGermanTTS(clean, btnEl, true);
   }
 
   function applySpeedUI() {
-    document.querySelectorAll(".speed-btn").forEach((b) => {
+    document.querySelectorAll(".speed-btn[data-speed]").forEach((b) => {
       b.classList.toggle("active", parseFloat(b.dataset.speed) === state.speechRate);
     });
     const lbl = $("#audioSpeedLabel");
@@ -2864,11 +2880,25 @@
       if (!e.target.closest("#audioPopoverWrap")) audioPop.classList.remove("open");
     });
 
-    document.querySelectorAll(".speed-btn").forEach((b) => {
+    document.querySelectorAll(".speed-btn[data-speed]").forEach((b) => {
       b.addEventListener("click", () => {
         state.speechRate = parseFloat(b.dataset.speed);
         applySpeedUI();
         showToast(`🔊 Audio speed: ${state.speechRate}×`);
+        audioPop.classList.remove("open");
+      });
+    });
+
+    document.querySelectorAll(".voice-btn").forEach((b) => {
+      b.addEventListener("click", () => {
+        state.voiceEngine = b.dataset.voice === "os" ? "os" : "online";
+        localStorage.setItem("german_a1_voice", state.voiceEngine);
+        updateVoiceStatusUI();
+        showToast(
+          state.voiceEngine === "online"
+            ? "🔊 Voice: Online German TTS"
+            : "🔊 Voice: Device OS German"
+        );
         audioPop.classList.remove("open");
       });
     });
