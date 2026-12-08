@@ -1,0 +1,5680 @@
+{
+  "slug": "work",
+  "enTitle": "Work",
+  "deTitle": "die Arbeit",
+  "icon": "💼",
+  "a1Priority": "core",
+  "topics": [
+    {
+      "slug": "office",
+      "deTitle": "das Büro",
+      "enTitle": "office",
+      "pages": [
+        {
+          "pdfPage": 174,
+          "bookPage": 172,
+          "image": "research/visual-dict/pages/p174.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 175,
+          "bookPage": 173,
+          "image": "research/visual-dict/pages/p175.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 176,
+          "bookPage": 174,
+          "image": "research/visual-dict/pages/p176.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 177,
+          "bookPage": 175,
+          "image": "research/visual-dict/pages/p177.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "der Stifthalter",
+          "art": "der",
+          "en": "desktop organizer",
+          "pos": "noun",
+          "page": 174,
+          "bboxPct": {
+            "x": 31.39,
+            "y": 10.75,
+            "w": 13.35,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Laptop",
+          "art": "der",
+          "en": "laptop",
+          "pos": "noun",
+          "page": 174,
+          "bboxPct": {
+            "x": 51.95,
+            "y": 10.25,
+            "w": 8.77,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Notizbuch",
+          "art": "das",
+          "en": "notebook",
+          "pos": "noun",
+          "page": 174,
+          "bboxPct": {
+            "x": 63.02,
+            "y": 12.57,
+            "w": 8.56,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Bildschirm",
+          "art": "der",
+          "en": "monitor",
+          "pos": "noun",
+          "page": 174,
+          "bboxPct": {
+            "x": 13.36,
+            "y": 13.57,
+            "w": 11.57,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Ablage für Ausgänge",
+          "art": "die",
+          "en": "out-tray",
+          "pos": "noun",
+          "page": 174,
+          "bboxPct": {
+            "x": 76.16,
+            "y": 15.32,
+            "w": 11.1,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "die Ablage für Eingänge",
+          "art": "die",
+          "en": "in-tray",
+          "pos": "noun",
+          "page": 174,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 18.55,
+            "w": 11.62,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "die Schublade",
+          "art": "die",
+          "en": "drawer",
+          "pos": "noun",
+          "page": 174,
+          "bboxPct": {
+            "x": 81.02,
+            "y": 23.3,
+            "w": 8.47,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Schreibtisch",
+          "art": "der",
+          "en": "desk",
+          "pos": "noun",
+          "page": 174,
+          "bboxPct": {
+            "x": 11.09,
+            "y": 39.35,
+            "w": 10.35,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Drehstuhl",
+          "art": "der",
+          "en": "swivel chair",
+          "pos": "noun",
+          "page": 174,
+          "bboxPct": {
+            "x": 10.45,
+            "y": 53.82,
+            "w": 8.51,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Papierkorb",
+          "art": "der",
+          "en": "wastebasket",
+          "pos": "noun",
+          "page": 174,
+          "bboxPct": {
+            "x": 30.96,
+            "y": 58.39,
+            "w": 9.36,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Aktenschrank",
+          "art": "der",
+          "en": "filing cabinet",
+          "pos": "noun",
+          "page": 174,
+          "bboxPct": {
+            "x": 48.15,
+            "y": 59.13,
+            "w": 10.89,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "drucken",
+          "art": null,
+          "en": "print (v)",
+          "pos": "verb",
+          "page": 174,
+          "bboxPct": {
+            "x": 61.23,
+            "y": 70.39,
+            "w": 7.15,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "vergrößern",
+          "art": null,
+          "en": "enlarge (v)",
+          "pos": "verb",
+          "page": 174,
+          "bboxPct": {
+            "x": 81.12,
+            "y": 70.45,
+            "w": 9.54,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Papierbehälter",
+          "art": "der",
+          "en": "paper tray",
+          "pos": "noun",
+          "page": 174,
+          "bboxPct": {
+            "x": 7.97,
+            "y": 71.76,
+            "w": 11.62,
+            "h": 5.18
+          },
+          "subtopic": "die Büroausstattung"
+        },
+        {
+          "de": "kopieren",
+          "art": null,
+          "en": "copy (v)",
+          "pos": "verb",
+          "page": 174,
+          "bboxPct": {
+            "x": 61.23,
+            "y": 76.02,
+            "w": 7.6,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "verkleinern",
+          "art": null,
+          "en": "reduce (v)",
+          "pos": "verb",
+          "page": 174,
+          "bboxPct": {
+            "x": 81.12,
+            "y": 76.08,
+            "w": 9.64,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "Ich möchte fotokopieren.",
+          "art": null,
+          "en": "I need to make some copies.",
+          "pos": "phrase",
+          "page": 174,
+          "bboxPct": {
+            "x": 61.23,
+            "y": 81.62,
+            "w": 23.96,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Drucker",
+          "art": "der",
+          "en": "printer",
+          "pos": "noun",
+          "page": 174,
+          "bboxPct": {
+            "x": 8.97,
+            "y": 92.2,
+            "w": 17.19,
+            "h": 1.58
+          },
+          "subtopic": "die Büroausstattung"
+        },
+        {
+          "de": "das Faxgerät",
+          "art": "das",
+          "en": "fax machine",
+          "pos": "noun",
+          "page": 174,
+          "bboxPct": {
+            "x": 32.12,
+            "y": 92.2,
+            "w": 23.01,
+            "h": 1.58
+          },
+          "subtopic": "die Büroausstattung"
+        },
+        {
+          "de": "der Aktenordner",
+          "art": "der",
+          "en": "box file",
+          "pos": "noun",
+          "page": 175,
+          "bboxPct": {
+            "x": 63.46,
+            "y": 16.44,
+            "w": 12.91,
+            "h": 3.3
+          },
+          "subtopic": "der Bürobedarf"
+        },
+        {
+          "de": "der Empfehlungszettel",
+          "art": "der",
+          "en": "notecard",
+          "pos": "noun",
+          "page": 175,
+          "bboxPct": {
+            "x": 24.87,
+            "y": 17.46,
+            "w": 17.87,
+            "h": 3.3
+          },
+          "subtopic": "der Bürobedarf"
+        },
+        {
+          "de": "der Geschäftsbogen",
+          "art": "der",
+          "en": "stationery",
+          "pos": "noun",
+          "page": 175,
+          "bboxPct": {
+            "x": 7.84,
+            "y": 22.18,
+            "w": 17.94,
+            "h": 3.45
+          },
+          "subtopic": "der Bürobedarf"
+        },
+        {
+          "de": "der Briefumschlag",
+          "art": "der",
+          "en": "envelope",
+          "pos": "noun",
+          "page": 175,
+          "bboxPct": {
+            "x": 42.65,
+            "y": 22.16,
+            "w": 16.11,
+            "h": 3.45
+          },
+          "subtopic": "der Bürobedarf"
+        },
+        {
+          "de": "der Kartenreiter",
+          "art": "der",
+          "en": "tab",
+          "pos": "noun",
+          "page": 175,
+          "bboxPct": {
+            "x": 43.79,
+            "y": 28.13,
+            "w": 12.46,
+            "h": 3.3
+          },
+          "subtopic": "der Bürobedarf"
+        },
+        {
+          "de": "der Teiler",
+          "art": "der",
+          "en": "divider",
+          "pos": "noun",
+          "page": 175,
+          "bboxPct": {
+            "x": 62.78,
+            "y": 28.13,
+            "w": 7.31,
+            "h": 3.3
+          },
+          "subtopic": "der Bürobedarf"
+        },
+        {
+          "de": "der Leitz-Ordner",
+          "art": "der",
+          "en": "ring binder",
+          "pos": "noun",
+          "page": 175,
+          "bboxPct": {
+            "x": 79.47,
+            "y": 47.37,
+            "w": 7.91,
+            "h": 5.18
+          },
+          "subtopic": "der Bürobedarf"
+        },
+        {
+          "de": "das Klemmbrett",
+          "art": "das",
+          "en": "clipboard",
+          "pos": "noun",
+          "page": 175,
+          "bboxPct": {
+            "x": 7.54,
+            "y": 47.83,
+            "w": 14.02,
+            "h": 3.45
+          },
+          "subtopic": "der Bürobedarf"
+        },
+        {
+          "de": "der Notizblock",
+          "art": "der",
+          "en": "note pad",
+          "pos": "noun",
+          "page": 175,
+          "bboxPct": {
+            "x": 26.84,
+            "y": 47.83,
+            "w": 12.83,
+            "h": 3.45
+          },
+          "subtopic": "der Bürobedarf"
+        },
+        {
+          "de": "der Hänge ordner",
+          "art": "der",
+          "en": "hanging file",
+          "pos": "noun",
+          "page": 175,
+          "bboxPct": {
+            "x": 42.93,
+            "y": 47.83,
+            "w": 14.9,
+            "h": 3.45
+          },
+          "subtopic": "der Bürobedarf"
+        },
+        {
+          "de": "der Fächerordner",
+          "art": "der",
+          "en": "expanding file",
+          "pos": "noun",
+          "page": 175,
+          "bboxPct": {
+            "x": 61.79,
+            "y": 47.83,
+            "w": 15.22,
+            "h": 3.45
+          },
+          "subtopic": "der Bürobedarf"
+        },
+        {
+          "de": "die Klammern",
+          "art": "die",
+          "en": "staples",
+          "pos": "noun",
+          "page": 175,
+          "bboxPct": {
+            "x": 26.91,
+            "y": 55.48,
+            "w": 11.06,
+            "h": 3.3
+          },
+          "subtopic": "der Bürobedarf"
+        },
+        {
+          "de": "der Tesafilm",
+          "art": "der",
+          "en": "tape",
+          "pos": "noun",
+          "page": 175,
+          "bboxPct": {
+            "x": 41.54,
+            "y": 55.37,
+            "w": 9.63,
+            "h": 3.3
+          },
+          "subtopic": "der Bürobedarf"
+        },
+        {
+          "de": "das Stempelkissen",
+          "art": "das",
+          "en": "ink pad",
+          "pos": "noun",
+          "page": 175,
+          "bboxPct": {
+            "x": 75.08,
+            "y": 55.56,
+            "w": 15.04,
+            "h": 3.3
+          },
+          "subtopic": "der Bürobedarf"
+        },
+        {
+          "de": "der Terminkalender",
+          "art": "der",
+          "en": "personal organizer",
+          "pos": "noun",
+          "page": 175,
+          "bboxPct": {
+            "x": 6.85,
+            "y": 72.07,
+            "w": 16.87,
+            "h": 3.45
+          },
+          "subtopic": "der Bürobedarf"
+        },
+        {
+          "de": "der Hefter",
+          "art": "der",
+          "en": "stapler",
+          "pos": "noun",
+          "page": 175,
+          "bboxPct": {
+            "x": 30.14,
+            "y": 72.07,
+            "w": 8.85,
+            "h": 3.45
+          },
+          "subtopic": "der Bürobedarf"
+        },
+        {
+          "de": "der Tesafilmhalter",
+          "art": "der",
+          "en": "tape dispenser",
+          "pos": "noun",
+          "page": 175,
+          "bboxPct": {
+            "x": 44.68,
+            "y": 72.07,
+            "w": 12.16,
+            "h": 5.33
+          },
+          "subtopic": "der Bürobedarf"
+        },
+        {
+          "de": "der Locher",
+          "art": "der",
+          "en": "hole punch",
+          "pos": "noun",
+          "page": 175,
+          "bboxPct": {
+            "x": 63.67,
+            "y": 72.07,
+            "w": 9.56,
+            "h": 3.45
+          },
+          "subtopic": "der Bürobedarf"
+        },
+        {
+          "de": "der Stempel",
+          "art": "der",
+          "en": "rubber stamp",
+          "pos": "noun",
+          "page": 175,
+          "bboxPct": {
+            "x": 80.91,
+            "y": 72.08,
+            "w": 11.1,
+            "h": 3.45
+          },
+          "subtopic": "der Bürobedarf"
+        },
+        {
+          "de": "der Reißnagel",
+          "art": "der",
+          "en": "thumbtack",
+          "pos": "noun",
+          "page": 175,
+          "bboxPct": {
+            "x": 59.49,
+            "y": 81.37,
+            "w": 7.92,
+            "h": 5.18
+          },
+          "subtopic": "der Bürobedarf"
+        },
+        {
+          "de": "das Gummiband",
+          "art": "das",
+          "en": "rubber band",
+          "pos": "noun",
+          "page": 175,
+          "bboxPct": {
+            "x": 7.79,
+            "y": 88.89,
+            "w": 14.55,
+            "h": 3.45
+          },
+          "subtopic": "der Bürobedarf"
+        },
+        {
+          "de": "die Papierklammer",
+          "art": "die",
+          "en": "bulldog clip",
+          "pos": "noun",
+          "page": 175,
+          "bboxPct": {
+            "x": 24.34,
+            "y": 88.89,
+            "w": 16.49,
+            "h": 3.45
+          },
+          "subtopic": "der Bürobedarf"
+        },
+        {
+          "de": "die Büroklammer",
+          "art": "die",
+          "en": "paper clip",
+          "pos": "noun",
+          "page": 175,
+          "bboxPct": {
+            "x": 42.42,
+            "y": 88.89,
+            "w": 15.01,
+            "h": 3.45
+          },
+          "subtopic": "der Bürobedarf"
+        },
+        {
+          "de": "die Pinnward",
+          "art": "die",
+          "en": "notice board",
+          "pos": "noun",
+          "page": 175,
+          "bboxPct": {
+            "x": 70.63,
+            "y": 91.37,
+            "w": 23.4,
+            "h": 1.58
+          },
+          "subtopic": "der Bürobedarf"
+        },
+        {
+          "de": "das Flipchart",
+          "art": "das",
+          "en": "flipchart",
+          "pos": "noun",
+          "page": 176,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 10.9,
+            "w": 10.39,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Angebot",
+          "art": "das",
+          "en": "proposal",
+          "pos": "noun",
+          "page": 176,
+          "bboxPct": {
+            "x": 76.3,
+            "y": 14.63,
+            "w": 10.17,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Gestell",
+          "art": "das",
+          "en": "easel",
+          "pos": "noun",
+          "page": 176,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 16.16,
+            "w": 8.93,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Manager",
+          "art": "der",
+          "en": "manager",
+          "pos": "noun",
+          "page": 176,
+          "bboxPct": {
+            "x": 63.44,
+            "y": 15.58,
+            "w": 7.48,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Bericht",
+          "art": "der",
+          "en": "report",
+          "pos": "noun",
+          "page": 176,
+          "bboxPct": {
+            "x": 52.99,
+            "y": 18.41,
+            "w": 6.18,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "das Protokoll",
+          "art": "das",
+          "en": "minutes",
+          "pos": "noun",
+          "page": 176,
+          "bboxPct": {
+            "x": 6.16,
+            "y": 20.78,
+            "w": 7.1,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der leitende Angestellte",
+          "art": "der",
+          "en": "executive",
+          "pos": "noun",
+          "page": 176,
+          "bboxPct": {
+            "x": 82.87,
+            "y": 21.42,
+            "w": 9.92,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "die Sitzung",
+          "art": "die",
+          "en": "meeting",
+          "pos": "noun",
+          "page": 176,
+          "bboxPct": {
+            "x": 40.25,
+            "y": 55.89,
+            "w": 17.96,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "der Sprecher",
+          "art": "der",
+          "en": "speaker",
+          "pos": "noun",
+          "page": 176,
+          "bboxPct": {
+            "x": 56.09,
+            "y": 59.96,
+            "w": 10.33,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Sitzungsraum",
+          "art": "der",
+          "en": "meeting room",
+          "pos": "noun",
+          "page": 176,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 62.53,
+            "w": 15.5,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "teilnehmen",
+          "art": null,
+          "en": "attend (v)",
+          "pos": "verb",
+          "page": 176,
+          "bboxPct": {
+            "x": 30.24,
+            "y": 62.53,
+            "w": 9.65,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Tagesordnung",
+          "art": "die",
+          "en": "agenda",
+          "pos": "noun",
+          "page": 176,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 68.15,
+            "w": 15.74,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "den Vorsitz führen",
+          "art": null,
+          "en": "chair (v)",
+          "pos": "verb",
+          "page": 176,
+          "bboxPct": {
+            "x": 30.24,
+            "y": 68.15,
+            "w": 15.91,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "Um wieviel Uhr ist die Sitzung?",
+          "art": null,
+          "en": "What time is the meeting?",
+          "pos": "phrase",
+          "page": 176,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 73.75,
+            "w": 27.4,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "Was sind Ihre Geschäftszeiten?",
+          "art": null,
+          "en": "What are your ofﬁce hours?",
+          "pos": "phrase",
+          "page": 176,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 79.37,
+            "w": 27.71,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Präsentation",
+          "art": "die",
+          "en": "presentation",
+          "pos": "noun",
+          "page": 176,
+          "bboxPct": {
+            "x": 59.44,
+            "y": 91.35,
+            "w": 26.06,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "der Geschäftsmann",
+          "art": "der",
+          "en": "businessman",
+          "pos": "noun",
+          "page": 177,
+          "bboxPct": {
+            "x": 47.21,
+            "y": 9.93,
+            "w": 15.61,
+            "h": 3.3
+          },
+          "subtopic": "das Geschäft"
+        },
+        {
+          "de": "die Geschäftsfrau",
+          "art": "die",
+          "en": "businesswoman",
+          "pos": "noun",
+          "page": 177,
+          "bboxPct": {
+            "x": 72.31,
+            "y": 9.94,
+            "w": 14.09,
+            "h": 3.3
+          },
+          "subtopic": "das Geschäft"
+        },
+        {
+          "de": "das Arbeitsessen",
+          "art": "das",
+          "en": "business lunch",
+          "pos": "noun",
+          "page": 177,
+          "bboxPct": {
+            "x": 20.79,
+            "y": 41.33,
+            "w": 15.19,
+            "h": 3.45
+          },
+          "subtopic": "das Geschäft"
+        },
+        {
+          "de": "die Geschäftsreise",
+          "art": "die",
+          "en": "business trip",
+          "pos": "noun",
+          "page": 177,
+          "bboxPct": {
+            "x": 64.92,
+            "y": 41.33,
+            "w": 16.35,
+            "h": 3.45
+          },
+          "subtopic": "das Geschäft"
+        },
+        {
+          "de": "der Generaldirektor",
+          "art": "der",
+          "en": "CEO",
+          "pos": "noun",
+          "page": 177,
+          "bboxPct": {
+            "x": 81.55,
+            "y": 46.58,
+            "w": 12.77,
+            "h": 5.18
+          },
+          "subtopic": "das Geschäft"
+        },
+        {
+          "de": "der Termin",
+          "art": "der",
+          "en": "appointment",
+          "pos": "noun",
+          "page": 177,
+          "bboxPct": {
+            "x": 48.15,
+            "y": 48.53,
+            "w": 9.33,
+            "h": 3.3
+          },
+          "subtopic": "das Geschäft"
+        },
+        {
+          "de": "der Kunde",
+          "art": "der",
+          "en": "client",
+          "pos": "noun",
+          "page": 177,
+          "bboxPct": {
+            "x": 49.07,
+            "y": 55.54,
+            "w": 8.29,
+            "h": 3.3
+          },
+          "subtopic": "das Geschäft"
+        },
+        {
+          "de": "das Geschäftsabkommen",
+          "art": "das",
+          "en": "business deal",
+          "pos": "noun",
+          "page": 177,
+          "bboxPct": {
+            "x": 62.05,
+            "y": 62.73,
+            "w": 22.51,
+            "h": 3.45
+          },
+          "subtopic": "das Geschäft"
+        },
+        {
+          "de": "der Terminkalender",
+          "art": "der",
+          "en": "organizer",
+          "pos": "noun",
+          "page": 177,
+          "bboxPct": {
+            "x": 15.33,
+            "y": 64.24,
+            "w": 25.99,
+            "h": 1.58
+          },
+          "subtopic": "das Geschäft"
+        },
+        {
+          "de": "die Firma",
+          "art": "die",
+          "en": "company",
+          "pos": "noun",
+          "page": 177,
+          "bboxPct": {
+            "x": 9.24,
+            "y": 71.1,
+            "w": 8.22,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Personal",
+          "art": "das",
+          "en": "staff",
+          "pos": "noun",
+          "page": 177,
+          "bboxPct": {
+            "x": 27.26,
+            "y": 71.1,
+            "w": 11.5,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Buchhaltung",
+          "art": "die",
+          "en": "accounts department",
+          "pos": "noun",
+          "page": 177,
+          "bboxPct": {
+            "x": 43.44,
+            "y": 71.1,
+            "w": 17.53,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Rechtsabteilung",
+          "art": "die",
+          "en": "legal department",
+          "pos": "noun",
+          "page": 177,
+          "bboxPct": {
+            "x": 68.22,
+            "y": 71.1,
+            "w": 17.55,
+            "h": 3.45
+          },
+          "subtopic": "das Geschäft"
+        },
+        {
+          "de": "die Zentrale",
+          "art": "die",
+          "en": "headquarters",
+          "pos": "noun",
+          "page": 177,
+          "bboxPct": {
+            "x": 9.24,
+            "y": 76.73,
+            "w": 10.84,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Lohnliste",
+          "art": "die",
+          "en": "payroll",
+          "pos": "noun",
+          "page": 177,
+          "bboxPct": {
+            "x": 27.26,
+            "y": 76.73,
+            "w": 11.25,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Marketingabteilung",
+          "art": "die",
+          "en": "marketing department",
+          "pos": "noun",
+          "page": 177,
+          "bboxPct": {
+            "x": 43.44,
+            "y": 76.73,
+            "w": 20.19,
+            "h": 3.45
+          },
+          "subtopic": "das Geschäft"
+        },
+        {
+          "de": "die Kundendienstabteilung",
+          "art": "die",
+          "en": "customer service department",
+          "pos": "noun",
+          "page": 177,
+          "bboxPct": {
+            "x": 68.22,
+            "y": 76.73,
+            "w": 23.93,
+            "h": 3.45
+          },
+          "subtopic": "das Geschäft"
+        },
+        {
+          "de": "die Zweigstelle",
+          "art": "die",
+          "en": "regional ofﬁce",
+          "pos": "noun",
+          "page": 177,
+          "bboxPct": {
+            "x": 9.24,
+            "y": 82.36,
+            "w": 13.22,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Gehalt",
+          "art": "das",
+          "en": "salary",
+          "pos": "noun",
+          "page": 177,
+          "bboxPct": {
+            "x": 27.26,
+            "y": 82.36,
+            "w": 9.52,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Verkaufsabteilung",
+          "art": "die",
+          "en": "sales department",
+          "pos": "noun",
+          "page": 177,
+          "bboxPct": {
+            "x": 43.44,
+            "y": 82.35,
+            "w": 18.92,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Personalabteilung",
+          "art": "die",
+          "en": "human resources department",
+          "pos": "noun",
+          "page": 177,
+          "bboxPct": {
+            "x": 68.22,
+            "y": 82.36,
+            "w": 19.1,
+            "h": 5.33
+          },
+          "subtopic": "das Geschäft"
+        }
+      ]
+    },
+    {
+      "slug": "computer",
+      "deTitle": "der Computer",
+      "enTitle": "computer",
+      "pages": [
+        {
+          "pdfPage": 178,
+          "bookPage": 176,
+          "image": "research/visual-dict/pages/p178.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 179,
+          "bookPage": 177,
+          "image": "research/visual-dict/pages/p179.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "der Drucker",
+          "art": "der",
+          "en": "printer",
+          "pos": "noun",
+          "page": 178,
+          "bboxPct": {
+            "x": 14.9,
+            "y": 11.31,
+            "w": 9.41,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Bildschirm",
+          "art": "der",
+          "en": "screen",
+          "pos": "noun",
+          "page": 178,
+          "bboxPct": {
+            "x": 48.23,
+            "y": 11.31,
+            "w": 11.57,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Scanner",
+          "art": "der",
+          "en": "scanner",
+          "pos": "noun",
+          "page": 178,
+          "bboxPct": {
+            "x": 27.02,
+            "y": 22.59,
+            "w": 9.69,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Laptop",
+          "art": "der",
+          "en": "laptop",
+          "pos": "noun",
+          "page": 178,
+          "bboxPct": {
+            "x": 77.84,
+            "y": 35.18,
+            "w": 9.7,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Taste",
+          "art": "die",
+          "en": "key",
+          "pos": "noun",
+          "page": 178,
+          "bboxPct": {
+            "x": 31.03,
+            "y": 38.21,
+            "w": 7.17,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Tastatur",
+          "art": "die",
+          "en": "keyboard",
+          "pos": "noun",
+          "page": 178,
+          "bboxPct": {
+            "x": 42.59,
+            "y": 43.46,
+            "w": 9.33,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Maus",
+          "art": "die",
+          "en": "mouse",
+          "pos": "noun",
+          "page": 178,
+          "bboxPct": {
+            "x": 60.42,
+            "y": 43.46,
+            "w": 7.31,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Lautsprecher",
+          "art": "der",
+          "en": "speaker",
+          "pos": "noun",
+          "page": 178,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 49.22,
+            "w": 13.61,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Hardware",
+          "art": "die",
+          "en": "hardware",
+          "pos": "noun",
+          "page": 178,
+          "bboxPct": {
+            "x": 48.63,
+            "y": 49.2,
+            "w": 11.7,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Memorystick",
+          "art": "der",
+          "en": "memory stick",
+          "pos": "noun",
+          "page": 178,
+          "bboxPct": {
+            "x": 52.98,
+            "y": 58.73,
+            "w": 14.8,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die externe Festplatte",
+          "art": "die",
+          "en": "external hard drive",
+          "pos": "noun",
+          "page": 178,
+          "bboxPct": {
+            "x": 73.49,
+            "y": 58.51,
+            "w": 19.25,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das RAM",
+          "art": "das",
+          "en": "RAM",
+          "pos": "noun",
+          "page": 178,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 62.55,
+            "w": 8.08,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Software",
+          "art": "die",
+          "en": "software",
+          "pos": "noun",
+          "page": 178,
+          "bboxPct": {
+            "x": 19.43,
+            "y": 62.54,
+            "w": 11.07,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Server",
+          "art": "der",
+          "en": "server",
+          "pos": "noun",
+          "page": 178,
+          "bboxPct": {
+            "x": 33.84,
+            "y": 62.53,
+            "w": 9.14,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Bytes",
+          "art": "die",
+          "en": "bytes",
+          "pos": "noun",
+          "page": 178,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 68.17,
+            "w": 8.25,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Programm",
+          "art": "das",
+          "en": "program",
+          "pos": "noun",
+          "page": 178,
+          "bboxPct": {
+            "x": 19.43,
+            "y": 68.17,
+            "w": 12.97,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Port",
+          "art": "der",
+          "en": "port",
+          "pos": "noun",
+          "page": 178,
+          "bboxPct": {
+            "x": 33.84,
+            "y": 68.16,
+            "w": 7.16,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das System",
+          "art": "das",
+          "en": "system",
+          "pos": "noun",
+          "page": 178,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 73.8,
+            "w": 10.33,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Netzwerk",
+          "art": "das",
+          "en": "network",
+          "pos": "noun",
+          "page": 178,
+          "bboxPct": {
+            "x": 19.43,
+            "y": 73.8,
+            "w": 12.02,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Prozessor",
+          "art": "der",
+          "en": "processor",
+          "pos": "noun",
+          "page": 178,
+          "bboxPct": {
+            "x": 33.84,
+            "y": 73.79,
+            "w": 12.27,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Speicher",
+          "art": "der",
+          "en": "memory",
+          "pos": "noun",
+          "page": 178,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 79.43,
+            "w": 7.78,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Anwendung",
+          "art": "die",
+          "en": "application",
+          "pos": "noun",
+          "page": 178,
+          "bboxPct": {
+            "x": 19.43,
+            "y": 79.43,
+            "w": 10.45,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Stromkabel",
+          "art": "das",
+          "en": "power cord",
+          "pos": "noun",
+          "page": 178,
+          "bboxPct": {
+            "x": 33.84,
+            "y": 79.42,
+            "w": 10.03,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das iPad®",
+          "art": "das",
+          "en": "iPad",
+          "pos": "noun",
+          "page": 178,
+          "bboxPct": {
+            "x": 58.38,
+            "y": 90.1,
+            "w": 8.61,
+            "h": 3.47
+          }
+        },
+        {
+          "de": "das Smartphone",
+          "art": "das",
+          "en": "smartphone",
+          "pos": "noun",
+          "page": 178,
+          "bboxPct": {
+            "x": 76.95,
+            "y": 90.32,
+            "w": 14.55,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Schriftart",
+          "art": "die",
+          "en": "font",
+          "pos": "noun",
+          "page": 179,
+          "bboxPct": {
+            "x": 54.5,
+            "y": 10.03,
+            "w": 10.27,
+            "h": 3.3
+          },
+          "subtopic": "das Desktop"
+        },
+        {
+          "de": "der Menübalken",
+          "art": "der",
+          "en": "menubar",
+          "pos": "noun",
+          "page": 179,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 11.35,
+            "w": 12.88,
+            "h": 3.3
+          },
+          "subtopic": "das Desktop"
+        },
+        {
+          "de": "die Datei",
+          "art": "die",
+          "en": "file",
+          "pos": "noun",
+          "page": 179,
+          "bboxPct": {
+            "x": 84.14,
+            "y": 12.45,
+            "w": 7.83,
+            "h": 3.45
+          },
+          "subtopic": "das Desktop"
+        },
+        {
+          "de": "das Symbol",
+          "art": "das",
+          "en": "icon",
+          "pos": "noun",
+          "page": 179,
+          "bboxPct": {
+            "x": 71.1,
+            "y": 17.12,
+            "w": 9.41,
+            "h": 3.3
+          },
+          "subtopic": "das Desktop"
+        },
+        {
+          "de": "die Werkzeugleiste",
+          "art": "die",
+          "en": "toolbar",
+          "pos": "noun",
+          "page": 179,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 18.14,
+            "w": 12.1,
+            "h": 5.18
+          },
+          "subtopic": "das Desktop"
+        },
+        {
+          "de": "der Scrollbalken",
+          "art": "der",
+          "en": "scrollbar",
+          "pos": "noun",
+          "page": 179,
+          "bboxPct": {
+            "x": 67.59,
+            "y": 23.61,
+            "w": 12.91,
+            "h": 3.3
+          },
+          "subtopic": "das Desktop"
+        },
+        {
+          "de": "der Ordner",
+          "art": "der",
+          "en": "folder",
+          "pos": "noun",
+          "page": 179,
+          "bboxPct": {
+            "x": 83.28,
+            "y": 23.62,
+            "w": 9.52,
+            "h": 3.45
+          },
+          "subtopic": "das Desktop"
+        },
+        {
+          "de": "das Fenster",
+          "art": "das",
+          "en": "window",
+          "pos": "noun",
+          "page": 179,
+          "bboxPct": {
+            "x": 71.1,
+            "y": 30.18,
+            "w": 9.41,
+            "h": 3.3
+          },
+          "subtopic": "das Desktop"
+        },
+        {
+          "de": "die Tapete",
+          "art": "die",
+          "en": "wallpaper",
+          "pos": "noun",
+          "page": 179,
+          "bboxPct": {
+            "x": 7.82,
+            "y": 32.07,
+            "w": 8.28,
+            "h": 3.3
+          },
+          "subtopic": "das Desktop"
+        },
+        {
+          "de": "der Papierkorb",
+          "art": "der",
+          "en": "trash",
+          "pos": "noun",
+          "page": 179,
+          "bboxPct": {
+            "x": 81.48,
+            "y": 35.04,
+            "w": 13.11,
+            "h": 3.45
+          },
+          "subtopic": "das Desktop"
+        },
+        {
+          "de": "der Browser",
+          "art": "der",
+          "en": "browser",
+          "pos": "noun",
+          "page": 179,
+          "bboxPct": {
+            "x": 32.9,
+            "y": 43.83,
+            "w": 9.73,
+            "h": 3.3
+          },
+          "subtopic": "das Internet"
+        },
+        {
+          "de": "die E-Mail-Adresse",
+          "art": "die",
+          "en": "email address",
+          "pos": "noun",
+          "page": 179,
+          "bboxPct": {
+            "x": 72.03,
+            "y": 46.86,
+            "w": 15.14,
+            "h": 3.3
+          },
+          "subtopic": "die E-Mail"
+        },
+        {
+          "de": "die Inbox",
+          "art": "die",
+          "en": "inbox",
+          "pos": "noun",
+          "page": 179,
+          "bboxPct": {
+            "x": 46.57,
+            "y": 56.25,
+            "w": 7.4,
+            "h": 3.3
+          },
+          "subtopic": "das Internet"
+        },
+        {
+          "de": "die Web-Site",
+          "art": "die",
+          "en": "website",
+          "pos": "noun",
+          "page": 179,
+          "bboxPct": {
+            "x": 45.38,
+            "y": 64.32,
+            "w": 10.27,
+            "h": 3.3
+          },
+          "subtopic": "das Internet"
+        },
+        {
+          "de": "browsen",
+          "art": null,
+          "en": "browse (v)",
+          "pos": "verb",
+          "page": 179,
+          "bboxPct": {
+            "x": 21.45,
+            "y": 71.48,
+            "w": 8.39,
+            "h": 3.45
+          },
+          "subtopic": "das Internet"
+        },
+        {
+          "de": "verbinden",
+          "art": null,
+          "en": "connect (v)",
+          "pos": "verb",
+          "page": 179,
+          "bboxPct": {
+            "x": 9.36,
+            "y": 79.68,
+            "w": 8.94,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Serviceprovider",
+          "art": "der",
+          "en": "service provider",
+          "pos": "noun",
+          "page": 179,
+          "bboxPct": {
+            "x": 22.71,
+            "y": 79.67,
+            "w": 17.23,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "einloggen",
+          "art": null,
+          "en": "log on (v)",
+          "pos": "verb",
+          "page": 179,
+          "bboxPct": {
+            "x": 43.96,
+            "y": 79.67,
+            "w": 8.59,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "herunterladen",
+          "art": null,
+          "en": "download (v)",
+          "pos": "verb",
+          "page": 179,
+          "bboxPct": {
+            "x": 56.52,
+            "y": 79.66,
+            "w": 12.18,
+            "h": 3.45
+          },
+          "subtopic": "die E-Mail"
+        },
+        {
+          "de": "senden",
+          "art": null,
+          "en": "send (v)",
+          "pos": "verb",
+          "page": 179,
+          "bboxPct": {
+            "x": 72.52,
+            "y": 79.67,
+            "w": 6.44,
+            "h": 3.45
+          },
+          "subtopic": "die E-Mail"
+        },
+        {
+          "de": "sichern",
+          "art": null,
+          "en": "save (v)",
+          "pos": "verb",
+          "page": 179,
+          "bboxPct": {
+            "x": 84.5,
+            "y": 79.66,
+            "w": 6.44,
+            "h": 3.45
+          },
+          "subtopic": "die E-Mail"
+        },
+        {
+          "de": "installieren",
+          "art": null,
+          "en": "install (v)",
+          "pos": "verb",
+          "page": 179,
+          "bboxPct": {
+            "x": 9.36,
+            "y": 85.31,
+            "w": 9.43,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das E-Mail-Konto",
+          "art": "das",
+          "en": "email account",
+          "pos": "noun",
+          "page": 179,
+          "bboxPct": {
+            "x": 22.71,
+            "y": 85.3,
+            "w": 15.4,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "online",
+          "art": null,
+          "en": "on-line",
+          "pos": "other",
+          "page": 179,
+          "bboxPct": {
+            "x": 43.96,
+            "y": 85.3,
+            "w": 5.49,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Anhang",
+          "art": "der",
+          "en": "attachment",
+          "pos": "noun",
+          "page": 179,
+          "bboxPct": {
+            "x": 56.52,
+            "y": 85.29,
+            "w": 10.19,
+            "h": 3.45
+          },
+          "subtopic": "die E-Mail"
+        },
+        {
+          "de": "erhalten",
+          "art": null,
+          "en": "receive (v)",
+          "pos": "verb",
+          "page": 179,
+          "bboxPct": {
+            "x": 72.52,
+            "y": 85.3,
+            "w": 8.06,
+            "h": 3.45
+          },
+          "subtopic": "die E-Mail"
+        },
+        {
+          "de": "suchen",
+          "art": null,
+          "en": "search (v)",
+          "pos": "verb",
+          "page": 179,
+          "bboxPct": {
+            "x": 84.5,
+            "y": 85.29,
+            "w": 7.78,
+            "h": 3.45
+          },
+          "subtopic": "die E-Mail"
+        }
+      ]
+    },
+    {
+      "slug": "media",
+      "deTitle": "die Medien",
+      "enTitle": "media",
+      "pages": [
+        {
+          "pdfPage": 180,
+          "bookPage": 178,
+          "image": "research/visual-dict/pages/p180.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 181,
+          "bookPage": 179,
+          "image": "research/visual-dict/pages/p181.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "die Studioeinrichtung",
+          "art": "die",
+          "en": "set",
+          "pos": "noun",
+          "page": 180,
+          "bboxPct": {
+            "x": 16.37,
+            "y": 15.58,
+            "w": 14.52,
+            "h": 5.18
+          },
+          "subtopic": "das Fernsehstudio"
+        },
+        {
+          "de": "der Moderator",
+          "art": "der",
+          "en": "presenter",
+          "pos": "noun",
+          "page": 180,
+          "bboxPct": {
+            "x": 34.83,
+            "y": 15.58,
+            "w": 8.79,
+            "h": 5.18
+          },
+          "subtopic": "das Fernsehstudio"
+        },
+        {
+          "de": "die Beleuchtung",
+          "art": "die",
+          "en": "light",
+          "pos": "noun",
+          "page": 180,
+          "bboxPct": {
+            "x": 47.69,
+            "y": 15.58,
+            "w": 10.51,
+            "h": 5.18
+          },
+          "subtopic": "das Fernsehstudio"
+        },
+        {
+          "de": "die Kamera",
+          "art": "die",
+          "en": "camera",
+          "pos": "noun",
+          "page": 180,
+          "bboxPct": {
+            "x": 26.92,
+            "y": 70.03,
+            "w": 9.09,
+            "h": 3.3
+          },
+          "subtopic": "das Fernsehstudio"
+        },
+        {
+          "de": "der Kamerakran",
+          "art": "der",
+          "en": "camera crane",
+          "pos": "noun",
+          "page": 180,
+          "bboxPct": {
+            "x": 45.33,
+            "y": 70.03,
+            "w": 12.75,
+            "h": 3.3
+          },
+          "subtopic": "das Fernsehstudio"
+        },
+        {
+          "de": "der Kameramann",
+          "art": "der",
+          "en": "cameraman",
+          "pos": "noun",
+          "page": 180,
+          "bboxPct": {
+            "x": 70.0,
+            "y": 70.03,
+            "w": 13.7,
+            "h": 3.3
+          },
+          "subtopic": "das Fernsehstudio"
+        },
+        {
+          "de": "der Kanal",
+          "art": "der",
+          "en": "channel",
+          "pos": "noun",
+          "page": 180,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 79.6,
+            "w": 8.43,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Nachrichten",
+          "art": "die",
+          "en": "news",
+          "pos": "noun",
+          "page": 180,
+          "bboxPct": {
+            "x": 23.51,
+            "y": 79.59,
+            "w": 13.89,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Presse",
+          "art": "die",
+          "en": "press",
+          "pos": "noun",
+          "page": 180,
+          "bboxPct": {
+            "x": 39.56,
+            "y": 79.6,
+            "w": 9.24,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "senden",
+          "art": null,
+          "en": "broadcast (v)",
+          "pos": "verb",
+          "page": 180,
+          "bboxPct": {
+            "x": 54.44,
+            "y": 79.6,
+            "w": 10.56,
+            "h": 3.45
+          },
+          "subtopic": "das Fernsehstudio"
+        },
+        {
+          "de": "live",
+          "art": null,
+          "en": "live",
+          "pos": "other",
+          "page": 180,
+          "bboxPct": {
+            "x": 66.78,
+            "y": 79.58,
+            "w": 2.96,
+            "h": 3.45
+          },
+          "subtopic": "das Fernsehstudio"
+        },
+        {
+          "de": "der Zeichentrickfilm",
+          "art": "der",
+          "en": "cartoon",
+          "pos": "noun",
+          "page": 180,
+          "bboxPct": {
+            "x": 73.4,
+            "y": 79.59,
+            "w": 17.47,
+            "h": 3.45
+          },
+          "subtopic": "das Fernsehstudio"
+        },
+        {
+          "de": "die Programm–gestaltung",
+          "art": "die",
+          "en": "programming",
+          "pos": "noun",
+          "page": 180,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 85.23,
+            "w": 13.39,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Dokumentarfilm",
+          "art": "der",
+          "en": "documentary",
+          "pos": "noun",
+          "page": 180,
+          "bboxPct": {
+            "x": 23.51,
+            "y": 85.22,
+            "w": 13.94,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Fernsehserie",
+          "art": "die",
+          "en": "television series",
+          "pos": "noun",
+          "page": 180,
+          "bboxPct": {
+            "x": 39.56,
+            "y": 85.23,
+            "w": 12.74,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Spielshow",
+          "art": "die",
+          "en": "game show",
+          "pos": "noun",
+          "page": 180,
+          "bboxPct": {
+            "x": 54.44,
+            "y": 85.23,
+            "w": 9.54,
+            "h": 5.33
+          },
+          "subtopic": "das Fernsehstudio"
+        },
+        {
+          "de": "vorher aufgezeichnet",
+          "art": null,
+          "en": "prerecorded",
+          "pos": "other",
+          "page": 180,
+          "bboxPct": {
+            "x": 66.77,
+            "y": 85.23,
+            "w": 12.32,
+            "h": 5.33
+          },
+          "subtopic": "das Fernsehstudio"
+        },
+        {
+          "de": "die Seifenoper",
+          "art": "die",
+          "en": "soap opera",
+          "pos": "noun",
+          "page": 180,
+          "bboxPct": {
+            "x": 81.25,
+            "y": 85.23,
+            "w": 9.5,
+            "h": 5.33
+          },
+          "subtopic": "das Fernsehstudio"
+        },
+        {
+          "de": "der Interviewer",
+          "art": "der",
+          "en": "interviewer",
+          "pos": "noun",
+          "page": 181,
+          "bboxPct": {
+            "x": 11.01,
+            "y": 22.8,
+            "w": 13.15,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Reporterin",
+          "art": "die",
+          "en": "reporter",
+          "pos": "noun",
+          "page": 181,
+          "bboxPct": {
+            "x": 33.29,
+            "y": 22.81,
+            "w": 12.52,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Teleprompter",
+          "art": "der",
+          "en": "teleprompter",
+          "pos": "noun",
+          "page": 181,
+          "bboxPct": {
+            "x": 54.45,
+            "y": 22.8,
+            "w": 15.05,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Nachrichtensprecherin",
+          "art": "die",
+          "en": "newscaster",
+          "pos": "noun",
+          "page": 181,
+          "bboxPct": {
+            "x": 74.39,
+            "y": 22.8,
+            "w": 19.89,
+            "h": 5.33
+          }
+        },
+        {
+          "de": "die Schauspieler",
+          "art": "die",
+          "en": "actors",
+          "pos": "noun",
+          "page": 181,
+          "bboxPct": {
+            "x": 9.99,
+            "y": 44.19,
+            "w": 14.63,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Mikrophongalgen",
+          "art": "der",
+          "en": "sound boom",
+          "pos": "noun",
+          "page": 181,
+          "bboxPct": {
+            "x": 30.22,
+            "y": 44.19,
+            "w": 18.78,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Klappe",
+          "art": "die",
+          "en": "clapper board",
+          "pos": "noun",
+          "page": 181,
+          "bboxPct": {
+            "x": 56.19,
+            "y": 44.19,
+            "w": 11.46,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Set",
+          "art": "das",
+          "en": "movie set",
+          "pos": "noun",
+          "page": 181,
+          "bboxPct": {
+            "x": 80.22,
+            "y": 44.18,
+            "w": 7.9,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der DJ",
+          "art": "der",
+          "en": "DJ",
+          "pos": "noun",
+          "page": 181,
+          "bboxPct": {
+            "x": 60.77,
+            "y": 53.21,
+            "w": 5.86,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Kurzwelle",
+          "art": "die",
+          "en": "short wave",
+          "pos": "noun",
+          "page": 181,
+          "bboxPct": {
+            "x": 79.44,
+            "y": 53.22,
+            "w": 11.77,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Mikrophon",
+          "art": "das",
+          "en": "microphone",
+          "pos": "noun",
+          "page": 181,
+          "bboxPct": {
+            "x": 47.31,
+            "y": 53.69,
+            "w": 9.26,
+            "h": 5.18
+          },
+          "subtopic": "das Radio"
+        },
+        {
+          "de": "der Tonmeister",
+          "art": "der",
+          "en": "sound technician",
+          "pos": "noun",
+          "page": 181,
+          "bboxPct": {
+            "x": 10.17,
+            "y": 55.56,
+            "w": 12.62,
+            "h": 3.3
+          },
+          "subtopic": "das Radio"
+        },
+        {
+          "de": "das Mischpult",
+          "art": "das",
+          "en": "mixing desk",
+          "pos": "noun",
+          "page": 181,
+          "bboxPct": {
+            "x": 29.08,
+            "y": 55.56,
+            "w": 11.22,
+            "h": 3.3
+          },
+          "subtopic": "das Radio"
+        },
+        {
+          "de": "die Sendung",
+          "art": "die",
+          "en": "broadcast",
+          "pos": "noun",
+          "page": 181,
+          "bboxPct": {
+            "x": 60.77,
+            "y": 58.84,
+            "w": 11.1,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Mittelwelle",
+          "art": "die",
+          "en": "medium wave",
+          "pos": "noun",
+          "page": 181,
+          "bboxPct": {
+            "x": 79.44,
+            "y": 58.84,
+            "w": 12.69,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Wellenlänge",
+          "art": "die",
+          "en": "wavelength",
+          "pos": "noun",
+          "page": 181,
+          "bboxPct": {
+            "x": 60.77,
+            "y": 64.47,
+            "w": 13.92,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Frequenz",
+          "art": "die",
+          "en": "frequency",
+          "pos": "noun",
+          "page": 181,
+          "bboxPct": {
+            "x": 79.44,
+            "y": 64.47,
+            "w": 11.42,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Langwelle",
+          "art": "die",
+          "en": "long wave",
+          "pos": "noun",
+          "page": 181,
+          "bboxPct": {
+            "x": 60.77,
+            "y": 70.1,
+            "w": 12.13,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Lautstärke",
+          "art": "die",
+          "en": "volume",
+          "pos": "noun",
+          "page": 181,
+          "bboxPct": {
+            "x": 79.44,
+            "y": 70.1,
+            "w": 9.29,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Rundfunkstation",
+          "art": "die",
+          "en": "radio station",
+          "pos": "noun",
+          "page": 181,
+          "bboxPct": {
+            "x": 60.77,
+            "y": 75.73,
+            "w": 14.47,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "einstellen",
+          "art": null,
+          "en": "tune (v)",
+          "pos": "verb",
+          "page": 181,
+          "bboxPct": {
+            "x": 79.44,
+            "y": 77.61,
+            "w": 8.34,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "digital",
+          "art": null,
+          "en": "digital",
+          "pos": "other",
+          "page": 181,
+          "bboxPct": {
+            "x": 60.77,
+            "y": 83.23,
+            "w": 5.35,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "analog",
+          "art": null,
+          "en": "analog",
+          "pos": "other",
+          "page": 181,
+          "bboxPct": {
+            "x": 79.44,
+            "y": 83.23,
+            "w": 5.92,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Tonstudio",
+          "art": "das",
+          "en": "recording studio",
+          "pos": "noun",
+          "page": 181,
+          "bboxPct": {
+            "x": 18.31,
+            "y": 91.37,
+            "w": 27.2,
+            "h": 1.58
+          },
+          "subtopic": "das Radio"
+        }
+      ]
+    },
+    {
+      "slug": "law",
+      "deTitle": "das Recht",
+      "enTitle": "law",
+      "pages": [
+        {
+          "pdfPage": 182,
+          "bookPage": 180,
+          "image": "research/visual-dict/pages/p182.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 183,
+          "bookPage": 181,
+          "image": "research/visual-dict/pages/p183.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "der Gerichtsdiener",
+          "art": "der",
+          "en": "bailiff",
+          "pos": "noun",
+          "page": 182,
+          "bboxPct": {
+            "x": 13.22,
+            "y": 9.95,
+            "w": 14.79,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Zeuge",
+          "art": "der",
+          "en": "witness",
+          "pos": "noun",
+          "page": 182,
+          "bboxPct": {
+            "x": 44.31,
+            "y": 9.96,
+            "w": 8.13,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Richter",
+          "art": "der",
+          "en": "judge",
+          "pos": "noun",
+          "page": 182,
+          "bboxPct": {
+            "x": 65.22,
+            "y": 9.94,
+            "w": 5.7,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Rechtsanwalt",
+          "art": "der",
+          "en": "lawyer",
+          "pos": "noun",
+          "page": 182,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 17.78,
+            "w": 10.79,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "die Geschworenen",
+          "art": "die",
+          "en": "jury",
+          "pos": "noun",
+          "page": 182,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 32.03,
+            "w": 14.85,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Geschworenenbank",
+          "art": "die",
+          "en": "jury box",
+          "pos": "noun",
+          "page": 182,
+          "bboxPct": {
+            "x": 6.16,
+            "y": 43.55,
+            "w": 12.39,
+            "h": 7.06
+          }
+        },
+        {
+          "de": "der Gerichtssaal",
+          "art": "der",
+          "en": "courtroom",
+          "pos": "noun",
+          "page": 182,
+          "bboxPct": {
+            "x": 17.17,
+            "y": 61.42,
+            "w": 24.48,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "die Staatsanwaltschaft",
+          "art": "die",
+          "en": "prosecution",
+          "pos": "noun",
+          "page": 182,
+          "bboxPct": {
+            "x": 47.05,
+            "y": 61.08,
+            "w": 15.18,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Protokollführer",
+          "art": "der",
+          "en": "court clerk",
+          "pos": "noun",
+          "page": 182,
+          "bboxPct": {
+            "x": 71.77,
+            "y": 61.08,
+            "w": 11.75,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "das Anwaltsbüro",
+          "art": "das",
+          "en": "lawyer’s ofﬁce",
+          "pos": "noun",
+          "page": 182,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 71.08,
+            "w": 14.76,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Vorladung",
+          "art": "die",
+          "en": "summons",
+          "pos": "noun",
+          "page": 182,
+          "bboxPct": {
+            "x": 32.79,
+            "y": 71.08,
+            "w": 12.09,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Verfügung",
+          "art": "die",
+          "en": "writ",
+          "pos": "noun",
+          "page": 182,
+          "bboxPct": {
+            "x": 53.13,
+            "y": 71.08,
+            "w": 12.16,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Rechtsfall",
+          "art": "der",
+          "en": "court case",
+          "pos": "noun",
+          "page": 182,
+          "bboxPct": {
+            "x": 77.35,
+            "y": 71.08,
+            "w": 12.2,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Rechtsberatung",
+          "art": "die",
+          "en": "legal advice",
+          "pos": "noun",
+          "page": 182,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 76.71,
+            "w": 17.3,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Aussage",
+          "art": "die",
+          "en": "statement",
+          "pos": "noun",
+          "page": 182,
+          "bboxPct": {
+            "x": 32.79,
+            "y": 76.71,
+            "w": 10.83,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Gerichtstermin",
+          "art": "der",
+          "en": "court date",
+          "pos": "noun",
+          "page": 182,
+          "bboxPct": {
+            "x": 53.13,
+            "y": 76.71,
+            "w": 16.42,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Anklage",
+          "art": "die",
+          "en": "charge",
+          "pos": "noun",
+          "page": 182,
+          "bboxPct": {
+            "x": 77.35,
+            "y": 76.71,
+            "w": 10.33,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Klient",
+          "art": "der",
+          "en": "client",
+          "pos": "noun",
+          "page": 182,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 82.34,
+            "w": 8.47,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Haftbefehl",
+          "art": "der",
+          "en": "warrant",
+          "pos": "noun",
+          "page": 182,
+          "bboxPct": {
+            "x": 32.79,
+            "y": 82.34,
+            "w": 12.55,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Plädoyer",
+          "art": "das",
+          "en": "plea",
+          "pos": "noun",
+          "page": 182,
+          "bboxPct": {
+            "x": 53.13,
+            "y": 82.34,
+            "w": 11.57,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Angeklagte",
+          "art": "der",
+          "en": "accused",
+          "pos": "noun",
+          "page": 182,
+          "bboxPct": {
+            "x": 77.35,
+            "y": 82.34,
+            "w": 13.36,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Straftäter",
+          "art": "der",
+          "en": "criminal",
+          "pos": "noun",
+          "page": 183,
+          "bboxPct": {
+            "x": 86.38,
+            "y": 6.99,
+            "w": 7.93,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Gerichtsstenograf",
+          "art": "der",
+          "en": "stenographer",
+          "pos": "noun",
+          "page": 183,
+          "bboxPct": {
+            "x": 18.77,
+            "y": 8.55,
+            "w": 14.71,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Verdächtige",
+          "art": "der",
+          "en": "suspect",
+          "pos": "noun",
+          "page": 183,
+          "bboxPct": {
+            "x": 35.55,
+            "y": 16.37,
+            "w": 12.53,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Angeklagte",
+          "art": "der",
+          "en": "defendant",
+          "pos": "noun",
+          "page": 183,
+          "bboxPct": {
+            "x": 27.04,
+            "y": 24.15,
+            "w": 12.08,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Phantombild",
+          "art": "das",
+          "en": "composite",
+          "pos": "noun",
+          "page": 183,
+          "bboxPct": {
+            "x": 52.58,
+            "y": 29.93,
+            "w": 14.94,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Strafregister",
+          "art": "das",
+          "en": "criminal record",
+          "pos": "noun",
+          "page": 183,
+          "bboxPct": {
+            "x": 75.85,
+            "y": 29.93,
+            "w": 14.59,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Verteidigung",
+          "art": "die",
+          "en": "defense",
+          "pos": "noun",
+          "page": 183,
+          "bboxPct": {
+            "x": 25.94,
+            "y": 30.79,
+            "w": 12.88,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Gefängniswärter",
+          "art": "der",
+          "en": "prison guard",
+          "pos": "noun",
+          "page": 183,
+          "bboxPct": {
+            "x": 27.67,
+            "y": 61.3,
+            "w": 17.94,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Gefängniszelle",
+          "art": "die",
+          "en": "cell",
+          "pos": "noun",
+          "page": 183,
+          "bboxPct": {
+            "x": 51.89,
+            "y": 61.3,
+            "w": 16.14,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Gefängnis",
+          "art": "das",
+          "en": "prison",
+          "pos": "noun",
+          "page": 183,
+          "bboxPct": {
+            "x": 76.73,
+            "y": 61.3,
+            "w": 12.69,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Beweismittel",
+          "art": "das",
+          "en": "evidence",
+          "pos": "noun",
+          "page": 183,
+          "bboxPct": {
+            "x": 9.23,
+            "y": 71.07,
+            "w": 15.05,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "schuldig",
+          "art": null,
+          "en": "guilty",
+          "pos": "other",
+          "page": 183,
+          "bboxPct": {
+            "x": 27.43,
+            "y": 71.07,
+            "w": 7.43,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Kaution",
+          "art": "die",
+          "en": "bail",
+          "pos": "noun",
+          "page": 183,
+          "bboxPct": {
+            "x": 43.72,
+            "y": 71.07,
+            "w": 10.01,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "Ich möchte mit einem Anwaltsprechen.",
+          "art": null,
+          "en": "I want to see a lawyer.",
+          "pos": "phrase",
+          "page": 183,
+          "bboxPct": {
+            "x": 66.62,
+            "y": 71.07,
+            "w": 26.18,
+            "h": 5.33
+          }
+        },
+        {
+          "de": "das Urteil",
+          "art": "das",
+          "en": "verdict",
+          "pos": "noun",
+          "page": 183,
+          "bboxPct": {
+            "x": 9.23,
+            "y": 76.7,
+            "w": 8.43,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "freigesprochen",
+          "art": null,
+          "en": "acquitted",
+          "pos": "other",
+          "page": 183,
+          "bboxPct": {
+            "x": 27.43,
+            "y": 76.7,
+            "w": 13.13,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Berufung",
+          "art": "die",
+          "en": "appeal",
+          "pos": "noun",
+          "page": 183,
+          "bboxPct": {
+            "x": 43.72,
+            "y": 76.7,
+            "w": 11.32,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "Wo ist das Gericht?",
+          "art": null,
+          "en": "Where is the courthouse?",
+          "pos": "phrase",
+          "page": 183,
+          "bboxPct": {
+            "x": 66.62,
+            "y": 78.58,
+            "w": 20.94,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "unschuldig",
+          "art": null,
+          "en": "innocent",
+          "pos": "other",
+          "page": 183,
+          "bboxPct": {
+            "x": 9.23,
+            "y": 82.33,
+            "w": 9.61,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Strafmaß",
+          "art": "das",
+          "en": "sentence",
+          "pos": "noun",
+          "page": 183,
+          "bboxPct": {
+            "x": 27.43,
+            "y": 82.33,
+            "w": 11.77,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Haftentlassung auf Bewährung",
+          "art": "die",
+          "en": "parole",
+          "pos": "noun",
+          "page": 183,
+          "bboxPct": {
+            "x": 43.72,
+            "y": 82.33,
+            "w": 20.31,
+            "h": 5.33
+          }
+        },
+        {
+          "de": "Kann ich die Kaution leisten?",
+          "art": null,
+          "en": "Can I post bail?",
+          "pos": "phrase",
+          "page": 183,
+          "bboxPct": {
+            "x": 66.62,
+            "y": 84.21,
+            "w": 25.69,
+            "h": 3.45
+          }
+        }
+      ]
+    },
+    {
+      "slug": "farm",
+      "deTitle": "der Bauernhof",
+      "enTitle": "farm",
+      "pages": [
+        {
+          "pdfPage": 184,
+          "bookPage": 182,
+          "image": "research/visual-dict/pages/p184.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 185,
+          "bookPage": 183,
+          "image": "research/visual-dict/pages/p185.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 186,
+          "bookPage": 184,
+          "image": "research/visual-dict/pages/p186.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 187,
+          "bookPage": 185,
+          "image": "research/visual-dict/pages/p187.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "das Ackerland",
+          "art": "das",
+          "en": "farmland",
+          "pos": "noun",
+          "page": 184,
+          "bboxPct": {
+            "x": 28.97,
+            "y": 11.26,
+            "w": 11.41,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Hof",
+          "art": "der",
+          "en": "farmyard",
+          "pos": "noun",
+          "page": 184,
+          "bboxPct": {
+            "x": 51.3,
+            "y": 11.25,
+            "w": 6.5,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Nebengebäude",
+          "art": "das",
+          "en": "outbuilding",
+          "pos": "noun",
+          "page": 184,
+          "bboxPct": {
+            "x": 66.67,
+            "y": 10.72,
+            "w": 12.64,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "das Bauernhaus",
+          "art": "das",
+          "en": "farmhouse",
+          "pos": "noun",
+          "page": 184,
+          "bboxPct": {
+            "x": 82.75,
+            "y": 11.26,
+            "w": 10.03,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "das Feld",
+          "art": "das",
+          "en": "field",
+          "pos": "noun",
+          "page": 184,
+          "bboxPct": {
+            "x": 85.44,
+            "y": 23.54,
+            "w": 6.86,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Bauer",
+          "art": "der",
+          "en": "farmer",
+          "pos": "noun",
+          "page": 184,
+          "bboxPct": {
+            "x": 7.15,
+            "y": 33.99,
+            "w": 8.68,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Scheune",
+          "art": "die",
+          "en": "barn",
+          "pos": "noun",
+          "page": 184,
+          "bboxPct": {
+            "x": 85.36,
+            "y": 33.83,
+            "w": 7.42,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Gemüsegarten",
+          "art": "der",
+          "en": "vegetable garden",
+          "pos": "noun",
+          "page": 184,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 43.1,
+            "w": 10.87,
+            "h": 7.06
+          }
+        },
+        {
+          "de": "die Hecke",
+          "art": "die",
+          "en": "hedge",
+          "pos": "noun",
+          "page": 184,
+          "bboxPct": {
+            "x": 12.97,
+            "y": 61.21,
+            "w": 7.98,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Tor",
+          "art": "das",
+          "en": "gate",
+          "pos": "noun",
+          "page": 184,
+          "bboxPct": {
+            "x": 28.64,
+            "y": 61.2,
+            "w": 5.88,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Zaun",
+          "art": "der",
+          "en": "fence",
+          "pos": "noun",
+          "page": 184,
+          "bboxPct": {
+            "x": 48.62,
+            "y": 61.2,
+            "w": 7.62,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Weide",
+          "art": "die",
+          "en": "pasture",
+          "pos": "noun",
+          "page": 184,
+          "bboxPct": {
+            "x": 63.5,
+            "y": 61.22,
+            "w": 7.91,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Vieh",
+          "art": "das",
+          "en": "livestock",
+          "pos": "noun",
+          "page": 184,
+          "bboxPct": {
+            "x": 77.7,
+            "y": 61.2,
+            "w": 6.85,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Kultivator",
+          "art": "der",
+          "en": "cultivator",
+          "pos": "noun",
+          "page": 184,
+          "bboxPct": {
+            "x": 55.2,
+            "y": 69.77,
+            "w": 10.74,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Traktor",
+          "art": "der",
+          "en": "tractor",
+          "pos": "noun",
+          "page": 184,
+          "bboxPct": {
+            "x": 21.83,
+            "y": 91.35,
+            "w": 16.52,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "der Mähdrescher",
+          "art": "der",
+          "en": "combine",
+          "pos": "noun",
+          "page": 184,
+          "bboxPct": {
+            "x": 63.06,
+            "y": 91.35,
+            "w": 23.67,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "die Feldfrucht",
+          "art": "die",
+          "en": "crop",
+          "pos": "noun",
+          "page": 185,
+          "bboxPct": {
+            "x": 13.02,
+            "y": 9.92,
+            "w": 11.03,
+            "h": 3.3
+          },
+          "subtopic": "die landwirtschaftlichen Betriebe"
+        },
+        {
+          "de": "die Herde",
+          "art": "die",
+          "en": "flock",
+          "pos": "noun",
+          "page": 185,
+          "bboxPct": {
+            "x": 67.2,
+            "y": 9.8,
+            "w": 7.72,
+            "h": 3.3
+          },
+          "subtopic": "die landwirtschaftlichen Betriebe"
+        },
+        {
+          "de": "der Ackerbaubetrieb",
+          "art": "der",
+          "en": "crop farm",
+          "pos": "noun",
+          "page": 185,
+          "bboxPct": {
+            "x": 8.24,
+            "y": 24.23,
+            "w": 18.04,
+            "h": 3.45
+          },
+          "subtopic": "die landwirtschaftlichen Betriebe"
+        },
+        {
+          "de": "der Betrieb für Milchproduktion",
+          "art": "der",
+          "en": "dairy farm",
+          "pos": "noun",
+          "page": 185,
+          "bboxPct": {
+            "x": 32.48,
+            "y": 24.23,
+            "w": 14.25,
+            "h": 5.33
+          },
+          "subtopic": "die landwirtschaftlichen Betriebe"
+        },
+        {
+          "de": "die Schaffarm",
+          "art": "die",
+          "en": "sheep farm",
+          "pos": "noun",
+          "page": 185,
+          "bboxPct": {
+            "x": 56.13,
+            "y": 24.22,
+            "w": 12.23,
+            "h": 3.45
+          },
+          "subtopic": "die landwirtschaftlichen Betriebe"
+        },
+        {
+          "de": "die Hühnerfarm",
+          "art": "die",
+          "en": "poultry farm",
+          "pos": "noun",
+          "page": 185,
+          "bboxPct": {
+            "x": 77.34,
+            "y": 24.23,
+            "w": 13.6,
+            "h": 3.45
+          },
+          "subtopic": "die landwirtschaftlichen Betriebe"
+        },
+        {
+          "de": "der Wein stock",
+          "art": "der",
+          "en": "vine",
+          "pos": "noun",
+          "page": 185,
+          "bboxPct": {
+            "x": 79.53,
+            "y": 28.77,
+            "w": 11.45,
+            "h": 3.3
+          },
+          "subtopic": "die landwirtschaftlichen Betriebe"
+        },
+        {
+          "de": "die Schweinefarm",
+          "art": "die",
+          "en": "pig farm",
+          "pos": "noun",
+          "page": 185,
+          "bboxPct": {
+            "x": 9.46,
+            "y": 44.19,
+            "w": 15.75,
+            "h": 3.45
+          },
+          "subtopic": "die landwirtschaftlichen Betriebe"
+        },
+        {
+          "de": "die Fischzucht",
+          "art": "die",
+          "en": "fish farm",
+          "pos": "noun",
+          "page": 185,
+          "bboxPct": {
+            "x": 33.22,
+            "y": 44.19,
+            "w": 12.8,
+            "h": 3.45
+          },
+          "subtopic": "die landwirtschaftlichen Betriebe"
+        },
+        {
+          "de": "der Obstanbau",
+          "art": "der",
+          "en": "fruit farm",
+          "pos": "noun",
+          "page": 185,
+          "bboxPct": {
+            "x": 55.36,
+            "y": 44.19,
+            "w": 13.15,
+            "h": 3.45
+          },
+          "subtopic": "die landwirtschaftlichen Betriebe"
+        },
+        {
+          "de": "der Weinberg",
+          "art": "der",
+          "en": "vineyard",
+          "pos": "noun",
+          "page": 185,
+          "bboxPct": {
+            "x": 78.3,
+            "y": 44.19,
+            "w": 11.84,
+            "h": 3.45
+          },
+          "subtopic": "die landwirtschaftlichen Betriebe"
+        },
+        {
+          "de": "die Furche",
+          "art": "die",
+          "en": "furrow",
+          "pos": "noun",
+          "page": 185,
+          "bboxPct": {
+            "x": 21.96,
+            "y": 55.01,
+            "w": 5.95,
+            "h": 5.18
+          },
+          "subtopic": "die Tätigkeiten"
+        },
+        {
+          "de": "pflügen",
+          "art": null,
+          "en": "plow (v)",
+          "pos": "verb",
+          "page": 185,
+          "bboxPct": {
+            "x": 14.04,
+            "y": 69.86,
+            "w": 6.58,
+            "h": 3.45
+          },
+          "subtopic": "die Tätigkeiten"
+        },
+        {
+          "de": "säen",
+          "art": null,
+          "en": "sow (v)",
+          "pos": "verb",
+          "page": 185,
+          "bboxPct": {
+            "x": 36.77,
+            "y": 69.86,
+            "w": 5.75,
+            "h": 3.45
+          },
+          "subtopic": "die Tätigkeiten"
+        },
+        {
+          "de": "melken",
+          "art": null,
+          "en": "milk (v)",
+          "pos": "verb",
+          "page": 185,
+          "bboxPct": {
+            "x": 58.67,
+            "y": 69.86,
+            "w": 6.34,
+            "h": 3.45
+          },
+          "subtopic": "die Tätigkeiten"
+        },
+        {
+          "de": "füttern",
+          "art": null,
+          "en": "feed (v)",
+          "pos": "verb",
+          "page": 185,
+          "bboxPct": {
+            "x": 81.14,
+            "y": 69.86,
+            "w": 5.93,
+            "h": 3.45
+          },
+          "subtopic": "die Tätigkeiten"
+        },
+        {
+          "de": "das Herbizid",
+          "art": "das",
+          "en": "herbicide",
+          "pos": "noun",
+          "page": 185,
+          "bboxPct": {
+            "x": 53.85,
+            "y": 78.94,
+            "w": 11.07,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Herde",
+          "art": "die",
+          "en": "herd",
+          "pos": "noun",
+          "page": 185,
+          "bboxPct": {
+            "x": 70.66,
+            "y": 78.94,
+            "w": 8.54,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Trog",
+          "art": "der",
+          "en": "trough",
+          "pos": "noun",
+          "page": 185,
+          "bboxPct": {
+            "x": 84.79,
+            "y": 78.94,
+            "w": 7.31,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Pestizid",
+          "art": "das",
+          "en": "pesticide",
+          "pos": "noun",
+          "page": 185,
+          "bboxPct": {
+            "x": 53.85,
+            "y": 84.57,
+            "w": 10.76,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Silo",
+          "art": "der",
+          "en": "silo",
+          "pos": "noun",
+          "page": 185,
+          "bboxPct": {
+            "x": 70.66,
+            "y": 84.57,
+            "w": 6.74,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "pflanzen",
+          "art": null,
+          "en": "plant (v)",
+          "pos": "verb",
+          "page": 185,
+          "bboxPct": {
+            "x": 84.79,
+            "y": 84.57,
+            "w": 7.46,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "bewässern",
+          "art": null,
+          "en": "water (v)",
+          "pos": "verb",
+          "page": 185,
+          "bboxPct": {
+            "x": 8.24,
+            "y": 91.35,
+            "w": 18.07,
+            "h": 1.58
+          },
+          "subtopic": "die Tätigkeiten"
+        },
+        {
+          "de": "ernten",
+          "art": null,
+          "en": "harvest (v)",
+          "pos": "verb",
+          "page": 185,
+          "bboxPct": {
+            "x": 31.66,
+            "y": 91.35,
+            "w": 15.53,
+            "h": 1.58
+          },
+          "subtopic": "die Tätigkeiten"
+        },
+        {
+          "de": "der Weizen",
+          "art": "der",
+          "en": "wheat",
+          "pos": "noun",
+          "page": 186,
+          "bboxPct": {
+            "x": 10.82,
+            "y": 28.54,
+            "w": 9.84,
+            "h": 3.45
+          },
+          "subtopic": "die Feldfrüchte"
+        },
+        {
+          "de": "der Mais",
+          "art": "der",
+          "en": "corn",
+          "pos": "noun",
+          "page": 186,
+          "bboxPct": {
+            "x": 34.23,
+            "y": 28.56,
+            "w": 7.66,
+            "h": 3.45
+          },
+          "subtopic": "die Feldfrüchte"
+        },
+        {
+          "de": "die Gerste",
+          "art": "die",
+          "en": "barley",
+          "pos": "noun",
+          "page": 186,
+          "bboxPct": {
+            "x": 55.87,
+            "y": 28.55,
+            "w": 9.1,
+            "h": 3.45
+          },
+          "subtopic": "die Feldfrüchte"
+        },
+        {
+          "de": "der Raps",
+          "art": "der",
+          "en": "rapeseed",
+          "pos": "noun",
+          "page": 186,
+          "bboxPct": {
+            "x": 78.73,
+            "y": 28.5,
+            "w": 8.01,
+            "h": 3.45
+          },
+          "subtopic": "die Feldfrüchte"
+        },
+        {
+          "de": "der Ballen",
+          "art": "der",
+          "en": "bale",
+          "pos": "noun",
+          "page": 186,
+          "bboxPct": {
+            "x": 29.48,
+            "y": 33.62,
+            "w": 8.07,
+            "h": 3.3
+          },
+          "subtopic": "die Feldfrüchte"
+        },
+        {
+          "de": "die Sonnenblume",
+          "art": "die",
+          "en": "sunflower",
+          "pos": "noun",
+          "page": 186,
+          "bboxPct": {
+            "x": 8.17,
+            "y": 48.53,
+            "w": 15.36,
+            "h": 3.45
+          },
+          "subtopic": "die Feldfrüchte"
+        },
+        {
+          "de": "das Heu",
+          "art": "das",
+          "en": "hay",
+          "pos": "noun",
+          "page": 186,
+          "bboxPct": {
+            "x": 34.43,
+            "y": 48.5,
+            "w": 7.3,
+            "h": 3.45
+          },
+          "subtopic": "die Feldfrüchte"
+        },
+        {
+          "de": "die Luzerne",
+          "art": "die",
+          "en": "alfalfa",
+          "pos": "noun",
+          "page": 186,
+          "bboxPct": {
+            "x": 55.29,
+            "y": 48.53,
+            "w": 10.29,
+            "h": 3.45
+          },
+          "subtopic": "die Feldfrüchte"
+        },
+        {
+          "de": "der Tabak",
+          "art": "der",
+          "en": "tobacco",
+          "pos": "noun",
+          "page": 186,
+          "bboxPct": {
+            "x": 78.4,
+            "y": 48.51,
+            "w": 8.7,
+            "h": 3.45
+          },
+          "subtopic": "die Feldfrüchte"
+        },
+        {
+          "de": "der Reis",
+          "art": "der",
+          "en": "rice",
+          "pos": "noun",
+          "page": 186,
+          "bboxPct": {
+            "x": 12.18,
+            "y": 68.47,
+            "w": 7.3,
+            "h": 3.45
+          },
+          "subtopic": "die Feldfrüchte"
+        },
+        {
+          "de": "der Tee",
+          "art": "der",
+          "en": "tea",
+          "pos": "noun",
+          "page": 186,
+          "bboxPct": {
+            "x": 34.87,
+            "y": 68.47,
+            "w": 6.5,
+            "h": 3.45
+          },
+          "subtopic": "die Feldfrüchte"
+        },
+        {
+          "de": "der Kaffee",
+          "art": "der",
+          "en": "coffee",
+          "pos": "noun",
+          "page": 186,
+          "bboxPct": {
+            "x": 55.93,
+            "y": 68.48,
+            "w": 9.1,
+            "h": 3.45
+          },
+          "subtopic": "die Feldfrüchte"
+        },
+        {
+          "de": "der Flachs",
+          "art": "der",
+          "en": "flax",
+          "pos": "noun",
+          "page": 186,
+          "bboxPct": {
+            "x": 11.24,
+            "y": 88.42,
+            "w": 9.24,
+            "h": 3.45
+          },
+          "subtopic": "die Feldfrüchte"
+        },
+        {
+          "de": "das Zuckerrohr",
+          "art": "das",
+          "en": "sugarcane",
+          "pos": "noun",
+          "page": 186,
+          "bboxPct": {
+            "x": 31.34,
+            "y": 88.44,
+            "w": 13.39,
+            "h": 3.45
+          },
+          "subtopic": "die Feldfrüchte"
+        },
+        {
+          "de": "die Baumwolle",
+          "art": "die",
+          "en": "cotton",
+          "pos": "noun",
+          "page": 186,
+          "bboxPct": {
+            "x": 53.97,
+            "y": 88.44,
+            "w": 12.97,
+            "h": 3.45
+          },
+          "subtopic": "die Feldfrüchte"
+        },
+        {
+          "de": "die Vogelscheuche",
+          "art": "die",
+          "en": "scarecrow",
+          "pos": "noun",
+          "page": 186,
+          "bboxPct": {
+            "x": 74.56,
+            "y": 88.44,
+            "w": 16.56,
+            "h": 3.45
+          },
+          "subtopic": "die Feldfrüchte"
+        },
+        {
+          "de": "das Ferkel",
+          "art": "das",
+          "en": "piglet",
+          "pos": "noun",
+          "page": 187,
+          "bboxPct": {
+            "x": 10.81,
+            "y": 9.83,
+            "w": 8.29,
+            "h": 3.3
+          },
+          "subtopic": "das Vieh"
+        },
+        {
+          "de": "das Kalb",
+          "art": "das",
+          "en": "calf",
+          "pos": "noun",
+          "page": 187,
+          "bboxPct": {
+            "x": 25.82,
+            "y": 17.98,
+            "w": 7.02,
+            "h": 3.3
+          },
+          "subtopic": "das Vieh"
+        },
+        {
+          "de": "das Schwein",
+          "art": "das",
+          "en": "pig",
+          "pos": "noun",
+          "page": 187,
+          "bboxPct": {
+            "x": 11.15,
+            "y": 24.44,
+            "w": 11.25,
+            "h": 3.45
+          },
+          "subtopic": "das Vieh"
+        },
+        {
+          "de": "die Kuh",
+          "art": "die",
+          "en": "cow",
+          "pos": "noun",
+          "page": 187,
+          "bboxPct": {
+            "x": 37.17,
+            "y": 24.44,
+            "w": 6.74,
+            "h": 3.45
+          },
+          "subtopic": "das Vieh"
+        },
+        {
+          "de": "der Stier",
+          "art": "der",
+          "en": "bull",
+          "pos": "noun",
+          "page": 187,
+          "bboxPct": {
+            "x": 58.24,
+            "y": 24.43,
+            "w": 7.51,
+            "h": 3.45
+          },
+          "subtopic": "das Vieh"
+        },
+        {
+          "de": "das Schaf",
+          "art": "das",
+          "en": "sheep",
+          "pos": "noun",
+          "page": 187,
+          "bboxPct": {
+            "x": 79.83,
+            "y": 24.45,
+            "w": 8.82,
+            "h": 3.45
+          },
+          "subtopic": "das Vieh"
+        },
+        {
+          "de": "das Zicklein",
+          "art": "das",
+          "en": "kid",
+          "pos": "noun",
+          "page": 187,
+          "bboxPct": {
+            "x": 32.2,
+            "y": 29.75,
+            "w": 9.57,
+            "h": 3.3
+          },
+          "subtopic": "das Vieh"
+        },
+        {
+          "de": "das Fohlen",
+          "art": "das",
+          "en": "foal",
+          "pos": "noun",
+          "page": 187,
+          "bboxPct": {
+            "x": 69.58,
+            "y": 38.8,
+            "w": 8.8,
+            "h": 3.3
+          },
+          "subtopic": "das Vieh"
+        },
+        {
+          "de": "das Lamm",
+          "art": "das",
+          "en": "lamb",
+          "pos": "noun",
+          "page": 187,
+          "bboxPct": {
+            "x": 12.76,
+            "y": 47.25,
+            "w": 9.24,
+            "h": 3.45
+          },
+          "subtopic": "das Vieh"
+        },
+        {
+          "de": "die Ziege",
+          "art": "die",
+          "en": "goat",
+          "pos": "noun",
+          "page": 187,
+          "bboxPct": {
+            "x": 35.58,
+            "y": 47.25,
+            "w": 8.15,
+            "h": 3.45
+          },
+          "subtopic": "das Vieh"
+        },
+        {
+          "de": "das Pferd",
+          "art": "das",
+          "en": "horse",
+          "pos": "noun",
+          "page": 187,
+          "bboxPct": {
+            "x": 57.74,
+            "y": 47.25,
+            "w": 8.5,
+            "h": 3.45
+          },
+          "subtopic": "das Vieh"
+        },
+        {
+          "de": "der Esel",
+          "art": "der",
+          "en": "donkey",
+          "pos": "noun",
+          "page": 187,
+          "bboxPct": {
+            "x": 82.4,
+            "y": 47.24,
+            "w": 7.16,
+            "h": 3.45
+          },
+          "subtopic": "das Vieh"
+        },
+        {
+          "de": "das Küken",
+          "art": "das",
+          "en": "chick",
+          "pos": "noun",
+          "page": 187,
+          "bboxPct": {
+            "x": 7.79,
+            "y": 54.33,
+            "w": 8.45,
+            "h": 3.3
+          },
+          "subtopic": "das Vieh"
+        },
+        {
+          "de": "das Entenküken",
+          "art": "das",
+          "en": "duckling",
+          "pos": "noun",
+          "page": 187,
+          "bboxPct": {
+            "x": 68.95,
+            "y": 58.26,
+            "w": 9.36,
+            "h": 5.18
+          },
+          "subtopic": "das Vieh"
+        },
+        {
+          "de": "das Huhn",
+          "art": "das",
+          "en": "chicken",
+          "pos": "noun",
+          "page": 187,
+          "bboxPct": {
+            "x": 13.16,
+            "y": 68.47,
+            "w": 8.43,
+            "h": 3.45
+          },
+          "subtopic": "das Vieh"
+        },
+        {
+          "de": "der Hahn",
+          "art": "der",
+          "en": "rooster",
+          "pos": "noun",
+          "page": 187,
+          "bboxPct": {
+            "x": 34.09,
+            "y": 68.46,
+            "w": 8.08,
+            "h": 3.45
+          },
+          "subtopic": "das Vieh"
+        },
+        {
+          "de": "der Truthahn",
+          "art": "der",
+          "en": "turkey",
+          "pos": "noun",
+          "page": 187,
+          "bboxPct": {
+            "x": 56.42,
+            "y": 68.47,
+            "w": 11.14,
+            "h": 3.45
+          },
+          "subtopic": "das Vieh"
+        },
+        {
+          "de": "die Ente",
+          "art": "die",
+          "en": "duck",
+          "pos": "noun",
+          "page": 187,
+          "bboxPct": {
+            "x": 80.62,
+            "y": 68.46,
+            "w": 7.23,
+            "h": 3.45
+          },
+          "subtopic": "das Vieh"
+        },
+        {
+          "de": "der Stall",
+          "art": "der",
+          "en": "stable",
+          "pos": "noun",
+          "page": 187,
+          "bboxPct": {
+            "x": 13.73,
+            "y": 89.86,
+            "w": 7.3,
+            "h": 3.45
+          },
+          "subtopic": "das Vieh"
+        },
+        {
+          "de": "der Pferch",
+          "art": "der",
+          "en": "pen",
+          "pos": "noun",
+          "page": 187,
+          "bboxPct": {
+            "x": 35.07,
+            "y": 89.86,
+            "w": 9.17,
+            "h": 3.45
+          },
+          "subtopic": "das Vieh"
+        },
+        {
+          "de": "der Hühnerstall",
+          "art": "der",
+          "en": "chicken coop",
+          "pos": "noun",
+          "page": 187,
+          "bboxPct": {
+            "x": 55.41,
+            "y": 89.88,
+            "w": 13.43,
+            "h": 3.45
+          },
+          "subtopic": "das Vieh"
+        },
+        {
+          "de": "der Schweinestall",
+          "art": "der",
+          "en": "pigsty",
+          "pos": "noun",
+          "page": 187,
+          "bboxPct": {
+            "x": 76.85,
+            "y": 89.87,
+            "w": 15.58,
+            "h": 3.45
+          },
+          "subtopic": "das Vieh"
+        }
+      ]
+    },
+    {
+      "slug": "construction",
+      "deTitle": "der Bau",
+      "enTitle": "construction",
+      "pages": [
+        {
+          "pdfPage": 188,
+          "bookPage": 186,
+          "image": "research/visual-dict/pages/p188.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 189,
+          "bookPage": 187,
+          "image": "research/visual-dict/pages/p189.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "der Dachsparren",
+          "art": "der",
+          "en": "rafter",
+          "pos": "noun",
+          "page": 188,
+          "bboxPct": {
+            "x": 82.18,
+            "y": 11.2,
+            "w": 10.63,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "das Gerüst",
+          "art": "das",
+          "en": "scaffolding",
+          "pos": "noun",
+          "page": 188,
+          "bboxPct": {
+            "x": 17.72,
+            "y": 11.88,
+            "w": 8.74,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Leiter",
+          "art": "die",
+          "en": "ladder",
+          "pos": "noun",
+          "page": 188,
+          "bboxPct": {
+            "x": 51.98,
+            "y": 11.99,
+            "w": 7.43,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Fenster",
+          "art": "das",
+          "en": "window",
+          "pos": "noun",
+          "page": 188,
+          "bboxPct": {
+            "x": 65.27,
+            "y": 11.52,
+            "w": 9.41,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Palette",
+          "art": "die",
+          "en": "pallet",
+          "pos": "noun",
+          "page": 188,
+          "bboxPct": {
+            "x": 38.64,
+            "y": 14.34,
+            "w": 8.52,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Baustelle",
+          "art": "die",
+          "en": "construction site",
+          "pos": "noun",
+          "page": 188,
+          "bboxPct": {
+            "x": 42.47,
+            "y": 51.31,
+            "w": 13.53,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Mauer",
+          "art": "die",
+          "en": "wall",
+          "pos": "noun",
+          "page": 188,
+          "bboxPct": {
+            "x": 87.3,
+            "y": 52.15,
+            "w": 5.51,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Gabelstapler",
+          "art": "der",
+          "en": "forklift truck",
+          "pos": "noun",
+          "page": 188,
+          "bboxPct": {
+            "x": 8.51,
+            "y": 53.28,
+            "w": 13.26,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Sturz",
+          "art": "der",
+          "en": "lintel",
+          "pos": "noun",
+          "page": 188,
+          "bboxPct": {
+            "x": 65.96,
+            "y": 53.27,
+            "w": 7.27,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Werkzeuggürtel",
+          "art": "der",
+          "en": "toolbelt",
+          "pos": "noun",
+          "page": 188,
+          "bboxPct": {
+            "x": 29.68,
+            "y": 59.24,
+            "w": 15.58,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Balken",
+          "art": "der",
+          "en": "beam",
+          "pos": "noun",
+          "page": 188,
+          "bboxPct": {
+            "x": 65.86,
+            "y": 58.64,
+            "w": 8.58,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Träger",
+          "art": "der",
+          "en": "girder",
+          "pos": "noun",
+          "page": 188,
+          "bboxPct": {
+            "x": 6.18,
+            "y": 62.71,
+            "w": 8.14,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Schutzhelm",
+          "art": "der",
+          "en": "hard hat",
+          "pos": "noun",
+          "page": 188,
+          "bboxPct": {
+            "x": 16.92,
+            "y": 62.97,
+            "w": 9.32,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Zement",
+          "art": "der",
+          "en": "cement",
+          "pos": "noun",
+          "page": 188,
+          "bboxPct": {
+            "x": 63.57,
+            "y": 67.02,
+            "w": 9.18,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "bauen",
+          "art": null,
+          "en": "build (v)",
+          "pos": "verb",
+          "page": 188,
+          "bboxPct": {
+            "x": 19.13,
+            "y": 89.78,
+            "w": 6.28,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Bauarbeiter",
+          "art": "der",
+          "en": "carpenter",
+          "pos": "noun",
+          "page": 188,
+          "bboxPct": {
+            "x": 45.65,
+            "y": 89.96,
+            "w": 13.71,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Betonmischmaschine",
+          "art": "die",
+          "en": "cement mixer",
+          "pos": "noun",
+          "page": 188,
+          "bboxPct": {
+            "x": 68.45,
+            "y": 89.96,
+            "w": 22.19,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Ziegelstein",
+          "art": "der",
+          "en": "brick",
+          "pos": "noun",
+          "page": 189,
+          "bboxPct": {
+            "x": 10.8,
+            "y": 22.79,
+            "w": 13.04,
+            "h": 3.45
+          },
+          "subtopic": "das Material"
+        },
+        {
+          "de": "das Bauholz",
+          "art": "das",
+          "en": "lumber",
+          "pos": "noun",
+          "page": 189,
+          "bboxPct": {
+            "x": 34.18,
+            "y": 22.79,
+            "w": 10.9,
+            "h": 3.45
+          },
+          "subtopic": "das Material"
+        },
+        {
+          "de": "der Dachziegel",
+          "art": "der",
+          "en": "roof tile",
+          "pos": "noun",
+          "page": 189,
+          "bboxPct": {
+            "x": 55.36,
+            "y": 22.79,
+            "w": 13.15,
+            "h": 3.45
+          },
+          "subtopic": "das Material"
+        },
+        {
+          "de": "der Betonblock",
+          "art": "der",
+          "en": "concrete block",
+          "pos": "noun",
+          "page": 189,
+          "bboxPct": {
+            "x": 76.84,
+            "y": 22.79,
+            "w": 13.53,
+            "h": 3.45
+          },
+          "subtopic": "das Material"
+        },
+        {
+          "de": "der Mörtel",
+          "art": "der",
+          "en": "mortar",
+          "pos": "noun",
+          "page": 189,
+          "bboxPct": {
+            "x": 7.73,
+            "y": 32.21,
+            "w": 8.23,
+            "h": 3.3
+          },
+          "subtopic": "die Werkzeuge"
+        },
+        {
+          "de": "der Stiel",
+          "art": "der",
+          "en": "handle",
+          "pos": "noun",
+          "page": 189,
+          "bboxPct": {
+            "x": 62.85,
+            "y": 38.32,
+            "w": 6.61,
+            "h": 3.3
+          },
+          "subtopic": "die Werkzeuge"
+        },
+        {
+          "de": "die Kelle",
+          "art": "die",
+          "en": "trowel",
+          "pos": "noun",
+          "page": 189,
+          "bboxPct": {
+            "x": 13.51,
+            "y": 47.02,
+            "w": 7.59,
+            "h": 3.45
+          },
+          "subtopic": "die Werkzeuge"
+        },
+        {
+          "de": "die Wasserwaage",
+          "art": "die",
+          "en": "level",
+          "pos": "noun",
+          "page": 189,
+          "bboxPct": {
+            "x": 31.86,
+            "y": 47.06,
+            "w": 15.5,
+            "h": 3.45
+          },
+          "subtopic": "die Werkzeuge"
+        },
+        {
+          "de": "der Vorschlaghammer",
+          "art": "der",
+          "en": "sledgehammer",
+          "pos": "noun",
+          "page": 189,
+          "bboxPct": {
+            "x": 51.19,
+            "y": 47.04,
+            "w": 15.8,
+            "h": 5.33
+          },
+          "subtopic": "die Werkzeuge"
+        },
+        {
+          "de": "die Spitzhacke",
+          "art": "die",
+          "en": "pickax",
+          "pos": "noun",
+          "page": 189,
+          "bboxPct": {
+            "x": 70.25,
+            "y": 47.04,
+            "w": 9.72,
+            "h": 5.33
+          },
+          "subtopic": "die Werkzeuge"
+        },
+        {
+          "de": "die Schaufel",
+          "art": "die",
+          "en": "shovel",
+          "pos": "noun",
+          "page": 189,
+          "bboxPct": {
+            "x": 84.71,
+            "y": 47.05,
+            "w": 7.64,
+            "h": 5.33
+          },
+          "subtopic": "die Werkzeuge"
+        },
+        {
+          "de": "der Asphalt",
+          "art": "der",
+          "en": "asphalt",
+          "pos": "noun",
+          "page": 189,
+          "bboxPct": {
+            "x": 55.93,
+            "y": 59.38,
+            "w": 9.15,
+            "h": 3.3
+          },
+          "subtopic": "die Straßenarbeiten"
+        },
+        {
+          "de": "der Leitkegel",
+          "art": "der",
+          "en": "cone",
+          "pos": "noun",
+          "page": 189,
+          "bboxPct": {
+            "x": 60.69,
+            "y": 65.67,
+            "w": 7.19,
+            "h": 5.18
+          },
+          "subtopic": "die Straßenarbeiten"
+        },
+        {
+          "de": "die Walze",
+          "art": "die",
+          "en": "roller",
+          "pos": "noun",
+          "page": 189,
+          "bboxPct": {
+            "x": 12.7,
+            "y": 72.7,
+            "w": 8.5,
+            "h": 3.45
+          },
+          "subtopic": "die Maschinen"
+        },
+        {
+          "de": "der Kipper",
+          "art": "der",
+          "en": "dump truck",
+          "pos": "noun",
+          "page": 189,
+          "bboxPct": {
+            "x": 34.67,
+            "y": 72.7,
+            "w": 9.48,
+            "h": 3.45
+          },
+          "subtopic": "die Maschinen"
+        },
+        {
+          "de": "die Stütze",
+          "art": "die",
+          "en": "support",
+          "pos": "noun",
+          "page": 189,
+          "bboxPct": {
+            "x": 38.89,
+            "y": 78.6,
+            "w": 8.0,
+            "h": 3.3
+          },
+          "subtopic": "die Maschinen"
+        },
+        {
+          "de": "der Pressluftbohrer",
+          "art": "der",
+          "en": "jackhammer",
+          "pos": "noun",
+          "page": 189,
+          "bboxPct": {
+            "x": 51.74,
+            "y": 85.7,
+            "w": 13.44,
+            "h": 5.33
+          },
+          "subtopic": "die Straßenarbeiten"
+        },
+        {
+          "de": "der Haken",
+          "art": "der",
+          "en": "hook",
+          "pos": "noun",
+          "page": 189,
+          "bboxPct": {
+            "x": 7.25,
+            "y": 88.8,
+            "w": 5.06,
+            "h": 5.18
+          },
+          "subtopic": "die Maschinen"
+        },
+        {
+          "de": "der Neubelag",
+          "art": "der",
+          "en": "resurfacing",
+          "pos": "noun",
+          "page": 189,
+          "bboxPct": {
+            "x": 66.72,
+            "y": 88.71,
+            "w": 8.12,
+            "h": 5.18
+          },
+          "subtopic": "die Straßenarbeiten"
+        },
+        {
+          "de": "der Bagger",
+          "art": "der",
+          "en": "excavator",
+          "pos": "noun",
+          "page": 189,
+          "bboxPct": {
+            "x": 84.93,
+            "y": 88.69,
+            "w": 8.9,
+            "h": 3.3
+          },
+          "subtopic": "die Straßenarbeiten"
+        },
+        {
+          "de": "der Kran",
+          "art": "der",
+          "en": "crane",
+          "pos": "noun",
+          "page": 189,
+          "bboxPct": {
+            "x": 25.2,
+            "y": 92.37,
+            "w": 13.74,
+            "h": 1.58
+          },
+          "subtopic": "die Maschinen"
+        }
+      ]
+    },
+    {
+      "slug": "professions",
+      "deTitle": "die Berufe",
+      "enTitle": "professions",
+      "pages": [
+        {
+          "pdfPage": 190,
+          "bookPage": 188,
+          "image": "research/visual-dict/pages/p190.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 191,
+          "bookPage": 189,
+          "image": "research/visual-dict/pages/p191.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 192,
+          "bookPage": 190,
+          "image": "research/visual-dict/pages/p192.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 193,
+          "bookPage": 191,
+          "image": "research/visual-dict/pages/p193.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "der Schreiner",
+          "art": "der",
+          "en": "carpenter",
+          "pos": "noun",
+          "page": 190,
+          "bboxPct": {
+            "x": 9.89,
+            "y": 28.31,
+            "w": 11.81,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Elektriker",
+          "art": "der",
+          "en": "electrician",
+          "pos": "noun",
+          "page": 190,
+          "bboxPct": {
+            "x": 32.22,
+            "y": 28.31,
+            "w": 11.7,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Klempner",
+          "art": "der",
+          "en": "plumber",
+          "pos": "noun",
+          "page": 190,
+          "bboxPct": {
+            "x": 54.43,
+            "y": 28.31,
+            "w": 11.91,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Bauhandwerker",
+          "art": "der",
+          "en": "construction worker",
+          "pos": "noun",
+          "page": 190,
+          "bboxPct": {
+            "x": 74.05,
+            "y": 28.31,
+            "w": 17.3,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Staubsauger",
+          "art": "der",
+          "en": "vacuum cleaner",
+          "pos": "noun",
+          "page": 190,
+          "bboxPct": {
+            "x": 27.07,
+            "y": 36.1,
+            "w": 10.09,
+            "h": 7.06
+          }
+        },
+        {
+          "de": "der Gärtner",
+          "art": "der",
+          "en": "gardener",
+          "pos": "noun",
+          "page": 190,
+          "bboxPct": {
+            "x": 10.73,
+            "y": 48.28,
+            "w": 10.08,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Gebäudereiniger",
+          "art": "der",
+          "en": "cleaner",
+          "pos": "noun",
+          "page": 190,
+          "bboxPct": {
+            "x": 29.11,
+            "y": 48.27,
+            "w": 17.95,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Mechaniker",
+          "art": "der",
+          "en": "mechanic",
+          "pos": "noun",
+          "page": 190,
+          "bboxPct": {
+            "x": 53.78,
+            "y": 48.28,
+            "w": 13.71,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Metzger",
+          "art": "der",
+          "en": "butcher",
+          "pos": "noun",
+          "page": 190,
+          "bboxPct": {
+            "x": 77.37,
+            "y": 48.28,
+            "w": 10.64,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Fischhändlerin",
+          "art": "die",
+          "en": "fish seller",
+          "pos": "noun",
+          "page": 190,
+          "bboxPct": {
+            "x": 30.03,
+            "y": 68.22,
+            "w": 16.1,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Gemüsehändler",
+          "art": "der",
+          "en": "produce seller",
+          "pos": "noun",
+          "page": 190,
+          "bboxPct": {
+            "x": 51.67,
+            "y": 68.22,
+            "w": 17.34,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Floristin",
+          "art": "die",
+          "en": "florist",
+          "pos": "noun",
+          "page": 190,
+          "bboxPct": {
+            "x": 77.56,
+            "y": 68.22,
+            "w": 10.26,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Friseur",
+          "art": "der",
+          "en": "hairdresser",
+          "pos": "noun",
+          "page": 190,
+          "bboxPct": {
+            "x": 11.21,
+            "y": 89.63,
+            "w": 9.52,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Friseur",
+          "art": "der",
+          "en": "barber",
+          "pos": "noun",
+          "page": 190,
+          "bboxPct": {
+            "x": 33.32,
+            "y": 89.63,
+            "w": 9.52,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Juwelier",
+          "art": "der",
+          "en": "jeweler",
+          "pos": "noun",
+          "page": 190,
+          "bboxPct": {
+            "x": 55.01,
+            "y": 89.67,
+            "w": 10.76,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Verkäuferin",
+          "art": "die",
+          "en": "store clerk",
+          "pos": "noun",
+          "page": 190,
+          "bboxPct": {
+            "x": 75.44,
+            "y": 89.63,
+            "w": 13.08,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Maske",
+          "art": "die",
+          "en": "mask",
+          "pos": "noun",
+          "page": 191,
+          "bboxPct": {
+            "x": 68.37,
+            "y": 8.58,
+            "w": 8.2,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Immobilien maklerin",
+          "art": "die",
+          "en": "realtor",
+          "pos": "noun",
+          "page": 191,
+          "bboxPct": {
+            "x": 8.0,
+            "y": 28.32,
+            "w": 20.36,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Optiker",
+          "art": "der",
+          "en": "optometrist",
+          "pos": "noun",
+          "page": 191,
+          "bboxPct": {
+            "x": 34.66,
+            "y": 28.3,
+            "w": 9.91,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Zahnärztin",
+          "art": "die",
+          "en": "dentist",
+          "pos": "noun",
+          "page": 191,
+          "bboxPct": {
+            "x": 55.65,
+            "y": 28.29,
+            "w": 12.55,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Arzt",
+          "art": "der",
+          "en": "doctor",
+          "pos": "noun",
+          "page": 191,
+          "bboxPct": {
+            "x": 80.71,
+            "y": 28.3,
+            "w": 6.99,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Apothekerin",
+          "art": "die",
+          "en": "pharmacist",
+          "pos": "noun",
+          "page": 191,
+          "bboxPct": {
+            "x": 10.37,
+            "y": 48.31,
+            "w": 13.89,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Krankenschwester",
+          "art": "die",
+          "en": "nurse",
+          "pos": "noun",
+          "page": 191,
+          "bboxPct": {
+            "x": 30.73,
+            "y": 48.32,
+            "w": 19.56,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Tierärztin",
+          "art": "die",
+          "en": "veterinarian",
+          "pos": "noun",
+          "page": 191,
+          "bboxPct": {
+            "x": 56.21,
+            "y": 48.28,
+            "w": 11.42,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Bauer",
+          "art": "der",
+          "en": "farmer",
+          "pos": "noun",
+          "page": 191,
+          "bboxPct": {
+            "x": 79.89,
+            "y": 48.3,
+            "w": 8.67,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Abzeichen",
+          "art": "das",
+          "en": "badge",
+          "pos": "noun",
+          "page": 191,
+          "bboxPct": {
+            "x": 66.56,
+            "y": 55.42,
+            "w": 11.73,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Uniform",
+          "art": "die",
+          "en": "uniform",
+          "pos": "noun",
+          "page": 191,
+          "bboxPct": {
+            "x": 66.36,
+            "y": 65.04,
+            "w": 9.25,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Fischer",
+          "art": "der",
+          "en": "fisherman",
+          "pos": "noun",
+          "page": 191,
+          "bboxPct": {
+            "x": 12.35,
+            "y": 68.21,
+            "w": 9.91,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Wächter",
+          "art": "der",
+          "en": "security guard",
+          "pos": "noun",
+          "page": 191,
+          "bboxPct": {
+            "x": 78.46,
+            "y": 68.24,
+            "w": 11.6,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Maschinengewehr",
+          "art": "das",
+          "en": "machinegun",
+          "pos": "noun",
+          "page": 191,
+          "bboxPct": {
+            "x": 29.16,
+            "y": 69.4,
+            "w": 9.33,
+            "h": 8.93
+          }
+        },
+        {
+          "de": "der Seemann",
+          "art": "der",
+          "en": "sailor",
+          "pos": "noun",
+          "page": 191,
+          "bboxPct": {
+            "x": 11.46,
+            "y": 89.62,
+            "w": 11.7,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Soldat",
+          "art": "der",
+          "en": "soldier",
+          "pos": "noun",
+          "page": 191,
+          "bboxPct": {
+            "x": 40.3,
+            "y": 89.61,
+            "w": 9.13,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Polizist",
+          "art": "der",
+          "en": "police officer",
+          "pos": "noun",
+          "page": 191,
+          "bboxPct": {
+            "x": 53.67,
+            "y": 89.61,
+            "w": 10.33,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Feuerwehrmann",
+          "art": "der",
+          "en": "firefighter",
+          "pos": "noun",
+          "page": 191,
+          "bboxPct": {
+            "x": 75.38,
+            "y": 89.63,
+            "w": 17.64,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Modell",
+          "art": "das",
+          "en": "model",
+          "pos": "noun",
+          "page": 192,
+          "bboxPct": {
+            "x": 70.95,
+            "y": 11.19,
+            "w": 8.8,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Rechtsanwalt",
+          "art": "der",
+          "en": "lawyer",
+          "pos": "noun",
+          "page": 192,
+          "bboxPct": {
+            "x": 8.08,
+            "y": 29.81,
+            "w": 15.4,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Wirtschaftsprüfer",
+          "art": "der",
+          "en": "accountant",
+          "pos": "noun",
+          "page": 192,
+          "bboxPct": {
+            "x": 28.74,
+            "y": 29.81,
+            "w": 18.68,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Architekt",
+          "art": "der",
+          "en": "architect",
+          "pos": "noun",
+          "page": 192,
+          "bboxPct": {
+            "x": 65.89,
+            "y": 29.77,
+            "w": 11.31,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Wissenschaftlerin",
+          "art": "die",
+          "en": "scientist",
+          "pos": "noun",
+          "page": 192,
+          "bboxPct": {
+            "x": 6.45,
+            "y": 46.86,
+            "w": 18.78,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Lehrerin",
+          "art": "die",
+          "en": "teacher",
+          "pos": "noun",
+          "page": 192,
+          "bboxPct": {
+            "x": 32.88,
+            "y": 46.88,
+            "w": 10.4,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Bibliothekar",
+          "art": "der",
+          "en": "librarian",
+          "pos": "noun",
+          "page": 192,
+          "bboxPct": {
+            "x": 53.44,
+            "y": 46.86,
+            "w": 13.99,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Empfangsdame",
+          "art": "die",
+          "en": "receptionist",
+          "pos": "noun",
+          "page": 192,
+          "bboxPct": {
+            "x": 74.16,
+            "y": 46.88,
+            "w": 17.05,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Posttasche",
+          "art": "die",
+          "en": "mailbag",
+          "pos": "noun",
+          "page": 192,
+          "bboxPct": {
+            "x": 17.76,
+            "y": 53.56,
+            "w": 9.42,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Briefträger",
+          "art": "der",
+          "en": "mail carrier",
+          "pos": "noun",
+          "page": 192,
+          "bboxPct": {
+            "x": 9.37,
+            "y": 68.26,
+            "w": 12.8,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Busfahrer",
+          "art": "der",
+          "en": "bus driver",
+          "pos": "noun",
+          "page": 192,
+          "bboxPct": {
+            "x": 32.05,
+            "y": 68.26,
+            "w": 11.98,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Lastwagenfahrer",
+          "art": "der",
+          "en": "truck driver",
+          "pos": "noun",
+          "page": 192,
+          "bboxPct": {
+            "x": 51.31,
+            "y": 68.26,
+            "w": 18.14,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Taxifahrer",
+          "art": "der",
+          "en": "cab driver",
+          "pos": "noun",
+          "page": 192,
+          "bboxPct": {
+            "x": 76.67,
+            "y": 68.25,
+            "w": 12.04,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Kochmütze",
+          "art": "die",
+          "en": "chef’s hat",
+          "pos": "noun",
+          "page": 192,
+          "bboxPct": {
+            "x": 72.34,
+            "y": 73.3,
+            "w": 9.01,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Pilot",
+          "art": "der",
+          "en": "pilot",
+          "pos": "noun",
+          "page": 192,
+          "bboxPct": {
+            "x": 12.06,
+            "y": 88.23,
+            "w": 7.41,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Flugbegleiterin",
+          "art": "die",
+          "en": "flight attendant",
+          "pos": "noun",
+          "page": 192,
+          "bboxPct": {
+            "x": 29.92,
+            "y": 88.24,
+            "w": 16.28,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Reisebürokauffrau",
+          "art": "die",
+          "en": "travel agent",
+          "pos": "noun",
+          "page": 192,
+          "bboxPct": {
+            "x": 50.77,
+            "y": 88.25,
+            "w": 19.24,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Koch",
+          "art": "der",
+          "en": "chef",
+          "pos": "noun",
+          "page": 192,
+          "bboxPct": {
+            "x": 78.69,
+            "y": 88.19,
+            "w": 8.04,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Ballettröckchen",
+          "art": "das",
+          "en": "tutu",
+          "pos": "noun",
+          "page": 193,
+          "bboxPct": {
+            "x": 25.51,
+            "y": 15.86,
+            "w": 7.36,
+            "h": 7.06
+          }
+        },
+        {
+          "de": "der Musiker",
+          "art": "der",
+          "en": "musician",
+          "pos": "noun",
+          "page": 193,
+          "bboxPct": {
+            "x": 10.37,
+            "y": 28.33,
+            "w": 10.44,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Tänzerin",
+          "art": "die",
+          "en": "dancer",
+          "pos": "noun",
+          "page": 193,
+          "bboxPct": {
+            "x": 34.01,
+            "y": 28.33,
+            "w": 10.7,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Schauspielerin",
+          "art": "die",
+          "en": "actress",
+          "pos": "noun",
+          "page": 193,
+          "bboxPct": {
+            "x": 53.82,
+            "y": 28.33,
+            "w": 16.18,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Sängerin",
+          "art": "die",
+          "en": "singer",
+          "pos": "noun",
+          "page": 193,
+          "bboxPct": {
+            "x": 78.73,
+            "y": 28.31,
+            "w": 11.04,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Kellnerin",
+          "art": "die",
+          "en": "waitress",
+          "pos": "noun",
+          "page": 193,
+          "bboxPct": {
+            "x": 11.87,
+            "y": 46.85,
+            "w": 10.89,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Barkeeper",
+          "art": "der",
+          "en": "bartender",
+          "pos": "noun",
+          "page": 193,
+          "bboxPct": {
+            "x": 33.38,
+            "y": 46.85,
+            "w": 12.55,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Sportler",
+          "art": "der",
+          "en": "sportsman",
+          "pos": "noun",
+          "page": 193,
+          "bboxPct": {
+            "x": 56.69,
+            "y": 46.85,
+            "w": 10.47,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Bildhauer",
+          "art": "der",
+          "en": "sculptor",
+          "pos": "noun",
+          "page": 193,
+          "bboxPct": {
+            "x": 78.31,
+            "y": 46.84,
+            "w": 11.84,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Notizen",
+          "art": "die",
+          "en": "notes",
+          "pos": "noun",
+          "page": 193,
+          "bboxPct": {
+            "x": 84.84,
+            "y": 52.63,
+            "w": 8.99,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Malerin",
+          "art": "die",
+          "en": "painter",
+          "pos": "noun",
+          "page": 193,
+          "bboxPct": {
+            "x": 12.51,
+            "y": 68.25,
+            "w": 9.73,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Fotograf",
+          "art": "der",
+          "en": "photographer",
+          "pos": "noun",
+          "page": 193,
+          "bboxPct": {
+            "x": 33.59,
+            "y": 68.21,
+            "w": 11.13,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Nachrichtensprecherin",
+          "art": "die",
+          "en": "newscaster",
+          "pos": "noun",
+          "page": 193,
+          "bboxPct": {
+            "x": 50.0,
+            "y": 68.21,
+            "w": 23.01,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Journalist",
+          "art": "der",
+          "en": "journalist",
+          "pos": "noun",
+          "page": 193,
+          "bboxPct": {
+            "x": 78.21,
+            "y": 68.26,
+            "w": 12.09,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Redakteurin",
+          "art": "die",
+          "en": "editor",
+          "pos": "noun",
+          "page": 193,
+          "bboxPct": {
+            "x": 10.34,
+            "y": 89.65,
+            "w": 13.89,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Designer",
+          "art": "der",
+          "en": "designer",
+          "pos": "noun",
+          "page": 193,
+          "bboxPct": {
+            "x": 34.3,
+            "y": 89.62,
+            "w": 11.28,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Damenschneiderin",
+          "art": "die",
+          "en": "seamstress",
+          "pos": "noun",
+          "page": 193,
+          "bboxPct": {
+            "x": 52.11,
+            "y": 89.64,
+            "w": 19.66,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Schneider",
+          "art": "der",
+          "en": "tailor",
+          "pos": "noun",
+          "page": 193,
+          "bboxPct": {
+            "x": 78.14,
+            "y": 89.64,
+            "w": 12.34,
+            "h": 3.45
+          }
+        }
+      ]
+    }
+  ]
+}

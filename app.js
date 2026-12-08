@@ -493,6 +493,10 @@
       `;
     }).join("");
 
+    if (window.ResearchHub && window.ResearchHub.renderNav) {
+      window.ResearchHub.renderNav(state.view);
+    }
+
     document.querySelectorAll(".nav-btn").forEach((btn) => {
       btn.addEventListener("click", () => selectView(btn.dataset.view));
     });
@@ -513,6 +517,12 @@
     }
     if (state.view === "exams") {
       renderExamCenter(root);
+      return;
+    }
+    if (typeof state.view === "string" && state.view.startsWith("research-")) {
+      if (window.ResearchHub && window.ResearchHub.renderView) {
+        window.ResearchHub.renderView(root, state.view, state.search);
+      }
       return;
     }
 
@@ -2892,6 +2902,15 @@
     renderNav();
     renderContent();
   }
+
+  window.StudyHubAPI = {
+    speakDE,
+    stopAudio,
+    showToast,
+    copyGerman,
+    esc,
+    selectView
+  };
 
   init();
 })();

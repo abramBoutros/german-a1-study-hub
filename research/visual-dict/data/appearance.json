@@ -1,0 +1,4000 @@
+{
+  "slug": "appearance",
+  "enTitle": "Appearance",
+  "deTitle": "die äußere Erscheinung",
+  "icon": "👕",
+  "a1Priority": "core",
+  "topics": [
+    {
+      "slug": "children-s-clothing",
+      "deTitle": "die Kinderkleidung",
+      "enTitle": "children’s clothing",
+      "pages": [
+        {
+          "pdfPage": 32,
+          "bookPage": 30,
+          "image": "research/visual-dict/pages/p032.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 33,
+          "bookPage": 31,
+          "image": "research/visual-dict/pages/p033.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "der Schneeanzug",
+          "art": "der",
+          "en": "snowsuit",
+          "pos": "noun",
+          "page": 32,
+          "bboxPct": {
+            "x": 72.33,
+            "y": 20.74,
+            "w": 15.37,
+            "h": 3.45
+          },
+          "subtopic": "das Baby"
+        },
+        {
+          "de": "das Hemdchen",
+          "art": "das",
+          "en": "undershirt",
+          "pos": "noun",
+          "page": 32,
+          "bboxPct": {
+            "x": 30.14,
+            "y": 27.34,
+            "w": 9.1,
+            "h": 5.18
+          },
+          "subtopic": "das Baby"
+        },
+        {
+          "de": "der Druckknopf",
+          "art": "der",
+          "en": "snap",
+          "pos": "noun",
+          "page": 32,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 36.08,
+            "w": 9.23,
+            "h": 5.18
+          },
+          "subtopic": "das Baby"
+        },
+        {
+          "de": "der Strampelanzug",
+          "art": "der",
+          "en": "coverall",
+          "pos": "noun",
+          "page": 32,
+          "bboxPct": {
+            "x": 26.79,
+            "y": 35.52,
+            "w": 12.45,
+            "h": 5.18
+          },
+          "subtopic": "das Baby"
+        },
+        {
+          "de": "der Schlafanzug",
+          "art": "der",
+          "en": "sleeper",
+          "pos": "noun",
+          "page": 32,
+          "bboxPct": {
+            "x": 42.04,
+            "y": 36.44,
+            "w": 14.27,
+            "h": 3.45
+          },
+          "subtopic": "das Baby"
+        },
+        {
+          "de": "der Spielanzug",
+          "art": "der",
+          "en": "romper",
+          "pos": "noun",
+          "page": 32,
+          "bboxPct": {
+            "x": 60.98,
+            "y": 36.44,
+            "w": 13.15,
+            "h": 3.45
+          },
+          "subtopic": "das Baby"
+        },
+        {
+          "de": "das Lätzchen",
+          "art": "das",
+          "en": "bib",
+          "pos": "noun",
+          "page": 32,
+          "bboxPct": {
+            "x": 78.76,
+            "y": 36.42,
+            "w": 11.81,
+            "h": 3.45
+          },
+          "subtopic": "das Baby"
+        },
+        {
+          "de": "die Babyhandschuhe",
+          "art": "die",
+          "en": "mittens",
+          "pos": "noun",
+          "page": 32,
+          "bboxPct": {
+            "x": 6.07,
+            "y": 53.56,
+            "w": 15.31,
+            "h": 5.33
+          },
+          "subtopic": "das Baby"
+        },
+        {
+          "de": "die Babyschuhe",
+          "art": "die",
+          "en": "booties",
+          "pos": "noun",
+          "page": 32,
+          "bboxPct": {
+            "x": 25.93,
+            "y": 53.55,
+            "w": 10.91,
+            "h": 5.33
+          },
+          "subtopic": "das Baby"
+        },
+        {
+          "de": "die Stoffwindel",
+          "art": "die",
+          "en": "cloth diaper",
+          "pos": "noun",
+          "page": 32,
+          "bboxPct": {
+            "x": 44.69,
+            "y": 53.55,
+            "w": 9.86,
+            "h": 5.33
+          },
+          "subtopic": "das Baby"
+        },
+        {
+          "de": "die Wegwerfwindel",
+          "art": "die",
+          "en": "disposable diaper",
+          "pos": "noun",
+          "page": 32,
+          "bboxPct": {
+            "x": 59.96,
+            "y": 53.56,
+            "w": 14.52,
+            "h": 5.33
+          },
+          "subtopic": "das Baby"
+        },
+        {
+          "de": "das Gummihöschen",
+          "art": "das",
+          "en": "plastic pants",
+          "pos": "noun",
+          "page": 32,
+          "bboxPct": {
+            "x": 78.02,
+            "y": 53.55,
+            "w": 13.8,
+            "h": 5.33
+          },
+          "subtopic": "das Baby"
+        },
+        {
+          "de": "das T-Shirt",
+          "art": "das",
+          "en": "T-shirt",
+          "pos": "noun",
+          "page": 32,
+          "bboxPct": {
+            "x": 67.86,
+            "y": 63.93,
+            "w": 8.58,
+            "h": 3.3
+          },
+          "subtopic": "das Kleinkind"
+        },
+        {
+          "de": "die Latzhose",
+          "art": "die",
+          "en": "overalls",
+          "pos": "noun",
+          "page": 32,
+          "bboxPct": {
+            "x": 36.66,
+            "y": 65.36,
+            "w": 10.17,
+            "h": 3.3
+          },
+          "subtopic": "das Kleinkind"
+        },
+        {
+          "de": "der Sonnenhut",
+          "art": "der",
+          "en": "sun hat",
+          "pos": "noun",
+          "page": 32,
+          "bboxPct": {
+            "x": 7.05,
+            "y": 73.04,
+            "w": 12.97,
+            "h": 3.45
+          },
+          "subtopic": "das Kleinkind"
+        },
+        {
+          "de": "die Shorts",
+          "art": "die",
+          "en": "shorts",
+          "pos": "noun",
+          "page": 32,
+          "bboxPct": {
+            "x": 37.68,
+            "y": 83.9,
+            "w": 8.13,
+            "h": 3.3
+          },
+          "subtopic": "das Kleinkind"
+        },
+        {
+          "de": "der Rock",
+          "art": "der",
+          "en": "skirt",
+          "pos": "noun",
+          "page": 32,
+          "bboxPct": {
+            "x": 62.81,
+            "y": 83.86,
+            "w": 7.24,
+            "h": 3.3
+          },
+          "subtopic": "das Kleinkind"
+        },
+        {
+          "de": "die Schürze",
+          "art": "die",
+          "en": "apron",
+          "pos": "noun",
+          "page": 32,
+          "bboxPct": {
+            "x": 8.34,
+            "y": 88.69,
+            "w": 10.4,
+            "h": 3.45
+          },
+          "subtopic": "das Kleinkind"
+        },
+        {
+          "de": "der Rucksack",
+          "art": "der",
+          "en": "backpack",
+          "pos": "noun",
+          "page": 33,
+          "bboxPct": {
+            "x": 62.8,
+            "y": 6.87,
+            "w": 10.94,
+            "h": 3.3
+          },
+          "subtopic": "das Kind"
+        },
+        {
+          "de": "das Kleid",
+          "art": "das",
+          "en": "dress",
+          "pos": "noun",
+          "page": 33,
+          "bboxPct": {
+            "x": 23.12,
+            "y": 9.8,
+            "w": 7.43,
+            "h": 3.3
+          },
+          "subtopic": "das Kind"
+        },
+        {
+          "de": "der Schal",
+          "art": "der",
+          "en": "scarf",
+          "pos": "noun",
+          "page": 33,
+          "bboxPct": {
+            "x": 86.26,
+            "y": 11.19,
+            "w": 7.56,
+            "h": 3.3
+          },
+          "subtopic": "das Kind"
+        },
+        {
+          "de": "die Kapuze",
+          "art": "die",
+          "en": "hood",
+          "pos": "noun",
+          "page": 33,
+          "bboxPct": {
+            "x": 20.68,
+            "y": 15.45,
+            "w": 8.93,
+            "h": 3.3
+          },
+          "subtopic": "das Kind"
+        },
+        {
+          "de": "die Jeans",
+          "art": "die",
+          "en": "jeans",
+          "pos": "noun",
+          "page": 33,
+          "bboxPct": {
+            "x": 35.55,
+            "y": 15.44,
+            "w": 7.66,
+            "h": 3.3
+          },
+          "subtopic": "das Kind"
+        },
+        {
+          "de": "der Knebelknopf",
+          "art": "der",
+          "en": "toggle",
+          "pos": "noun",
+          "page": 33,
+          "bboxPct": {
+            "x": 61.17,
+            "y": 15.23,
+            "w": 6.94,
+            "h": 5.18
+          },
+          "subtopic": "das Kind"
+        },
+        {
+          "de": "der Anorak",
+          "art": "der",
+          "en": "parka",
+          "pos": "noun",
+          "page": 33,
+          "bboxPct": {
+            "x": 88.22,
+            "y": 17.49,
+            "w": 6.11,
+            "h": 5.18
+          },
+          "subtopic": "das Kind"
+        },
+        {
+          "de": "die Sandalen",
+          "art": "die",
+          "en": "sandals",
+          "pos": "noun",
+          "page": 33,
+          "bboxPct": {
+            "x": 19.14,
+            "y": 26.41,
+            "w": 7.89,
+            "h": 5.18
+          },
+          "subtopic": "das Kind"
+        },
+        {
+          "de": "die Gummistiefel",
+          "art": "die",
+          "en": "wellington boots",
+          "pos": "noun",
+          "page": 33,
+          "bboxPct": {
+            "x": 83.4,
+            "y": 26.38,
+            "w": 10.92,
+            "h": 7.06
+          },
+          "subtopic": "das Kind"
+        },
+        {
+          "de": "der Sommer",
+          "art": "der",
+          "en": "summer",
+          "pos": "noun",
+          "page": 33,
+          "bboxPct": {
+            "x": 9.12,
+            "y": 36.42,
+            "w": 10.86,
+            "h": 3.45
+          },
+          "subtopic": "das Kind"
+        },
+        {
+          "de": "der Regenmantel",
+          "art": "der",
+          "en": "raincoat",
+          "pos": "noun",
+          "page": 33,
+          "bboxPct": {
+            "x": 25.6,
+            "y": 36.43,
+            "w": 15.08,
+            "h": 3.45
+          },
+          "subtopic": "das Kind"
+        },
+        {
+          "de": "der Herbst",
+          "art": "der",
+          "en": "fall",
+          "pos": "noun",
+          "page": 33,
+          "bboxPct": {
+            "x": 46.1,
+            "y": 36.43,
+            "w": 9.34,
+            "h": 3.45
+          },
+          "subtopic": "das Kind"
+        },
+        {
+          "de": "der Dufflecoat",
+          "art": "der",
+          "en": "duffle coat",
+          "pos": "noun",
+          "page": 33,
+          "bboxPct": {
+            "x": 62.38,
+            "y": 36.43,
+            "w": 12.48,
+            "h": 3.45
+          },
+          "subtopic": "das Kind"
+        },
+        {
+          "de": "der Winter",
+          "art": "der",
+          "en": "winter",
+          "pos": "noun",
+          "page": 33,
+          "bboxPct": {
+            "x": 80.67,
+            "y": 36.43,
+            "w": 9.17,
+            "h": 3.45
+          },
+          "subtopic": "das Kind"
+        },
+        {
+          "de": "der Morgenrock",
+          "art": "der",
+          "en": "bathrobe",
+          "pos": "noun",
+          "page": 33,
+          "bboxPct": {
+            "x": 27.98,
+            "y": 43.63,
+            "w": 12.72,
+            "h": 3.3
+          },
+          "subtopic": "das Kind"
+        },
+        {
+          "de": "das Logo",
+          "art": "das",
+          "en": "logo",
+          "pos": "noun",
+          "page": 33,
+          "bboxPct": {
+            "x": 33.63,
+            "y": 51.65,
+            "w": 7.47,
+            "h": 3.3
+          },
+          "subtopic": "das Kind"
+        },
+        {
+          "de": "die Sportschuhe",
+          "art": "die",
+          "en": "athletic shoes",
+          "pos": "noun",
+          "page": 33,
+          "bboxPct": {
+            "x": 30.28,
+            "y": 59.33,
+            "w": 10.2,
+            "h": 5.18
+          },
+          "subtopic": "das Kind"
+        },
+        {
+          "de": "der Fußballdress",
+          "art": "der",
+          "en": "soccer uniform",
+          "pos": "noun",
+          "page": 33,
+          "bboxPct": {
+            "x": 43.48,
+            "y": 69.22,
+            "w": 14.73,
+            "h": 3.45
+          },
+          "subtopic": "das Kind"
+        },
+        {
+          "de": "der Trainingsanzug",
+          "art": "der",
+          "en": "jogging suit",
+          "pos": "noun",
+          "page": 33,
+          "bboxPct": {
+            "x": 61.01,
+            "y": 69.22,
+            "w": 16.67,
+            "h": 3.45
+          },
+          "subtopic": "das Kind"
+        },
+        {
+          "de": "die Leggings",
+          "art": "die",
+          "en": "leggings",
+          "pos": "noun",
+          "page": 33,
+          "bboxPct": {
+            "x": 80.8,
+            "y": 69.22,
+            "w": 11.32,
+            "h": 3.45
+          },
+          "subtopic": "das Kind"
+        },
+        {
+          "de": "das Nachthemd",
+          "art": "das",
+          "en": "nightgown",
+          "pos": "noun",
+          "page": 33,
+          "bboxPct": {
+            "x": 29.13,
+            "y": 71.05,
+            "w": 12.62,
+            "h": 3.3
+          },
+          "subtopic": "das Kind"
+        },
+        {
+          "de": "die Naturfaser",
+          "art": "die",
+          "en": "natural ﬁber",
+          "pos": "noun",
+          "page": 33,
+          "bboxPct": {
+            "x": 44.97,
+            "y": 79.56,
+            "w": 12.45,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "Ist es waschmaschinenfest?",
+          "art": null,
+          "en": "Is it machine washable?",
+          "pos": "phrase",
+          "page": 33,
+          "bboxPct": {
+            "x": 67.64,
+            "y": 79.56,
+            "w": 24.88,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Hausschuhe",
+          "art": "die",
+          "en": "slippers",
+          "pos": "noun",
+          "page": 33,
+          "bboxPct": {
+            "x": 27.47,
+            "y": 82.45,
+            "w": 12.78,
+            "h": 3.3
+          },
+          "subtopic": "das Kind"
+        },
+        {
+          "de": "synthetisch",
+          "art": null,
+          "en": "synthetic",
+          "pos": "other",
+          "page": 33,
+          "bboxPct": {
+            "x": 44.97,
+            "y": 85.19,
+            "w": 10.07,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "Passt das einem Zweijährigen?",
+          "art": null,
+          "en": "Will this ﬁt a two-year-old?",
+          "pos": "phrase",
+          "page": 33,
+          "bboxPct": {
+            "x": 67.64,
+            "y": 85.19,
+            "w": 21.47,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Nachtwäsche",
+          "art": "die",
+          "en": "nightwear",
+          "pos": "noun",
+          "page": 33,
+          "bboxPct": {
+            "x": 10.64,
+            "y": 90.63,
+            "w": 15.19,
+            "h": 3.45
+          },
+          "subtopic": "das Kind"
+        }
+      ]
+    },
+    {
+      "slug": "men-s-clothing",
+      "deTitle": "die Herrenkleidung",
+      "enTitle": "men’s clothing",
+      "pages": [
+        {
+          "pdfPage": 34,
+          "bookPage": 32,
+          "image": "research/visual-dict/pages/p034.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 35,
+          "bookPage": 33,
+          "image": "research/visual-dict/pages/p035.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "der Kragen",
+          "art": "der",
+          "en": "collar",
+          "pos": "noun",
+          "page": 34,
+          "bboxPct": {
+            "x": 8.85,
+            "y": 14.01,
+            "w": 8.83,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Revers",
+          "art": "das",
+          "en": "lapel",
+          "pos": "noun",
+          "page": 34,
+          "bboxPct": {
+            "x": 68.26,
+            "y": 13.99,
+            "w": 8.93,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Krawatte",
+          "art": "die",
+          "en": "tie",
+          "pos": "noun",
+          "page": 34,
+          "bboxPct": {
+            "x": 41.72,
+            "y": 16.87,
+            "w": 10.08,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Gürtel",
+          "art": "der",
+          "en": "belt",
+          "pos": "noun",
+          "page": 34,
+          "bboxPct": {
+            "x": 55.65,
+            "y": 16.52,
+            "w": 7.97,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Knopfloch",
+          "art": "das",
+          "en": "buttonhole",
+          "pos": "noun",
+          "page": 34,
+          "bboxPct": {
+            "x": 80.73,
+            "y": 18.3,
+            "w": 11.57,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Manschette",
+          "art": "die",
+          "en": "cuff",
+          "pos": "noun",
+          "page": 34,
+          "bboxPct": {
+            "x": 42.08,
+            "y": 41.11,
+            "w": 12.3,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Tasche",
+          "art": "die",
+          "en": "pocket",
+          "pos": "noun",
+          "page": 34,
+          "bboxPct": {
+            "x": 86.71,
+            "y": 41.12,
+            "w": 6.07,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "die Jacke",
+          "art": "die",
+          "en": "jacket",
+          "pos": "noun",
+          "page": 34,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 45.4,
+            "w": 7.66,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Knopf",
+          "art": "der",
+          "en": "button",
+          "pos": "noun",
+          "page": 34,
+          "bboxPct": {
+            "x": 44.04,
+            "y": 49.7,
+            "w": 7.91,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Hose",
+          "art": "die",
+          "en": "pants",
+          "pos": "noun",
+          "page": 34,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 51.06,
+            "w": 7.05,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Futter",
+          "art": "das",
+          "en": "lining",
+          "pos": "noun",
+          "page": 34,
+          "bboxPct": {
+            "x": 84.17,
+            "y": 58.18,
+            "w": 8.13,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Straßenanzug",
+          "art": "der",
+          "en": "business suit",
+          "pos": "noun",
+          "page": 34,
+          "bboxPct": {
+            "x": 39.35,
+            "y": 59.26,
+            "w": 15.61,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Regenmantel",
+          "art": "der",
+          "en": "raincoat",
+          "pos": "noun",
+          "page": 34,
+          "bboxPct": {
+            "x": 64.3,
+            "y": 59.62,
+            "w": 15.08,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Lederschuhe",
+          "art": "die",
+          "en": "leather shoes",
+          "pos": "noun",
+          "page": 34,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 66.17,
+            "w": 7.97,
+            "h": 7.06
+          }
+        },
+        {
+          "de": "die Strickjacke",
+          "art": "die",
+          "en": "cardigan",
+          "pos": "noun",
+          "page": 34,
+          "bboxPct": {
+            "x": 39.74,
+            "y": 70.39,
+            "w": 12.97,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Unterwäsche",
+          "art": "die",
+          "en": "underwear",
+          "pos": "noun",
+          "page": 34,
+          "bboxPct": {
+            "x": 54.15,
+            "y": 70.38,
+            "w": 11.55,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Trainingsanzug",
+          "art": "der",
+          "en": "jogging suit",
+          "pos": "noun",
+          "page": 34,
+          "bboxPct": {
+            "x": 70.9,
+            "y": 70.39,
+            "w": 13.2,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Bademantel",
+          "art": "der",
+          "en": "dressing gown",
+          "pos": "noun",
+          "page": 34,
+          "bboxPct": {
+            "x": 39.74,
+            "y": 76.02,
+            "w": 11.96,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Mantel",
+          "art": "der",
+          "en": "coat",
+          "pos": "noun",
+          "page": 34,
+          "bboxPct": {
+            "x": 54.15,
+            "y": 77.89,
+            "w": 9.45,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "lang",
+          "art": null,
+          "en": "long",
+          "pos": "other",
+          "page": 34,
+          "bboxPct": {
+            "x": 70.9,
+            "y": 77.9,
+            "w": 3.73,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "kurz",
+          "art": null,
+          "en": "short",
+          "pos": "other",
+          "page": 34,
+          "bboxPct": {
+            "x": 83.33,
+            "y": 77.9,
+            "w": 4.15,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "Haben Sie das eine Nummer größer/kleiner?",
+          "art": null,
+          "en": "Do you have this in a larger/smaller size?",
+          "pos": "phrase",
+          "page": 34,
+          "bboxPct": {
+            "x": 39.76,
+            "y": 83.52,
+            "w": 21.31,
+            "h": 7.2
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "Kann ich das anprobieren?",
+          "art": null,
+          "en": "May I try this on?",
+          "pos": "phrase",
+          "page": 34,
+          "bboxPct": {
+            "x": 67.95,
+            "y": 83.49,
+            "w": 22.94,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der V-Ausschnitt",
+          "art": "der",
+          "en": "V-neck",
+          "pos": "noun",
+          "page": 35,
+          "bboxPct": {
+            "x": 66.06,
+            "y": 7.81,
+            "w": 13.16,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der runde Ausschnitt",
+          "art": "der",
+          "en": "round neck",
+          "pos": "noun",
+          "page": 35,
+          "bboxPct": {
+            "x": 67.8,
+            "y": 12.22,
+            "w": 8.4,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Blazer",
+          "art": "der",
+          "en": "blazer",
+          "pos": "noun",
+          "page": 35,
+          "bboxPct": {
+            "x": 12.81,
+            "y": 24.2,
+            "w": 9.0,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Sportjackett",
+          "art": "das",
+          "en": "sport coat",
+          "pos": "noun",
+          "page": 35,
+          "bboxPct": {
+            "x": 32.84,
+            "y": 24.23,
+            "w": 14.52,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Weste",
+          "art": "die",
+          "en": "waistcoat",
+          "pos": "noun",
+          "page": 35,
+          "bboxPct": {
+            "x": 55.31,
+            "y": 24.23,
+            "w": 8.75,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das T-Shirt",
+          "art": "das",
+          "en": "T-shirt",
+          "pos": "noun",
+          "page": 35,
+          "bboxPct": {
+            "x": 64.21,
+            "y": 27.67,
+            "w": 8.58,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Anorak",
+          "art": "der",
+          "en": "parka",
+          "pos": "noun",
+          "page": 35,
+          "bboxPct": {
+            "x": 12.46,
+            "y": 47.87,
+            "w": 9.7,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Sweatshirt",
+          "art": "das",
+          "en": "sweatshirt",
+          "pos": "noun",
+          "page": 35,
+          "bboxPct": {
+            "x": 32.14,
+            "y": 47.87,
+            "w": 13.08,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Hemd",
+          "art": "das",
+          "en": "shirt",
+          "pos": "noun",
+          "page": 35,
+          "bboxPct": {
+            "x": 56.64,
+            "y": 47.86,
+            "w": 10.13,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Jeans",
+          "art": "die",
+          "en": "jeans",
+          "pos": "noun",
+          "page": 35,
+          "bboxPct": {
+            "x": 69.76,
+            "y": 51.09,
+            "w": 7.66,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Pullover",
+          "art": "der",
+          "en": "sweater",
+          "pos": "noun",
+          "page": 35,
+          "bboxPct": {
+            "x": 12.02,
+            "y": 69.84,
+            "w": 10.58,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Schlafanzug",
+          "art": "der",
+          "en": "pajamas",
+          "pos": "noun",
+          "page": 35,
+          "bboxPct": {
+            "x": 31.36,
+            "y": 69.85,
+            "w": 14.27,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Unterhemd",
+          "art": "das",
+          "en": "vest",
+          "pos": "noun",
+          "page": 35,
+          "bboxPct": {
+            "x": 54.61,
+            "y": 69.85,
+            "w": 13.57,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Freizeitkleidung",
+          "art": "die",
+          "en": "casual wear",
+          "pos": "noun",
+          "page": 35,
+          "bboxPct": {
+            "x": 75.67,
+            "y": 69.83,
+            "w": 17.09,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Shorts",
+          "art": "die",
+          "en": "shorts",
+          "pos": "noun",
+          "page": 35,
+          "bboxPct": {
+            "x": 12.81,
+            "y": 89.82,
+            "w": 8.99,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Slip",
+          "art": "der",
+          "en": "briefs",
+          "pos": "noun",
+          "page": 35,
+          "bboxPct": {
+            "x": 36.24,
+            "y": 89.81,
+            "w": 6.77,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Boxershorts",
+          "art": "die",
+          "en": "boxer shorts",
+          "pos": "noun",
+          "page": 35,
+          "bboxPct": {
+            "x": 54.97,
+            "y": 89.83,
+            "w": 13.96,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Socken",
+          "art": "die",
+          "en": "socks",
+          "pos": "noun",
+          "page": 35,
+          "bboxPct": {
+            "x": 79.31,
+            "y": 89.83,
+            "w": 9.84,
+            "h": 3.45
+          }
+        }
+      ]
+    },
+    {
+      "slug": "women-s-clothing",
+      "deTitle": "die Damenkleidung",
+      "enTitle": "women’s clothing",
+      "pages": [
+        {
+          "pdfPage": 36,
+          "bookPage": 34,
+          "image": "research/visual-dict/pages/p036.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 37,
+          "bookPage": 35,
+          "image": "research/visual-dict/pages/p037.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "trägerlos",
+          "art": null,
+          "en": "strapless",
+          "pos": "other",
+          "page": 36,
+          "bboxPct": {
+            "x": 67.91,
+            "y": 14.55,
+            "w": 7.04,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Jacke",
+          "art": "die",
+          "en": "jacket",
+          "pos": "noun",
+          "page": 36,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 18.42,
+            "w": 7.66,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Naht",
+          "art": "die",
+          "en": "seam",
+          "pos": "noun",
+          "page": 36,
+          "bboxPct": {
+            "x": 42.78,
+            "y": 26.85,
+            "w": 6.7,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "ärmellos",
+          "art": null,
+          "en": "sleeveless",
+          "pos": "other",
+          "page": 36,
+          "bboxPct": {
+            "x": 68.28,
+            "y": 31.43,
+            "w": 7.48,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "knöchellang",
+          "art": null,
+          "en": "ankle length",
+          "pos": "other",
+          "page": 36,
+          "bboxPct": {
+            "x": 40.73,
+            "y": 43.38,
+            "w": 9.61,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Ärmel",
+          "art": "der",
+          "en": "sleeve",
+          "pos": "noun",
+          "page": 36,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 44.79,
+            "w": 7.75,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Abendkleid",
+          "art": "das",
+          "en": "evening dress",
+          "pos": "noun",
+          "page": 36,
+          "bboxPct": {
+            "x": 53.55,
+            "y": 53.39,
+            "w": 13.68,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Kleid",
+          "art": "das",
+          "en": "dress",
+          "pos": "noun",
+          "page": 36,
+          "bboxPct": {
+            "x": 79.58,
+            "y": 53.39,
+            "w": 8.22,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Rock",
+          "art": "der",
+          "en": "skirt",
+          "pos": "noun",
+          "page": 36,
+          "bboxPct": {
+            "x": 40.22,
+            "y": 56.43,
+            "w": 7.24,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Bluse",
+          "art": "die",
+          "en": "blouse",
+          "pos": "noun",
+          "page": 36,
+          "bboxPct": {
+            "x": 60.21,
+            "y": 65.37,
+            "w": 7.4,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "knielang",
+          "art": null,
+          "en": "knee-length",
+          "pos": "other",
+          "page": 36,
+          "bboxPct": {
+            "x": 38.48,
+            "y": 67.29,
+            "w": 8.72,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Saum",
+          "art": "der",
+          "en": "hem",
+          "pos": "noun",
+          "page": 36,
+          "bboxPct": {
+            "x": 6.29,
+            "y": 69.67,
+            "w": 7.69,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Hose",
+          "art": "die",
+          "en": "pants",
+          "pos": "noun",
+          "page": 36,
+          "bboxPct": {
+            "x": 52.02,
+            "y": 71.08,
+            "w": 7.05,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Schuhe",
+          "art": "die",
+          "en": "shoes",
+          "pos": "noun",
+          "page": 36,
+          "bboxPct": {
+            "x": 7.09,
+            "y": 83.88,
+            "w": 8.93,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "formell",
+          "art": null,
+          "en": "formal",
+          "pos": "other",
+          "page": 36,
+          "bboxPct": {
+            "x": 34.99,
+            "y": 90.43,
+            "w": 6.02,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "leger",
+          "art": null,
+          "en": "casual",
+          "pos": "other",
+          "page": 36,
+          "bboxPct": {
+            "x": 54.72,
+            "y": 90.44,
+            "w": 5.25,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Träger",
+          "art": "der",
+          "en": "strap",
+          "pos": "noun",
+          "page": 37,
+          "bboxPct": {
+            "x": 45.26,
+            "y": 9.67,
+            "w": 8.14,
+            "h": 3.3
+          },
+          "subtopic": "die Unterwäsche"
+        },
+        {
+          "de": "der Schleier",
+          "art": "der",
+          "en": "veil",
+          "pos": "noun",
+          "page": 37,
+          "bboxPct": {
+            "x": 82.97,
+            "y": 11.16,
+            "w": 9.54,
+            "h": 3.3
+          },
+          "subtopic": "die Hochzeit"
+        },
+        {
+          "de": "die Spitze",
+          "art": "die",
+          "en": "lace",
+          "pos": "noun",
+          "page": 37,
+          "bboxPct": {
+            "x": 61.24,
+            "y": 15.21,
+            "w": 4.96,
+            "h": 5.18
+          },
+          "subtopic": "die Hochzeit"
+        },
+        {
+          "de": "das Bukett",
+          "art": "das",
+          "en": "bouquet",
+          "pos": "noun",
+          "page": 37,
+          "bboxPct": {
+            "x": 85.2,
+            "y": 23.52,
+            "w": 8.64,
+            "h": 3.3
+          },
+          "subtopic": "die Hochzeit"
+        },
+        {
+          "de": "die Schleppe",
+          "art": "die",
+          "en": "train",
+          "pos": "noun",
+          "page": 37,
+          "bboxPct": {
+            "x": 86.38,
+            "y": 33.61,
+            "w": 7.96,
+            "h": 5.18
+          },
+          "subtopic": "die Hochzeit"
+        },
+        {
+          "de": "der Morgenmantel",
+          "art": "der",
+          "en": "robe",
+          "pos": "noun",
+          "page": 37,
+          "bboxPct": {
+            "x": 7.56,
+            "y": 35.42,
+            "w": 16.18,
+            "h": 3.45
+          },
+          "subtopic": "die Unterwäsche"
+        },
+        {
+          "de": "der Unterrock",
+          "art": "der",
+          "en": "slip",
+          "pos": "noun",
+          "page": 37,
+          "bboxPct": {
+            "x": 26.86,
+            "y": 35.42,
+            "w": 12.12,
+            "h": 3.45
+          },
+          "subtopic": "die Unterwäsche"
+        },
+        {
+          "de": "das Mieder",
+          "art": "das",
+          "en": "camisole",
+          "pos": "noun",
+          "page": 37,
+          "bboxPct": {
+            "x": 45.83,
+            "y": 35.42,
+            "w": 9.87,
+            "h": 3.45
+          },
+          "subtopic": "die Unterwäsche"
+        },
+        {
+          "de": "das Hochzeitskleid",
+          "art": "das",
+          "en": "wedding dress",
+          "pos": "noun",
+          "page": 37,
+          "bboxPct": {
+            "x": 69.2,
+            "y": 53.36,
+            "w": 16.67,
+            "h": 3.45
+          },
+          "subtopic": "die Hochzeit"
+        },
+        {
+          "de": "der Strumpfhalter",
+          "art": "der",
+          "en": "garter",
+          "pos": "noun",
+          "page": 37,
+          "bboxPct": {
+            "x": 21.04,
+            "y": 53.49,
+            "w": 11.33,
+            "h": 5.18
+          },
+          "subtopic": "die Unterwäsche"
+        },
+        {
+          "de": "das Bustier",
+          "art": "das",
+          "en": "bustier",
+          "pos": "noun",
+          "page": 37,
+          "bboxPct": {
+            "x": 10.07,
+            "y": 60.68,
+            "w": 10.02,
+            "h": 3.45
+          },
+          "subtopic": "die Unterwäsche"
+        },
+        {
+          "de": "der Strumpf",
+          "art": "der",
+          "en": "stocking",
+          "pos": "noun",
+          "page": 37,
+          "bboxPct": {
+            "x": 29.07,
+            "y": 60.67,
+            "w": 10.5,
+            "h": 3.45
+          },
+          "subtopic": "die Unterwäsche"
+        },
+        {
+          "de": "die Strumpfhose",
+          "art": "die",
+          "en": "pantyhose",
+          "pos": "noun",
+          "page": 37,
+          "bboxPct": {
+            "x": 43.48,
+            "y": 60.68,
+            "w": 14.55,
+            "h": 3.45
+          },
+          "subtopic": "die Unterwäsche"
+        },
+        {
+          "de": "das Korsett",
+          "art": "das",
+          "en": "corset",
+          "pos": "noun",
+          "page": 37,
+          "bboxPct": {
+            "x": 62.61,
+            "y": 62.54,
+            "w": 10.19,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "gut geschnitten",
+          "art": null,
+          "en": "tailored",
+          "pos": "other",
+          "page": 37,
+          "bboxPct": {
+            "x": 77.17,
+            "y": 62.55,
+            "w": 13.71,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "rückenfrei",
+          "art": null,
+          "en": "halter neck",
+          "pos": "other",
+          "page": 37,
+          "bboxPct": {
+            "x": 62.61,
+            "y": 68.17,
+            "w": 8.98,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Strumpfband",
+          "art": "das",
+          "en": "garter",
+          "pos": "noun",
+          "page": 37,
+          "bboxPct": {
+            "x": 77.17,
+            "y": 68.17,
+            "w": 15.29,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Rockbund",
+          "art": "der",
+          "en": "waistband",
+          "pos": "noun",
+          "page": 37,
+          "bboxPct": {
+            "x": 62.61,
+            "y": 73.8,
+            "w": 12.51,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Sport-BH",
+          "art": "der",
+          "en": "sports bra",
+          "pos": "noun",
+          "page": 37,
+          "bboxPct": {
+            "x": 77.17,
+            "y": 73.8,
+            "w": 11.74,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Schulterpolster",
+          "art": "das",
+          "en": "shoulder pad",
+          "pos": "noun",
+          "page": 37,
+          "bboxPct": {
+            "x": 62.61,
+            "y": 79.43,
+            "w": 11.6,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "mit Formbügeln",
+          "art": null,
+          "en": "underwired",
+          "pos": "other",
+          "page": 37,
+          "bboxPct": {
+            "x": 77.17,
+            "y": 79.43,
+            "w": 13.88,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Büstenhalter",
+          "art": "der",
+          "en": "bra",
+          "pos": "noun",
+          "page": 37,
+          "bboxPct": {
+            "x": 7.77,
+            "y": 87.78,
+            "w": 14.63,
+            "h": 3.45
+          },
+          "subtopic": "die Unterwäsche"
+        },
+        {
+          "de": "der Slip",
+          "art": "der",
+          "en": "panties",
+          "pos": "noun",
+          "page": 37,
+          "bboxPct": {
+            "x": 29.25,
+            "y": 87.78,
+            "w": 6.77,
+            "h": 3.45
+          },
+          "subtopic": "die Unterwäsche"
+        },
+        {
+          "de": "das Nachthemd",
+          "art": "das",
+          "en": "nightgown",
+          "pos": "noun",
+          "page": 37,
+          "bboxPct": {
+            "x": 42.89,
+            "y": 87.77,
+            "w": 13.95,
+            "h": 3.45
+          },
+          "subtopic": "die Unterwäsche"
+        }
+      ]
+    },
+    {
+      "slug": "accessories",
+      "deTitle": "die Accessoires",
+      "enTitle": "accessories",
+      "pages": [
+        {
+          "pdfPage": 38,
+          "bookPage": 36,
+          "image": "research/visual-dict/pages/p038.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 39,
+          "bookPage": 37,
+          "image": "research/visual-dict/pages/p039.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "die Gürtelschnalle",
+          "art": "die",
+          "en": "buckle",
+          "pos": "noun",
+          "page": 38,
+          "bboxPct": {
+            "x": 67.45,
+            "y": 9.82,
+            "w": 11.88,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Griff",
+          "art": "der",
+          "en": "handle",
+          "pos": "noun",
+          "page": 38,
+          "bboxPct": {
+            "x": 78.55,
+            "y": 16.84,
+            "w": 6.51,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Mütze",
+          "art": "die",
+          "en": "cap",
+          "pos": "noun",
+          "page": 38,
+          "bboxPct": {
+            "x": 9.2,
+            "y": 25.03,
+            "w": 8.68,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Hut",
+          "art": "der",
+          "en": "hat",
+          "pos": "noun",
+          "page": 38,
+          "bboxPct": {
+            "x": 28.1,
+            "y": 25.03,
+            "w": 6.56,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Halstuch",
+          "art": "das",
+          "en": "scarf",
+          "pos": "noun",
+          "page": 38,
+          "bboxPct": {
+            "x": 43.95,
+            "y": 25.03,
+            "w": 11.53,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Gürtel",
+          "art": "der",
+          "en": "belt",
+          "pos": "noun",
+          "page": 38,
+          "bboxPct": {
+            "x": 63.31,
+            "y": 25.03,
+            "w": 8.82,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Spitze",
+          "art": "die",
+          "en": "tip",
+          "pos": "noun",
+          "page": 38,
+          "bboxPct": {
+            "x": 77.54,
+            "y": 28.3,
+            "w": 7.91,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Krawattennadel",
+          "art": "die",
+          "en": "tie-pin",
+          "pos": "noun",
+          "page": 38,
+          "bboxPct": {
+            "x": 42.05,
+            "y": 37.24,
+            "w": 13.8,
+            "h": 5.33
+          }
+        },
+        {
+          "de": "das Taschentuch",
+          "art": "das",
+          "en": "handkerchief",
+          "pos": "noun",
+          "page": 38,
+          "bboxPct": {
+            "x": 6.2,
+            "y": 39.13,
+            "w": 14.93,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Fliege",
+          "art": "die",
+          "en": "bow tie",
+          "pos": "noun",
+          "page": 38,
+          "bboxPct": {
+            "x": 27.11,
+            "y": 39.12,
+            "w": 8.54,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Handschuhe",
+          "art": "die",
+          "en": "gloves",
+          "pos": "noun",
+          "page": 38,
+          "bboxPct": {
+            "x": 59.63,
+            "y": 39.12,
+            "w": 14.31,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Regenschirm",
+          "art": "der",
+          "en": "umbrella",
+          "pos": "noun",
+          "page": 38,
+          "bboxPct": {
+            "x": 77.34,
+            "y": 39.12,
+            "w": 15.05,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Perlenkette",
+          "art": "die",
+          "en": "string of pearls",
+          "pos": "noun",
+          "page": 38,
+          "bboxPct": {
+            "x": 80.32,
+            "y": 46.84,
+            "w": 11.99,
+            "h": 3.3
+          },
+          "subtopic": "der Schmuck"
+        },
+        {
+          "de": "der Anhänger",
+          "art": "der",
+          "en": "pendant",
+          "pos": "noun",
+          "page": 38,
+          "bboxPct": {
+            "x": 7.58,
+            "y": 57.82,
+            "w": 11.92,
+            "h": 3.45
+          },
+          "subtopic": "der Schmuck"
+        },
+        {
+          "de": "die Brosche",
+          "art": "die",
+          "en": "brooch",
+          "pos": "noun",
+          "page": 38,
+          "bboxPct": {
+            "x": 26.11,
+            "y": 57.84,
+            "w": 10.54,
+            "h": 3.45
+          },
+          "subtopic": "der Schmuck"
+        },
+        {
+          "de": "der Manschettenknopf",
+          "art": "der",
+          "en": "cufflink",
+          "pos": "noun",
+          "page": 38,
+          "bboxPct": {
+            "x": 42.2,
+            "y": 57.81,
+            "w": 19.91,
+            "h": 3.45
+          },
+          "subtopic": "der Schmuck"
+        },
+        {
+          "de": "das Glied",
+          "art": "das",
+          "en": "link",
+          "pos": "noun",
+          "page": 38,
+          "bboxPct": {
+            "x": 6.17,
+            "y": 64.05,
+            "w": 7.56,
+            "h": 3.3
+          },
+          "subtopic": "der Schmuck"
+        },
+        {
+          "de": "der Verschluß",
+          "art": "der",
+          "en": "clasp",
+          "pos": "noun",
+          "page": 38,
+          "bboxPct": {
+            "x": 18.85,
+            "y": 63.36,
+            "w": 10.87,
+            "h": 3.3
+          },
+          "subtopic": "der Schmuck"
+        },
+        {
+          "de": "der Ohrring",
+          "art": "der",
+          "en": "earring",
+          "pos": "noun",
+          "page": 38,
+          "bboxPct": {
+            "x": 41.38,
+            "y": 63.89,
+            "w": 9.06,
+            "h": 3.3
+          },
+          "subtopic": "der Schmuck"
+        },
+        {
+          "de": "der Ring",
+          "art": "der",
+          "en": "ring",
+          "pos": "noun",
+          "page": 38,
+          "bboxPct": {
+            "x": 38.59,
+            "y": 68.99,
+            "w": 6.77,
+            "h": 3.3
+          },
+          "subtopic": "der Schmuck"
+        },
+        {
+          "de": "der Edelstein",
+          "art": "der",
+          "en": "stone",
+          "pos": "noun",
+          "page": 38,
+          "bboxPct": {
+            "x": 34.12,
+            "y": 77.29,
+            "w": 10.46,
+            "h": 3.3
+          },
+          "subtopic": "der Schmuck"
+        },
+        {
+          "de": "die Halskette",
+          "art": "die",
+          "en": "necklace",
+          "pos": "noun",
+          "page": 38,
+          "bboxPct": {
+            "x": 39.18,
+            "y": 84.38,
+            "w": 10.43,
+            "h": 3.3
+          },
+          "subtopic": "der Schmuck"
+        },
+        {
+          "de": "die Uhr",
+          "art": "die",
+          "en": "watch",
+          "pos": "noun",
+          "page": 38,
+          "bboxPct": {
+            "x": 55.57,
+            "y": 86.75,
+            "w": 5.78,
+            "h": 3.3
+          },
+          "subtopic": "der Schmuck"
+        },
+        {
+          "de": "das Armband",
+          "art": "das",
+          "en": "bracelet",
+          "pos": "noun",
+          "page": 38,
+          "bboxPct": {
+            "x": 7.64,
+            "y": 90.46,
+            "w": 11.84,
+            "h": 3.45
+          },
+          "subtopic": "der Schmuck"
+        },
+        {
+          "de": "die Kette",
+          "art": "die",
+          "en": "chain",
+          "pos": "noun",
+          "page": 38,
+          "bboxPct": {
+            "x": 27.43,
+            "y": 90.46,
+            "w": 7.94,
+            "h": 3.45
+          },
+          "subtopic": "der Schmuck"
+        },
+        {
+          "de": "der Schmuckkasten",
+          "art": "der",
+          "en": "jewelry box",
+          "pos": "noun",
+          "page": 38,
+          "bboxPct": {
+            "x": 59.67,
+            "y": 91.2,
+            "w": 28.29,
+            "h": 1.58
+          },
+          "subtopic": "der Schmuck"
+        },
+        {
+          "de": "der Verschluss",
+          "art": "der",
+          "en": "fastening",
+          "pos": "noun",
+          "page": 39,
+          "bboxPct": {
+            "x": 56.79,
+            "y": 8.31,
+            "w": 11.67,
+            "h": 3.3
+          },
+          "subtopic": "die Taschen"
+        },
+        {
+          "de": "der Schulterriemen",
+          "art": "der",
+          "en": "shoulder strap",
+          "pos": "noun",
+          "page": 39,
+          "bboxPct": {
+            "x": 81.84,
+            "y": 8.36,
+            "w": 12.48,
+            "h": 5.18
+          },
+          "subtopic": "die Taschen"
+        },
+        {
+          "de": "die Griffe",
+          "art": "die",
+          "en": "handles",
+          "pos": "noun",
+          "page": 39,
+          "bboxPct": {
+            "x": 65.74,
+            "y": 15.45,
+            "w": 7.28,
+            "h": 3.3
+          },
+          "subtopic": "die Taschen"
+        },
+        {
+          "de": "die Brieftasche",
+          "art": "die",
+          "en": "wallet",
+          "pos": "noun",
+          "page": 39,
+          "bboxPct": {
+            "x": 8.45,
+            "y": 19.73,
+            "w": 13.26,
+            "h": 3.45
+          },
+          "subtopic": "die Taschen"
+        },
+        {
+          "de": "das Portemonnaie",
+          "art": "das",
+          "en": "purse",
+          "pos": "noun",
+          "page": 39,
+          "bboxPct": {
+            "x": 26.77,
+            "y": 19.75,
+            "w": 12.29,
+            "h": 5.33
+          },
+          "subtopic": "die Taschen"
+        },
+        {
+          "de": "die Umhängetasche",
+          "art": "die",
+          "en": "shoulder bag",
+          "pos": "noun",
+          "page": 39,
+          "bboxPct": {
+            "x": 42.66,
+            "y": 19.75,
+            "w": 14.33,
+            "h": 5.33
+          },
+          "subtopic": "die Taschen"
+        },
+        {
+          "de": "die Reisetasche",
+          "art": "die",
+          "en": "duffle bag",
+          "pos": "noun",
+          "page": 39,
+          "bboxPct": {
+            "x": 12.68,
+            "y": 40.7,
+            "w": 14.03,
+            "h": 3.45
+          },
+          "subtopic": "die Taschen"
+        },
+        {
+          "de": "die Aktentasche",
+          "art": "die",
+          "en": "briefcase",
+          "pos": "noun",
+          "page": 39,
+          "bboxPct": {
+            "x": 36.59,
+            "y": 40.74,
+            "w": 14.2,
+            "h": 3.45
+          },
+          "subtopic": "die Taschen"
+        },
+        {
+          "de": "die Handtasche",
+          "art": "die",
+          "en": "handbag",
+          "pos": "noun",
+          "page": 39,
+          "bboxPct": {
+            "x": 56.98,
+            "y": 40.73,
+            "w": 13.82,
+            "h": 3.45
+          },
+          "subtopic": "die Taschen"
+        },
+        {
+          "de": "der Rucksack",
+          "art": "der",
+          "en": "backpack",
+          "pos": "noun",
+          "page": 39,
+          "bboxPct": {
+            "x": 78.88,
+            "y": 40.74,
+            "w": 12.09,
+            "h": 3.45
+          },
+          "subtopic": "die Taschen"
+        },
+        {
+          "de": "der Schnürsenkel",
+          "art": "der",
+          "en": "lace",
+          "pos": "noun",
+          "page": 39,
+          "bboxPct": {
+            "x": 11.82,
+            "y": 50.28,
+            "w": 13.89,
+            "h": 3.3
+          },
+          "subtopic": "die Schuhe"
+        },
+        {
+          "de": "die Zunge",
+          "art": "die",
+          "en": "tongue",
+          "pos": "noun",
+          "page": 39,
+          "bboxPct": {
+            "x": 29.75,
+            "y": 50.26,
+            "w": 7.98,
+            "h": 3.3
+          },
+          "subtopic": "die Schuhe"
+        },
+        {
+          "de": "die Öse",
+          "art": "die",
+          "en": "eyelet",
+          "pos": "noun",
+          "page": 39,
+          "bboxPct": {
+            "x": 14.19,
+            "y": 55.06,
+            "w": 6.1,
+            "h": 3.3
+          },
+          "subtopic": "die Schuhe"
+        },
+        {
+          "de": "der Wanderschuh",
+          "art": "der",
+          "en": "walking boot",
+          "pos": "noun",
+          "page": 39,
+          "bboxPct": {
+            "x": 61.25,
+            "y": 56.41,
+            "w": 15.54,
+            "h": 3.45
+          },
+          "subtopic": "die Schuhe"
+        },
+        {
+          "de": "der Sportschuh",
+          "art": "der",
+          "en": "athletic shoe",
+          "pos": "noun",
+          "page": 39,
+          "bboxPct": {
+            "x": 79.98,
+            "y": 56.41,
+            "w": 13.6,
+            "h": 3.45
+          },
+          "subtopic": "die Schuhe"
+        },
+        {
+          "de": "die Sohle",
+          "art": "die",
+          "en": "sole",
+          "pos": "noun",
+          "page": 39,
+          "bboxPct": {
+            "x": 7.77,
+            "y": 60.97,
+            "w": 7.43,
+            "h": 3.3
+          },
+          "subtopic": "die Schuhe"
+        },
+        {
+          "de": "der Schnürschuh",
+          "art": "der",
+          "en": "lace-up",
+          "pos": "noun",
+          "page": 39,
+          "bboxPct": {
+            "x": 10.52,
+            "y": 72.09,
+            "w": 15.01,
+            "h": 3.45
+          },
+          "subtopic": "die Schuhe"
+        },
+        {
+          "de": "der Absatz",
+          "art": "der",
+          "en": "heel",
+          "pos": "noun",
+          "page": 39,
+          "bboxPct": {
+            "x": 28.73,
+            "y": 72.07,
+            "w": 8.61,
+            "h": 3.3
+          },
+          "subtopic": "die Schuhe"
+        },
+        {
+          "de": "der Stiefel",
+          "art": "der",
+          "en": "boot",
+          "pos": "noun",
+          "page": 39,
+          "bboxPct": {
+            "x": 47.44,
+            "y": 71.79,
+            "w": 8.96,
+            "h": 3.45
+          },
+          "subtopic": "die Schuhe"
+        },
+        {
+          "de": "die Strandsandale",
+          "art": "die",
+          "en": "flip-flop",
+          "pos": "noun",
+          "page": 39,
+          "bboxPct": {
+            "x": 61.91,
+            "y": 72.09,
+            "w": 12.71,
+            "h": 5.33
+          },
+          "subtopic": "die Schuhe"
+        },
+        {
+          "de": "der Herrenhalbschuh",
+          "art": "der",
+          "en": "brogue",
+          "pos": "noun",
+          "page": 39,
+          "bboxPct": {
+            "x": 78.38,
+            "y": 72.09,
+            "w": 14.96,
+            "h": 5.33
+          },
+          "subtopic": "die Schuhe"
+        },
+        {
+          "de": "der Schuh mit hohem Absatz",
+          "art": "der",
+          "en": "high-heeled shoe",
+          "pos": "noun",
+          "page": 39,
+          "bboxPct": {
+            "x": 8.35,
+            "y": 87.76,
+            "w": 14.13,
+            "h": 5.33
+          },
+          "subtopic": "die Schuhe"
+        },
+        {
+          "de": "der Keilschuh",
+          "art": "der",
+          "en": "wedge",
+          "pos": "noun",
+          "page": 39,
+          "bboxPct": {
+            "x": 27.83,
+            "y": 87.76,
+            "w": 12.06,
+            "h": 3.45
+          },
+          "subtopic": "die Schuhe"
+        },
+        {
+          "de": "die Sandale",
+          "art": "die",
+          "en": "sandal",
+          "pos": "noun",
+          "page": 39,
+          "bboxPct": {
+            "x": 46.43,
+            "y": 87.76,
+            "w": 10.37,
+            "h": 3.45
+          },
+          "subtopic": "die Schuhe"
+        },
+        {
+          "de": "der Slipper",
+          "art": "der",
+          "en": "slip-on",
+          "pos": "noun",
+          "page": 39,
+          "bboxPct": {
+            "x": 63.78,
+            "y": 87.76,
+            "w": 9.66,
+            "h": 3.45
+          },
+          "subtopic": "die Schuhe"
+        },
+        {
+          "de": "der Pumps",
+          "art": "der",
+          "en": "pump",
+          "pos": "noun",
+          "page": 39,
+          "bboxPct": {
+            "x": 81.64,
+            "y": 87.76,
+            "w": 9.63,
+            "h": 3.45
+          },
+          "subtopic": "die Schuhe"
+        }
+      ]
+    },
+    {
+      "slug": "hair",
+      "deTitle": "das Haar",
+      "enTitle": "hair",
+      "pages": [
+        {
+          "pdfPage": 40,
+          "bookPage": 38,
+          "image": "research/visual-dict/pages/p040.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 41,
+          "bookPage": 39,
+          "image": "research/visual-dict/pages/p041.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "der Kamm",
+          "art": "der",
+          "en": "comb",
+          "pos": "noun",
+          "page": 40,
+          "bboxPct": {
+            "x": 6.25,
+            "y": 10.12,
+            "w": 8.26,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Friseurin",
+          "art": "die",
+          "en": "hairdresser",
+          "pos": "noun",
+          "page": 40,
+          "bboxPct": {
+            "x": 80.67,
+            "y": 15.47,
+            "w": 9.82,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "kämmen",
+          "art": null,
+          "en": "comb (v)",
+          "pos": "verb",
+          "page": 40,
+          "bboxPct": {
+            "x": 14.87,
+            "y": 22.88,
+            "w": 7.53,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Haarbürste",
+          "art": "die",
+          "en": "brush",
+          "pos": "noun",
+          "page": 40,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 26.12,
+            "w": 8.82,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "das Waschbecken",
+          "art": "das",
+          "en": "sink",
+          "pos": "noun",
+          "page": 40,
+          "bboxPct": {
+            "x": 79.61,
+            "y": 29.74,
+            "w": 11.65,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "bürsten",
+          "art": null,
+          "en": "brush (v)",
+          "pos": "verb",
+          "page": 40,
+          "bboxPct": {
+            "x": 8.81,
+            "y": 38.64,
+            "w": 15.29,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "die Kundin",
+          "art": "die",
+          "en": "client",
+          "pos": "noun",
+          "page": 40,
+          "bboxPct": {
+            "x": 80.11,
+            "y": 38.3,
+            "w": 8.55,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "waschen",
+          "art": null,
+          "en": "wash (v)",
+          "pos": "verb",
+          "page": 40,
+          "bboxPct": {
+            "x": 44.96,
+            "y": 45.51,
+            "w": 16.1,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "der Frisierumhang",
+          "art": "der",
+          "en": "robe",
+          "pos": "noun",
+          "page": 40,
+          "bboxPct": {
+            "x": 42.55,
+            "y": 48.54,
+            "w": 11.81,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "ausspülen",
+          "art": null,
+          "en": "rinse (v)",
+          "pos": "verb",
+          "page": 40,
+          "bboxPct": {
+            "x": 10.19,
+            "y": 59.88,
+            "w": 8.98,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "schneiden",
+          "art": null,
+          "en": "cut (v)",
+          "pos": "verb",
+          "page": 40,
+          "bboxPct": {
+            "x": 31.68,
+            "y": 59.88,
+            "w": 9.05,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "föhnen",
+          "art": null,
+          "en": "blow-dry (v)",
+          "pos": "verb",
+          "page": 40,
+          "bboxPct": {
+            "x": 56.94,
+            "y": 59.87,
+            "w": 9.55,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "legen",
+          "art": null,
+          "en": "set (v)",
+          "pos": "verb",
+          "page": 40,
+          "bboxPct": {
+            "x": 81.48,
+            "y": 59.88,
+            "w": 4.84,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Föhn",
+          "art": "der",
+          "en": "hairdryer",
+          "pos": "noun",
+          "page": 40,
+          "bboxPct": {
+            "x": 8.2,
+            "y": 76.36,
+            "w": 7.9,
+            "h": 3.45
+          },
+          "subtopic": "die Frisierartikel"
+        },
+        {
+          "de": "das Shampoo",
+          "art": "das",
+          "en": "shampoo",
+          "pos": "noun",
+          "page": 40,
+          "bboxPct": {
+            "x": 24.36,
+            "y": 78.42,
+            "w": 12.23,
+            "h": 3.45
+          },
+          "subtopic": "die Frisierartikel"
+        },
+        {
+          "de": "die Haarspülung",
+          "art": "die",
+          "en": "conditioner",
+          "pos": "noun",
+          "page": 40,
+          "bboxPct": {
+            "x": 42.25,
+            "y": 78.42,
+            "w": 14.42,
+            "h": 3.45
+          },
+          "subtopic": "die Frisierartikel"
+        },
+        {
+          "de": "das Haargel",
+          "art": "das",
+          "en": "gel",
+          "pos": "noun",
+          "page": 40,
+          "bboxPct": {
+            "x": 61.34,
+            "y": 78.42,
+            "w": 10.58,
+            "h": 3.45
+          },
+          "subtopic": "die Frisierartikel"
+        },
+        {
+          "de": "das Haarspray",
+          "art": "das",
+          "en": "hairspray",
+          "pos": "noun",
+          "page": 40,
+          "bboxPct": {
+            "x": 77.07,
+            "y": 78.41,
+            "w": 12.79,
+            "h": 3.45
+          },
+          "subtopic": "die Frisierartikel"
+        },
+        {
+          "de": "der Lockenstab",
+          "art": "der",
+          "en": "curling iron",
+          "pos": "noun",
+          "page": 40,
+          "bboxPct": {
+            "x": 11.8,
+            "y": 87.94,
+            "w": 10.28,
+            "h": 5.33
+          },
+          "subtopic": "die Frisierartikel"
+        },
+        {
+          "de": "die Schere",
+          "art": "die",
+          "en": "scissors",
+          "pos": "noun",
+          "page": 40,
+          "bboxPct": {
+            "x": 26.07,
+            "y": 89.82,
+            "w": 9.38,
+            "h": 3.45
+          },
+          "subtopic": "die Frisierartikel"
+        },
+        {
+          "de": "der Haarreif",
+          "art": "der",
+          "en": "headband",
+          "pos": "noun",
+          "page": 40,
+          "bboxPct": {
+            "x": 43.25,
+            "y": 89.82,
+            "w": 10.37,
+            "h": 3.45
+          },
+          "subtopic": "die Frisierartikel"
+        },
+        {
+          "de": "der Haarglätter",
+          "art": "der",
+          "en": "hair straighteners",
+          "pos": "noun",
+          "page": 40,
+          "bboxPct": {
+            "x": 58.66,
+            "y": 89.83,
+            "w": 14.09,
+            "h": 3.45
+          },
+          "subtopic": "die Frisierartikel"
+        },
+        {
+          "de": "die Haarklammer",
+          "art": "die",
+          "en": "hairpin",
+          "pos": "noun",
+          "page": 40,
+          "bboxPct": {
+            "x": 76.16,
+            "y": 89.82,
+            "w": 14.98,
+            "h": 3.45
+          },
+          "subtopic": "die Frisierartikel"
+        },
+        {
+          "de": "der Pferdeschwanz",
+          "art": "der",
+          "en": "ponytail",
+          "pos": "noun",
+          "page": 41,
+          "bboxPct": {
+            "x": 7.89,
+            "y": 23.5,
+            "w": 16.93,
+            "h": 3.45
+          },
+          "subtopic": "die Frisuren"
+        },
+        {
+          "de": "der Zopf",
+          "art": "der",
+          "en": "braid",
+          "pos": "noun",
+          "page": 41,
+          "bboxPct": {
+            "x": 29.69,
+            "y": 23.53,
+            "w": 7.55,
+            "h": 3.45
+          },
+          "subtopic": "die Frisuren"
+        },
+        {
+          "de": "die Hochfrisur",
+          "art": "die",
+          "en": "French braid",
+          "pos": "noun",
+          "page": 41,
+          "bboxPct": {
+            "x": 44.78,
+            "y": 23.51,
+            "w": 12.37,
+            "h": 3.45
+          },
+          "subtopic": "die Frisuren"
+        },
+        {
+          "de": "der Haarknoten",
+          "art": "der",
+          "en": "bun",
+          "pos": "noun",
+          "page": 41,
+          "bboxPct": {
+            "x": 63.47,
+            "y": 23.52,
+            "w": 13.64,
+            "h": 3.45
+          },
+          "subtopic": "die Frisuren"
+        },
+        {
+          "de": "die Schwänzchen",
+          "art": "die",
+          "en": "pigtails",
+          "pos": "noun",
+          "page": 41,
+          "bboxPct": {
+            "x": 78.25,
+            "y": 23.51,
+            "w": 15.5,
+            "h": 3.45
+          },
+          "subtopic": "die Frisuren"
+        },
+        {
+          "de": "der Bubikopf",
+          "art": "der",
+          "en": "bob",
+          "pos": "noun",
+          "page": 41,
+          "bboxPct": {
+            "x": 9.6,
+            "y": 42.76,
+            "w": 11.42,
+            "h": 3.45
+          },
+          "subtopic": "die Frisuren"
+        },
+        {
+          "de": "der Kurzhaarschnitt",
+          "art": "der",
+          "en": "crop",
+          "pos": "noun",
+          "page": 41,
+          "bboxPct": {
+            "x": 24.79,
+            "y": 42.76,
+            "w": 17.3,
+            "h": 3.45
+          },
+          "subtopic": "die Frisuren"
+        },
+        {
+          "de": "kraus",
+          "art": null,
+          "en": "curly",
+          "pos": "other",
+          "page": 41,
+          "bboxPct": {
+            "x": 48.26,
+            "y": 42.76,
+            "w": 4.82,
+            "h": 3.45
+          },
+          "subtopic": "die Frisuren"
+        },
+        {
+          "de": "die Dauerwelle",
+          "art": "die",
+          "en": "perm",
+          "pos": "noun",
+          "page": 41,
+          "bboxPct": {
+            "x": 63.01,
+            "y": 42.76,
+            "w": 13.01,
+            "h": 3.45
+          },
+          "subtopic": "die Frisuren"
+        },
+        {
+          "de": "glatt",
+          "art": null,
+          "en": "straight",
+          "pos": "other",
+          "page": 41,
+          "bboxPct": {
+            "x": 83.59,
+            "y": 42.76,
+            "w": 6.05,
+            "h": 3.45
+          },
+          "subtopic": "die Frisuren"
+        },
+        {
+          "de": "die Wurzeln",
+          "art": "die",
+          "en": "roots",
+          "pos": "noun",
+          "page": 41,
+          "bboxPct": {
+            "x": 19.76,
+            "y": 47.27,
+            "w": 9.34,
+            "h": 3.3
+          },
+          "subtopic": "die Frisuren"
+        },
+        {
+          "de": "das Haarband",
+          "art": "das",
+          "en": "hairband",
+          "pos": "noun",
+          "page": 41,
+          "bboxPct": {
+            "x": 62.77,
+            "y": 52.66,
+            "w": 12.41,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "fettig",
+          "art": null,
+          "en": "greasy",
+          "pos": "other",
+          "page": 41,
+          "bboxPct": {
+            "x": 81.11,
+            "y": 52.38,
+            "w": 5.39,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "trocken",
+          "art": null,
+          "en": "dry",
+          "pos": "other",
+          "page": 41,
+          "bboxPct": {
+            "x": 81.11,
+            "y": 58.01,
+            "w": 6.62,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "nachschneiden",
+          "art": null,
+          "en": "trim (v)",
+          "pos": "verb",
+          "page": 41,
+          "bboxPct": {
+            "x": 62.77,
+            "y": 58.28,
+            "w": 13.34,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Strähnen",
+          "art": "die",
+          "en": "highlights",
+          "pos": "noun",
+          "page": 41,
+          "bboxPct": {
+            "x": 9.73,
+            "y": 59.87,
+            "w": 11.18,
+            "h": 3.45
+          },
+          "subtopic": "die Frisuren"
+        },
+        {
+          "de": "kahl",
+          "art": null,
+          "en": "bald",
+          "pos": "other",
+          "page": 41,
+          "bboxPct": {
+            "x": 31.82,
+            "y": 59.88,
+            "w": 3.63,
+            "h": 3.45
+          },
+          "subtopic": "die Frisuren"
+        },
+        {
+          "de": "die Perücke",
+          "art": "die",
+          "en": "wig",
+          "pos": "noun",
+          "page": 41,
+          "bboxPct": {
+            "x": 45.78,
+            "y": 59.87,
+            "w": 10.47,
+            "h": 3.45
+          },
+          "subtopic": "die Frisuren"
+        },
+        {
+          "de": "der Herrenfriseur",
+          "art": "der",
+          "en": "barber",
+          "pos": "noun",
+          "page": 41,
+          "bboxPct": {
+            "x": 62.77,
+            "y": 63.91,
+            "w": 14.87,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "normal",
+          "art": null,
+          "en": "normal",
+          "pos": "other",
+          "page": 41,
+          "bboxPct": {
+            "x": 81.11,
+            "y": 63.64,
+            "w": 6.05,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Schuppen",
+          "art": "die",
+          "en": "dandruff",
+          "pos": "noun",
+          "page": 41,
+          "bboxPct": {
+            "x": 62.77,
+            "y": 69.54,
+            "w": 12.2,
+            "h": 3.45
+          },
+          "subtopic": "die Haarfarben"
+        },
+        {
+          "de": "die Kopfhaut",
+          "art": "die",
+          "en": "scalp",
+          "pos": "noun",
+          "page": 41,
+          "bboxPct": {
+            "x": 81.11,
+            "y": 69.26,
+            "w": 11.32,
+            "h": 3.45
+          },
+          "subtopic": "die Haarfarben"
+        },
+        {
+          "de": "glätten",
+          "art": null,
+          "en": "straighten (v)",
+          "pos": "verb",
+          "page": 41,
+          "bboxPct": {
+            "x": 81.11,
+            "y": 74.89,
+            "w": 10.38,
+            "h": 3.45
+          },
+          "subtopic": "die Haarfarben"
+        },
+        {
+          "de": "der Haarspliss",
+          "art": "der",
+          "en": "split ends",
+          "pos": "noun",
+          "page": 41,
+          "bboxPct": {
+            "x": 62.77,
+            "y": 75.17,
+            "w": 12.66,
+            "h": 3.45
+          },
+          "subtopic": "die Haarfarben"
+        },
+        {
+          "de": "blond",
+          "art": null,
+          "en": "blonde",
+          "pos": "other",
+          "page": 41,
+          "bboxPct": {
+            "x": 10.32,
+            "y": 76.99,
+            "w": 5.6,
+            "h": 3.45
+          },
+          "subtopic": "die Haarfarben"
+        },
+        {
+          "de": "brünett",
+          "art": null,
+          "en": "brunette",
+          "pos": "other",
+          "page": 41,
+          "bboxPct": {
+            "x": 22.92,
+            "y": 76.98,
+            "w": 6.83,
+            "h": 3.45
+          },
+          "subtopic": "die Haarfarben"
+        },
+        {
+          "de": "rotbraun",
+          "art": null,
+          "en": "auburn",
+          "pos": "other",
+          "page": 41,
+          "bboxPct": {
+            "x": 36.55,
+            "y": 76.99,
+            "w": 7.46,
+            "h": 3.45
+          },
+          "subtopic": "die Haarfarben"
+        },
+        {
+          "de": "rot",
+          "art": null,
+          "en": "red",
+          "pos": "other",
+          "page": 41,
+          "bboxPct": {
+            "x": 51.65,
+            "y": 76.99,
+            "w": 2.64,
+            "h": 3.45
+          },
+          "subtopic": "die Haarfarben"
+        },
+        {
+          "de": "schwarz",
+          "art": null,
+          "en": "black",
+          "pos": "other",
+          "page": 41,
+          "bboxPct": {
+            "x": 9.2,
+            "y": 89.81,
+            "w": 7.29,
+            "h": 3.45
+          },
+          "subtopic": "die Haarfarben"
+        },
+        {
+          "de": "grau",
+          "art": null,
+          "en": "grey",
+          "pos": "other",
+          "page": 41,
+          "bboxPct": {
+            "x": 24.25,
+            "y": 89.82,
+            "w": 3.94,
+            "h": 3.45
+          },
+          "subtopic": "die Haarfarben"
+        },
+        {
+          "de": "weiß",
+          "art": null,
+          "en": "white",
+          "pos": "other",
+          "page": 41,
+          "bboxPct": {
+            "x": 37.51,
+            "y": 89.82,
+            "w": 4.33,
+            "h": 3.45
+          },
+          "subtopic": "die Haarfarben"
+        },
+        {
+          "de": "gefärbt",
+          "art": null,
+          "en": "dyed",
+          "pos": "other",
+          "page": 41,
+          "bboxPct": {
+            "x": 50.52,
+            "y": 89.82,
+            "w": 6.3,
+            "h": 3.45
+          },
+          "subtopic": "die Haarfarben"
+        }
+      ]
+    },
+    {
+      "slug": "beauty",
+      "deTitle": "die Schönheit",
+      "enTitle": "beauty",
+      "pages": [
+        {
+          "pdfPage": 42,
+          "bookPage": 40,
+          "image": "research/visual-dict/pages/p042.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 43,
+          "bookPage": 41,
+          "image": "research/visual-dict/pages/p043.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "das Haarfärbemittel",
+          "art": "das",
+          "en": "hair dye",
+          "pos": "noun",
+          "page": 42,
+          "bboxPct": {
+            "x": 30.42,
+            "y": 12.64,
+            "w": 15.71,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Augenbrauenstift",
+          "art": "der",
+          "en": "eyebrow pencil",
+          "pos": "noun",
+          "page": 42,
+          "bboxPct": {
+            "x": 62.27,
+            "y": 19.76,
+            "w": 18.52,
+            "h": 3.45
+          },
+          "subtopic": "das Make-up"
+        },
+        {
+          "de": "der Lidschatten",
+          "art": "der",
+          "en": "eyeshadow",
+          "pos": "noun",
+          "page": 42,
+          "bboxPct": {
+            "x": 35.06,
+            "y": 26.43,
+            "w": 12.46,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Brauenbürstchen",
+          "art": "das",
+          "en": "eyebrow brush",
+          "pos": "noun",
+          "page": 42,
+          "bboxPct": {
+            "x": 51.44,
+            "y": 28.19,
+            "w": 18.92,
+            "h": 3.45
+          },
+          "subtopic": "das Make-up"
+        },
+        {
+          "de": "die Pinzette",
+          "art": "die",
+          "en": "tweezers",
+          "pos": "noun",
+          "page": 42,
+          "bboxPct": {
+            "x": 77.49,
+            "y": 28.19,
+            "w": 10.4,
+            "h": 3.45
+          },
+          "subtopic": "das Make-up"
+        },
+        {
+          "de": "die Wimperntusche",
+          "art": "die",
+          "en": "mascara",
+          "pos": "noun",
+          "page": 42,
+          "bboxPct": {
+            "x": 35.18,
+            "y": 37.41,
+            "w": 12.99,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "das Lipgloss",
+          "art": "das",
+          "en": "lip gloss",
+          "pos": "noun",
+          "page": 42,
+          "bboxPct": {
+            "x": 53.49,
+            "y": 39.58,
+            "w": 11.18,
+            "h": 3.45
+          },
+          "subtopic": "das Make-up"
+        },
+        {
+          "de": "der Lippenpinsel",
+          "art": "der",
+          "en": "lip brush",
+          "pos": "noun",
+          "page": 42,
+          "bboxPct": {
+            "x": 75.34,
+            "y": 39.56,
+            "w": 14.69,
+            "h": 3.45
+          },
+          "subtopic": "das Make-up"
+        },
+        {
+          "de": "der Eyeliner",
+          "art": "der",
+          "en": "eyeliner",
+          "pos": "noun",
+          "page": 42,
+          "bboxPct": {
+            "x": 36.62,
+            "y": 47.8,
+            "w": 9.44,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Lippenkonturenstift",
+          "art": "der",
+          "en": "lip liner",
+          "pos": "noun",
+          "page": 42,
+          "bboxPct": {
+            "x": 61.27,
+            "y": 50.72,
+            "w": 20.53,
+            "h": 3.45
+          },
+          "subtopic": "das Make-up"
+        },
+        {
+          "de": "das Puderrouge",
+          "art": "das",
+          "en": "blusher",
+          "pos": "noun",
+          "page": 42,
+          "bboxPct": {
+            "x": 31.88,
+            "y": 59.65,
+            "w": 12.72,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Puderpinsel",
+          "art": "der",
+          "en": "brush",
+          "pos": "noun",
+          "page": 42,
+          "bboxPct": {
+            "x": 52.56,
+            "y": 60.67,
+            "w": 13.92,
+            "h": 3.45
+          },
+          "subtopic": "das Make-up"
+        },
+        {
+          "de": "der Korrekturstift",
+          "art": "der",
+          "en": "concealer",
+          "pos": "noun",
+          "page": 42,
+          "bboxPct": {
+            "x": 75.8,
+            "y": 60.67,
+            "w": 14.97,
+            "h": 3.45
+          },
+          "subtopic": "das Make-up"
+        },
+        {
+          "de": "der Spiegel",
+          "art": "der",
+          "en": "mirror",
+          "pos": "noun",
+          "page": 42,
+          "bboxPct": {
+            "x": 66.41,
+            "y": 66.8,
+            "w": 9.06,
+            "h": 3.3
+          },
+          "subtopic": "das Make-up"
+        },
+        {
+          "de": "die Grundierung",
+          "art": "die",
+          "en": "foundation",
+          "pos": "noun",
+          "page": 42,
+          "bboxPct": {
+            "x": 28.61,
+            "y": 68.17,
+            "w": 12.84,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Gesichtspuder",
+          "art": "der",
+          "en": "face powder",
+          "pos": "noun",
+          "page": 42,
+          "bboxPct": {
+            "x": 50.77,
+            "y": 72.51,
+            "w": 14.75,
+            "h": 3.3
+          },
+          "subtopic": "das Make-up"
+        },
+        {
+          "de": "der Lippenstift",
+          "art": "der",
+          "en": "lipstick",
+          "pos": "noun",
+          "page": 42,
+          "bboxPct": {
+            "x": 21.8,
+            "y": 76.79,
+            "w": 11.57,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Puderquaste",
+          "art": "die",
+          "en": "powder puff",
+          "pos": "noun",
+          "page": 42,
+          "bboxPct": {
+            "x": 51.45,
+            "y": 82.48,
+            "w": 13.07,
+            "h": 3.3
+          },
+          "subtopic": "das Make-up"
+        },
+        {
+          "de": "die Puderdose",
+          "art": "die",
+          "en": "compact",
+          "pos": "noun",
+          "page": 42,
+          "bboxPct": {
+            "x": 68.21,
+            "y": 91.76,
+            "w": 21.63,
+            "h": 1.58
+          },
+          "subtopic": "das Make-up"
+        },
+        {
+          "de": "die Gesichtsmaske",
+          "art": "die",
+          "en": "face mask",
+          "pos": "noun",
+          "page": 43,
+          "bboxPct": {
+            "x": 15.59,
+            "y": 13.54,
+            "w": 12.67,
+            "h": 5.18
+          },
+          "subtopic": "die Schönheitsbehandlungen"
+        },
+        {
+          "de": "die Sonnenbank",
+          "art": "die",
+          "en": "sunbed",
+          "pos": "noun",
+          "page": 43,
+          "bboxPct": {
+            "x": 32.96,
+            "y": 22.6,
+            "w": 14.27,
+            "h": 3.45
+          },
+          "subtopic": "die Schönheitsbehandlungen"
+        },
+        {
+          "de": "der Reiniger",
+          "art": "der",
+          "en": "cleanser",
+          "pos": "noun",
+          "page": 43,
+          "bboxPct": {
+            "x": 53.32,
+            "y": 27.59,
+            "w": 10.72,
+            "h": 3.45
+          },
+          "subtopic": "die Toilettenartikel"
+        },
+        {
+          "de": "das Gesichtswasser",
+          "art": "das",
+          "en": "toner",
+          "pos": "noun",
+          "page": 43,
+          "bboxPct": {
+            "x": 66.3,
+            "y": 27.58,
+            "w": 12.23,
+            "h": 5.33
+          },
+          "subtopic": "die Toilettenartikel"
+        },
+        {
+          "de": "die Feuchtigkeitscreme",
+          "art": "die",
+          "en": "moisturizer",
+          "pos": "noun",
+          "page": 43,
+          "bboxPct": {
+            "x": 81.33,
+            "y": 27.59,
+            "w": 11.64,
+            "h": 5.33
+          },
+          "subtopic": "die Toilettenartikel"
+        },
+        {
+          "de": "die Gesichtsbehandlung",
+          "art": "die",
+          "en": "facial",
+          "pos": "noun",
+          "page": 43,
+          "bboxPct": {
+            "x": 7.93,
+            "y": 36.9,
+            "w": 18.09,
+            "h": 5.33
+          },
+          "subtopic": "die Schönheitsbehandlungen"
+        },
+        {
+          "de": "die Haut schälen",
+          "art": "die",
+          "en": "exfoliate (v)",
+          "pos": "verb",
+          "page": 43,
+          "bboxPct": {
+            "x": 32.22,
+            "y": 36.87,
+            "w": 14.78,
+            "h": 3.45
+          },
+          "subtopic": "die Schönheitsbehandlungen"
+        },
+        {
+          "de": "die Selbstbräunungscreme",
+          "art": "die",
+          "en": "self-tanning cream",
+          "pos": "noun",
+          "page": 43,
+          "bboxPct": {
+            "x": 52.2,
+            "y": 49.7,
+            "w": 15.15,
+            "h": 5.33
+          },
+          "subtopic": "die Toilettenartikel"
+        },
+        {
+          "de": "das Parfum",
+          "art": "das",
+          "en": "perfume",
+          "pos": "noun",
+          "page": 43,
+          "bboxPct": {
+            "x": 70.47,
+            "y": 49.74,
+            "w": 6.76,
+            "h": 5.33
+          },
+          "subtopic": "die Toilettenartikel"
+        },
+        {
+          "de": "das Eau de Toilette",
+          "art": "das",
+          "en": "cologne",
+          "pos": "noun",
+          "page": 43,
+          "bboxPct": {
+            "x": 82.12,
+            "y": 49.74,
+            "w": 10.45,
+            "h": 5.33
+          },
+          "subtopic": "die Toilettenartikel"
+        },
+        {
+          "de": "die Enthaarung",
+          "art": "die",
+          "en": "wax",
+          "pos": "noun",
+          "page": 43,
+          "bboxPct": {
+            "x": 10.62,
+            "y": 52.55,
+            "w": 13.36,
+            "h": 3.45
+          },
+          "subtopic": "die Schönheitsbehandlungen"
+        },
+        {
+          "de": "die Pediküre",
+          "art": "die",
+          "en": "pedicure",
+          "pos": "noun",
+          "page": 43,
+          "bboxPct": {
+            "x": 34.11,
+            "y": 52.55,
+            "w": 11.0,
+            "h": 3.45
+          },
+          "subtopic": "die Schönheitsbehandlungen"
+        },
+        {
+          "de": "die Sonnenbräune",
+          "art": "die",
+          "en": "tan",
+          "pos": "noun",
+          "page": 43,
+          "bboxPct": {
+            "x": 53.84,
+            "y": 62.55,
+            "w": 16.07,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "empfindlich",
+          "art": null,
+          "en": "sensitive",
+          "pos": "other",
+          "page": 43,
+          "bboxPct": {
+            "x": 72.43,
+            "y": 62.55,
+            "w": 10.24,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "hell",
+          "art": null,
+          "en": "fair",
+          "pos": "other",
+          "page": 43,
+          "bboxPct": {
+            "x": 85.82,
+            "y": 62.55,
+            "w": 3.06,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Nagellackentferner",
+          "art": "der",
+          "en": "nail polish remover",
+          "pos": "noun",
+          "page": 43,
+          "bboxPct": {
+            "x": 22.44,
+            "y": 64.14,
+            "w": 18.16,
+            "h": 3.3
+          },
+          "subtopic": "die Maniküre"
+        },
+        {
+          "de": "die Tätowierung",
+          "art": "die",
+          "en": "tattoo",
+          "pos": "noun",
+          "page": 43,
+          "bboxPct": {
+            "x": 53.84,
+            "y": 68.18,
+            "w": 14.12,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Farbton",
+          "art": "der",
+          "en": "shade",
+          "pos": "noun",
+          "page": 43,
+          "bboxPct": {
+            "x": 72.43,
+            "y": 68.18,
+            "w": 10.33,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "dunkel",
+          "art": null,
+          "en": "dark",
+          "pos": "other",
+          "page": 43,
+          "bboxPct": {
+            "x": 85.82,
+            "y": 68.18,
+            "w": 5.88,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Wattebällchen",
+          "art": "die",
+          "en": "cotton balls",
+          "pos": "noun",
+          "page": 43,
+          "bboxPct": {
+            "x": 53.84,
+            "y": 73.8,
+            "w": 15.78,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "Antifalten-",
+          "art": null,
+          "en": "antiwrinkle",
+          "pos": "noun",
+          "page": 43,
+          "bboxPct": {
+            "x": 72.43,
+            "y": 73.81,
+            "w": 9.08,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "trocken",
+          "art": null,
+          "en": "dry",
+          "pos": "other",
+          "page": 43,
+          "bboxPct": {
+            "x": 85.82,
+            "y": 73.81,
+            "w": 6.62,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Nagelfeile",
+          "art": "die",
+          "en": "nail file",
+          "pos": "noun",
+          "page": 43,
+          "bboxPct": {
+            "x": 11.36,
+            "y": 77.52,
+            "w": 11.95,
+            "h": 3.45
+          },
+          "subtopic": "die Maniküre"
+        },
+        {
+          "de": "der Nagellack",
+          "art": "der",
+          "en": "nail polish",
+          "pos": "noun",
+          "page": 43,
+          "bboxPct": {
+            "x": 33.56,
+            "y": 77.52,
+            "w": 12.13,
+            "h": 3.45
+          },
+          "subtopic": "die Maniküre"
+        },
+        {
+          "de": "hypoallergen",
+          "art": null,
+          "en": "hypoallergenic",
+          "pos": "other",
+          "page": 43,
+          "bboxPct": {
+            "x": 53.84,
+            "y": 79.43,
+            "w": 11.72,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Teint",
+          "art": "der",
+          "en": "complexion",
+          "pos": "noun",
+          "page": 43,
+          "bboxPct": {
+            "x": 72.43,
+            "y": 79.44,
+            "w": 9.4,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "fettig",
+          "art": null,
+          "en": "oily",
+          "pos": "other",
+          "page": 43,
+          "bboxPct": {
+            "x": 85.82,
+            "y": 79.44,
+            "w": 4.5,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Nagelschere",
+          "art": "die",
+          "en": "nail scissors",
+          "pos": "noun",
+          "page": 43,
+          "bboxPct": {
+            "x": 7.73,
+            "y": 84.81,
+            "w": 9.9,
+            "h": 5.18
+          },
+          "subtopic": "die Maniküre"
+        },
+        {
+          "de": "der Nagelknipser",
+          "art": "der",
+          "en": "nail clippers",
+          "pos": "noun",
+          "page": 43,
+          "bboxPct": {
+            "x": 38.82,
+            "y": 84.82,
+            "w": 10.89,
+            "h": 5.18
+          },
+          "subtopic": "die Maniküre"
+        }
+      ]
+    }
+  ]
+}

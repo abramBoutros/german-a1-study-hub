@@ -1,0 +1,3298 @@
+{
+  "slug": "eating-out",
+  "enTitle": "Eating Out",
+  "deTitle": "auswärts essen",
+  "icon": "🍽️",
+  "a1Priority": "core",
+  "topics": [
+    {
+      "slug": "cafe",
+      "deTitle": "das Café",
+      "enTitle": "café",
+      "pages": [
+        {
+          "pdfPage": 150,
+          "bookPage": 148,
+          "image": "research/visual-dict/pages/p150.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 151,
+          "bookPage": 149,
+          "image": "research/visual-dict/pages/p151.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "der Sonnenschirm",
+          "art": "der",
+          "en": "umbrella",
+          "pos": "noun",
+          "page": 150,
+          "bboxPct": {
+            "x": 80.78,
+            "y": 6.92,
+            "w": 11.87,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "die Markise",
+          "art": "die",
+          "en": "awning",
+          "pos": "noun",
+          "page": 150,
+          "bboxPct": {
+            "x": 16.22,
+            "y": 11.25,
+            "w": 9.22,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Speisekarte",
+          "art": "die",
+          "en": "menu",
+          "pos": "noun",
+          "page": 150,
+          "bboxPct": {
+            "x": 6.17,
+            "y": 16.93,
+            "w": 9.39,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "das Terrassencafé",
+          "art": "das",
+          "en": "terrace café",
+          "pos": "noun",
+          "page": 150,
+          "bboxPct": {
+            "x": 63.56,
+            "y": 29.93,
+            "w": 16.03,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Kellner",
+          "art": "der",
+          "en": "waiter",
+          "pos": "noun",
+          "page": 150,
+          "bboxPct": {
+            "x": 50.82,
+            "y": 34.17,
+            "w": 5.51,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "die Kaffeemaschine",
+          "art": "die",
+          "en": "coffee machine",
+          "pos": "noun",
+          "page": 150,
+          "bboxPct": {
+            "x": 59.49,
+            "y": 36.06,
+            "w": 15.68,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Tisch",
+          "art": "der",
+          "en": "table",
+          "pos": "noun",
+          "page": 150,
+          "bboxPct": {
+            "x": 79.15,
+            "y": 36.13,
+            "w": 7.4,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Straßencafé",
+          "art": "das",
+          "en": "sidewalk café",
+          "pos": "noun",
+          "page": 150,
+          "bboxPct": {
+            "x": 13.44,
+            "y": 65.7,
+            "w": 27.03,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "die Snackbar",
+          "art": "die",
+          "en": "snack bar",
+          "pos": "noun",
+          "page": 150,
+          "bboxPct": {
+            "x": 60.9,
+            "y": 65.7,
+            "w": 21.29,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "das Kakaopulver",
+          "art": "das",
+          "en": "cocoa powder",
+          "pos": "noun",
+          "page": 150,
+          "bboxPct": {
+            "x": 44.98,
+            "y": 72.33,
+            "w": 10.75,
+            "h": 5.18
+          },
+          "subtopic": "der Kaffee"
+        },
+        {
+          "de": "der Schaum",
+          "art": "der",
+          "en": "froth",
+          "pos": "noun",
+          "page": 150,
+          "bboxPct": {
+            "x": 66.77,
+            "y": 72.65,
+            "w": 9.63,
+            "h": 3.3
+          },
+          "subtopic": "der Kaffee"
+        },
+        {
+          "de": "der Kaffee mit Milch",
+          "art": "der",
+          "en": "coffee with milk",
+          "pos": "noun",
+          "page": 150,
+          "bboxPct": {
+            "x": 12.03,
+            "y": 73.51,
+            "w": 16.06,
+            "h": 3.3
+          },
+          "subtopic": "der Kaffee"
+        },
+        {
+          "de": "der schwarze Kaffee",
+          "art": "der",
+          "en": "black coffee",
+          "pos": "noun",
+          "page": 150,
+          "bboxPct": {
+            "x": 32.96,
+            "y": 72.7,
+            "w": 11.16,
+            "h": 5.18
+          },
+          "subtopic": "der Kaffee"
+        },
+        {
+          "de": "der Filterkaffee",
+          "art": "der",
+          "en": "filter coffee",
+          "pos": "noun",
+          "page": 150,
+          "bboxPct": {
+            "x": 10.25,
+            "y": 89.83,
+            "w": 13.22,
+            "h": 3.45
+          },
+          "subtopic": "der Kaffee"
+        },
+        {
+          "de": "der Espresso",
+          "art": "der",
+          "en": "espresso",
+          "pos": "noun",
+          "page": 150,
+          "bboxPct": {
+            "x": 33.14,
+            "y": 89.83,
+            "w": 11.6,
+            "h": 3.45
+          },
+          "subtopic": "der Kaffee"
+        },
+        {
+          "de": "der Cappuccino",
+          "art": "der",
+          "en": "cappuccino",
+          "pos": "noun",
+          "page": 150,
+          "bboxPct": {
+            "x": 52.79,
+            "y": 89.83,
+            "w": 14.1,
+            "h": 3.45
+          },
+          "subtopic": "der Kaffee"
+        },
+        {
+          "de": "der Eiskaffee",
+          "art": "der",
+          "en": "iced coffee",
+          "pos": "noun",
+          "page": 150,
+          "bboxPct": {
+            "x": 76.86,
+            "y": 89.83,
+            "w": 11.46,
+            "h": 3.45
+          },
+          "subtopic": "der Kaffee"
+        },
+        {
+          "de": "der Kräutertee",
+          "art": "der",
+          "en": "herbal tea",
+          "pos": "noun",
+          "page": 151,
+          "bboxPct": {
+            "x": 9.67,
+            "y": 9.83,
+            "w": 11.48,
+            "h": 3.3
+          },
+          "subtopic": "der Tee"
+        },
+        {
+          "de": "der Kamillentee",
+          "art": "der",
+          "en": "chamomile tea",
+          "pos": "noun",
+          "page": 151,
+          "bboxPct": {
+            "x": 46.85,
+            "y": 15.68,
+            "w": 13.75,
+            "h": 3.45
+          },
+          "subtopic": "der Tee"
+        },
+        {
+          "de": "der grüne Tee",
+          "art": "der",
+          "en": "green tea",
+          "pos": "noun",
+          "page": 151,
+          "bboxPct": {
+            "x": 73.81,
+            "y": 15.68,
+            "w": 12.11,
+            "h": 3.45
+          },
+          "subtopic": "der Tee"
+        },
+        {
+          "de": "der Tee mit Milch",
+          "art": "der",
+          "en": "tea with milk",
+          "pos": "noun",
+          "page": 151,
+          "bboxPct": {
+            "x": 8.68,
+            "y": 32.78,
+            "w": 15.15,
+            "h": 3.45
+          },
+          "subtopic": "der Tee"
+        },
+        {
+          "de": "der schwarze Tee",
+          "art": "der",
+          "en": "black tea",
+          "pos": "noun",
+          "page": 151,
+          "bboxPct": {
+            "x": 27.01,
+            "y": 32.78,
+            "w": 15.42,
+            "h": 3.45
+          },
+          "subtopic": "der Tee"
+        },
+        {
+          "de": "der Tee mit Zitrone",
+          "art": "der",
+          "en": "tea with lemon",
+          "pos": "noun",
+          "page": 151,
+          "bboxPct": {
+            "x": 45.68,
+            "y": 32.78,
+            "w": 12.04,
+            "h": 5.33
+          },
+          "subtopic": "der Tee"
+        },
+        {
+          "de": "der Pfefferminztee",
+          "art": "der",
+          "en": "mint tea",
+          "pos": "noun",
+          "page": 151,
+          "bboxPct": {
+            "x": 62.95,
+            "y": 32.78,
+            "w": 16.18,
+            "h": 3.45
+          },
+          "subtopic": "der Tee"
+        },
+        {
+          "de": "der Eistee",
+          "art": "der",
+          "en": "iced tea",
+          "pos": "noun",
+          "page": 151,
+          "bboxPct": {
+            "x": 83.27,
+            "y": 32.78,
+            "w": 8.85,
+            "h": 3.45
+          },
+          "subtopic": "der Tee"
+        },
+        {
+          "de": "der Schokoladenmilchshake",
+          "art": "der",
+          "en": "chocolate milkshake",
+          "pos": "noun",
+          "page": 151,
+          "bboxPct": {
+            "x": 60.9,
+            "y": 43.96,
+            "w": 19.35,
+            "h": 5.18
+          },
+          "subtopic": "die Säfte und Milchshakes"
+        },
+        {
+          "de": "der Erdbeermilchshake",
+          "art": "der",
+          "en": "strawberry milkshake",
+          "pos": "noun",
+          "page": 151,
+          "bboxPct": {
+            "x": 58.93,
+            "y": 50.0,
+            "w": 15.64,
+            "h": 5.18
+          },
+          "subtopic": "die Säfte und Milchshakes"
+        },
+        {
+          "de": "der Orangensaft",
+          "art": "der",
+          "en": "orange juice",
+          "pos": "noun",
+          "page": 151,
+          "bboxPct": {
+            "x": 7.7,
+            "y": 61.3,
+            "w": 10.81,
+            "h": 5.33
+          },
+          "subtopic": "die Säfte und Milchshakes"
+        },
+        {
+          "de": "der Apfelsaft",
+          "art": "der",
+          "en": "apple juice",
+          "pos": "noun",
+          "page": 151,
+          "bboxPct": {
+            "x": 21.22,
+            "y": 61.3,
+            "w": 8.78,
+            "h": 5.33
+          },
+          "subtopic": "die Säfte und Milchshakes"
+        },
+        {
+          "de": "der Ananassaft",
+          "art": "der",
+          "en": "pineapple juice",
+          "pos": "noun",
+          "page": 151,
+          "bboxPct": {
+            "x": 33.92,
+            "y": 61.3,
+            "w": 12.23,
+            "h": 5.33
+          },
+          "subtopic": "die Säfte und Milchshakes"
+        },
+        {
+          "de": "der Tomatensaft",
+          "art": "der",
+          "en": "tomato juice",
+          "pos": "noun",
+          "page": 151,
+          "bboxPct": {
+            "x": 48.4,
+            "y": 61.3,
+            "w": 10.8,
+            "h": 5.33
+          },
+          "subtopic": "die Säfte und Milchshakes"
+        },
+        {
+          "de": "der Kaffeemilchshake",
+          "art": "der",
+          "en": "coffee milkshake",
+          "pos": "noun",
+          "page": 151,
+          "bboxPct": {
+            "x": 64.42,
+            "y": 61.07,
+            "w": 14.07,
+            "h": 5.18
+          },
+          "subtopic": "die Säfte und Milchshakes"
+        },
+        {
+          "de": "die Kugel",
+          "art": "die",
+          "en": "scoop",
+          "pos": "noun",
+          "page": 151,
+          "bboxPct": {
+            "x": 70.02,
+            "y": 71.12,
+            "w": 7.5,
+            "h": 3.3
+          },
+          "subtopic": "das Essen"
+        },
+        {
+          "de": "das Graubrot",
+          "art": "das",
+          "en": "whole-wheat bread",
+          "pos": "noun",
+          "page": 151,
+          "bboxPct": {
+            "x": 23.93,
+            "y": 74.32,
+            "w": 10.97,
+            "h": 5.18
+          },
+          "subtopic": "das Essen"
+        },
+        {
+          "de": "der getoastete Sandwich",
+          "art": "der",
+          "en": "toasted sandwich",
+          "pos": "noun",
+          "page": 151,
+          "bboxPct": {
+            "x": 7.91,
+            "y": 89.83,
+            "w": 22.03,
+            "h": 3.45
+          },
+          "subtopic": "das Essen"
+        },
+        {
+          "de": "der Salat",
+          "art": "der",
+          "en": "salad",
+          "pos": "noun",
+          "page": 151,
+          "bboxPct": {
+            "x": 42.39,
+            "y": 89.83,
+            "w": 7.9,
+            "h": 3.45
+          },
+          "subtopic": "das Essen"
+        },
+        {
+          "de": "das Eis",
+          "art": "das",
+          "en": "ice cream",
+          "pos": "noun",
+          "page": 151,
+          "bboxPct": {
+            "x": 60.42,
+            "y": 89.83,
+            "w": 8.01,
+            "h": 3.45
+          },
+          "subtopic": "das Essen"
+        },
+        {
+          "de": "das Gebäck",
+          "art": "das",
+          "en": "pastry",
+          "pos": "noun",
+          "page": 151,
+          "bboxPct": {
+            "x": 81.09,
+            "y": 89.82,
+            "w": 10.58,
+            "h": 3.45
+          },
+          "subtopic": "das Essen"
+        }
+      ]
+    },
+    {
+      "slug": "bar",
+      "deTitle": "die Bar",
+      "enTitle": "bar",
+      "pages": [
+        {
+          "pdfPage": 152,
+          "bookPage": 150,
+          "image": "research/visual-dict/pages/p152.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 153,
+          "bookPage": 151,
+          "image": "research/visual-dict/pages/p153.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "das Maß",
+          "art": "das",
+          "en": "optic",
+          "pos": "noun",
+          "page": 152,
+          "bboxPct": {
+            "x": 16.19,
+            "y": 11.25,
+            "w": 6.89,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Kasse",
+          "art": "die",
+          "en": "cash register",
+          "pos": "noun",
+          "page": 152,
+          "bboxPct": {
+            "x": 29.07,
+            "y": 11.25,
+            "w": 7.82,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Barkeeper",
+          "art": "der",
+          "en": "bartender",
+          "pos": "noun",
+          "page": 152,
+          "bboxPct": {
+            "x": 40.63,
+            "y": 11.25,
+            "w": 11.35,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Zapfhahn",
+          "art": "der",
+          "en": "beer tap",
+          "pos": "noun",
+          "page": 152,
+          "bboxPct": {
+            "x": 61.41,
+            "y": 11.25,
+            "w": 10.68,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Kaffeemaschine",
+          "art": "die",
+          "en": "coffee machine",
+          "pos": "noun",
+          "page": 152,
+          "bboxPct": {
+            "x": 76.12,
+            "y": 10.57,
+            "w": 12.73,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "die Gläser",
+          "art": "die",
+          "en": "glasses",
+          "pos": "noun",
+          "page": 152,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 14.26,
+            "w": 8.07,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Eiskübel",
+          "art": "der",
+          "en": "ice bucket",
+          "pos": "noun",
+          "page": 152,
+          "bboxPct": {
+            "x": 8.23,
+            "y": 64.68,
+            "w": 9.85,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Barhocker",
+          "art": "der",
+          "en": "bar stool",
+          "pos": "noun",
+          "page": 152,
+          "bboxPct": {
+            "x": 23.43,
+            "y": 64.67,
+            "w": 11.35,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Aschbecher",
+          "art": "der",
+          "en": "ashtray",
+          "pos": "noun",
+          "page": 152,
+          "bboxPct": {
+            "x": 42.66,
+            "y": 64.68,
+            "w": 9.97,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Untersetzer",
+          "art": "der",
+          "en": "coaster",
+          "pos": "noun",
+          "page": 152,
+          "bboxPct": {
+            "x": 59.56,
+            "y": 64.67,
+            "w": 12.34,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Theke",
+          "art": "die",
+          "en": "bar counter",
+          "pos": "noun",
+          "page": 152,
+          "bboxPct": {
+            "x": 76.53,
+            "y": 64.67,
+            "w": 8.58,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Flaschenöffner",
+          "art": "der",
+          "en": "bottle opener",
+          "pos": "noun",
+          "page": 152,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 70.19,
+            "w": 11.78,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "die Eiszange",
+          "art": "die",
+          "en": "tongs",
+          "pos": "noun",
+          "page": 152,
+          "bboxPct": {
+            "x": 39.57,
+            "y": 75.43,
+            "w": 10.11,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Cocktailrührer",
+          "art": "der",
+          "en": "stirrer",
+          "pos": "noun",
+          "page": 152,
+          "bboxPct": {
+            "x": 77.96,
+            "y": 77.18,
+            "w": 14.34,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Hebel",
+          "art": "der",
+          "en": "lever",
+          "pos": "noun",
+          "page": 152,
+          "bboxPct": {
+            "x": 28.61,
+            "y": 83.45,
+            "w": 7.75,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Messbecher",
+          "art": "der",
+          "en": "measure",
+          "pos": "noun",
+          "page": 152,
+          "bboxPct": {
+            "x": 79.39,
+            "y": 82.81,
+            "w": 12.91,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Korkenzieher",
+          "art": "der",
+          "en": "corkscrew",
+          "pos": "noun",
+          "page": 152,
+          "bboxPct": {
+            "x": 8.71,
+            "y": 91.38,
+            "w": 25.04,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "der Cocktailshaker",
+          "art": "der",
+          "en": "cocktail shaker",
+          "pos": "noun",
+          "page": 152,
+          "bboxPct": {
+            "x": 51.63,
+            "y": 91.36,
+            "w": 30.37,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "der Eiswürfel",
+          "art": "der",
+          "en": "ice cube",
+          "pos": "noun",
+          "page": 153,
+          "bboxPct": {
+            "x": 65.51,
+            "y": 6.39,
+            "w": 10.36,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Krug",
+          "art": "der",
+          "en": "pitcher",
+          "pos": "noun",
+          "page": 153,
+          "bboxPct": {
+            "x": 24.5,
+            "y": 7.15,
+            "w": 6.92,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Gin Tonic",
+          "art": "der",
+          "en": "gin and tonic",
+          "pos": "noun",
+          "page": 153,
+          "bboxPct": {
+            "x": 9.94,
+            "y": 19.95,
+            "w": 11.68,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Scotch mit Wasser",
+          "art": "der",
+          "en": "scotch and water",
+          "pos": "noun",
+          "page": 153,
+          "bboxPct": {
+            "x": 30.36,
+            "y": 19.95,
+            "w": 20.04,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Rum mit Cola",
+          "art": "der",
+          "en": "rum and cola",
+          "pos": "noun",
+          "page": 153,
+          "bboxPct": {
+            "x": 53.39,
+            "y": 19.95,
+            "w": 15.47,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Wodka mit Orangensaft",
+          "art": "der",
+          "en": "screwdriver",
+          "pos": "noun",
+          "page": 153,
+          "bboxPct": {
+            "x": 77.8,
+            "y": 19.95,
+            "w": 13.44,
+            "h": 5.33
+          }
+        },
+        {
+          "de": "der Martini",
+          "art": "der",
+          "en": "martini",
+          "pos": "noun",
+          "page": 153,
+          "bboxPct": {
+            "x": 11.82,
+            "y": 42.77,
+            "w": 9.52,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Cocktail",
+          "art": "der",
+          "en": "cocktail",
+          "pos": "noun",
+          "page": 153,
+          "bboxPct": {
+            "x": 34.47,
+            "y": 42.76,
+            "w": 10.65,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Wein",
+          "art": "der",
+          "en": "wine",
+          "pos": "noun",
+          "page": 153,
+          "bboxPct": {
+            "x": 56.79,
+            "y": 42.77,
+            "w": 7.83,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Bier",
+          "art": "das",
+          "en": "beer",
+          "pos": "noun",
+          "page": 153,
+          "bboxPct": {
+            "x": 75.91,
+            "y": 42.87,
+            "w": 12.55,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "doppelt",
+          "art": null,
+          "en": "double",
+          "pos": "other",
+          "page": 153,
+          "bboxPct": {
+            "x": 44.72,
+            "y": 48.37,
+            "w": 6.11,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "Eis und Zitrone",
+          "art": null,
+          "en": "ice and lemon",
+          "pos": "phrase",
+          "page": 153,
+          "bboxPct": {
+            "x": 69.98,
+            "y": 47.6,
+            "w": 12.07,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "einfach",
+          "art": null,
+          "en": "single",
+          "pos": "other",
+          "page": 153,
+          "bboxPct": {
+            "x": 22.79,
+            "y": 51.46,
+            "w": 5.79,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "ein Schuss",
+          "art": null,
+          "en": "shot",
+          "pos": "other",
+          "page": 153,
+          "bboxPct": {
+            "x": 11.6,
+            "y": 64.16,
+            "w": 9.63,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Maß",
+          "art": "das",
+          "en": "measure",
+          "pos": "noun",
+          "page": 153,
+          "bboxPct": {
+            "x": 35.33,
+            "y": 64.16,
+            "w": 7.62,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "ohne Eis",
+          "art": null,
+          "en": "without ice",
+          "pos": "other",
+          "page": 153,
+          "bboxPct": {
+            "x": 56.95,
+            "y": 64.16,
+            "w": 8.88,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "mit Eis",
+          "art": null,
+          "en": "with ice",
+          "pos": "other",
+          "page": 153,
+          "bboxPct": {
+            "x": 80.78,
+            "y": 64.16,
+            "w": 6.25,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Cashewnüsse",
+          "art": "die",
+          "en": "cashews",
+          "pos": "noun",
+          "page": 153,
+          "bboxPct": {
+            "x": 38.89,
+            "y": 74.05,
+            "w": 11.08,
+            "h": 5.18
+          },
+          "subtopic": "die Knabbereien"
+        },
+        {
+          "de": "die Erdnüsse",
+          "art": "die",
+          "en": "peanuts",
+          "pos": "noun",
+          "page": 153,
+          "bboxPct": {
+            "x": 59.21,
+            "y": 75.42,
+            "w": 7.9,
+            "h": 5.18
+          },
+          "subtopic": "die Knabbereien"
+        },
+        {
+          "de": "die Mandeln",
+          "art": "die",
+          "en": "almonds",
+          "pos": "noun",
+          "page": 153,
+          "bboxPct": {
+            "x": 32.51,
+            "y": 80.33,
+            "w": 9.82,
+            "h": 3.3
+          },
+          "subtopic": "die Knabbereien"
+        },
+        {
+          "de": "die Kartoffelchips",
+          "art": "die",
+          "en": "chips",
+          "pos": "noun",
+          "page": 153,
+          "bboxPct": {
+            "x": 7.77,
+            "y": 91.39,
+            "w": 21.41,
+            "h": 1.58
+          },
+          "subtopic": "die Knabbereien"
+        },
+        {
+          "de": "die Nüsse",
+          "art": "die",
+          "en": "nuts",
+          "pos": "noun",
+          "page": 153,
+          "bboxPct": {
+            "x": 44.6,
+            "y": 91.35,
+            "w": 13.84,
+            "h": 1.58
+          },
+          "subtopic": "die Knabbereien"
+        },
+        {
+          "de": "die Oliven",
+          "art": "die",
+          "en": "olives",
+          "pos": "noun",
+          "page": 153,
+          "bboxPct": {
+            "x": 76.83,
+            "y": 91.38,
+            "w": 14.87,
+            "h": 1.58
+          },
+          "subtopic": "die Knabbereien"
+        }
+      ]
+    },
+    {
+      "slug": "restaurant",
+      "deTitle": "das Restaurant",
+      "enTitle": "restaurant",
+      "pages": [
+        {
+          "pdfPage": 154,
+          "bookPage": 152,
+          "image": "research/visual-dict/pages/p154.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 155,
+          "bookPage": 153,
+          "image": "research/visual-dict/pages/p155.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "das Gedeck",
+          "art": "das",
+          "en": "table setting",
+          "pos": "noun",
+          "page": 154,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 22.76,
+            "w": 9.57,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Hilfskoch",
+          "art": "der",
+          "en": "commis chef",
+          "pos": "noun",
+          "page": 154,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 32.79,
+            "w": 9.53,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "das Glas",
+          "art": "das",
+          "en": "glass",
+          "pos": "noun",
+          "page": 154,
+          "bboxPct": {
+            "x": 81.33,
+            "y": 46.98,
+            "w": 6.99,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Küchenchef",
+          "art": "der",
+          "en": "chef",
+          "pos": "noun",
+          "page": 154,
+          "bboxPct": {
+            "x": 39.07,
+            "y": 55.73,
+            "w": 12.62,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Tablett",
+          "art": "das",
+          "en": "tray",
+          "pos": "noun",
+          "page": 154,
+          "bboxPct": {
+            "x": 82.42,
+            "y": 56.12,
+            "w": 8.79,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Küche",
+          "art": "die",
+          "en": "kitchen",
+          "pos": "noun",
+          "page": 154,
+          "bboxPct": {
+            "x": 16.68,
+            "y": 62.73,
+            "w": 8.85,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Kellner",
+          "art": "der",
+          "en": "waiter",
+          "pos": "noun",
+          "page": 154,
+          "bboxPct": {
+            "x": 59.41,
+            "y": 62.73,
+            "w": 9.56,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Abendmenü",
+          "art": "das",
+          "en": "evening menu",
+          "pos": "noun",
+          "page": 154,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 71.1,
+            "w": 13.95,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Spezialitäten",
+          "art": "die",
+          "en": "specials",
+          "pos": "noun",
+          "page": 154,
+          "bboxPct": {
+            "x": 22.99,
+            "y": 71.1,
+            "w": 13.94,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Preis",
+          "art": "der",
+          "en": "price",
+          "pos": "noun",
+          "page": 154,
+          "bboxPct": {
+            "x": 38.23,
+            "y": 71.1,
+            "w": 7.87,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Trinkgeld",
+          "art": "das",
+          "en": "tip",
+          "pos": "noun",
+          "page": 154,
+          "bboxPct": {
+            "x": 50.27,
+            "y": 71.1,
+            "w": 11.77,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Buffet",
+          "art": "das",
+          "en": "buffet",
+          "pos": "noun",
+          "page": 154,
+          "bboxPct": {
+            "x": 67.33,
+            "y": 71.1,
+            "w": 9.06,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Kunde",
+          "art": "der",
+          "en": "customer",
+          "pos": "noun",
+          "page": 154,
+          "bboxPct": {
+            "x": 81.98,
+            "y": 71.1,
+            "w": 8.86,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Weinkarte",
+          "art": "die",
+          "en": "wine list",
+          "pos": "noun",
+          "page": 154,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 76.73,
+            "w": 12.05,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "à la carte",
+          "art": null,
+          "en": "à la carte",
+          "pos": "phrase",
+          "page": 154,
+          "bboxPct": {
+            "x": 22.99,
+            "y": 76.72,
+            "w": 8.2,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Quittung",
+          "art": "die",
+          "en": "receipt",
+          "pos": "noun",
+          "page": 154,
+          "bboxPct": {
+            "x": 38.23,
+            "y": 76.73,
+            "w": 10.82,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "ohne Bedienung",
+          "art": null,
+          "en": "service not included",
+          "pos": "other",
+          "page": 154,
+          "bboxPct": {
+            "x": 50.27,
+            "y": 76.73,
+            "w": 15.81,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Bar",
+          "art": "die",
+          "en": "bar",
+          "pos": "noun",
+          "page": 154,
+          "bboxPct": {
+            "x": 67.33,
+            "y": 76.73,
+            "w": 6.32,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Pfeffer",
+          "art": "der",
+          "en": "pepper",
+          "pos": "noun",
+          "page": 154,
+          "bboxPct": {
+            "x": 81.98,
+            "y": 76.73,
+            "w": 5.84,
+            "h": 5.33
+          }
+        },
+        {
+          "de": "das Mittagsmenü",
+          "art": "das",
+          "en": "lunch menu",
+          "pos": "noun",
+          "page": 154,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 82.36,
+            "w": 11.47,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Dessertwagen",
+          "art": "der",
+          "en": "dessert cart",
+          "pos": "noun",
+          "page": 154,
+          "bboxPct": {
+            "x": 22.99,
+            "y": 82.35,
+            "w": 12.57,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Rechnung",
+          "art": "die",
+          "en": "check",
+          "pos": "noun",
+          "page": 154,
+          "bboxPct": {
+            "x": 38.23,
+            "y": 82.36,
+            "w": 8.94,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "Bedienunginbegriffen",
+          "art": null,
+          "en": "service included",
+          "pos": "noun",
+          "page": 154,
+          "bboxPct": {
+            "x": 50.27,
+            "y": 82.36,
+            "w": 13.13,
+            "h": 5.33
+          }
+        },
+        {
+          "de": "das Salz",
+          "art": "das",
+          "en": "salt",
+          "pos": "noun",
+          "page": 154,
+          "bboxPct": {
+            "x": 67.33,
+            "y": 82.36,
+            "w": 7.48,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Speisekarte",
+          "art": "die",
+          "en": "menu",
+          "pos": "noun",
+          "page": 155,
+          "bboxPct": {
+            "x": 30.21,
+            "y": 6.91,
+            "w": 12.34,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Kinderportion",
+          "art": "die",
+          "en": "child’s meal",
+          "pos": "noun",
+          "page": 155,
+          "bboxPct": {
+            "x": 9.68,
+            "y": 27.08,
+            "w": 15.26,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "bestellen",
+          "art": null,
+          "en": "order (v)",
+          "pos": "verb",
+          "page": 155,
+          "bboxPct": {
+            "x": 40.23,
+            "y": 28.49,
+            "w": 7.96,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "bezahlen",
+          "art": null,
+          "en": "pay (v)",
+          "pos": "verb",
+          "page": 155,
+          "bboxPct": {
+            "x": 73.71,
+            "y": 28.49,
+            "w": 7.92,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "Ein Tisch für zwei Personen bitte.",
+          "art": null,
+          "en": "A table for two, please.",
+          "pos": "phrase",
+          "page": 155,
+          "bboxPct": {
+            "x": 63.02,
+            "y": 36.0,
+            "w": 24.96,
+            "h": 5.33
+          },
+          "subtopic": "die Gänge"
+        },
+        {
+          "de": "Könnte ich bitte die Speisekarte/Weinliste sehen?",
+          "art": null,
+          "en": "Can I see the menu/winelist, please?",
+          "pos": "phrase",
+          "page": 155,
+          "bboxPct": {
+            "x": 63.02,
+            "y": 43.5,
+            "w": 25.92,
+            "h": 7.2
+          },
+          "subtopic": "die Gänge"
+        },
+        {
+          "de": "der Aperitif",
+          "art": "der",
+          "en": "apéritif",
+          "pos": "noun",
+          "page": 155,
+          "bboxPct": {
+            "x": 9.38,
+            "y": 49.54,
+            "w": 9.77,
+            "h": 3.45
+          },
+          "subtopic": "die Gänge"
+        },
+        {
+          "de": "die Vorspeise",
+          "art": "die",
+          "en": "appetizer",
+          "pos": "noun",
+          "page": 155,
+          "bboxPct": {
+            "x": 27.7,
+            "y": 49.55,
+            "w": 11.81,
+            "h": 3.45
+          },
+          "subtopic": "die Gänge"
+        },
+        {
+          "de": "die Suppe",
+          "art": "die",
+          "en": "soup",
+          "pos": "noun",
+          "page": 155,
+          "bboxPct": {
+            "x": 46.87,
+            "y": 49.54,
+            "w": 8.96,
+            "h": 3.45
+          },
+          "subtopic": "die Gänge"
+        },
+        {
+          "de": "Gibt es ein Festpreismenü?",
+          "art": null,
+          "en": "Is there a ﬁxed-price menu?",
+          "pos": "phrase",
+          "page": 155,
+          "bboxPct": {
+            "x": 63.02,
+            "y": 52.88,
+            "w": 24.13,
+            "h": 3.45
+          },
+          "subtopic": "die Gänge"
+        },
+        {
+          "de": "Haben Sie vegetarische Gerichte?",
+          "art": null,
+          "en": "Do you have any vegetarian dishes?",
+          "pos": "phrase",
+          "page": 155,
+          "bboxPct": {
+            "x": 63.02,
+            "y": 58.51,
+            "w": 23.13,
+            "h": 7.2
+          },
+          "subtopic": "die Gänge"
+        },
+        {
+          "de": "Könnte ich die Rechnung/ Quittung haben?",
+          "art": null,
+          "en": "Could I have the check/a receipt, please?",
+          "pos": "phrase",
+          "page": 155,
+          "bboxPct": {
+            "x": 63.02,
+            "y": 67.89,
+            "w": 27.48,
+            "h": 7.2
+          },
+          "subtopic": "die Gänge"
+        },
+        {
+          "de": "das Hauptgericht",
+          "art": "das",
+          "en": "entrée",
+          "pos": "noun",
+          "page": 155,
+          "bboxPct": {
+            "x": 12.52,
+            "y": 70.68,
+            "w": 15.19,
+            "h": 3.45
+          },
+          "subtopic": "die Gänge"
+        },
+        {
+          "de": "die Beilage",
+          "art": "die",
+          "en": "side order",
+          "pos": "noun",
+          "page": 155,
+          "bboxPct": {
+            "x": 41.75,
+            "y": 70.68,
+            "w": 9.81,
+            "h": 3.45
+          },
+          "subtopic": "die Gänge"
+        },
+        {
+          "de": "Könnten wir getrennt zahlen?",
+          "art": null,
+          "en": "Can we pay separately?",
+          "pos": "phrase",
+          "page": 155,
+          "bboxPct": {
+            "x": 63.02,
+            "y": 77.27,
+            "w": 25.81,
+            "h": 3.45
+          },
+          "subtopic": "die Gänge"
+        },
+        {
+          "de": "Wo sind die Toiletten bitte ?",
+          "art": null,
+          "en": "Where are the restrooms, please?",
+          "pos": "phrase",
+          "page": 155,
+          "bboxPct": {
+            "x": 63.02,
+            "y": 82.9,
+            "w": 27.56,
+            "h": 3.45
+          },
+          "subtopic": "die Gänge"
+        },
+        {
+          "de": "der Nachtisch",
+          "art": "der",
+          "en": "dessert",
+          "pos": "noun",
+          "page": 155,
+          "bboxPct": {
+            "x": 10.0,
+            "y": 91.37,
+            "w": 19.9,
+            "h": 1.58
+          },
+          "subtopic": "die Gänge"
+        },
+        {
+          "de": "der Kaffee",
+          "art": "der",
+          "en": "coffee",
+          "pos": "noun",
+          "page": 155,
+          "bboxPct": {
+            "x": 40.48,
+            "y": 91.37,
+            "w": 15.65,
+            "h": 1.58
+          },
+          "subtopic": "die Gänge"
+        }
+      ]
+    },
+    {
+      "slug": "fast-food",
+      "deTitle": "der Schnellimbiss",
+      "enTitle": "fast food",
+      "pages": [
+        {
+          "pdfPage": 156,
+          "bookPage": 154,
+          "image": "research/visual-dict/pages/p156.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 157,
+          "bookPage": 155,
+          "image": "research/visual-dict/pages/p157.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "der Strohhalm",
+          "art": "der",
+          "en": "straw",
+          "pos": "noun",
+          "page": 156,
+          "bboxPct": {
+            "x": 38.99,
+            "y": 13.33,
+            "w": 11.25,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Pizzeria",
+          "art": "die",
+          "en": "pizzeria",
+          "pos": "noun",
+          "page": 156,
+          "bboxPct": {
+            "x": 68.34,
+            "y": 18.57,
+            "w": 10.12,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Hamburger",
+          "art": "der",
+          "en": "burger",
+          "pos": "noun",
+          "page": 156,
+          "bboxPct": {
+            "x": 6.14,
+            "y": 19.99,
+            "w": 8.91,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "das alkoholfreie Getränk",
+          "art": "das",
+          "en": "soft drink",
+          "pos": "noun",
+          "page": 156,
+          "bboxPct": {
+            "x": 42.35,
+            "y": 21.49,
+            "w": 19.42,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Imbissstube",
+          "art": "die",
+          "en": "burger bar",
+          "pos": "noun",
+          "page": 156,
+          "bboxPct": {
+            "x": 68.34,
+            "y": 24.2,
+            "w": 13.96,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Speisekarte",
+          "art": "die",
+          "en": "menu",
+          "pos": "noun",
+          "page": 156,
+          "bboxPct": {
+            "x": 68.34,
+            "y": 29.83,
+            "w": 13.64,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Pommes frites",
+          "art": "die",
+          "en": "French fries",
+          "pos": "noun",
+          "page": 156,
+          "bboxPct": {
+            "x": 47.32,
+            "y": 30.98,
+            "w": 14.46,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "hier essen",
+          "art": null,
+          "en": "for here",
+          "pos": "other",
+          "page": 156,
+          "bboxPct": {
+            "x": 68.34,
+            "y": 35.46,
+            "w": 9.03,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Papierserviette",
+          "art": "die",
+          "en": "paper napkin",
+          "pos": "noun",
+          "page": 156,
+          "bboxPct": {
+            "x": 49.85,
+            "y": 38.3,
+            "w": 12.42,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "zum Mitnehmen",
+          "art": null,
+          "en": "to go",
+          "pos": "other",
+          "page": 156,
+          "bboxPct": {
+            "x": 68.34,
+            "y": 41.08,
+            "w": 14.09,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "aufwärmen",
+          "art": null,
+          "en": "reheat (v)",
+          "pos": "verb",
+          "page": 156,
+          "bboxPct": {
+            "x": 68.34,
+            "y": 46.71,
+            "w": 9.75,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Tablett",
+          "art": "das",
+          "en": "tray",
+          "pos": "noun",
+          "page": 156,
+          "bboxPct": {
+            "x": 52.99,
+            "y": 50.52,
+            "w": 8.79,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Tomatenketchup",
+          "art": "der",
+          "en": "ketchup",
+          "pos": "noun",
+          "page": 156,
+          "bboxPct": {
+            "x": 68.34,
+            "y": 52.34,
+            "w": 18.1,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Hamburger mit Pommes frites",
+          "art": "der",
+          "en": "burger meal",
+          "pos": "noun",
+          "page": 156,
+          "bboxPct": {
+            "x": 9.72,
+            "y": 54.89,
+            "w": 29.95,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Dosengetränk",
+          "art": "das",
+          "en": "canned drink",
+          "pos": "noun",
+          "page": 156,
+          "bboxPct": {
+            "x": 44.53,
+            "y": 57.9,
+            "w": 14.53,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "Ich möchte das mitnehmen.",
+          "art": null,
+          "en": "Can I have that to go, please?",
+          "pos": "phrase",
+          "page": 156,
+          "bboxPct": {
+            "x": 68.34,
+            "y": 57.89,
+            "w": 18.2,
+            "h": 7.2
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Pizza",
+          "art": "die",
+          "en": "pizza",
+          "pos": "noun",
+          "page": 156,
+          "bboxPct": {
+            "x": 13.62,
+            "y": 60.48,
+            "w": 7.18,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Preisliste",
+          "art": "die",
+          "en": "price list",
+          "pos": "noun",
+          "page": 156,
+          "bboxPct": {
+            "x": 26.81,
+            "y": 59.68,
+            "w": 10.18,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "Liefern Sie ins Haus?",
+          "art": null,
+          "en": "Do you deliver?",
+          "pos": "phrase",
+          "page": 156,
+          "bboxPct": {
+            "x": 68.34,
+            "y": 67.27,
+            "w": 18.63,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Lieferung ins Haus",
+          "art": "die",
+          "en": "home delivery",
+          "pos": "noun",
+          "page": 156,
+          "bboxPct": {
+            "x": 9.96,
+            "y": 89.83,
+            "w": 19.69,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Imbissstand",
+          "art": "der",
+          "en": "street vendor",
+          "pos": "noun",
+          "page": 156,
+          "bboxPct": {
+            "x": 43.08,
+            "y": 89.83,
+            "w": 14.17,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Brötchen",
+          "art": "das",
+          "en": "bun",
+          "pos": "noun",
+          "page": 157,
+          "bboxPct": {
+            "x": 46.44,
+            "y": 6.33,
+            "w": 7.74,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Senf",
+          "art": "der",
+          "en": "mustard",
+          "pos": "noun",
+          "page": 157,
+          "bboxPct": {
+            "x": 70.64,
+            "y": 6.92,
+            "w": 6.73,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Wurst",
+          "art": "die",
+          "en": "sausage",
+          "pos": "noun",
+          "page": 157,
+          "bboxPct": {
+            "x": 85.05,
+            "y": 6.9,
+            "w": 7.59,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Hamburger",
+          "art": "der",
+          "en": "hamburger",
+          "pos": "noun",
+          "page": 157,
+          "bboxPct": {
+            "x": 10.23,
+            "y": 22.18,
+            "w": 13.32,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Chickenburger",
+          "art": "der",
+          "en": "chicken burger",
+          "pos": "noun",
+          "page": 157,
+          "bboxPct": {
+            "x": 30.51,
+            "y": 22.17,
+            "w": 16.39,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der vegetarische Hamburger",
+          "art": "der",
+          "en": "veggie burger",
+          "pos": "noun",
+          "page": 157,
+          "bboxPct": {
+            "x": 54.5,
+            "y": 22.18,
+            "w": 15.23,
+            "h": 5.33
+          }
+        },
+        {
+          "de": "das Hot Dog",
+          "art": "das",
+          "en": "hot dog",
+          "pos": "noun",
+          "page": 157,
+          "bboxPct": {
+            "x": 78.64,
+            "y": 22.18,
+            "w": 11.12,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Füllung",
+          "art": "die",
+          "en": "filling",
+          "pos": "noun",
+          "page": 157,
+          "bboxPct": {
+            "x": 69.06,
+            "y": 29.02,
+            "w": 8.77,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Sandwich",
+          "art": "der",
+          "en": "sandwich",
+          "pos": "noun",
+          "page": 157,
+          "bboxPct": {
+            "x": 10.79,
+            "y": 40.71,
+            "w": 12.09,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Klubsandwich",
+          "art": "der",
+          "en": "club sandwich",
+          "pos": "noun",
+          "page": 157,
+          "bboxPct": {
+            "x": 31.65,
+            "y": 40.72,
+            "w": 15.86,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das belegte Brot",
+          "art": "das",
+          "en": "open-face sandwich",
+          "pos": "noun",
+          "page": 157,
+          "bboxPct": {
+            "x": 51.5,
+            "y": 40.72,
+            "w": 16.67,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das gefüllte Fladenbrot",
+          "art": "das",
+          "en": "wrap",
+          "pos": "noun",
+          "page": 157,
+          "bboxPct": {
+            "x": 81.25,
+            "y": 40.72,
+            "w": 10.79,
+            "h": 5.33
+          }
+        },
+        {
+          "de": "die Soße",
+          "art": "die",
+          "en": "sauce",
+          "pos": "noun",
+          "page": 157,
+          "bboxPct": {
+            "x": 21.86,
+            "y": 49.68,
+            "w": 7.02,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "salzig",
+          "art": null,
+          "en": "savory",
+          "pos": "other",
+          "page": 157,
+          "bboxPct": {
+            "x": 51.6,
+            "y": 50.4,
+            "w": 4.81,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "süß",
+          "art": null,
+          "en": "sweet",
+          "pos": "other",
+          "page": 157,
+          "bboxPct": {
+            "x": 89.45,
+            "y": 51.39,
+            "w": 4.39,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Pizzabelag",
+          "art": "der",
+          "en": "topping",
+          "pos": "noun",
+          "page": 157,
+          "bboxPct": {
+            "x": 78.88,
+            "y": 61.56,
+            "w": 11.76,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Kebab",
+          "art": "der",
+          "en": "kebab",
+          "pos": "noun",
+          "page": 157,
+          "bboxPct": {
+            "x": 11.38,
+            "y": 66.43,
+            "w": 9.2,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Hähnchenstückchen",
+          "art": "die",
+          "en": "chicken nuggets",
+          "pos": "noun",
+          "page": 157,
+          "bboxPct": {
+            "x": 30.13,
+            "y": 66.43,
+            "w": 21.24,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Crêpes",
+          "art": "die",
+          "en": "crêpes",
+          "pos": "noun",
+          "page": 157,
+          "bboxPct": {
+            "x": 55.65,
+            "y": 68.54,
+            "w": 16.63,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "der Bratfisch mit Pommes frites",
+          "art": "der",
+          "en": "fish and chips",
+          "pos": "noun",
+          "page": 157,
+          "bboxPct": {
+            "x": 10.1,
+            "y": 88.89,
+            "w": 15.2,
+            "h": 5.33
+          }
+        },
+        {
+          "de": "die Rippen",
+          "art": "die",
+          "en": "ribs",
+          "pos": "noun",
+          "page": 157,
+          "bboxPct": {
+            "x": 37.74,
+            "y": 88.87,
+            "w": 9.52,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das gebratene Hähnchen",
+          "art": "das",
+          "en": "fried chicken",
+          "pos": "noun",
+          "page": 157,
+          "bboxPct": {
+            "x": 53.68,
+            "y": 88.87,
+            "w": 22.17,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Pizza",
+          "art": "die",
+          "en": "pizza",
+          "pos": "noun",
+          "page": 157,
+          "bboxPct": {
+            "x": 82.72,
+            "y": 88.89,
+            "w": 7.94,
+            "h": 3.45
+          }
+        }
+      ]
+    },
+    {
+      "slug": "breakfast",
+      "deTitle": "das Frühstück",
+      "enTitle": "breakfast",
+      "pages": [
+        {
+          "pdfPage": 158,
+          "bookPage": 156,
+          "image": "research/visual-dict/pages/p158.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 159,
+          "bookPage": 157,
+          "image": "research/visual-dict/pages/p159.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "die Milch",
+          "art": "die",
+          "en": "milk",
+          "pos": "noun",
+          "page": 158,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 13.27,
+            "w": 4.3,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "die Getreideflocken",
+          "art": "die",
+          "en": "cereal",
+          "pos": "noun",
+          "page": 158,
+          "bboxPct": {
+            "x": 14.99,
+            "y": 13.54,
+            "w": 7.26,
+            "h": 7.06
+          }
+        },
+        {
+          "de": "der Schinken",
+          "art": "der",
+          "en": "ham",
+          "pos": "noun",
+          "page": 158,
+          "bboxPct": {
+            "x": 61.31,
+            "y": 13.61,
+            "w": 7.8,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "die Konfitüre",
+          "art": "die",
+          "en": "jam",
+          "pos": "noun",
+          "page": 158,
+          "bboxPct": {
+            "x": 28.45,
+            "y": 14.24,
+            "w": 10.17,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Dörrobst",
+          "art": "das",
+          "en": "dried fruit",
+          "pos": "noun",
+          "page": 158,
+          "bboxPct": {
+            "x": 46.58,
+            "y": 14.23,
+            "w": 10.4,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Käse",
+          "art": "der",
+          "en": "cheese",
+          "pos": "noun",
+          "page": 158,
+          "bboxPct": {
+            "x": 71.76,
+            "y": 14.17,
+            "w": 7.12,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Knäckebrot",
+          "art": "das",
+          "en": "crispbread",
+          "pos": "noun",
+          "page": 158,
+          "bboxPct": {
+            "x": 83.14,
+            "y": 14.17,
+            "w": 9.65,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "das Frühstücksbuffet",
+          "art": "das",
+          "en": "breakfast buffet",
+          "pos": "noun",
+          "page": 158,
+          "bboxPct": {
+            "x": 15.34,
+            "y": 49.9,
+            "w": 18.63,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Orangenmarmelade",
+          "art": "die",
+          "en": "marmalade",
+          "pos": "noun",
+          "page": 158,
+          "bboxPct": {
+            "x": 47.81,
+            "y": 50.75,
+            "w": 16.17,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "die Pastete",
+          "art": "die",
+          "en": "pâté",
+          "pos": "noun",
+          "page": 158,
+          "bboxPct": {
+            "x": 67.66,
+            "y": 50.71,
+            "w": 8.99,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Butter",
+          "art": "die",
+          "en": "butter",
+          "pos": "noun",
+          "page": 158,
+          "bboxPct": {
+            "x": 79.1,
+            "y": 50.71,
+            "w": 7.85,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Obstsaft",
+          "art": "der",
+          "en": "fruit juice",
+          "pos": "noun",
+          "page": 158,
+          "bboxPct": {
+            "x": 8.62,
+            "y": 56.49,
+            "w": 9.92,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Kaffee",
+          "art": "der",
+          "en": "coffee",
+          "pos": "noun",
+          "page": 158,
+          "bboxPct": {
+            "x": 31.35,
+            "y": 56.5,
+            "w": 8.23,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Schokolade",
+          "art": "die",
+          "en": "hot chocolate",
+          "pos": "noun",
+          "page": 158,
+          "bboxPct": {
+            "x": 61.66,
+            "y": 65.44,
+            "w": 12.34,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Croissant",
+          "art": "das",
+          "en": "croissant",
+          "pos": "noun",
+          "page": 158,
+          "bboxPct": {
+            "x": 53.68,
+            "y": 72.37,
+            "w": 10.97,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Tee",
+          "art": "der",
+          "en": "tea",
+          "pos": "noun",
+          "page": 158,
+          "bboxPct": {
+            "x": 82.36,
+            "y": 82.59,
+            "w": 5.88,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Frühstückstisch",
+          "art": "der",
+          "en": "breakfast table",
+          "pos": "noun",
+          "page": 158,
+          "bboxPct": {
+            "x": 13.62,
+            "y": 91.37,
+            "w": 31.11,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "die Getränke",
+          "art": "die",
+          "en": "drinks",
+          "pos": "noun",
+          "page": 158,
+          "bboxPct": {
+            "x": 59.61,
+            "y": 91.37,
+            "w": 17.78,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "die Tomate",
+          "art": "die",
+          "en": "tomato",
+          "pos": "noun",
+          "page": 159,
+          "bboxPct": {
+            "x": 62.6,
+            "y": 7.29,
+            "w": 8.77,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Blutwurst",
+          "art": "die",
+          "en": "black pudding",
+          "pos": "noun",
+          "page": 159,
+          "bboxPct": {
+            "x": 81.48,
+            "y": 7.05,
+            "w": 10.55,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Toast",
+          "art": "der",
+          "en": "toast",
+          "pos": "noun",
+          "page": 159,
+          "bboxPct": {
+            "x": 52.54,
+            "y": 12.1,
+            "w": 7.4,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Würstchen",
+          "art": "das",
+          "en": "sausage",
+          "pos": "noun",
+          "page": 159,
+          "bboxPct": {
+            "x": 85.27,
+            "y": 14.26,
+            "w": 9.02,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "das Spiegelei",
+          "art": "das",
+          "en": "fried egg",
+          "pos": "noun",
+          "page": 159,
+          "bboxPct": {
+            "x": 52.31,
+            "y": 20.28,
+            "w": 10.71,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Frühstücksspeck",
+          "art": "der",
+          "en": "bacon",
+          "pos": "noun",
+          "page": 159,
+          "bboxPct": {
+            "x": 84.65,
+            "y": 24.11,
+            "w": 12.43,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "das englische Frühstück",
+          "art": "das",
+          "en": "English breakfast",
+          "pos": "noun",
+          "page": 159,
+          "bboxPct": {
+            "x": 61.57,
+            "y": 30.72,
+            "w": 21.51,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Brioche",
+          "art": "die",
+          "en": "brioche",
+          "pos": "noun",
+          "page": 159,
+          "bboxPct": {
+            "x": 12.37,
+            "y": 32.03,
+            "w": 10.05,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Brot",
+          "art": "das",
+          "en": "bread",
+          "pos": "noun",
+          "page": 159,
+          "bboxPct": {
+            "x": 36.76,
+            "y": 32.99,
+            "w": 7.52,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Eigelb",
+          "art": "das",
+          "en": "yolk",
+          "pos": "noun",
+          "page": 159,
+          "bboxPct": {
+            "x": 51.32,
+            "y": 40.22,
+            "w": 8.36,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Räucherheringe",
+          "art": "die",
+          "en": "kippers",
+          "pos": "noun",
+          "page": 159,
+          "bboxPct": {
+            "x": 8.34,
+            "y": 60.1,
+            "w": 17.16,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das in Ei gebratene Brot",
+          "art": "das",
+          "en": "French toast",
+          "pos": "noun",
+          "page": 159,
+          "bboxPct": {
+            "x": 29.07,
+            "y": 60.1,
+            "w": 21.36,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das gekochte Ei",
+          "art": "das",
+          "en": "boiled egg",
+          "pos": "noun",
+          "page": 159,
+          "bboxPct": {
+            "x": 54.27,
+            "y": 60.09,
+            "w": 14.18,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Rührei",
+          "art": "das",
+          "en": "scrambled eggs",
+          "pos": "noun",
+          "page": 159,
+          "bboxPct": {
+            "x": 77.52,
+            "y": 60.1,
+            "w": 13.18,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Sahne",
+          "art": "die",
+          "en": "cream",
+          "pos": "noun",
+          "page": 159,
+          "bboxPct": {
+            "x": 25.67,
+            "y": 67.43,
+            "w": 7.94,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Früchtejoghurt",
+          "art": "der",
+          "en": "fruit yogurt",
+          "pos": "noun",
+          "page": 159,
+          "bboxPct": {
+            "x": 66.1,
+            "y": 66.88,
+            "w": 14.82,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Pfannkuchen",
+          "art": "die",
+          "en": "crêpes",
+          "pos": "noun",
+          "page": 159,
+          "bboxPct": {
+            "x": 9.93,
+            "y": 87.76,
+            "w": 14.77,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Waffeln",
+          "art": "die",
+          "en": "waffles",
+          "pos": "noun",
+          "page": 159,
+          "bboxPct": {
+            "x": 34.46,
+            "y": 87.76,
+            "w": 9.8,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Porridge",
+          "art": "der",
+          "en": "oatmeal",
+          "pos": "noun",
+          "page": 159,
+          "bboxPct": {
+            "x": 56.16,
+            "y": 87.76,
+            "w": 11.0,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Obst",
+          "art": "das",
+          "en": "fresh fruit",
+          "pos": "noun",
+          "page": 159,
+          "bboxPct": {
+            "x": 77.96,
+            "y": 87.77,
+            "w": 8.01,
+            "h": 3.45
+          }
+        }
+      ]
+    },
+    {
+      "slug": "dinner",
+      "deTitle": "die Hauptmahlzeit",
+      "enTitle": "dinner",
+      "pages": [
+        {
+          "pdfPage": 160,
+          "bookPage": 158,
+          "image": "research/visual-dict/pages/p160.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 161,
+          "bookPage": 159,
+          "image": "research/visual-dict/pages/p161.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "die Suppe",
+          "art": "die",
+          "en": "soup",
+          "pos": "noun",
+          "page": 160,
+          "bboxPct": {
+            "x": 7.94,
+            "y": 27.4,
+            "w": 14.62,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "die Brühe",
+          "art": "die",
+          "en": "broth",
+          "pos": "noun",
+          "page": 160,
+          "bboxPct": {
+            "x": 29.9,
+            "y": 27.4,
+            "w": 14.37,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "der Eintopf",
+          "art": "der",
+          "en": "stew",
+          "pos": "noun",
+          "page": 160,
+          "bboxPct": {
+            "x": 52.93,
+            "y": 27.4,
+            "w": 15.18,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "das Curry",
+          "art": "das",
+          "en": "curry",
+          "pos": "noun",
+          "page": 160,
+          "bboxPct": {
+            "x": 75.4,
+            "y": 27.4,
+            "w": 14.24,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "der Braten",
+          "art": "der",
+          "en": "roast",
+          "pos": "noun",
+          "page": 160,
+          "bboxPct": {
+            "x": 11.1,
+            "y": 47.24,
+            "w": 9.31,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Pastete",
+          "art": "die",
+          "en": "pie",
+          "pos": "noun",
+          "page": 160,
+          "bboxPct": {
+            "x": 33.1,
+            "y": 47.24,
+            "w": 9.95,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Soufflé",
+          "art": "das",
+          "en": "soufflé",
+          "pos": "noun",
+          "page": 160,
+          "bboxPct": {
+            "x": 55.41,
+            "y": 47.24,
+            "w": 9.91,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Schaschlik",
+          "art": "der",
+          "en": "kebab",
+          "pos": "noun",
+          "page": 160,
+          "bboxPct": {
+            "x": 76.2,
+            "y": 47.24,
+            "w": 12.97,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Nudeln",
+          "art": "die",
+          "en": "noodles",
+          "pos": "noun",
+          "page": 160,
+          "bboxPct": {
+            "x": 78.49,
+            "y": 54.03,
+            "w": 8.58,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Fleischklöße",
+          "art": "die",
+          "en": "meatballs",
+          "pos": "noun",
+          "page": 160,
+          "bboxPct": {
+            "x": 9.19,
+            "y": 68.63,
+            "w": 14.24,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Omelett",
+          "art": "das",
+          "en": "omelet",
+          "pos": "noun",
+          "page": 160,
+          "bboxPct": {
+            "x": 32.73,
+            "y": 68.63,
+            "w": 10.72,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Schnellbratgericht",
+          "art": "das",
+          "en": "stir-fry",
+          "pos": "noun",
+          "page": 160,
+          "bboxPct": {
+            "x": 50.99,
+            "y": 68.64,
+            "w": 20.36,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Nudeln",
+          "art": "die",
+          "en": "pasta",
+          "pos": "noun",
+          "page": 160,
+          "bboxPct": {
+            "x": 75.97,
+            "y": 68.77,
+            "w": 15.6,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "der Reis",
+          "art": "der",
+          "en": "rice",
+          "pos": "noun",
+          "page": 160,
+          "bboxPct": {
+            "x": 11.34,
+            "y": 90.04,
+            "w": 7.3,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der gemischte Salat",
+          "art": "der",
+          "en": "tossed salad",
+          "pos": "noun",
+          "page": 160,
+          "bboxPct": {
+            "x": 28.07,
+            "y": 90.07,
+            "w": 17.6,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der grüne Salat",
+          "art": "der",
+          "en": "green salad",
+          "pos": "noun",
+          "page": 160,
+          "bboxPct": {
+            "x": 53.65,
+            "y": 90.07,
+            "w": 13.52,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Salatsoße",
+          "art": "die",
+          "en": "dressing",
+          "pos": "noun",
+          "page": 160,
+          "bboxPct": {
+            "x": 75.99,
+            "y": 90.04,
+            "w": 11.95,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "gefüllt",
+          "art": null,
+          "en": "stuffed",
+          "pos": "other",
+          "page": 161,
+          "bboxPct": {
+            "x": 11.16,
+            "y": 27.42,
+            "w": 12.52,
+            "h": 1.58
+          },
+          "subtopic": "die Zubereitung"
+        },
+        {
+          "de": "in Soße",
+          "art": null,
+          "en": "in sauce",
+          "pos": "other",
+          "page": 161,
+          "bboxPct": {
+            "x": 30.57,
+            "y": 27.4,
+            "w": 15.06,
+            "h": 1.58
+          },
+          "subtopic": "die Zubereitung"
+        },
+        {
+          "de": "gegrillt",
+          "art": null,
+          "en": "grilled",
+          "pos": "other",
+          "page": 161,
+          "bboxPct": {
+            "x": 56.31,
+            "y": 27.4,
+            "w": 12.35,
+            "h": 1.58
+          },
+          "subtopic": "die Zubereitung"
+        },
+        {
+          "de": "mariniert",
+          "art": null,
+          "en": "marinated",
+          "pos": "other",
+          "page": 161,
+          "bboxPct": {
+            "x": 75.75,
+            "y": 27.42,
+            "w": 17.49,
+            "h": 1.58
+          },
+          "subtopic": "die Zubereitung"
+        },
+        {
+          "de": "pochiert",
+          "art": null,
+          "en": "poached",
+          "pos": "other",
+          "page": 161,
+          "bboxPct": {
+            "x": 10.25,
+            "y": 47.41,
+            "w": 16.05,
+            "h": 1.58
+          },
+          "subtopic": "die Zubereitung"
+        },
+        {
+          "de": "püriert",
+          "art": null,
+          "en": "mashed",
+          "pos": "other",
+          "page": 161,
+          "bboxPct": {
+            "x": 32.16,
+            "y": 47.39,
+            "w": 13.9,
+            "h": 1.58
+          },
+          "subtopic": "die Zubereitung"
+        },
+        {
+          "de": "gebacken",
+          "art": null,
+          "en": "baked",
+          "pos": "other",
+          "page": 161,
+          "bboxPct": {
+            "x": 55.05,
+            "y": 47.39,
+            "w": 15.31,
+            "h": 1.58
+          },
+          "subtopic": "die Zubereitung"
+        },
+        {
+          "de": "kurzgebraten",
+          "art": null,
+          "en": "pan-fried",
+          "pos": "other",
+          "page": 161,
+          "bboxPct": {
+            "x": 75.01,
+            "y": 47.39,
+            "w": 20.48,
+            "h": 1.58
+          },
+          "subtopic": "die Zubereitung"
+        },
+        {
+          "de": "gebraten",
+          "art": null,
+          "en": "fried",
+          "pos": "other",
+          "page": 161,
+          "bboxPct": {
+            "x": 12.84,
+            "y": 68.64,
+            "w": 7.85,
+            "h": 3.45
+          },
+          "subtopic": "die Zubereitung"
+        },
+        {
+          "de": "eingelegt",
+          "art": null,
+          "en": "pickled",
+          "pos": "other",
+          "page": 161,
+          "bboxPct": {
+            "x": 34.32,
+            "y": 68.64,
+            "w": 8.06,
+            "h": 3.45
+          },
+          "subtopic": "die Zubereitung"
+        },
+        {
+          "de": "geräuchert",
+          "art": null,
+          "en": "smoked",
+          "pos": "other",
+          "page": 161,
+          "bboxPct": {
+            "x": 56.99,
+            "y": 68.64,
+            "w": 9.51,
+            "h": 3.45
+          },
+          "subtopic": "die Zubereitung"
+        },
+        {
+          "de": "frittiert",
+          "art": null,
+          "en": "deep-fried",
+          "pos": "other",
+          "page": 161,
+          "bboxPct": {
+            "x": 79.84,
+            "y": 68.64,
+            "w": 8.38,
+            "h": 3.45
+          },
+          "subtopic": "die Zubereitung"
+        },
+        {
+          "de": "in Saft",
+          "art": null,
+          "en": "in syrup",
+          "pos": "other",
+          "page": 161,
+          "bboxPct": {
+            "x": 14.08,
+            "y": 90.07,
+            "w": 6.46,
+            "h": 3.45
+          },
+          "subtopic": "die Zubereitung"
+        },
+        {
+          "de": "angemacht",
+          "art": null,
+          "en": "dressed",
+          "pos": "other",
+          "page": 161,
+          "bboxPct": {
+            "x": 32.17,
+            "y": 90.07,
+            "w": 9.82,
+            "h": 3.45
+          },
+          "subtopic": "die Zubereitung"
+        },
+        {
+          "de": "gedämpft",
+          "art": null,
+          "en": "steamed",
+          "pos": "other",
+          "page": 161,
+          "bboxPct": {
+            "x": 56.27,
+            "y": 90.08,
+            "w": 8.45,
+            "h": 3.45
+          },
+          "subtopic": "die Zubereitung"
+        },
+        {
+          "de": "getrocknet",
+          "art": null,
+          "en": "cured",
+          "pos": "other",
+          "page": 161,
+          "bboxPct": {
+            "x": 79.33,
+            "y": 90.07,
+            "w": 9.43,
+            "h": 3.45
+          },
+          "subtopic": "die Zubereitung"
+        }
+      ]
+    }
+  ]
+}

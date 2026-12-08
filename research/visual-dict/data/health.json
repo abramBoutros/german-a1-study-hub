@@ -1,0 +1,3866 @@
+{
+  "slug": "health",
+  "enTitle": "Health",
+  "deTitle": "die Gesundheit",
+  "icon": "🩺",
+  "a1Priority": "core",
+  "topics": [
+    {
+      "slug": "illness",
+      "deTitle": "die Krankheit",
+      "enTitle": "illness",
+      "pages": [
+        {
+          "pdfPage": 46,
+          "bookPage": 44,
+          "image": "research/visual-dict/pages/p046.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "die Kopfschmerzen",
+          "art": "die",
+          "en": "headache",
+          "pos": "noun",
+          "page": 46,
+          "bboxPct": {
+            "x": 42.7,
+            "y": 21.37,
+            "w": 13.8,
+            "h": 5.33
+          }
+        },
+        {
+          "de": "das Nasenbluten",
+          "art": "das",
+          "en": "nosebleed",
+          "pos": "noun",
+          "page": 46,
+          "bboxPct": {
+            "x": 61.73,
+            "y": 21.36,
+            "w": 11.05,
+            "h": 5.33
+          }
+        },
+        {
+          "de": "der Husten",
+          "art": "der",
+          "en": "cough",
+          "pos": "noun",
+          "page": 46,
+          "bboxPct": {
+            "x": 81.83,
+            "y": 21.36,
+            "w": 6.23,
+            "h": 5.33
+          }
+        },
+        {
+          "de": "das Niesen",
+          "art": "das",
+          "en": "sneeze",
+          "pos": "noun",
+          "page": 46,
+          "bboxPct": {
+            "x": 44.89,
+            "y": 41.33,
+            "w": 9.8,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Erkältung",
+          "art": "die",
+          "en": "cold",
+          "pos": "noun",
+          "page": 46,
+          "bboxPct": {
+            "x": 61.38,
+            "y": 41.33,
+            "w": 11.6,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Grippe",
+          "art": "die",
+          "en": "flu",
+          "pos": "noun",
+          "page": 46,
+          "bboxPct": {
+            "x": 80.32,
+            "y": 41.34,
+            "w": 9.2,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Fieber",
+          "art": "das",
+          "en": "fever",
+          "pos": "noun",
+          "page": 46,
+          "bboxPct": {
+            "x": 15.04,
+            "y": 41.49,
+            "w": 14.84,
+            "h": 1.59
+          }
+        },
+        {
+          "de": "der Inhalationsapparat",
+          "art": "der",
+          "en": "inhaler",
+          "pos": "noun",
+          "page": 46,
+          "bboxPct": {
+            "x": 17.32,
+            "y": 44.29,
+            "w": 12.27,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "das Asthma",
+          "art": "das",
+          "en": "asthma",
+          "pos": "noun",
+          "page": 46,
+          "bboxPct": {
+            "x": 7.32,
+            "y": 59.87,
+            "w": 10.47,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Krämpfe",
+          "art": "die",
+          "en": "cramps",
+          "pos": "noun",
+          "page": 46,
+          "bboxPct": {
+            "x": 26.01,
+            "y": 59.88,
+            "w": 10.75,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Übelkeit",
+          "art": "die",
+          "en": "nausea",
+          "pos": "noun",
+          "page": 46,
+          "bboxPct": {
+            "x": 44.0,
+            "y": 59.87,
+            "w": 10.47,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Windpocken",
+          "art": "die",
+          "en": "chickenpox",
+          "pos": "noun",
+          "page": 46,
+          "bboxPct": {
+            "x": 59.94,
+            "y": 59.87,
+            "w": 14.27,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Hautausschlag",
+          "art": "der",
+          "en": "rash",
+          "pos": "noun",
+          "page": 46,
+          "bboxPct": {
+            "x": 76.47,
+            "y": 59.87,
+            "w": 16.07,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Herzinfarkt",
+          "art": "der",
+          "en": "heart attack",
+          "pos": "noun",
+          "page": 46,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 71.12,
+            "w": 13.04,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Allergie",
+          "art": "die",
+          "en": "allergy",
+          "pos": "noun",
+          "page": 46,
+          "bboxPct": {
+            "x": 22.33,
+            "y": 71.12,
+            "w": 9.81,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Ekzem",
+          "art": "das",
+          "en": "eczema",
+          "pos": "noun",
+          "page": 46,
+          "bboxPct": {
+            "x": 34.4,
+            "y": 71.12,
+            "w": 9.66,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Verkühlung",
+          "art": "die",
+          "en": "chill",
+          "pos": "noun",
+          "page": 46,
+          "bboxPct": {
+            "x": 45.97,
+            "y": 71.12,
+            "w": 13.0,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Epilepsie",
+          "art": "die",
+          "en": "epilepsy",
+          "pos": "noun",
+          "page": 46,
+          "bboxPct": {
+            "x": 63.22,
+            "y": 71.13,
+            "w": 11.25,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Durchfall",
+          "art": "der",
+          "en": "diarrhea",
+          "pos": "noun",
+          "page": 46,
+          "bboxPct": {
+            "x": 78.46,
+            "y": 71.08,
+            "w": 11.28,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Blutdruck",
+          "art": "der",
+          "en": "blood pressure",
+          "pos": "noun",
+          "page": 46,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 76.75,
+            "w": 12.21,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Mumps",
+          "art": "der",
+          "en": "mumps",
+          "pos": "noun",
+          "page": 46,
+          "bboxPct": {
+            "x": 22.33,
+            "y": 76.75,
+            "w": 10.05,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Virus",
+          "art": "der",
+          "en": "virus",
+          "pos": "noun",
+          "page": 46,
+          "bboxPct": {
+            "x": 34.4,
+            "y": 76.75,
+            "w": 7.85,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Migräne",
+          "art": "die",
+          "en": "migraine",
+          "pos": "noun",
+          "page": 46,
+          "bboxPct": {
+            "x": 45.97,
+            "y": 76.75,
+            "w": 10.4,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "sich übergeben",
+          "art": null,
+          "en": "vomit (v)",
+          "pos": "verb",
+          "page": 46,
+          "bboxPct": {
+            "x": 63.22,
+            "y": 76.76,
+            "w": 13.59,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Masern",
+          "art": "die",
+          "en": "measles",
+          "pos": "noun",
+          "page": 46,
+          "bboxPct": {
+            "x": 78.46,
+            "y": 76.71,
+            "w": 9.83,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Schlaganfall",
+          "art": "der",
+          "en": "stroke",
+          "pos": "noun",
+          "page": 46,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 82.37,
+            "w": 10.74,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Zuckerkrankheit",
+          "art": "die",
+          "en": "diabetes",
+          "pos": "noun",
+          "page": 46,
+          "bboxPct": {
+            "x": 22.33,
+            "y": 82.38,
+            "w": 9.88,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Infektion",
+          "art": "die",
+          "en": "infection",
+          "pos": "noun",
+          "page": 46,
+          "bboxPct": {
+            "x": 34.4,
+            "y": 82.38,
+            "w": 7.6,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Magenschmerzen",
+          "art": "die",
+          "en": "stomachache",
+          "pos": "noun",
+          "page": 46,
+          "bboxPct": {
+            "x": 45.97,
+            "y": 82.38,
+            "w": 15.63,
+            "h": 5.33
+          }
+        },
+        {
+          "de": "in Ohnmachtfallen",
+          "art": null,
+          "en": "faint (v)",
+          "pos": "verb",
+          "page": 46,
+          "bboxPct": {
+            "x": 63.22,
+            "y": 82.38,
+            "w": 11.77,
+            "h": 5.33
+          }
+        },
+        {
+          "de": "der Heuschnupfen",
+          "art": "der",
+          "en": "hayfever",
+          "pos": "noun",
+          "page": 46,
+          "bboxPct": {
+            "x": 78.46,
+            "y": 82.33,
+            "w": 12.74,
+            "h": 5.33
+          }
+        }
+      ]
+    },
+    {
+      "slug": "doctor",
+      "deTitle": "der Arzt",
+      "enTitle": "doctor",
+      "pages": [
+        {
+          "pdfPage": 47,
+          "bookPage": 45,
+          "image": "research/visual-dict/pages/p047.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "die Krankenschwester",
+          "art": "die",
+          "en": "nurse",
+          "pos": "noun",
+          "page": 47,
+          "bboxPct": {
+            "x": 55.13,
+            "y": 7.91,
+            "w": 10.01,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Röntgenbildbetrachter",
+          "art": "der",
+          "en": "X-ray viewer",
+          "pos": "noun",
+          "page": 47,
+          "bboxPct": {
+            "x": 40.26,
+            "y": 15.53,
+            "w": 18.37,
+            "h": 5.18
+          },
+          "subtopic": "die Konsultation"
+        },
+        {
+          "de": "der Arzt",
+          "art": "der",
+          "en": "doctor",
+          "pos": "noun",
+          "page": 47,
+          "bboxPct": {
+            "x": 11.73,
+            "y": 16.89,
+            "w": 6.32,
+            "h": 3.3
+          },
+          "subtopic": "die Konsultation"
+        },
+        {
+          "de": "die Patientin",
+          "art": "die",
+          "en": "patient",
+          "pos": "noun",
+          "page": 47,
+          "bboxPct": {
+            "x": 50.54,
+            "y": 25.0,
+            "w": 9.95,
+            "h": 3.3
+          },
+          "subtopic": "die Konsultation"
+        },
+        {
+          "de": "das Rezept",
+          "art": "das",
+          "en": "prescription",
+          "pos": "noun",
+          "page": 47,
+          "bboxPct": {
+            "x": 26.61,
+            "y": 26.88,
+            "w": 9.03,
+            "h": 3.3
+          },
+          "subtopic": "die Konsultation"
+        },
+        {
+          "de": "die Personenwaage",
+          "art": "die",
+          "en": "scales",
+          "pos": "noun",
+          "page": 47,
+          "bboxPct": {
+            "x": 52.31,
+            "y": 30.1,
+            "w": 12.77,
+            "h": 5.18
+          },
+          "subtopic": "die Konsultation"
+        },
+        {
+          "de": "die Luftmanschette",
+          "art": "die",
+          "en": "cuff",
+          "pos": "noun",
+          "page": 47,
+          "bboxPct": {
+            "x": 12.2,
+            "y": 51.68,
+            "w": 12.41,
+            "h": 5.18
+          },
+          "subtopic": "die Konsultation"
+        },
+        {
+          "de": "das elektrische Blutdruckmessgerät",
+          "art": "das",
+          "en": "electric blood pressure monitor",
+          "pos": "noun",
+          "page": 47,
+          "bboxPct": {
+            "x": 37.51,
+            "y": 51.57,
+            "w": 17.35,
+            "h": 7.06
+          },
+          "subtopic": "die Konsultation"
+        },
+        {
+          "de": "der Termin",
+          "art": "der",
+          "en": "appointment",
+          "pos": "noun",
+          "page": 47,
+          "bboxPct": {
+            "x": 62.77,
+            "y": 53.27,
+            "w": 10.31,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Impfung",
+          "art": "die",
+          "en": "vaccination",
+          "pos": "noun",
+          "page": 47,
+          "bboxPct": {
+            "x": 76.69,
+            "y": 53.33,
+            "w": 10.51,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Sprechzimmer",
+          "art": "das",
+          "en": "surgery",
+          "pos": "noun",
+          "page": 47,
+          "bboxPct": {
+            "x": 62.77,
+            "y": 58.9,
+            "w": 12.67,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Untersuchung",
+          "art": "die",
+          "en": "medical examination",
+          "pos": "noun",
+          "page": 47,
+          "bboxPct": {
+            "x": 76.69,
+            "y": 58.95,
+            "w": 15.51,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Warteraum",
+          "art": "der",
+          "en": "waiting room",
+          "pos": "noun",
+          "page": 47,
+          "bboxPct": {
+            "x": 62.77,
+            "y": 66.41,
+            "w": 13.07,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Thermometer",
+          "art": "das",
+          "en": "thermometer",
+          "pos": "noun",
+          "page": 47,
+          "bboxPct": {
+            "x": 76.69,
+            "y": 66.46,
+            "w": 15.51,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "Ich muss mit einem Arztsprechen.",
+          "art": null,
+          "en": "I need to see a doctor.",
+          "pos": "phrase",
+          "page": 47,
+          "bboxPct": {
+            "x": 62.77,
+            "y": 71.93,
+            "w": 21.82,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "Es tut hier weh.",
+          "art": null,
+          "en": "It hurts here.",
+          "pos": "phrase",
+          "page": 47,
+          "bboxPct": {
+            "x": 62.77,
+            "y": 79.43,
+            "w": 13.71,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        }
+      ]
+    },
+    {
+      "slug": "injury",
+      "deTitle": "die Verletzung",
+      "enTitle": "injury",
+      "pages": [
+        {
+          "pdfPage": 48,
+          "bookPage": 46,
+          "image": "research/visual-dict/pages/p048.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "die Halskrawatte",
+          "art": "die",
+          "en": "neck brace",
+          "pos": "noun",
+          "page": 48,
+          "bboxPct": {
+            "x": 65.76,
+            "y": 7.68,
+            "w": 10.38,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "die Schlinge",
+          "art": "die",
+          "en": "sling",
+          "pos": "noun",
+          "page": 48,
+          "bboxPct": {
+            "x": 40.31,
+            "y": 9.77,
+            "w": 9.79,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Fraktur",
+          "art": "die",
+          "en": "fracture",
+          "pos": "noun",
+          "page": 48,
+          "bboxPct": {
+            "x": 55.62,
+            "y": 25.53,
+            "w": 9.52,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Schleudertrauma",
+          "art": "das",
+          "en": "whiplash",
+          "pos": "noun",
+          "page": 48,
+          "bboxPct": {
+            "x": 73.29,
+            "y": 25.51,
+            "w": 18.82,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Verstauchung",
+          "art": "die",
+          "en": "sprain",
+          "pos": "noun",
+          "page": 48,
+          "bboxPct": {
+            "x": 16.07,
+            "y": 28.4,
+            "w": 21.8,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "der Schnitt",
+          "art": "der",
+          "en": "cut",
+          "pos": "noun",
+          "page": 48,
+          "bboxPct": {
+            "x": 10.94,
+            "y": 42.57,
+            "w": 9.66,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Abschürfung",
+          "art": "die",
+          "en": "graze",
+          "pos": "noun",
+          "page": 48,
+          "bboxPct": {
+            "x": 31.96,
+            "y": 42.57,
+            "w": 14.49,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Prellung",
+          "art": "die",
+          "en": "bruise",
+          "pos": "noun",
+          "page": 48,
+          "bboxPct": {
+            "x": 55.16,
+            "y": 42.58,
+            "w": 10.44,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Splitter",
+          "art": "der",
+          "en": "splinter",
+          "pos": "noun",
+          "page": 48,
+          "bboxPct": {
+            "x": 77.81,
+            "y": 42.57,
+            "w": 9.77,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Sonnenbrand",
+          "art": "der",
+          "en": "sunburn",
+          "pos": "noun",
+          "page": 48,
+          "bboxPct": {
+            "x": 8.13,
+            "y": 59.7,
+            "w": 15.29,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Brandwunde",
+          "art": "die",
+          "en": "burn",
+          "pos": "noun",
+          "page": 48,
+          "bboxPct": {
+            "x": 30.86,
+            "y": 59.69,
+            "w": 14.45,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Biss",
+          "art": "der",
+          "en": "bite",
+          "pos": "noun",
+          "page": 48,
+          "bboxPct": {
+            "x": 56.77,
+            "y": 59.68,
+            "w": 7.24,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Stich",
+          "art": "der",
+          "en": "sting",
+          "pos": "noun",
+          "page": 48,
+          "bboxPct": {
+            "x": 78.72,
+            "y": 59.69,
+            "w": 7.94,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Unfall",
+          "art": "der",
+          "en": "accident",
+          "pos": "noun",
+          "page": 48,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 71.15,
+            "w": 8.5,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Blutung",
+          "art": "die",
+          "en": "hemorrhage",
+          "pos": "noun",
+          "page": 48,
+          "bboxPct": {
+            "x": 20.74,
+            "y": 71.16,
+            "w": 10.08,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Kopfverletzung",
+          "art": "die",
+          "en": "head injury",
+          "pos": "noun",
+          "page": 48,
+          "bboxPct": {
+            "x": 37.21,
+            "y": 71.16,
+            "w": 16.56,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "Wird er/sie es gut überstehen?",
+          "art": null,
+          "en": "Will he/she be all right?",
+          "pos": "phrase",
+          "page": 48,
+          "bboxPct": {
+            "x": 58.38,
+            "y": 71.16,
+            "w": 27.1,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Notfall",
+          "art": "der",
+          "en": "emergency",
+          "pos": "noun",
+          "page": 48,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 76.78,
+            "w": 9.17,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Blase",
+          "art": "die",
+          "en": "blister",
+          "pos": "noun",
+          "page": 48,
+          "bboxPct": {
+            "x": 20.74,
+            "y": 76.78,
+            "w": 8.15,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Vergiftung",
+          "art": "die",
+          "en": "poisoning",
+          "pos": "noun",
+          "page": 48,
+          "bboxPct": {
+            "x": 37.21,
+            "y": 76.79,
+            "w": 12.16,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "Rufen Sie bitte einen Krankenwagen.",
+          "art": null,
+          "en": "Please call an ambulance.",
+          "pos": "phrase",
+          "page": 48,
+          "bboxPct": {
+            "x": 58.38,
+            "y": 76.79,
+            "w": 32.56,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Wunde",
+          "art": "die",
+          "en": "wound",
+          "pos": "noun",
+          "page": 48,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 82.41,
+            "w": 9.41,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der elektrische Schlag",
+          "art": "der",
+          "en": "electric shock",
+          "pos": "noun",
+          "page": 48,
+          "bboxPct": {
+            "x": 20.74,
+            "y": 82.41,
+            "w": 13.54,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Gehirnerschütterung",
+          "art": "die",
+          "en": "concussion",
+          "pos": "noun",
+          "page": 48,
+          "bboxPct": {
+            "x": 37.21,
+            "y": 82.42,
+            "w": 18.09,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "Wo haben Sie Schmerzen?",
+          "art": null,
+          "en": "Where does it hurt?",
+          "pos": "phrase",
+          "page": 48,
+          "bboxPct": {
+            "x": 58.38,
+            "y": 82.42,
+            "w": 23.73,
+            "h": 3.45
+          }
+        }
+      ]
+    },
+    {
+      "slug": "first-aid",
+      "deTitle": "die erste Hilfe",
+      "enTitle": "first aid",
+      "pages": [
+        {
+          "pdfPage": 49,
+          "bookPage": 47,
+          "image": "research/visual-dict/pages/p049.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "die Salbe",
+          "art": "die",
+          "en": "ointment",
+          "pos": "noun",
+          "page": 49,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 11.18,
+            "w": 7.43,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Desinfektionstuch",
+          "art": "das",
+          "en": "antiseptic wipe",
+          "pos": "noun",
+          "page": 49,
+          "bboxPct": {
+            "x": 79.57,
+            "y": 12.16,
+            "w": 14.77,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "das Pflaster",
+          "art": "das",
+          "en": "adhesive bandage",
+          "pos": "noun",
+          "page": 49,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 16.86,
+            "w": 9.5,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "die Sicherheitsnadel",
+          "art": "die",
+          "en": "safety pin",
+          "pos": "noun",
+          "page": 49,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 23.3,
+            "w": 13.21,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "die Pinzette",
+          "art": "die",
+          "en": "tweezers",
+          "pos": "noun",
+          "page": 49,
+          "bboxPct": {
+            "x": 84.44,
+            "y": 23.96,
+            "w": 9.41,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Bandage",
+          "art": "die",
+          "en": "bandage",
+          "pos": "noun",
+          "page": 49,
+          "bboxPct": {
+            "x": 7.71,
+            "y": 32.56,
+            "w": 10.08,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Schere",
+          "art": "die",
+          "en": "scissors",
+          "pos": "noun",
+          "page": 49,
+          "bboxPct": {
+            "x": 85.36,
+            "y": 36.34,
+            "w": 8.49,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Antiseptikum",
+          "art": "das",
+          "en": "antiseptic",
+          "pos": "noun",
+          "page": 49,
+          "bboxPct": {
+            "x": 80.02,
+            "y": 42.52,
+            "w": 13.83,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Schmerztabletten",
+          "art": "die",
+          "en": "painkillers",
+          "pos": "noun",
+          "page": 49,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 42.65,
+            "w": 10.39,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Erste-Hilfe-Kasten",
+          "art": "der",
+          "en": "first aid box",
+          "pos": "noun",
+          "page": 49,
+          "bboxPct": {
+            "x": 33.9,
+            "y": 49.82,
+            "w": 30.7,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "die Gaze",
+          "art": "die",
+          "en": "gauze",
+          "pos": "noun",
+          "page": 49,
+          "bboxPct": {
+            "x": 7.66,
+            "y": 52.54,
+            "w": 7.02,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Leukoplast",
+          "art": "das",
+          "en": "adhesive tape",
+          "pos": "noun",
+          "page": 49,
+          "bboxPct": {
+            "x": 78.75,
+            "y": 66.89,
+            "w": 13.46,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Verband",
+          "art": "der",
+          "en": "dressing",
+          "pos": "noun",
+          "page": 49,
+          "bboxPct": {
+            "x": 11.95,
+            "y": 69.71,
+            "w": 10.72,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Schiene",
+          "art": "die",
+          "en": "splint",
+          "pos": "noun",
+          "page": 49,
+          "bboxPct": {
+            "x": 46.72,
+            "y": 69.71,
+            "w": 16.17,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "der Schock",
+          "art": "der",
+          "en": "shock",
+          "pos": "noun",
+          "page": 49,
+          "bboxPct": {
+            "x": 31.54,
+            "y": 79.58,
+            "w": 10.05,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Puls",
+          "art": "der",
+          "en": "pulse",
+          "pos": "noun",
+          "page": 49,
+          "bboxPct": {
+            "x": 46.34,
+            "y": 79.66,
+            "w": 7.27,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "ersticken",
+          "art": null,
+          "en": "choke (v)",
+          "pos": "verb",
+          "page": 49,
+          "bboxPct": {
+            "x": 61.04,
+            "y": 79.66,
+            "w": 8.03,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "Können Sie mir helfen?",
+          "art": null,
+          "en": "Can you help?",
+          "pos": "phrase",
+          "page": 49,
+          "bboxPct": {
+            "x": 71.97,
+            "y": 79.66,
+            "w": 20.43,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "bewusstlos",
+          "art": null,
+          "en": "unconscious",
+          "pos": "other",
+          "page": 49,
+          "bboxPct": {
+            "x": 31.54,
+            "y": 85.21,
+            "w": 10.35,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Atmung",
+          "art": "die",
+          "en": "breathing",
+          "pos": "noun",
+          "page": 49,
+          "bboxPct": {
+            "x": 46.34,
+            "y": 85.28,
+            "w": 10.12,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "steril",
+          "art": null,
+          "en": "sterile",
+          "pos": "other",
+          "page": 49,
+          "bboxPct": {
+            "x": 61.04,
+            "y": 85.29,
+            "w": 4.75,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "Beherrschen Sie die Erste Hilfe?",
+          "art": null,
+          "en": "Do you know ﬁrst aid?",
+          "pos": "phrase",
+          "page": 49,
+          "bboxPct": {
+            "x": 71.97,
+            "y": 85.28,
+            "w": 18.27,
+            "h": 5.33
+          }
+        },
+        {
+          "de": "die Wiederbelebung",
+          "art": "die",
+          "en": "resuscitation",
+          "pos": "noun",
+          "page": 49,
+          "bboxPct": {
+            "x": 8.48,
+            "y": 89.64,
+            "w": 17.65,
+            "h": 3.45
+          }
+        }
+      ]
+    },
+    {
+      "slug": "hospital",
+      "deTitle": "das Krankenhaus",
+      "enTitle": "hospital",
+      "pages": [
+        {
+          "pdfPage": 50,
+          "bookPage": 48,
+          "image": "research/visual-dict/pages/p050.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 51,
+          "bookPage": 49,
+          "image": "research/visual-dict/pages/p051.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "der Chirurg",
+          "art": "der",
+          "en": "surgeon",
+          "pos": "noun",
+          "page": 50,
+          "bboxPct": {
+            "x": 31.01,
+            "y": 11.17,
+            "w": 8.99,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Patiententabelle",
+          "art": "die",
+          "en": "chart",
+          "pos": "noun",
+          "page": 50,
+          "bboxPct": {
+            "x": 58.77,
+            "y": 16.87,
+            "w": 13.34,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "die Blutuntersuchung",
+          "art": "die",
+          "en": "blood test",
+          "pos": "noun",
+          "page": 50,
+          "bboxPct": {
+            "x": 73.29,
+            "y": 18.48,
+            "w": 18.84,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Anästhesist",
+          "art": "der",
+          "en": "anesthetist",
+          "pos": "noun",
+          "page": 50,
+          "bboxPct": {
+            "x": 59.05,
+            "y": 24.02,
+            "w": 12.4,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Krankenschwester",
+          "art": "die",
+          "en": "nurse",
+          "pos": "noun",
+          "page": 50,
+          "bboxPct": {
+            "x": 6.18,
+            "y": 27.9,
+            "w": 10.2,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "die Spritze",
+          "art": "die",
+          "en": "injection",
+          "pos": "noun",
+          "page": 50,
+          "bboxPct": {
+            "x": 77.99,
+            "y": 36.93,
+            "w": 9.42,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Operationssaal",
+          "art": "der",
+          "en": "operating room",
+          "pos": "noun",
+          "page": 50,
+          "bboxPct": {
+            "x": 30.49,
+            "y": 44.55,
+            "w": 16.71,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die fahrbare Liege",
+          "art": "die",
+          "en": "gurney",
+          "pos": "noun",
+          "page": 50,
+          "bboxPct": {
+            "x": 6.14,
+            "y": 48.32,
+            "w": 11.48,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Rufknopf",
+          "art": "der",
+          "en": "call button",
+          "pos": "noun",
+          "page": 50,
+          "bboxPct": {
+            "x": 34.0,
+            "y": 50.64,
+            "w": 10.39,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Röntgenaufnahme",
+          "art": "die",
+          "en": "X-ray",
+          "pos": "noun",
+          "page": 50,
+          "bboxPct": {
+            "x": 73.11,
+            "y": 52.55,
+            "w": 19.23,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Notaufnahme",
+          "art": "die",
+          "en": "emergency room",
+          "pos": "noun",
+          "page": 50,
+          "bboxPct": {
+            "x": 8.54,
+            "y": 68.32,
+            "w": 15.08,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Krankenhausstation",
+          "art": "die",
+          "en": "ward",
+          "pos": "noun",
+          "page": 50,
+          "bboxPct": {
+            "x": 29.35,
+            "y": 68.32,
+            "w": 17.5,
+            "h": 5.33
+          }
+        },
+        {
+          "de": "der Rollstuhl",
+          "art": "der",
+          "en": "wheelchair",
+          "pos": "noun",
+          "page": 50,
+          "bboxPct": {
+            "x": 53.2,
+            "y": 68.31,
+            "w": 11.11,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der CT-Scan",
+          "art": "der",
+          "en": "scan",
+          "pos": "noun",
+          "page": 50,
+          "bboxPct": {
+            "x": 77.39,
+            "y": 68.3,
+            "w": 10.89,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Operation",
+          "art": "die",
+          "en": "operation",
+          "pos": "noun",
+          "page": 50,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 79.63,
+            "w": 11.95,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "entlassen",
+          "art": null,
+          "en": "discharged",
+          "pos": "other",
+          "page": 50,
+          "bboxPct": {
+            "x": 21.66,
+            "y": 79.63,
+            "w": 9.08,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Besuchszeiten",
+          "art": "die",
+          "en": "visiting hours",
+          "pos": "noun",
+          "page": 50,
+          "bboxPct": {
+            "x": 32.13,
+            "y": 79.63,
+            "w": 16.11,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Entbindungsstation",
+          "art": "die",
+          "en": "maternity ward",
+          "pos": "noun",
+          "page": 50,
+          "bboxPct": {
+            "x": 49.57,
+            "y": 79.63,
+            "w": 20.33,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Intensivstation",
+          "art": "die",
+          "en": "intensive care unit",
+          "pos": "noun",
+          "page": 50,
+          "bboxPct": {
+            "x": 71.3,
+            "y": 79.63,
+            "w": 16.07,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "aufgenommen",
+          "art": null,
+          "en": "admitted",
+          "pos": "other",
+          "page": 50,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 85.25,
+            "w": 12.6,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Klinik",
+          "art": "die",
+          "en": "clinic",
+          "pos": "noun",
+          "page": 50,
+          "bboxPct": {
+            "x": 21.66,
+            "y": 85.26,
+            "w": 8.04,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Kinderstation",
+          "art": "die",
+          "en": "children’s ward",
+          "pos": "noun",
+          "page": 50,
+          "bboxPct": {
+            "x": 32.13,
+            "y": 85.26,
+            "w": 14.98,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Privatzimmer",
+          "art": "das",
+          "en": "private room",
+          "pos": "noun",
+          "page": 50,
+          "bboxPct": {
+            "x": 49.57,
+            "y": 85.26,
+            "w": 15.3,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der ambulante Patient",
+          "art": "der",
+          "en": "outpatient",
+          "pos": "noun",
+          "page": 50,
+          "bboxPct": {
+            "x": 71.3,
+            "y": 85.26,
+            "w": 19.49,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die HNO-Abteilung",
+          "art": "die",
+          "en": "ENT (otolaryngology)",
+          "pos": "noun",
+          "page": 51,
+          "bboxPct": {
+            "x": 8.82,
+            "y": 24.03,
+            "w": 16.99,
+            "h": 3.45
+          },
+          "subtopic": "die Abteilungen"
+        },
+        {
+          "de": "die Kardiologie",
+          "art": "die",
+          "en": "cardiology",
+          "pos": "noun",
+          "page": 51,
+          "bboxPct": {
+            "x": 33.01,
+            "y": 24.03,
+            "w": 13.22,
+            "h": 3.45
+          },
+          "subtopic": "die Abteilungen"
+        },
+        {
+          "de": "die Orthopädie",
+          "art": "die",
+          "en": "orthopedics",
+          "pos": "noun",
+          "page": 51,
+          "bboxPct": {
+            "x": 55.37,
+            "y": 24.03,
+            "w": 13.11,
+            "h": 3.45
+          },
+          "subtopic": "die Abteilungen"
+        },
+        {
+          "de": "die Gynäkologie",
+          "art": "die",
+          "en": "gynecology",
+          "pos": "noun",
+          "page": 51,
+          "bboxPct": {
+            "x": 77.13,
+            "y": 24.03,
+            "w": 14.2,
+            "h": 3.45
+          },
+          "subtopic": "die Abteilungen"
+        },
+        {
+          "de": "die Physiotherapie",
+          "art": "die",
+          "en": "physiotherapy",
+          "pos": "noun",
+          "page": 51,
+          "bboxPct": {
+            "x": 9.13,
+            "y": 45.42,
+            "w": 16.35,
+            "h": 3.45
+          },
+          "subtopic": "die Abteilungen"
+        },
+        {
+          "de": "die Dermatologie",
+          "art": "die",
+          "en": "dermatology",
+          "pos": "noun",
+          "page": 51,
+          "bboxPct": {
+            "x": 32.09,
+            "y": 45.42,
+            "w": 15.05,
+            "h": 3.45
+          },
+          "subtopic": "die Abteilungen"
+        },
+        {
+          "de": "die Pädiatrie",
+          "art": "die",
+          "en": "pediatrics",
+          "pos": "noun",
+          "page": 51,
+          "bboxPct": {
+            "x": 56.39,
+            "y": 45.42,
+            "w": 11.07,
+            "h": 3.45
+          },
+          "subtopic": "die Abteilungen"
+        },
+        {
+          "de": "die Radiologie",
+          "art": "die",
+          "en": "radiology",
+          "pos": "noun",
+          "page": 51,
+          "bboxPct": {
+            "x": 77.92,
+            "y": 45.43,
+            "w": 12.62,
+            "h": 3.45
+          },
+          "subtopic": "die Abteilungen"
+        },
+        {
+          "de": "die Chirurgie",
+          "art": "die",
+          "en": "surgery",
+          "pos": "noun",
+          "page": 51,
+          "bboxPct": {
+            "x": 11.69,
+            "y": 68.24,
+            "w": 11.25,
+            "h": 3.45
+          },
+          "subtopic": "die Abteilungen"
+        },
+        {
+          "de": "die Entbindungsstation",
+          "art": "die",
+          "en": "maternity",
+          "pos": "noun",
+          "page": 51,
+          "bboxPct": {
+            "x": 31.1,
+            "y": 68.25,
+            "w": 17.07,
+            "h": 5.33
+          },
+          "subtopic": "die Abteilungen"
+        },
+        {
+          "de": "die Psychiatrie",
+          "art": "die",
+          "en": "psychiatry",
+          "pos": "noun",
+          "page": 51,
+          "bboxPct": {
+            "x": 55.45,
+            "y": 68.25,
+            "w": 12.98,
+            "h": 3.45
+          },
+          "subtopic": "die Abteilungen"
+        },
+        {
+          "de": "die Ophthalmologie",
+          "art": "die",
+          "en": "ophthalmology",
+          "pos": "noun",
+          "page": 51,
+          "bboxPct": {
+            "x": 75.65,
+            "y": 68.27,
+            "w": 17.19,
+            "h": 3.45
+          },
+          "subtopic": "die Abteilungen"
+        },
+        {
+          "de": "die Neurologie",
+          "art": "die",
+          "en": "neurology",
+          "pos": "noun",
+          "page": 51,
+          "bboxPct": {
+            "x": 9.22,
+            "y": 79.68,
+            "w": 12.76,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Urologie",
+          "art": "die",
+          "en": "urology",
+          "pos": "noun",
+          "page": 51,
+          "bboxPct": {
+            "x": 23.53,
+            "y": 79.69,
+            "w": 10.61,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die plastische Chirurgie",
+          "art": "die",
+          "en": "plastic surgery",
+          "pos": "noun",
+          "page": 51,
+          "bboxPct": {
+            "x": 41.45,
+            "y": 79.69,
+            "w": 20.77,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Pathologie",
+          "art": "die",
+          "en": "pathology",
+          "pos": "noun",
+          "page": 51,
+          "bboxPct": {
+            "x": 63.73,
+            "y": 79.69,
+            "w": 12.66,
+            "h": 3.45
+          },
+          "subtopic": "die Abteilungen"
+        },
+        {
+          "de": "das Ergebnis",
+          "art": "das",
+          "en": "result",
+          "pos": "noun",
+          "page": 51,
+          "bboxPct": {
+            "x": 80.85,
+            "y": 79.69,
+            "w": 11.53,
+            "h": 3.45
+          },
+          "subtopic": "die Abteilungen"
+        },
+        {
+          "de": "die Onkologie",
+          "art": "die",
+          "en": "oncology",
+          "pos": "noun",
+          "page": 51,
+          "bboxPct": {
+            "x": 9.22,
+            "y": 85.31,
+            "w": 12.17,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Endokrinologie",
+          "art": "die",
+          "en": "endocrinology",
+          "pos": "noun",
+          "page": 51,
+          "bboxPct": {
+            "x": 23.53,
+            "y": 85.31,
+            "w": 16.42,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Überweisung",
+          "art": "die",
+          "en": "referral",
+          "pos": "noun",
+          "page": 51,
+          "bboxPct": {
+            "x": 41.45,
+            "y": 85.32,
+            "w": 14.8,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Untersuchung",
+          "art": "die",
+          "en": "test",
+          "pos": "noun",
+          "page": 51,
+          "bboxPct": {
+            "x": 63.73,
+            "y": 85.32,
+            "w": 15.61,
+            "h": 3.45
+          },
+          "subtopic": "die Abteilungen"
+        },
+        {
+          "de": "der Facharzt",
+          "art": "der",
+          "en": "specialist",
+          "pos": "noun",
+          "page": 51,
+          "bboxPct": {
+            "x": 80.85,
+            "y": 85.32,
+            "w": 11.11,
+            "h": 3.45
+          },
+          "subtopic": "die Abteilungen"
+        }
+      ]
+    },
+    {
+      "slug": "dentist",
+      "deTitle": "der Zahnarzt",
+      "enTitle": "dentist",
+      "pages": [
+        {
+          "pdfPage": 52,
+          "bookPage": 50,
+          "image": "research/visual-dict/pages/p052.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "das Zahnfleisch",
+          "art": "das",
+          "en": "gum",
+          "pos": "noun",
+          "page": 52,
+          "bboxPct": {
+            "x": 29.6,
+            "y": 14.02,
+            "w": 9.65,
+            "h": 5.18
+          },
+          "subtopic": "der Zahn"
+        },
+        {
+          "de": "der Zahnschmelz",
+          "art": "der",
+          "en": "enamel",
+          "pos": "noun",
+          "page": 52,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 15.87,
+            "w": 7.62,
+            "h": 5.18
+          },
+          "subtopic": "der Zahn"
+        },
+        {
+          "de": "die Behandlungslampe",
+          "art": "die",
+          "en": "reflector",
+          "pos": "noun",
+          "page": 52,
+          "bboxPct": {
+            "x": 50.14,
+            "y": 18.85,
+            "w": 18.26,
+            "h": 3.3
+          },
+          "subtopic": "der Check-up"
+        },
+        {
+          "de": "die Zahnwurzel",
+          "art": "die",
+          "en": "root",
+          "pos": "noun",
+          "page": 52,
+          "bboxPct": {
+            "x": 29.6,
+            "y": 24.0,
+            "w": 9.65,
+            "h": 5.18
+          },
+          "subtopic": "der Zahn"
+        },
+        {
+          "de": "die Sonde",
+          "art": "die",
+          "en": "probe",
+          "pos": "noun",
+          "page": 52,
+          "bboxPct": {
+            "x": 62.92,
+            "y": 23.54,
+            "w": 8.07,
+            "h": 3.3
+          },
+          "subtopic": "der Check-up"
+        },
+        {
+          "de": "der Nerv",
+          "art": "der",
+          "en": "nerve",
+          "pos": "noun",
+          "page": 52,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 25.46,
+            "w": 6.83,
+            "h": 3.3
+          },
+          "subtopic": "der Zahn"
+        },
+        {
+          "de": "die Behandlungsschürze",
+          "art": "die",
+          "en": "apron",
+          "pos": "noun",
+          "page": 52,
+          "bboxPct": {
+            "x": 48.55,
+            "y": 27.92,
+            "w": 19.62,
+            "h": 3.3
+          },
+          "subtopic": "der Check-up"
+        },
+        {
+          "de": "der Schneidezahn",
+          "art": "der",
+          "en": "incisor",
+          "pos": "noun",
+          "page": 52,
+          "bboxPct": {
+            "x": 27.56,
+            "y": 32.01,
+            "w": 11.68,
+            "h": 5.18
+          },
+          "subtopic": "der Zahn"
+        },
+        {
+          "de": "der vordere Backenzahn",
+          "art": "der",
+          "en": "premolar",
+          "pos": "noun",
+          "page": 52,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 33.83,
+            "w": 9.77,
+            "h": 5.18
+          },
+          "subtopic": "der Zahn"
+        },
+        {
+          "de": "der Backenzahn",
+          "art": "der",
+          "en": "molar",
+          "pos": "noun",
+          "page": 52,
+          "bboxPct": {
+            "x": 6.16,
+            "y": 43.53,
+            "w": 6.65,
+            "h": 7.06
+          },
+          "subtopic": "der Zahn"
+        },
+        {
+          "de": "das Speibecken",
+          "art": "das",
+          "en": "sink",
+          "pos": "noun",
+          "page": 52,
+          "bboxPct": {
+            "x": 41.84,
+            "y": 50.73,
+            "w": 12.78,
+            "h": 3.3
+          },
+          "subtopic": "der Check-up"
+        },
+        {
+          "de": "der Patientenstuhl",
+          "art": "der",
+          "en": "dentist’s chair",
+          "pos": "noun",
+          "page": 52,
+          "bboxPct": {
+            "x": 72.67,
+            "y": 50.73,
+            "w": 14.53,
+            "h": 3.3
+          },
+          "subtopic": "der Check-up"
+        },
+        {
+          "de": "der Eckzahn",
+          "art": "der",
+          "en": "canine",
+          "pos": "noun",
+          "page": 52,
+          "bboxPct": {
+            "x": 28.87,
+            "y": 52.16,
+            "w": 9.88,
+            "h": 3.3
+          },
+          "subtopic": "der Zahn"
+        },
+        {
+          "de": "der Zahnbelag",
+          "art": "der",
+          "en": "plaque",
+          "pos": "noun",
+          "page": 52,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 61.83,
+            "w": 12.76,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Bohrer",
+          "art": "der",
+          "en": "drill",
+          "pos": "noun",
+          "page": 52,
+          "bboxPct": {
+            "x": 24.85,
+            "y": 61.84,
+            "w": 9.38,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Karies",
+          "art": "die",
+          "en": "decay",
+          "pos": "noun",
+          "page": 52,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 67.46,
+            "w": 8.78,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Zahnseide",
+          "art": "die",
+          "en": "dental ﬂoss",
+          "pos": "noun",
+          "page": 52,
+          "bboxPct": {
+            "x": 24.85,
+            "y": 67.47,
+            "w": 12.41,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "mit Zahnseidereinigen",
+          "art": null,
+          "en": "floss (v)",
+          "pos": "verb",
+          "page": 52,
+          "bboxPct": {
+            "x": 43.01,
+            "y": 68.25,
+            "w": 13.01,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "bürsten",
+          "art": null,
+          "en": "brush",
+          "pos": "other",
+          "page": 52,
+          "bboxPct": {
+            "x": 63.73,
+            "y": 68.25,
+            "w": 6.69,
+            "h": 3.45
+          },
+          "subtopic": "der Check-up"
+        },
+        {
+          "de": "die Zahnspange",
+          "art": "die",
+          "en": "brace",
+          "pos": "noun",
+          "page": 52,
+          "bboxPct": {
+            "x": 77.84,
+            "y": 68.29,
+            "w": 14.17,
+            "h": 3.45
+          },
+          "subtopic": "der Check-up"
+        },
+        {
+          "de": "die Zahnfüllung",
+          "art": "die",
+          "en": "ﬁlling",
+          "pos": "noun",
+          "page": 52,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 73.09,
+            "w": 13.61,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Extraktion",
+          "art": "die",
+          "en": "extraction",
+          "pos": "noun",
+          "page": 52,
+          "bboxPct": {
+            "x": 24.85,
+            "y": 73.1,
+            "w": 12.16,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Zahnschmerzen",
+          "art": "die",
+          "en": "toothache",
+          "pos": "noun",
+          "page": 52,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 78.72,
+            "w": 14.05,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Krone",
+          "art": "die",
+          "en": "crown",
+          "pos": "noun",
+          "page": 52,
+          "bboxPct": {
+            "x": 24.85,
+            "y": 78.73,
+            "w": 8.46,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Röntgenaufnahme",
+          "art": "die",
+          "en": "dental X-ray",
+          "pos": "noun",
+          "page": 52,
+          "bboxPct": {
+            "x": 44.97,
+            "y": 86.76,
+            "w": 11.46,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Röntgenbild",
+          "art": "das",
+          "en": "X-ray film",
+          "pos": "noun",
+          "page": 52,
+          "bboxPct": {
+            "x": 59.83,
+            "y": 86.76,
+            "w": 14.49,
+            "h": 3.45
+          },
+          "subtopic": "der Check-up"
+        },
+        {
+          "de": "die Zahnprothese",
+          "art": "die",
+          "en": "dentures",
+          "pos": "noun",
+          "page": 52,
+          "bboxPct": {
+            "x": 78.83,
+            "y": 86.76,
+            "w": 12.18,
+            "h": 5.33
+          },
+          "subtopic": "der Check-up"
+        }
+      ]
+    },
+    {
+      "slug": "optometrist",
+      "deTitle": "der Augenoptiker",
+      "enTitle": "optometrist",
+      "pages": [
+        {
+          "pdfPage": 53,
+          "bookPage": 51,
+          "image": "research/visual-dict/pages/p053.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "das Futteral",
+          "art": "das",
+          "en": "case",
+          "pos": "noun",
+          "page": 53,
+          "bboxPct": {
+            "x": 40.43,
+            "y": 12.56,
+            "w": 9.5,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Glas",
+          "art": "das",
+          "en": "lens",
+          "pos": "noun",
+          "page": 53,
+          "bboxPct": {
+            "x": 63.69,
+            "y": 12.56,
+            "w": 6.99,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Brillengestell",
+          "art": "das",
+          "en": "frame",
+          "pos": "noun",
+          "page": 53,
+          "bboxPct": {
+            "x": 79.56,
+            "y": 12.55,
+            "w": 13.65,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Brille",
+          "art": "die",
+          "en": "glasses",
+          "pos": "noun",
+          "page": 53,
+          "bboxPct": {
+            "x": 49.68,
+            "y": 28.18,
+            "w": 7.69,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Sonnenbrille",
+          "art": "die",
+          "en": "sunglasses",
+          "pos": "noun",
+          "page": 53,
+          "bboxPct": {
+            "x": 70.47,
+            "y": 28.18,
+            "w": 14.2,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Reinigungsmittel",
+          "art": "das",
+          "en": "cleaning fluid",
+          "pos": "noun",
+          "page": 53,
+          "bboxPct": {
+            "x": 48.79,
+            "y": 33.94,
+            "w": 16.73,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Desinfektionsmittel",
+          "art": "das",
+          "en": "disinfectant solution",
+          "pos": "noun",
+          "page": 53,
+          "bboxPct": {
+            "x": 43.48,
+            "y": 44.93,
+            "w": 15.21,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Kontaktlinsenbehälter",
+          "art": "der",
+          "en": "lens case",
+          "pos": "noun",
+          "page": 53,
+          "bboxPct": {
+            "x": 76.0,
+            "y": 45.05,
+            "w": 11.33,
+            "h": 7.06
+          }
+        },
+        {
+          "de": "der Sehtest",
+          "art": "der",
+          "en": "eye test",
+          "pos": "noun",
+          "page": 53,
+          "bboxPct": {
+            "x": 14.9,
+            "y": 54.78,
+            "w": 18.19,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "die Kontaktlinsen",
+          "art": "die",
+          "en": "contact lenses",
+          "pos": "noun",
+          "page": 53,
+          "bboxPct": {
+            "x": 54.26,
+            "y": 54.71,
+            "w": 28.75,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "die Sehkraft",
+          "art": "die",
+          "en": "vision",
+          "pos": "noun",
+          "page": 53,
+          "bboxPct": {
+            "x": 62.8,
+            "y": 61.83,
+            "w": 10.61,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Astigmatismus",
+          "art": "der",
+          "en": "astigmatism",
+          "pos": "noun",
+          "page": 53,
+          "bboxPct": {
+            "x": 76.21,
+            "y": 61.83,
+            "w": 16.46,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Augenbraue",
+          "art": "die",
+          "en": "eyebrow",
+          "pos": "noun",
+          "page": 53,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 62.72,
+            "w": 12.59,
+            "h": 3.3
+          },
+          "subtopic": "das Auge"
+        },
+        {
+          "de": "das Lid",
+          "art": "das",
+          "en": "eyelid",
+          "pos": "noun",
+          "page": 53,
+          "bboxPct": {
+            "x": 46.23,
+            "y": 62.5,
+            "w": 5.87,
+            "h": 3.3
+          },
+          "subtopic": "das Auge"
+        },
+        {
+          "de": "die Dioptrie",
+          "art": "die",
+          "en": "diopter",
+          "pos": "noun",
+          "page": 53,
+          "bboxPct": {
+            "x": 62.8,
+            "y": 67.46,
+            "w": 10.19,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Weitsichtigkeit",
+          "art": "die",
+          "en": "farsightedness",
+          "pos": "noun",
+          "page": 53,
+          "bboxPct": {
+            "x": 76.21,
+            "y": 67.46,
+            "w": 16.14,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Wimper",
+          "art": "die",
+          "en": "eyelash",
+          "pos": "noun",
+          "page": 53,
+          "bboxPct": {
+            "x": 45.91,
+            "y": 69.61,
+            "w": 9.09,
+            "h": 3.3
+          },
+          "subtopic": "das Auge"
+        },
+        {
+          "de": "die Pupille",
+          "art": "die",
+          "en": "pupil",
+          "pos": "noun",
+          "page": 53,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 71.05,
+            "w": 8.33,
+            "h": 3.3
+          },
+          "subtopic": "das Auge"
+        },
+        {
+          "de": "die Träne",
+          "art": "die",
+          "en": "tear",
+          "pos": "noun",
+          "page": 53,
+          "bboxPct": {
+            "x": 62.8,
+            "y": 73.09,
+            "w": 8.08,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Kurzsichtigkeit",
+          "art": "die",
+          "en": "nearsightedness",
+          "pos": "noun",
+          "page": 53,
+          "bboxPct": {
+            "x": 76.21,
+            "y": 73.09,
+            "w": 16.25,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Iris",
+          "art": "die",
+          "en": "iris",
+          "pos": "noun",
+          "page": 53,
+          "bboxPct": {
+            "x": 20.88,
+            "y": 76.58,
+            "w": 5.33,
+            "h": 3.3
+          },
+          "subtopic": "das Auge"
+        },
+        {
+          "de": "die Netzhaut",
+          "art": "die",
+          "en": "retina",
+          "pos": "noun",
+          "page": 53,
+          "bboxPct": {
+            "x": 46.59,
+            "y": 78.17,
+            "w": 10.07,
+            "h": 3.3
+          },
+          "subtopic": "das Auge"
+        },
+        {
+          "de": "der graue Star",
+          "art": "der",
+          "en": "cataract",
+          "pos": "noun",
+          "page": 53,
+          "bboxPct": {
+            "x": 62.8,
+            "y": 78.72,
+            "w": 12.14,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "Bifokal-",
+          "art": null,
+          "en": "bifocal",
+          "pos": "noun",
+          "page": 53,
+          "bboxPct": {
+            "x": 76.21,
+            "y": 78.72,
+            "w": 6.8,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Linse",
+          "art": "die",
+          "en": "lens",
+          "pos": "noun",
+          "page": 53,
+          "bboxPct": {
+            "x": 8.16,
+            "y": 81.04,
+            "w": 7.18,
+            "h": 3.3
+          },
+          "subtopic": "das Auge"
+        },
+        {
+          "de": "der Sehnerv",
+          "art": "der",
+          "en": "optic nerve",
+          "pos": "noun",
+          "page": 53,
+          "bboxPct": {
+            "x": 46.86,
+            "y": 86.7,
+            "w": 9.63,
+            "h": 3.3
+          },
+          "subtopic": "das Auge"
+        },
+        {
+          "de": "die Hornhaut",
+          "art": "die",
+          "en": "cornea",
+          "pos": "noun",
+          "page": 53,
+          "bboxPct": {
+            "x": 7.78,
+            "y": 89.58,
+            "w": 10.33,
+            "h": 3.3
+          },
+          "subtopic": "das Auge"
+        }
+      ]
+    },
+    {
+      "slug": "pregnancy",
+      "deTitle": "die Schwangerschaft",
+      "enTitle": "pregnancy",
+      "pages": [
+        {
+          "pdfPage": 54,
+          "bookPage": 52,
+          "image": "research/visual-dict/pages/p054.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "die Plazenta",
+          "art": "die",
+          "en": "placenta",
+          "pos": "noun",
+          "page": 54,
+          "bboxPct": {
+            "x": 68.46,
+            "y": 11.15,
+            "w": 9.79,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Nabelschnur",
+          "art": "die",
+          "en": "umbilical cord",
+          "pos": "noun",
+          "page": 54,
+          "bboxPct": {
+            "x": 53.05,
+            "y": 13.15,
+            "w": 10.27,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Gebärmutterhals",
+          "art": "der",
+          "en": "cervix",
+          "pos": "noun",
+          "page": 54,
+          "bboxPct": {
+            "x": 79.11,
+            "y": 13.56,
+            "w": 13.78,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Schwangerschaftstest",
+          "art": "der",
+          "en": "pregnancy test",
+          "pos": "noun",
+          "page": 54,
+          "bboxPct": {
+            "x": 22.45,
+            "y": 18.34,
+            "w": 23.04,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Ultraschallaufnahme",
+          "art": "die",
+          "en": "scan",
+          "pos": "noun",
+          "page": 54,
+          "bboxPct": {
+            "x": 12.73,
+            "y": 22.8,
+            "w": 19.21,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Gebärmutter",
+          "art": "die",
+          "en": "uterus",
+          "pos": "noun",
+          "page": 54,
+          "bboxPct": {
+            "x": 50.82,
+            "y": 43.93,
+            "w": 10.06,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Ultraschall",
+          "art": "der",
+          "en": "ultrasound",
+          "pos": "noun",
+          "page": 54,
+          "bboxPct": {
+            "x": 15.43,
+            "y": 54.27,
+            "w": 22.96,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "der Fetus",
+          "art": "der",
+          "en": "fetus",
+          "pos": "noun",
+          "page": 54,
+          "bboxPct": {
+            "x": 68.86,
+            "y": 54.28,
+            "w": 13.91,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "der Eisprung",
+          "art": "der",
+          "en": "ovulation",
+          "pos": "noun",
+          "page": 54,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 62.66,
+            "w": 11.25,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "vorgeburtlich",
+          "art": null,
+          "en": "prenatal",
+          "pos": "other",
+          "page": 54,
+          "bboxPct": {
+            "x": 19.93,
+            "y": 62.66,
+            "w": 11.58,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Fruchtwasser",
+          "art": "das",
+          "en": "amniotic ﬂuid",
+          "pos": "noun",
+          "page": 54,
+          "bboxPct": {
+            "x": 32.81,
+            "y": 62.67,
+            "w": 15.68,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Erweiterung",
+          "art": "die",
+          "en": "dilation",
+          "pos": "noun",
+          "page": 54,
+          "bboxPct": {
+            "x": 49.39,
+            "y": 62.67,
+            "w": 13.78,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Naht",
+          "art": "die",
+          "en": "stitches",
+          "pos": "noun",
+          "page": 54,
+          "bboxPct": {
+            "x": 67.66,
+            "y": 62.67,
+            "w": 7.41,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "Steiß-",
+          "art": null,
+          "en": "breech",
+          "pos": "noun",
+          "page": 54,
+          "bboxPct": {
+            "x": 78.72,
+            "y": 62.67,
+            "w": 5.74,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "schwanger",
+          "art": null,
+          "en": "pregnant",
+          "pos": "other",
+          "page": 54,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 68.29,
+            "w": 9.61,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Embryo",
+          "art": "der",
+          "en": "embryo",
+          "pos": "noun",
+          "page": 54,
+          "bboxPct": {
+            "x": 19.93,
+            "y": 68.29,
+            "w": 10.26,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Amniozentese",
+          "art": "die",
+          "en": "amniocentesis",
+          "pos": "noun",
+          "page": 54,
+          "bboxPct": {
+            "x": 32.81,
+            "y": 68.3,
+            "w": 15.68,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Kaiserschnitt",
+          "art": "der",
+          "en": "cesarean section",
+          "pos": "noun",
+          "page": 54,
+          "bboxPct": {
+            "x": 49.39,
+            "y": 68.3,
+            "w": 14.94,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Geburt",
+          "art": "die",
+          "en": "birth",
+          "pos": "noun",
+          "page": 54,
+          "bboxPct": {
+            "x": 67.66,
+            "y": 68.3,
+            "w": 9.31,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "vorzeitig",
+          "art": null,
+          "en": "premature",
+          "pos": "other",
+          "page": 54,
+          "bboxPct": {
+            "x": 78.72,
+            "y": 68.3,
+            "w": 8.34,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Empfängnis",
+          "art": "die",
+          "en": "conception",
+          "pos": "noun",
+          "page": 54,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 73.92,
+            "w": 10.42,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Gebärmutter",
+          "art": "die",
+          "en": "womb",
+          "pos": "noun",
+          "page": 54,
+          "bboxPct": {
+            "x": 19.93,
+            "y": 73.91,
+            "w": 11.12,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Fruchtwassergeht ab",
+          "art": "das",
+          "en": "break water (v)",
+          "pos": "verb",
+          "page": 54,
+          "bboxPct": {
+            "x": 32.81,
+            "y": 73.93,
+            "w": 16.21,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Periduralanästhesie",
+          "art": "die",
+          "en": "epidural",
+          "pos": "noun",
+          "page": 54,
+          "bboxPct": {
+            "x": 49.39,
+            "y": 73.92,
+            "w": 17.36,
+            "h": 5.33
+          }
+        },
+        {
+          "de": "die Entbindung",
+          "art": "die",
+          "en": "delivery",
+          "pos": "noun",
+          "page": 54,
+          "bboxPct": {
+            "x": 67.66,
+            "y": 73.93,
+            "w": 10.1,
+            "h": 5.33
+          }
+        },
+        {
+          "de": "der Gynäkologe",
+          "art": "der",
+          "en": "gynecologist",
+          "pos": "noun",
+          "page": 54,
+          "bboxPct": {
+            "x": 78.72,
+            "y": 73.93,
+            "w": 10.49,
+            "h": 5.33
+          }
+        },
+        {
+          "de": "schwanger",
+          "art": null,
+          "en": "expecting",
+          "pos": "other",
+          "page": 54,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 81.42,
+            "w": 9.61,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Trimester",
+          "art": "das",
+          "en": "trimester",
+          "pos": "noun",
+          "page": 54,
+          "bboxPct": {
+            "x": 19.93,
+            "y": 81.42,
+            "w": 11.91,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Wehe",
+          "art": "die",
+          "en": "contraction",
+          "pos": "noun",
+          "page": 54,
+          "bboxPct": {
+            "x": 32.81,
+            "y": 81.43,
+            "w": 9.19,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Dammschnitt",
+          "art": "der",
+          "en": "episiotomy",
+          "pos": "noun",
+          "page": 54,
+          "bboxPct": {
+            "x": 49.39,
+            "y": 81.43,
+            "w": 15.15,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Fehlgeburt",
+          "art": "die",
+          "en": "miscarriage",
+          "pos": "noun",
+          "page": 54,
+          "bboxPct": {
+            "x": 67.66,
+            "y": 81.43,
+            "w": 9.47,
+            "h": 5.33
+          }
+        },
+        {
+          "de": "der Geburtshelfer",
+          "art": "der",
+          "en": "obstetrician",
+          "pos": "noun",
+          "page": 54,
+          "bboxPct": {
+            "x": 78.72,
+            "y": 81.43,
+            "w": 11.96,
+            "h": 5.33
+          }
+        }
+      ]
+    },
+    {
+      "slug": "childbirth",
+      "deTitle": "die Geburt",
+      "enTitle": "childbirth",
+      "pages": [
+        {
+          "pdfPage": 55,
+          "bookPage": 53,
+          "image": "research/visual-dict/pages/p055.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "die Tropfinfusion",
+          "art": "die",
+          "en": "drip",
+          "pos": "noun",
+          "page": 55,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 13.15,
+            "w": 13.23,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Hebamme",
+          "art": "die",
+          "en": "midwife",
+          "pos": "noun",
+          "page": 55,
+          "bboxPct": {
+            "x": 32.59,
+            "y": 14.48,
+            "w": 11.09,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Monitor",
+          "art": "der",
+          "en": "monitor",
+          "pos": "noun",
+          "page": 55,
+          "bboxPct": {
+            "x": 12.69,
+            "y": 20.11,
+            "w": 9.28,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Katheter",
+          "art": "der",
+          "en": "catheter",
+          "pos": "noun",
+          "page": 55,
+          "bboxPct": {
+            "x": 7.87,
+            "y": 24.06,
+            "w": 6.78,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Brutkasten",
+          "art": "der",
+          "en": "incubator",
+          "pos": "noun",
+          "page": 55,
+          "bboxPct": {
+            "x": 61.58,
+            "y": 30.18,
+            "w": 22.29,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "die Geburt einleiten",
+          "art": "die",
+          "en": "induce labor (v)",
+          "pos": "verb",
+          "page": 55,
+          "bboxPct": {
+            "x": 19.84,
+            "y": 45.39,
+            "w": 17.24,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Geburtsgewicht",
+          "art": "das",
+          "en": "birth weight",
+          "pos": "noun",
+          "page": 55,
+          "bboxPct": {
+            "x": 66.78,
+            "y": 45.39,
+            "w": 17.72,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Geburtszange",
+          "art": "die",
+          "en": "forceps",
+          "pos": "noun",
+          "page": 55,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 50.7,
+            "w": 14.09,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Saugglocke",
+          "art": "die",
+          "en": "suction cup",
+          "pos": "noun",
+          "page": 55,
+          "bboxPct": {
+            "x": 27.41,
+            "y": 50.69,
+            "w": 12.31,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Brustpumpe",
+          "art": "die",
+          "en": "breast pump",
+          "pos": "noun",
+          "page": 55,
+          "bboxPct": {
+            "x": 54.87,
+            "y": 69.86,
+            "w": 14.1,
+            "h": 3.45
+          },
+          "subtopic": "das Stillen"
+        },
+        {
+          "de": "der Stillbüstenhalter",
+          "art": "der",
+          "en": "nursing bra",
+          "pos": "noun",
+          "page": 55,
+          "bboxPct": {
+            "x": 75.39,
+            "y": 69.86,
+            "w": 17.68,
+            "h": 3.45
+          },
+          "subtopic": "das Stillen"
+        },
+        {
+          "de": "die assistierte Entbindung",
+          "art": "die",
+          "en": "assisted delivery",
+          "pos": "noun",
+          "page": 55,
+          "bboxPct": {
+            "x": 17.1,
+            "y": 71.29,
+            "w": 22.91,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Erkennungsetikett",
+          "art": "das",
+          "en": "identity tag",
+          "pos": "noun",
+          "page": 55,
+          "bboxPct": {
+            "x": 19.11,
+            "y": 76.59,
+            "w": 17.81,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "stillen",
+          "art": null,
+          "en": "breastfeed (v)",
+          "pos": "verb",
+          "page": 55,
+          "bboxPct": {
+            "x": 57.18,
+            "y": 88.4,
+            "w": 11.03,
+            "h": 3.45
+          },
+          "subtopic": "das Stillen"
+        },
+        {
+          "de": "die Einlagen",
+          "art": "die",
+          "en": "pads",
+          "pos": "noun",
+          "page": 55,
+          "bboxPct": {
+            "x": 79.08,
+            "y": 88.4,
+            "w": 10.79,
+            "h": 3.45
+          },
+          "subtopic": "das Stillen"
+        },
+        {
+          "de": "das Neugeborene",
+          "art": "das",
+          "en": "newborn baby",
+          "pos": "noun",
+          "page": 55,
+          "bboxPct": {
+            "x": 20.79,
+            "y": 90.46,
+            "w": 15.61,
+            "h": 3.45
+          }
+        }
+      ]
+    },
+    {
+      "slug": "alternative-therapy",
+      "deTitle": "die Alternativtherapien",
+      "enTitle": "alternative therapy",
+      "pages": [
+        {
+          "pdfPage": 56,
+          "bookPage": 54,
+          "image": "research/visual-dict/pages/p056.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 57,
+          "bookPage": 55,
+          "image": "research/visual-dict/pages/p057.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "das T-Shirt",
+          "art": "das",
+          "en": "t-shirt",
+          "pos": "noun",
+          "page": 56,
+          "bboxPct": {
+            "x": 29.31,
+            "y": 13.41,
+            "w": 8.58,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Massage",
+          "art": "die",
+          "en": "massage",
+          "pos": "noun",
+          "page": 56,
+          "bboxPct": {
+            "x": 77.1,
+            "y": 31.17,
+            "w": 11.21,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Matte",
+          "art": "die",
+          "en": "mat",
+          "pos": "noun",
+          "page": 56,
+          "bboxPct": {
+            "x": 6.14,
+            "y": 42.46,
+            "w": 7.53,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Shiatsu",
+          "art": "das",
+          "en": "shiatsu",
+          "pos": "noun",
+          "page": 56,
+          "bboxPct": {
+            "x": 77.59,
+            "y": 55.38,
+            "w": 10.33,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Yoga",
+          "art": "das",
+          "en": "yoga",
+          "pos": "noun",
+          "page": 56,
+          "bboxPct": {
+            "x": 6.29,
+            "y": 64.29,
+            "w": 13.71,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "die Chiropraktik",
+          "art": "die",
+          "en": "chiropractic",
+          "pos": "noun",
+          "page": 56,
+          "bboxPct": {
+            "x": 8.79,
+            "y": 89.83,
+            "w": 13.95,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Osteopathie",
+          "art": "die",
+          "en": "osteopathy",
+          "pos": "noun",
+          "page": 56,
+          "bboxPct": {
+            "x": 31.09,
+            "y": 89.83,
+            "w": 13.96,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Reflexzonenmassage",
+          "art": "die",
+          "en": "reflexology",
+          "pos": "noun",
+          "page": 56,
+          "bboxPct": {
+            "x": 48.64,
+            "y": 89.82,
+            "w": 21.22,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Meditation",
+          "art": "die",
+          "en": "meditation",
+          "pos": "noun",
+          "page": 56,
+          "bboxPct": {
+            "x": 76.43,
+            "y": 89.83,
+            "w": 12.62,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Berater",
+          "art": "der",
+          "en": "counselor",
+          "pos": "noun",
+          "page": 57,
+          "bboxPct": {
+            "x": 8.1,
+            "y": 6.97,
+            "w": 8.99,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Reiki",
+          "art": "das",
+          "en": "reiki",
+          "pos": "noun",
+          "page": 57,
+          "bboxPct": {
+            "x": 57.87,
+            "y": 22.79,
+            "w": 8.12,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Akupunktur",
+          "art": "die",
+          "en": "acupuncture",
+          "pos": "noun",
+          "page": 57,
+          "bboxPct": {
+            "x": 77.54,
+            "y": 22.8,
+            "w": 13.39,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Gruppentherapie",
+          "art": "die",
+          "en": "group therapy",
+          "pos": "noun",
+          "page": 57,
+          "bboxPct": {
+            "x": 20.95,
+            "y": 45.6,
+            "w": 18.11,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Ayurveda",
+          "art": "das",
+          "en": "ayurveda",
+          "pos": "noun",
+          "page": 57,
+          "bboxPct": {
+            "x": 55.93,
+            "y": 45.62,
+            "w": 12.02,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Hypnotherapie",
+          "art": "die",
+          "en": "hypnotherapy",
+          "pos": "noun",
+          "page": 57,
+          "bboxPct": {
+            "x": 76.18,
+            "y": 45.61,
+            "w": 16.18,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die ätherischen Öle",
+          "art": "die",
+          "en": "essential oils",
+          "pos": "noun",
+          "page": 57,
+          "bboxPct": {
+            "x": 26.5,
+            "y": 50.98,
+            "w": 15.41,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Kräuterheilkunde",
+          "art": "die",
+          "en": "herbalism",
+          "pos": "noun",
+          "page": 57,
+          "bboxPct": {
+            "x": 8.2,
+            "y": 68.43,
+            "w": 18.22,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Aromatherapie",
+          "art": "die",
+          "en": "aromatherapy",
+          "pos": "noun",
+          "page": 57,
+          "bboxPct": {
+            "x": 32.0,
+            "y": 68.43,
+            "w": 16.17,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Homöopathie",
+          "art": "die",
+          "en": "homeopathy",
+          "pos": "noun",
+          "page": 57,
+          "bboxPct": {
+            "x": 54.76,
+            "y": 68.43,
+            "w": 15.12,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Akupressur",
+          "art": "die",
+          "en": "acupressure",
+          "pos": "noun",
+          "page": 57,
+          "bboxPct": {
+            "x": 77.64,
+            "y": 68.43,
+            "w": 13.22,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Therapeutin",
+          "art": "die",
+          "en": "therapist",
+          "pos": "noun",
+          "page": 57,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 73.06,
+            "w": 12.43,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Kristalltherapie",
+          "art": "die",
+          "en": "crystal healing",
+          "pos": "noun",
+          "page": 57,
+          "bboxPct": {
+            "x": 38.12,
+            "y": 79.64,
+            "w": 13.2,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Naturheilkunde",
+          "art": "die",
+          "en": "naturopathy",
+          "pos": "noun",
+          "page": 57,
+          "bboxPct": {
+            "x": 53.46,
+            "y": 79.63,
+            "w": 13.31,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Entspannung",
+          "art": "die",
+          "en": "relaxation",
+          "pos": "noun",
+          "page": 57,
+          "bboxPct": {
+            "x": 68.98,
+            "y": 79.64,
+            "w": 11.62,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Heilkraut",
+          "art": "das",
+          "en": "herb",
+          "pos": "noun",
+          "page": 57,
+          "bboxPct": {
+            "x": 82.78,
+            "y": 79.64,
+            "w": 7.82,
+            "h": 5.33
+          }
+        },
+        {
+          "de": "die Wasserbehandlung",
+          "art": "die",
+          "en": "hydrotherapy",
+          "pos": "noun",
+          "page": 57,
+          "bboxPct": {
+            "x": 38.12,
+            "y": 87.14,
+            "w": 12.48,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Feng Shui",
+          "art": "das",
+          "en": "feng shui",
+          "pos": "noun",
+          "page": 57,
+          "bboxPct": {
+            "x": 53.46,
+            "y": 87.14,
+            "w": 12.64,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Stress",
+          "art": "der",
+          "en": "stress",
+          "pos": "noun",
+          "page": 57,
+          "bboxPct": {
+            "x": 68.98,
+            "y": 87.14,
+            "w": 8.99,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Ergänzung",
+          "art": "die",
+          "en": "supplement",
+          "pos": "noun",
+          "page": 57,
+          "bboxPct": {
+            "x": 82.78,
+            "y": 87.14,
+            "w": 9.61,
+            "h": 5.33
+          }
+        },
+        {
+          "de": "die Psychotherapie",
+          "art": "die",
+          "en": "psychotherapy",
+          "pos": "noun",
+          "page": 57,
+          "bboxPct": {
+            "x": 10.37,
+            "y": 89.82,
+            "w": 16.95,
+            "h": 3.45
+          }
+        }
+      ]
+    }
+  ]
+}

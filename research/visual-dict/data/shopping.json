@@ -1,0 +1,3171 @@
+{
+  "slug": "shopping",
+  "enTitle": "Shopping",
+  "deTitle": "der Einkauf",
+  "icon": "🛒",
+  "a1Priority": "core",
+  "topics": [
+    {
+      "slug": "shopping-center",
+      "deTitle": "das Einkaufszentrum",
+      "enTitle": "shopping center",
+      "pages": [
+        {
+          "pdfPage": 106,
+          "bookPage": 104,
+          "image": "research/visual-dict/pages/p106.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "das Atrium",
+          "art": "das",
+          "en": "atrium",
+          "pos": "noun",
+          "page": 106,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 13.51,
+            "w": 8.64,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die zweite Etage",
+          "art": "die",
+          "en": "third floor",
+          "pos": "noun",
+          "page": 106,
+          "bboxPct": {
+            "x": 84.25,
+            "y": 17.06,
+            "w": 8.52,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "das Schild",
+          "art": "das",
+          "en": "sign",
+          "pos": "noun",
+          "page": 106,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 24.9,
+            "w": 8.36,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die erste Etage",
+          "art": "die",
+          "en": "second floor",
+          "pos": "noun",
+          "page": 106,
+          "bboxPct": {
+            "x": 85.37,
+            "y": 25.0,
+            "w": 7.4,
+            "h": 7.06
+          }
+        },
+        {
+          "de": "die Rolltreppe",
+          "art": "die",
+          "en": "escalator",
+          "pos": "noun",
+          "page": 106,
+          "bboxPct": {
+            "x": 81.14,
+            "y": 38.0,
+            "w": 11.16,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Fahrstuhl",
+          "art": "der",
+          "en": "elevator",
+          "pos": "noun",
+          "page": 106,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 44.89,
+            "w": 7.42,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "das Erdgeschoss",
+          "art": "das",
+          "en": "ground floor",
+          "pos": "noun",
+          "page": 106,
+          "bboxPct": {
+            "x": 82.01,
+            "y": 45.48,
+            "w": 10.8,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Kunde",
+          "art": "der",
+          "en": "customer",
+          "pos": "noun",
+          "page": 106,
+          "bboxPct": {
+            "x": 84.01,
+            "y": 55.42,
+            "w": 8.29,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Kinderabteilung",
+          "art": "die",
+          "en": "children’s department",
+          "pos": "noun",
+          "page": 106,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 71.1,
+            "w": 17.6,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Kundendienst",
+          "art": "der",
+          "en": "customer services",
+          "pos": "noun",
+          "page": 106,
+          "bboxPct": {
+            "x": 30.95,
+            "y": 71.07,
+            "w": 15.57,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Anprobe",
+          "art": "die",
+          "en": "changing rooms",
+          "pos": "noun",
+          "page": 106,
+          "bboxPct": {
+            "x": 51.43,
+            "y": 71.08,
+            "w": 13.2,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "Was kostet das?",
+          "art": null,
+          "en": "How much is this?",
+          "pos": "phrase",
+          "page": 106,
+          "bboxPct": {
+            "x": 73.39,
+            "y": 71.08,
+            "w": 15.13,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Gepäckabteilung",
+          "art": "die",
+          "en": "luggage department",
+          "pos": "noun",
+          "page": 106,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 76.73,
+            "w": 18.18,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Anzeigetafel",
+          "art": "die",
+          "en": "store directory",
+          "pos": "noun",
+          "page": 106,
+          "bboxPct": {
+            "x": 30.95,
+            "y": 76.7,
+            "w": 14.07,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Wickelraum",
+          "art": "der",
+          "en": "baby-changing facilities",
+          "pos": "noun",
+          "page": 106,
+          "bboxPct": {
+            "x": 51.43,
+            "y": 76.7,
+            "w": 19.11,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "Kann ich das umtauschen?",
+          "art": null,
+          "en": "May I exchange this?",
+          "pos": "phrase",
+          "page": 106,
+          "bboxPct": {
+            "x": 73.39,
+            "y": 76.71,
+            "w": 17.28,
+            "h": 5.33
+          }
+        },
+        {
+          "de": "die Schuhabteilung",
+          "art": "die",
+          "en": "shoe department",
+          "pos": "noun",
+          "page": 106,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 82.36,
+            "w": 16.95,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Verkäufer",
+          "art": "der",
+          "en": "sales clerk",
+          "pos": "noun",
+          "page": 106,
+          "bboxPct": {
+            "x": 30.95,
+            "y": 82.33,
+            "w": 11.74,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Toiletten",
+          "art": "die",
+          "en": "restrooms",
+          "pos": "noun",
+          "page": 106,
+          "bboxPct": {
+            "x": 51.43,
+            "y": 82.33,
+            "w": 10.68,
+            "h": 3.45
+          }
+        }
+      ]
+    },
+    {
+      "slug": "department-store",
+      "deTitle": "das Kaufhaus",
+      "enTitle": "department store",
+      "pages": [
+        {
+          "pdfPage": 107,
+          "bookPage": 105,
+          "image": "research/visual-dict/pages/p107.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "die Herrenbekleidung",
+          "art": "die",
+          "en": "menswear",
+          "pos": "noun",
+          "page": 107,
+          "bboxPct": {
+            "x": 9.53,
+            "y": 23.47,
+            "w": 15.56,
+            "h": 5.33
+          },
+          "subtopic": "das Kaufhaus"
+        },
+        {
+          "de": "die Damenoberbekleidung",
+          "art": "die",
+          "en": "women’s clothing",
+          "pos": "noun",
+          "page": 107,
+          "bboxPct": {
+            "x": 29.65,
+            "y": 23.47,
+            "w": 19.92,
+            "h": 5.33
+          },
+          "subtopic": "das Kaufhaus"
+        },
+        {
+          "de": "die Damenwäsche",
+          "art": "die",
+          "en": "lingerie",
+          "pos": "noun",
+          "page": 107,
+          "bboxPct": {
+            "x": 55.46,
+            "y": 23.48,
+            "w": 12.95,
+            "h": 5.33
+          },
+          "subtopic": "das Kaufhaus"
+        },
+        {
+          "de": "die Parfümerie",
+          "art": "die",
+          "en": "perfume",
+          "pos": "noun",
+          "page": 107,
+          "bboxPct": {
+            "x": 79.44,
+            "y": 23.48,
+            "w": 9.57,
+            "h": 5.33
+          },
+          "subtopic": "das Kaufhaus"
+        },
+        {
+          "de": "die Schönheitspflege",
+          "art": "die",
+          "en": "beauty",
+          "pos": "noun",
+          "page": 107,
+          "bboxPct": {
+            "x": 8.02,
+            "y": 45.61,
+            "w": 18.54,
+            "h": 3.45
+          },
+          "subtopic": "das Kaufhaus"
+        },
+        {
+          "de": "die Wäsche",
+          "art": "die",
+          "en": "linen",
+          "pos": "noun",
+          "page": 107,
+          "bboxPct": {
+            "x": 34.52,
+            "y": 45.62,
+            "w": 10.24,
+            "h": 3.45
+          },
+          "subtopic": "das Kaufhaus"
+        },
+        {
+          "de": "die Möbel",
+          "art": "die",
+          "en": "home furnishings",
+          "pos": "noun",
+          "page": 107,
+          "bboxPct": {
+            "x": 54.91,
+            "y": 45.61,
+            "w": 14.02,
+            "h": 3.45
+          },
+          "subtopic": "das Kaufhaus"
+        },
+        {
+          "de": "die Kurzwaren",
+          "art": "die",
+          "en": "notions",
+          "pos": "noun",
+          "page": 107,
+          "bboxPct": {
+            "x": 77.94,
+            "y": 45.62,
+            "w": 12.58,
+            "h": 3.45
+          },
+          "subtopic": "das Kaufhaus"
+        },
+        {
+          "de": "die Küchengeräte",
+          "art": "die",
+          "en": "kitchenware",
+          "pos": "noun",
+          "page": 107,
+          "bboxPct": {
+            "x": 9.54,
+            "y": 68.43,
+            "w": 15.54,
+            "h": 3.45
+          },
+          "subtopic": "das Kaufhaus"
+        },
+        {
+          "de": "das Porzellan",
+          "art": "das",
+          "en": "china",
+          "pos": "noun",
+          "page": 107,
+          "bboxPct": {
+            "x": 33.66,
+            "y": 68.43,
+            "w": 11.92,
+            "h": 3.45
+          },
+          "subtopic": "das Kaufhaus"
+        },
+        {
+          "de": "die Elektroartikel",
+          "art": "die",
+          "en": "electrical goods",
+          "pos": "noun",
+          "page": 107,
+          "bboxPct": {
+            "x": 54.6,
+            "y": 68.43,
+            "w": 14.73,
+            "h": 3.45
+          },
+          "subtopic": "das Kaufhaus"
+        },
+        {
+          "de": "die Lampen",
+          "art": "die",
+          "en": "lighting",
+          "pos": "noun",
+          "page": 107,
+          "bboxPct": {
+            "x": 79.05,
+            "y": 68.43,
+            "w": 10.36,
+            "h": 3.45
+          },
+          "subtopic": "das Kaufhaus"
+        },
+        {
+          "de": "die Sportartikel",
+          "art": "die",
+          "en": "sports",
+          "pos": "noun",
+          "page": 107,
+          "bboxPct": {
+            "x": 10.6,
+            "y": 89.82,
+            "w": 13.43,
+            "h": 3.45
+          },
+          "subtopic": "das Kaufhaus"
+        },
+        {
+          "de": "die Spielwaren",
+          "art": "die",
+          "en": "toys",
+          "pos": "noun",
+          "page": 107,
+          "bboxPct": {
+            "x": 33.15,
+            "y": 89.82,
+            "w": 12.94,
+            "h": 3.45
+          },
+          "subtopic": "das Kaufhaus"
+        },
+        {
+          "de": "die Schreibwaren",
+          "art": "die",
+          "en": "stationery",
+          "pos": "noun",
+          "page": 107,
+          "bboxPct": {
+            "x": 54.3,
+            "y": 89.82,
+            "w": 15.26,
+            "h": 3.45
+          },
+          "subtopic": "das Kaufhaus"
+        },
+        {
+          "de": "die Lebensmittelabteilung",
+          "art": "die",
+          "en": "food",
+          "pos": "noun",
+          "page": 107,
+          "bboxPct": {
+            "x": 72.93,
+            "y": 89.82,
+            "w": 21.8,
+            "h": 3.45
+          },
+          "subtopic": "das Kaufhaus"
+        }
+      ]
+    },
+    {
+      "slug": "supermarket",
+      "deTitle": "der Supermarkt",
+      "enTitle": "supermarket",
+      "pages": [
+        {
+          "pdfPage": 108,
+          "bookPage": 106,
+          "image": "research/visual-dict/pages/p108.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 109,
+          "bookPage": 107,
+          "image": "research/visual-dict/pages/p109.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "das Laufband",
+          "art": "das",
+          "en": "conveyer belt",
+          "pos": "noun",
+          "page": 108,
+          "bboxPct": {
+            "x": 40.25,
+            "y": 11.24,
+            "w": 10.93,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Kassierer",
+          "art": "der",
+          "en": "checker",
+          "pos": "noun",
+          "page": 108,
+          "bboxPct": {
+            "x": 62.55,
+            "y": 11.32,
+            "w": 10.56,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Angebote",
+          "art": "die",
+          "en": "specials",
+          "pos": "noun",
+          "page": 108,
+          "bboxPct": {
+            "x": 77.97,
+            "y": 10.35,
+            "w": 7.7,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "das Warenregal",
+          "art": "das",
+          "en": "shelf",
+          "pos": "noun",
+          "page": 108,
+          "bboxPct": {
+            "x": 24.88,
+            "y": 12.43,
+            "w": 9.43,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Gang",
+          "art": "der",
+          "en": "aisle",
+          "pos": "noun",
+          "page": 108,
+          "bboxPct": {
+            "x": 6.63,
+            "y": 14.06,
+            "w": 7.4,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Kasse",
+          "art": "die",
+          "en": "checkout",
+          "pos": "noun",
+          "page": 108,
+          "bboxPct": {
+            "x": 6.18,
+            "y": 59.77,
+            "w": 17.79,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "die Einkaufstasche",
+          "art": "die",
+          "en": "shopping bag",
+          "pos": "noun",
+          "page": 108,
+          "bboxPct": {
+            "x": 80.2,
+            "y": 60.58,
+            "w": 12.58,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Kunde",
+          "art": "der",
+          "en": "customer",
+          "pos": "noun",
+          "page": 108,
+          "bboxPct": {
+            "x": 42.2,
+            "y": 61.07,
+            "w": 8.29,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Kasse",
+          "art": "die",
+          "en": "cash register",
+          "pos": "noun",
+          "page": 108,
+          "bboxPct": {
+            "x": 59.64,
+            "y": 61.03,
+            "w": 9.5,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Lebensmittel",
+          "art": "die",
+          "en": "groceries",
+          "pos": "noun",
+          "page": 108,
+          "bboxPct": {
+            "x": 43.92,
+            "y": 67.84,
+            "w": 10.73,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Henkel",
+          "art": "der",
+          "en": "handle",
+          "pos": "noun",
+          "page": 108,
+          "bboxPct": {
+            "x": 60.53,
+            "y": 68.26,
+            "w": 8.61,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Strichkode",
+          "art": "der",
+          "en": "bar code",
+          "pos": "noun",
+          "page": 108,
+          "bboxPct": {
+            "x": 75.68,
+            "y": 74.14,
+            "w": 12.97,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Einkaufswagen",
+          "art": "der",
+          "en": "cart",
+          "pos": "noun",
+          "page": 108,
+          "bboxPct": {
+            "x": 14.09,
+            "y": 90.84,
+            "w": 16.78,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Einkaufskorb",
+          "art": "der",
+          "en": "basket",
+          "pos": "noun",
+          "page": 108,
+          "bboxPct": {
+            "x": 47.97,
+            "y": 90.85,
+            "w": 14.94,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Scanner",
+          "art": "der",
+          "en": "scanner",
+          "pos": "noun",
+          "page": 108,
+          "bboxPct": {
+            "x": 77.03,
+            "y": 90.82,
+            "w": 10.72,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Backwaren",
+          "art": "die",
+          "en": "bakery",
+          "pos": "noun",
+          "page": 109,
+          "bboxPct": {
+            "x": 8.92,
+            "y": 21.37,
+            "w": 13.04,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Milchprodukte",
+          "art": "die",
+          "en": "dairy",
+          "pos": "noun",
+          "page": 109,
+          "bboxPct": {
+            "x": 26.9,
+            "y": 21.36,
+            "w": 12.63,
+            "h": 5.33
+          }
+        },
+        {
+          "de": "die Getreideflocken",
+          "art": "die",
+          "en": "cereals",
+          "pos": "noun",
+          "page": 109,
+          "bboxPct": {
+            "x": 43.76,
+            "y": 21.37,
+            "w": 13.91,
+            "h": 5.33
+          }
+        },
+        {
+          "de": "die Konserven",
+          "art": "die",
+          "en": "canned food",
+          "pos": "noun",
+          "page": 109,
+          "bboxPct": {
+            "x": 62.3,
+            "y": 21.37,
+            "w": 12.62,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Süßwaren",
+          "art": "die",
+          "en": "confectionery",
+          "pos": "noun",
+          "page": 109,
+          "bboxPct": {
+            "x": 80.46,
+            "y": 21.37,
+            "w": 11.98,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Gemüse",
+          "art": "das",
+          "en": "vegetables",
+          "pos": "noun",
+          "page": 109,
+          "bboxPct": {
+            "x": 9.57,
+            "y": 42.76,
+            "w": 11.07,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Obst",
+          "art": "das",
+          "en": "fruit",
+          "pos": "noun",
+          "page": 109,
+          "bboxPct": {
+            "x": 28.91,
+            "y": 42.75,
+            "w": 8.01,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Fleisch und das Geflügel",
+          "art": "das",
+          "en": "meat and poultry",
+          "pos": "noun",
+          "page": 109,
+          "bboxPct": {
+            "x": 43.8,
+            "y": 42.76,
+            "w": 14.47,
+            "h": 5.33
+          }
+        },
+        {
+          "de": "der Fisch",
+          "art": "der",
+          "en": "fish",
+          "pos": "noun",
+          "page": 109,
+          "bboxPct": {
+            "x": 64.52,
+            "y": 42.76,
+            "w": 8.19,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Feinkost",
+          "art": "die",
+          "en": "deli",
+          "pos": "noun",
+          "page": 109,
+          "bboxPct": {
+            "x": 81.08,
+            "y": 42.76,
+            "w": 10.75,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Gefrierware",
+          "art": "die",
+          "en": "frozen food",
+          "pos": "noun",
+          "page": 109,
+          "bboxPct": {
+            "x": 8.38,
+            "y": 65.58,
+            "w": 13.43,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Fertiggerichte",
+          "art": "die",
+          "en": "convenience food",
+          "pos": "noun",
+          "page": 109,
+          "bboxPct": {
+            "x": 25.29,
+            "y": 65.58,
+            "w": 15.47,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Getränke",
+          "art": "die",
+          "en": "drinks",
+          "pos": "noun",
+          "page": 109,
+          "bboxPct": {
+            "x": 45.16,
+            "y": 65.57,
+            "w": 11.28,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Haushaltswaren",
+          "art": "die",
+          "en": "household products",
+          "pos": "noun",
+          "page": 109,
+          "bboxPct": {
+            "x": 60.8,
+            "y": 65.58,
+            "w": 16.38,
+            "h": 5.33
+          }
+        },
+        {
+          "de": "die Toilettenartikel",
+          "art": "die",
+          "en": "toiletries",
+          "pos": "noun",
+          "page": 109,
+          "bboxPct": {
+            "x": 80.35,
+            "y": 65.57,
+            "w": 12.77,
+            "h": 5.33
+          }
+        },
+        {
+          "de": "die Babyprodukte",
+          "art": "die",
+          "en": "baby products",
+          "pos": "noun",
+          "page": 109,
+          "bboxPct": {
+            "x": 8.88,
+            "y": 86.97,
+            "w": 12.42,
+            "h": 5.33
+          }
+        },
+        {
+          "de": "die Elektroartikel",
+          "art": "die",
+          "en": "electrical goods",
+          "pos": "noun",
+          "page": 109,
+          "bboxPct": {
+            "x": 26.0,
+            "y": 86.97,
+            "w": 14.73,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Tierfutter",
+          "art": "das",
+          "en": "pet food",
+          "pos": "noun",
+          "page": 109,
+          "bboxPct": {
+            "x": 45.15,
+            "y": 86.97,
+            "w": 11.78,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Zeitschriften",
+          "art": "die",
+          "en": "magazines",
+          "pos": "noun",
+          "page": 109,
+          "bboxPct": {
+            "x": 65.25,
+            "y": 89.75,
+            "w": 24.58,
+            "h": 1.58
+          }
+        }
+      ]
+    },
+    {
+      "slug": "pharmacy",
+      "deTitle": "die Apotheke",
+      "enTitle": "pharmacy",
+      "pages": [
+        {
+          "pdfPage": 110,
+          "bookPage": 108,
+          "image": "research/visual-dict/pages/p110.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 111,
+          "bookPage": 109,
+          "image": "research/visual-dict/pages/p111.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "die Zahnpflege",
+          "art": "die",
+          "en": "dental care",
+          "pos": "noun",
+          "page": 110,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 11.21,
+            "w": 11.89,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Monatshygiene",
+          "art": "die",
+          "en": "feminine hygiene",
+          "pos": "noun",
+          "page": 110,
+          "bboxPct": {
+            "x": 21.97,
+            "y": 10.85,
+            "w": 10.04,
+            "h": 7.06
+          }
+        },
+        {
+          "de": "die Deos",
+          "art": "die",
+          "en": "deodorants",
+          "pos": "noun",
+          "page": 110,
+          "bboxPct": {
+            "x": 42.53,
+            "y": 11.21,
+            "w": 8.47,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Vitamintabletten",
+          "art": "die",
+          "en": "vitamins",
+          "pos": "noun",
+          "page": 110,
+          "bboxPct": {
+            "x": 57.22,
+            "y": 10.73,
+            "w": 13.42,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "die Apotheke",
+          "art": "die",
+          "en": "pharmacy",
+          "pos": "noun",
+          "page": 110,
+          "bboxPct": {
+            "x": 78.91,
+            "y": 11.18,
+            "w": 10.55,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Apotheker",
+          "art": "der",
+          "en": "pharmacist",
+          "pos": "noun",
+          "page": 110,
+          "bboxPct": {
+            "x": 78.27,
+            "y": 19.69,
+            "w": 11.35,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Hustenmedikament",
+          "art": "das",
+          "en": "cough medicine",
+          "pos": "noun",
+          "page": 110,
+          "bboxPct": {
+            "x": 76.88,
+            "y": 27.89,
+            "w": 15.91,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "das Kräuterheilmittel",
+          "art": "das",
+          "en": "herbal remedies",
+          "pos": "noun",
+          "page": 110,
+          "bboxPct": {
+            "x": 75.77,
+            "y": 37.77,
+            "w": 16.48,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Hautpflege",
+          "art": "die",
+          "en": "skin care",
+          "pos": "noun",
+          "page": 110,
+          "bboxPct": {
+            "x": 80.67,
+            "y": 47.72,
+            "w": 11.64,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die After-Sun-Lotion",
+          "art": "die",
+          "en": "aftersun",
+          "pos": "noun",
+          "page": 110,
+          "bboxPct": {
+            "x": 22.11,
+            "y": 57.49,
+            "w": 8.75,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "die Sonnenschutzcreme",
+          "art": "die",
+          "en": "sunscreen",
+          "pos": "noun",
+          "page": 110,
+          "bboxPct": {
+            "x": 5.59,
+            "y": 71.29,
+            "w": 21.2,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Sonnenblock",
+          "art": "der",
+          "en": "sunblock",
+          "pos": "noun",
+          "page": 110,
+          "bboxPct": {
+            "x": 29.17,
+            "y": 71.29,
+            "w": 14.98,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Insektenschutzmittel",
+          "art": "das",
+          "en": "insect repellent",
+          "pos": "noun",
+          "page": 110,
+          "bboxPct": {
+            "x": 50.07,
+            "y": 71.29,
+            "w": 18.16,
+            "h": 5.33
+          }
+        },
+        {
+          "de": "das Reinigungstuch",
+          "art": "das",
+          "en": "wet wipe",
+          "pos": "noun",
+          "page": 110,
+          "bboxPct": {
+            "x": 73.95,
+            "y": 71.29,
+            "w": 17.48,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Papiertaschentuch",
+          "art": "das",
+          "en": "tissue",
+          "pos": "noun",
+          "page": 110,
+          "bboxPct": {
+            "x": 6.12,
+            "y": 89.83,
+            "w": 20.3,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Damenbinde",
+          "art": "die",
+          "en": "sanitary napkin",
+          "pos": "noun",
+          "page": 110,
+          "bboxPct": {
+            "x": 30.82,
+            "y": 89.82,
+            "w": 14.41,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Tampon",
+          "art": "der",
+          "en": "tampon",
+          "pos": "noun",
+          "page": 110,
+          "bboxPct": {
+            "x": 55.12,
+            "y": 89.83,
+            "w": 10.49,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Slipeinlage",
+          "art": "die",
+          "en": "panty liner",
+          "pos": "noun",
+          "page": 110,
+          "bboxPct": {
+            "x": 76.27,
+            "y": 89.82,
+            "w": 12.87,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Gebrauchsanweisung",
+          "art": "die",
+          "en": "instructions",
+          "pos": "noun",
+          "page": 111,
+          "bboxPct": {
+            "x": 70.67,
+            "y": 6.93,
+            "w": 12.73,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Messlöffel",
+          "art": "der",
+          "en": "measuring spoon",
+          "pos": "noun",
+          "page": 111,
+          "bboxPct": {
+            "x": 44.72,
+            "y": 8.52,
+            "w": 12.87,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Kapsel",
+          "art": "die",
+          "en": "capsule",
+          "pos": "noun",
+          "page": 111,
+          "bboxPct": {
+            "x": 12.7,
+            "y": 21.37,
+            "w": 9.28,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Pille",
+          "art": "die",
+          "en": "pill",
+          "pos": "noun",
+          "page": 111,
+          "bboxPct": {
+            "x": 34.27,
+            "y": 21.37,
+            "w": 6.95,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Saft",
+          "art": "der",
+          "en": "syrup",
+          "pos": "noun",
+          "page": 111,
+          "bboxPct": {
+            "x": 59.94,
+            "y": 21.37,
+            "w": 6.99,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Inhalierstift",
+          "art": "der",
+          "en": "inhaler",
+          "pos": "noun",
+          "page": 111,
+          "bboxPct": {
+            "x": 77.55,
+            "y": 21.37,
+            "w": 13.17,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Creme",
+          "art": "die",
+          "en": "cream",
+          "pos": "noun",
+          "page": 111,
+          "bboxPct": {
+            "x": 12.8,
+            "y": 33.57,
+            "w": 9.03,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Salbe",
+          "art": "die",
+          "en": "ointment",
+          "pos": "noun",
+          "page": 111,
+          "bboxPct": {
+            "x": 35.44,
+            "y": 33.56,
+            "w": 8.22,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Gel",
+          "art": "das",
+          "en": "gel",
+          "pos": "noun",
+          "page": 111,
+          "bboxPct": {
+            "x": 58.55,
+            "y": 33.56,
+            "w": 6.74,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Zäpfchen",
+          "art": "das",
+          "en": "suppository",
+          "pos": "noun",
+          "page": 111,
+          "bboxPct": {
+            "x": 78.33,
+            "y": 34.21,
+            "w": 12.09,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Tropfer",
+          "art": "der",
+          "en": "dropper",
+          "pos": "noun",
+          "page": 111,
+          "bboxPct": {
+            "x": 24.01,
+            "y": 40.06,
+            "w": 8.74,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Nadel",
+          "art": "die",
+          "en": "needle",
+          "pos": "noun",
+          "page": 111,
+          "bboxPct": {
+            "x": 47.75,
+            "y": 42.6,
+            "w": 7.56,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Tropfen",
+          "art": "die",
+          "en": "drops",
+          "pos": "noun",
+          "page": 111,
+          "bboxPct": {
+            "x": 11.46,
+            "y": 52.74,
+            "w": 9.87,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Spritze",
+          "art": "die",
+          "en": "syringe",
+          "pos": "noun",
+          "page": 111,
+          "bboxPct": {
+            "x": 34.14,
+            "y": 52.74,
+            "w": 9.42,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Spray",
+          "art": "der",
+          "en": "spray",
+          "pos": "noun",
+          "page": 111,
+          "bboxPct": {
+            "x": 58.56,
+            "y": 52.74,
+            "w": 8.57,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Puder",
+          "art": "der",
+          "en": "powder",
+          "pos": "noun",
+          "page": 111,
+          "bboxPct": {
+            "x": 80.23,
+            "y": 52.75,
+            "w": 8.71,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Eisen",
+          "art": "das",
+          "en": "iron",
+          "pos": "noun",
+          "page": 111,
+          "bboxPct": {
+            "x": 9.23,
+            "y": 62.55,
+            "w": 8.57,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Multivitaminmittel",
+          "art": "das",
+          "en": "multivitamins",
+          "pos": "noun",
+          "page": 111,
+          "bboxPct": {
+            "x": 21.32,
+            "y": 62.56,
+            "w": 19.34,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "Wegwerf-",
+          "art": null,
+          "en": "disposable",
+          "pos": "noun",
+          "page": 111,
+          "bboxPct": {
+            "x": 44.25,
+            "y": 62.56,
+            "w": 8.83,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Medikament",
+          "art": "das",
+          "en": "medicine",
+          "pos": "noun",
+          "page": 111,
+          "bboxPct": {
+            "x": 57.73,
+            "y": 62.56,
+            "w": 14.66,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Schmerzmittel",
+          "art": "das",
+          "en": "painkiller",
+          "pos": "noun",
+          "page": 111,
+          "bboxPct": {
+            "x": 73.33,
+            "y": 62.55,
+            "w": 16.38,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Kalzium",
+          "art": "das",
+          "en": "calcium",
+          "pos": "noun",
+          "page": 111,
+          "bboxPct": {
+            "x": 9.23,
+            "y": 68.18,
+            "w": 10.75,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Nebenwirkungen",
+          "art": "die",
+          "en": "side-effects",
+          "pos": "noun",
+          "page": 111,
+          "bboxPct": {
+            "x": 21.32,
+            "y": 68.19,
+            "w": 18.08,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "löslich",
+          "art": null,
+          "en": "soluble",
+          "pos": "other",
+          "page": 111,
+          "bboxPct": {
+            "x": 44.25,
+            "y": 68.19,
+            "w": 5.77,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Durchfall",
+          "art": "der",
+          "en": "diarrhea",
+          "pos": "noun",
+          "page": 111,
+          "bboxPct": {
+            "x": 57.73,
+            "y": 68.18,
+            "w": 11.28,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Beruhigungsmittel",
+          "art": "das",
+          "en": "sedative",
+          "pos": "noun",
+          "page": 111,
+          "bboxPct": {
+            "x": 73.33,
+            "y": 68.18,
+            "w": 19.34,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Insulin",
+          "art": "das",
+          "en": "insulin",
+          "pos": "noun",
+          "page": 111,
+          "bboxPct": {
+            "x": 9.23,
+            "y": 73.81,
+            "w": 9.49,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Verfallsdatum",
+          "art": "das",
+          "en": "expiration date",
+          "pos": "noun",
+          "page": 111,
+          "bboxPct": {
+            "x": 21.32,
+            "y": 73.81,
+            "w": 15.71,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Dosierung",
+          "art": "die",
+          "en": "dosage",
+          "pos": "noun",
+          "page": 111,
+          "bboxPct": {
+            "x": 44.25,
+            "y": 73.81,
+            "w": 12.23,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Halspastille",
+          "art": "die",
+          "en": "cough drop",
+          "pos": "noun",
+          "page": 111,
+          "bboxPct": {
+            "x": 57.73,
+            "y": 73.81,
+            "w": 13.4,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Schlaftablette",
+          "art": "die",
+          "en": "sleeping pill",
+          "pos": "noun",
+          "page": 111,
+          "bboxPct": {
+            "x": 73.33,
+            "y": 73.81,
+            "w": 15.43,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Magnesium",
+          "art": "das",
+          "en": "magnesium",
+          "pos": "noun",
+          "page": 111,
+          "bboxPct": {
+            "x": 9.23,
+            "y": 79.44,
+            "w": 10.21,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Reisekrankheitstabletten",
+          "art": "die",
+          "en": "travel-sickness pills",
+          "pos": "noun",
+          "page": 111,
+          "bboxPct": {
+            "x": 21.32,
+            "y": 79.44,
+            "w": 21.76,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Verordnung",
+          "art": "die",
+          "en": "medication",
+          "pos": "noun",
+          "page": 111,
+          "bboxPct": {
+            "x": 44.25,
+            "y": 79.44,
+            "w": 10.07,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Abführmittel",
+          "art": "das",
+          "en": "laxative",
+          "pos": "noun",
+          "page": 111,
+          "bboxPct": {
+            "x": 57.73,
+            "y": 79.44,
+            "w": 10.77,
+            "h": 5.33
+          }
+        },
+        {
+          "de": "der Entzündungshemmer",
+          "art": "der",
+          "en": "anti-inﬂammatory",
+          "pos": "noun",
+          "page": 111,
+          "bboxPct": {
+            "x": 73.33,
+            "y": 79.44,
+            "w": 18.69,
+            "h": 5.33
+          }
+        }
+      ]
+    },
+    {
+      "slug": "florist",
+      "deTitle": "das Blumengeschäft",
+      "enTitle": "florist",
+      "pages": [
+        {
+          "pdfPage": 112,
+          "bookPage": 110,
+          "image": "research/visual-dict/pages/p112.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 113,
+          "bookPage": 111,
+          "image": "research/visual-dict/pages/p113.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "die Blumen",
+          "art": "die",
+          "en": "flowers",
+          "pos": "noun",
+          "page": 112,
+          "bboxPct": {
+            "x": 6.19,
+            "y": 12.77,
+            "w": 8.99,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Gladiole",
+          "art": "die",
+          "en": "gladiolus",
+          "pos": "noun",
+          "page": 112,
+          "bboxPct": {
+            "x": 82.83,
+            "y": 15.63,
+            "w": 9.47,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Iris",
+          "art": "die",
+          "en": "iris",
+          "pos": "noun",
+          "page": 112,
+          "bboxPct": {
+            "x": 86.97,
+            "y": 23.5,
+            "w": 5.33,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Lilie",
+          "art": "die",
+          "en": "lily",
+          "pos": "noun",
+          "page": 112,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 24.93,
+            "w": 6.13,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Margerite",
+          "art": "die",
+          "en": "daisy",
+          "pos": "noun",
+          "page": 112,
+          "bboxPct": {
+            "x": 81.75,
+            "y": 30.66,
+            "w": 10.55,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Akazie",
+          "art": "die",
+          "en": "acacia",
+          "pos": "noun",
+          "page": 112,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 33.48,
+            "w": 8.2,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Chrysantheme",
+          "art": "die",
+          "en": "chrysanthemum",
+          "pos": "noun",
+          "page": 112,
+          "bboxPct": {
+            "x": 80.4,
+            "y": 36.03,
+            "w": 12.38,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "die Nelke",
+          "art": "die",
+          "en": "carnation",
+          "pos": "noun",
+          "page": 112,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 43.47,
+            "w": 7.43,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Schleierkraut",
+          "art": "das",
+          "en": "gypsophila",
+          "pos": "noun",
+          "page": 112,
+          "bboxPct": {
+            "x": 81.86,
+            "y": 53.64,
+            "w": 10.92,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "die Topfpflanze",
+          "art": "die",
+          "en": "potted plant",
+          "pos": "noun",
+          "page": 112,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 59.14,
+            "w": 12.15,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Levkoje",
+          "art": "die",
+          "en": "stocks",
+          "pos": "noun",
+          "page": 112,
+          "bboxPct": {
+            "x": 8.51,
+            "y": 89.83,
+            "w": 10.05,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Gerbera",
+          "art": "die",
+          "en": "gerbera",
+          "pos": "noun",
+          "page": 112,
+          "bboxPct": {
+            "x": 26.2,
+            "y": 89.83,
+            "w": 10.37,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Blätter",
+          "art": "die",
+          "en": "foliage",
+          "pos": "noun",
+          "page": 112,
+          "bboxPct": {
+            "x": 44.68,
+            "y": 89.83,
+            "w": 9.1,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Rose",
+          "art": "die",
+          "en": "rose",
+          "pos": "noun",
+          "page": 112,
+          "bboxPct": {
+            "x": 63.26,
+            "y": 89.83,
+            "w": 7.76,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Freesie",
+          "art": "die",
+          "en": "freesia",
+          "pos": "noun",
+          "page": 112,
+          "bboxPct": {
+            "x": 80.07,
+            "y": 89.83,
+            "w": 9.63,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Blumenvase",
+          "art": "die",
+          "en": "vase",
+          "pos": "noun",
+          "page": 113,
+          "bboxPct": {
+            "x": 19.99,
+            "y": 6.64,
+            "w": 9.74,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "das Band",
+          "art": "das",
+          "en": "ribbon",
+          "pos": "noun",
+          "page": 113,
+          "bboxPct": {
+            "x": 64.91,
+            "y": 12.62,
+            "w": 7.62,
+            "h": 3.3
+          },
+          "subtopic": "die Blumenarrangements"
+        },
+        {
+          "de": "die Orchidee",
+          "art": "die",
+          "en": "orchid",
+          "pos": "noun",
+          "page": 113,
+          "bboxPct": {
+            "x": 9.47,
+            "y": 27.08,
+            "w": 11.21,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Pfingstrose",
+          "art": "die",
+          "en": "peony",
+          "pos": "noun",
+          "page": 113,
+          "bboxPct": {
+            "x": 26.33,
+            "y": 27.08,
+            "w": 13.22,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Bukett",
+          "art": "das",
+          "en": "bouquet",
+          "pos": "noun",
+          "page": 113,
+          "bboxPct": {
+            "x": 50.07,
+            "y": 27.07,
+            "w": 9.56,
+            "h": 3.45
+          },
+          "subtopic": "die Blumenarrangements"
+        },
+        {
+          "de": "die Trockenblumen",
+          "art": "die",
+          "en": "dried flowers",
+          "pos": "noun",
+          "page": 113,
+          "bboxPct": {
+            "x": 74.95,
+            "y": 27.08,
+            "w": 16.7,
+            "h": 3.45
+          },
+          "subtopic": "die Blumenarrangements"
+        },
+        {
+          "de": "der Strauß",
+          "art": "der",
+          "en": "bunch",
+          "pos": "noun",
+          "page": 113,
+          "bboxPct": {
+            "x": 10.83,
+            "y": 32.65,
+            "w": 8.35,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Duftsträußchen",
+          "art": "das",
+          "en": "potpourri",
+          "pos": "noun",
+          "page": 113,
+          "bboxPct": {
+            "x": 44.01,
+            "y": 48.57,
+            "w": 26.3,
+            "h": 1.58
+          },
+          "subtopic": "die Blumenarrangements"
+        },
+        {
+          "de": "der Kranz",
+          "art": "der",
+          "en": "wreath",
+          "pos": "noun",
+          "page": 113,
+          "bboxPct": {
+            "x": 75.3,
+            "y": 48.58,
+            "w": 15.64,
+            "h": 1.58
+          },
+          "subtopic": "die Blumenarrangements"
+        },
+        {
+          "de": "der Stengel",
+          "art": "der",
+          "en": "stem",
+          "pos": "noun",
+          "page": 113,
+          "bboxPct": {
+            "x": 31.13,
+            "y": 49.76,
+            "w": 9.15,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Blumengirlande",
+          "art": "die",
+          "en": "garland",
+          "pos": "noun",
+          "page": 113,
+          "bboxPct": {
+            "x": 70.51,
+            "y": 59.24,
+            "w": 13.77,
+            "h": 5.33
+          },
+          "subtopic": "die Blumenarrangements"
+        },
+        {
+          "de": "die Osterglocke",
+          "art": "die",
+          "en": "daffodil",
+          "pos": "noun",
+          "page": 113,
+          "bboxPct": {
+            "x": 14.46,
+            "y": 61.3,
+            "w": 13.89,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Knospe",
+          "art": "die",
+          "en": "bud",
+          "pos": "noun",
+          "page": 113,
+          "bboxPct": {
+            "x": 31.25,
+            "y": 67.1,
+            "w": 9.03,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "Ich möchte einen Strauß…, bitte.",
+          "art": null,
+          "en": "Can I have a bunch of… please.",
+          "pos": "phrase",
+          "page": 113,
+          "bboxPct": {
+            "x": 44.98,
+            "y": 68.38,
+            "w": 24.51,
+            "h": 7.2
+          },
+          "subtopic": "die Blumenarrangements"
+        },
+        {
+          "de": "Wie lange halten sie?",
+          "art": null,
+          "en": "How long will these last?",
+          "pos": "phrase",
+          "page": 113,
+          "bboxPct": {
+            "x": 70.6,
+            "y": 68.39,
+            "w": 20.16,
+            "h": 3.45
+          },
+          "subtopic": "die Blumenarrangements"
+        },
+        {
+          "de": "Duften sie?",
+          "art": null,
+          "en": "Are they fragrant?",
+          "pos": "phrase",
+          "page": 113,
+          "bboxPct": {
+            "x": 70.6,
+            "y": 74.02,
+            "w": 14.57,
+            "h": 3.45
+          },
+          "subtopic": "die Blumenarrangements"
+        },
+        {
+          "de": "das Einwickelpapier",
+          "art": "das",
+          "en": "wrapping",
+          "pos": "noun",
+          "page": 113,
+          "bboxPct": {
+            "x": 30.28,
+            "y": 78.22,
+            "w": 10.51,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "Können Sie die Blumen bitte einwickeln?",
+          "art": null,
+          "en": "Can I have them wrapped?",
+          "pos": "phrase",
+          "page": 113,
+          "bboxPct": {
+            "x": 44.98,
+            "y": 77.76,
+            "w": 22.18,
+            "h": 5.33
+          },
+          "subtopic": "die Blumenarrangements"
+        },
+        {
+          "de": "Können Sie die Blumen an… schicken?",
+          "art": null,
+          "en": "Can you send them to….?",
+          "pos": "phrase",
+          "page": 113,
+          "bboxPct": {
+            "x": 70.6,
+            "y": 79.65,
+            "w": 21.65,
+            "h": 5.33
+          },
+          "subtopic": "die Blumenarrangements"
+        },
+        {
+          "de": "Kann ich eine Nachrichtmitschicken?",
+          "art": null,
+          "en": "Can I attach a message?",
+          "pos": "phrase",
+          "page": 113,
+          "bboxPct": {
+            "x": 44.98,
+            "y": 85.27,
+            "w": 21.56,
+            "h": 5.33
+          },
+          "subtopic": "die Blumenarrangements"
+        },
+        {
+          "de": "die Tulpe",
+          "art": "die",
+          "en": "tulip",
+          "pos": "noun",
+          "page": 113,
+          "bboxPct": {
+            "x": 15.12,
+            "y": 91.36,
+            "w": 12.93,
+            "h": 1.58
+          }
+        }
+      ]
+    },
+    {
+      "slug": "newsstand",
+      "deTitle": "der Zeitungshändler",
+      "enTitle": "newsstand",
+      "pages": [
+        {
+          "pdfPage": 114,
+          "bookPage": 112,
+          "image": "research/visual-dict/pages/p114.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "die Zigaretten",
+          "art": "die",
+          "en": "cigarettes",
+          "pos": "noun",
+          "page": 114,
+          "bboxPct": {
+            "x": 78.78,
+            "y": 14.68,
+            "w": 11.03,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Päckchen Zigaretten",
+          "art": "das",
+          "en": "pack of cigarettes",
+          "pos": "noun",
+          "page": 114,
+          "bboxPct": {
+            "x": 69.91,
+            "y": 20.52,
+            "w": 19.9,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Briefmarken",
+          "art": "die",
+          "en": "stamps",
+          "pos": "noun",
+          "page": 114,
+          "bboxPct": {
+            "x": 6.17,
+            "y": 46.06,
+            "w": 9.64,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "die Postkarte",
+          "art": "die",
+          "en": "postcard",
+          "pos": "noun",
+          "page": 114,
+          "bboxPct": {
+            "x": 10.35,
+            "y": 65.58,
+            "w": 11.71,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Comicheft",
+          "art": "das",
+          "en": "comic",
+          "pos": "noun",
+          "page": 114,
+          "bboxPct": {
+            "x": 31.41,
+            "y": 65.58,
+            "w": 12.83,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Zeitschrift",
+          "art": "die",
+          "en": "magazine",
+          "pos": "noun",
+          "page": 114,
+          "bboxPct": {
+            "x": 53.16,
+            "y": 65.58,
+            "w": 12.09,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Zeitung",
+          "art": "die",
+          "en": "newspaper",
+          "pos": "noun",
+          "page": 114,
+          "bboxPct": {
+            "x": 76.19,
+            "y": 65.58,
+            "w": 9.91,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Stiel",
+          "art": "der",
+          "en": "stem",
+          "pos": "noun",
+          "page": 114,
+          "bboxPct": {
+            "x": 60.51,
+            "y": 73.43,
+            "w": 6.61,
+            "h": 3.3
+          },
+          "subtopic": "das Rauchen"
+        },
+        {
+          "de": "der Kopf",
+          "art": "der",
+          "en": "bowl",
+          "pos": "noun",
+          "page": 114,
+          "bboxPct": {
+            "x": 46.71,
+            "y": 84.55,
+            "w": 6.92,
+            "h": 3.3
+          },
+          "subtopic": "das Rauchen"
+        },
+        {
+          "de": "der Tabak",
+          "art": "der",
+          "en": "tobacco",
+          "pos": "noun",
+          "page": 114,
+          "bboxPct": {
+            "x": 11.42,
+            "y": 89.82,
+            "w": 8.7,
+            "h": 3.45
+          },
+          "subtopic": "das Rauchen"
+        },
+        {
+          "de": "das Feuerzeug",
+          "art": "das",
+          "en": "lighter",
+          "pos": "noun",
+          "page": 114,
+          "bboxPct": {
+            "x": 31.57,
+            "y": 89.82,
+            "w": 13.01,
+            "h": 3.45
+          },
+          "subtopic": "das Rauchen"
+        },
+        {
+          "de": "die Pfeife",
+          "art": "die",
+          "en": "pipe",
+          "pos": "noun",
+          "page": 114,
+          "bboxPct": {
+            "x": 60.99,
+            "y": 89.83,
+            "w": 8.29,
+            "h": 3.45
+          },
+          "subtopic": "das Rauchen"
+        },
+        {
+          "de": "die Zigarre",
+          "art": "die",
+          "en": "cigar",
+          "pos": "noun",
+          "page": 114,
+          "bboxPct": {
+            "x": 76.73,
+            "y": 89.83,
+            "w": 9.45,
+            "h": 3.45
+          },
+          "subtopic": "das Rauchen"
+        }
+      ]
+    },
+    {
+      "slug": "confectionery",
+      "deTitle": "der Konditor",
+      "enTitle": "confectionery",
+      "pages": [
+        {
+          "pdfPage": 115,
+          "bookPage": 113,
+          "image": "research/visual-dict/pages/p115.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "die Schachtel Pralinen",
+          "art": "die",
+          "en": "box of chocolates",
+          "pos": "noun",
+          "page": 115,
+          "bboxPct": {
+            "x": 7.75,
+            "y": 12.81,
+            "w": 17.83,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Nascherei",
+          "art": "die",
+          "en": "snack bar",
+          "pos": "noun",
+          "page": 115,
+          "bboxPct": {
+            "x": 34.55,
+            "y": 12.7,
+            "w": 8.41,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "die Chips",
+          "art": "die",
+          "en": "chips",
+          "pos": "noun",
+          "page": 115,
+          "bboxPct": {
+            "x": 47.67,
+            "y": 12.8,
+            "w": 7.53,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Milchschokolade",
+          "art": "die",
+          "en": "milk chocolate",
+          "pos": "noun",
+          "page": 115,
+          "bboxPct": {
+            "x": 63.45,
+            "y": 15.48,
+            "w": 14.89,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Karamell",
+          "art": "der",
+          "en": "caramel",
+          "pos": "noun",
+          "page": 115,
+          "bboxPct": {
+            "x": 80.99,
+            "y": 15.48,
+            "w": 11.18,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Trüffel",
+          "art": "der",
+          "en": "trufﬂe",
+          "pos": "noun",
+          "page": 115,
+          "bboxPct": {
+            "x": 80.99,
+            "y": 21.11,
+            "w": 8.85,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die bittere Schokolade",
+          "art": "die",
+          "en": "semisweet chocolate",
+          "pos": "noun",
+          "page": 115,
+          "bboxPct": {
+            "x": 63.45,
+            "y": 22.99,
+            "w": 10.39,
+            "h": 7.2
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Keks",
+          "art": "der",
+          "en": "cookie",
+          "pos": "noun",
+          "page": 115,
+          "bboxPct": {
+            "x": 80.99,
+            "y": 26.74,
+            "w": 7.83,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die weiße Schokolade",
+          "art": "die",
+          "en": "white chocolate",
+          "pos": "noun",
+          "page": 115,
+          "bboxPct": {
+            "x": 63.45,
+            "y": 32.37,
+            "w": 12.85,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Bonbons",
+          "art": "die",
+          "en": "hard candy",
+          "pos": "noun",
+          "page": 115,
+          "bboxPct": {
+            "x": 80.99,
+            "y": 32.37,
+            "w": 11.17,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die bunte Mischung",
+          "art": "die",
+          "en": "pick-and-mix",
+          "pos": "noun",
+          "page": 115,
+          "bboxPct": {
+            "x": 63.45,
+            "y": 39.87,
+            "w": 10.73,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Süßwarengeschäft",
+          "art": "das",
+          "en": "candy store",
+          "pos": "noun",
+          "page": 115,
+          "bboxPct": {
+            "x": 17.59,
+            "y": 44.09,
+            "w": 31.32,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "die Praline",
+          "art": "die",
+          "en": "chocolate",
+          "pos": "noun",
+          "page": 115,
+          "bboxPct": {
+            "x": 12.65,
+            "y": 61.3,
+            "w": 9.31,
+            "h": 3.45
+          },
+          "subtopic": "die Süßwaren"
+        },
+        {
+          "de": "die Tafel Schokolade",
+          "art": "die",
+          "en": "chocolate bar",
+          "pos": "noun",
+          "page": 115,
+          "bboxPct": {
+            "x": 30.45,
+            "y": 61.3,
+            "w": 18.32,
+            "h": 3.45
+          },
+          "subtopic": "die Süßwaren"
+        },
+        {
+          "de": "die Bonbons",
+          "art": "die",
+          "en": "candy",
+          "pos": "noun",
+          "page": 115,
+          "bboxPct": {
+            "x": 56.33,
+            "y": 61.3,
+            "w": 11.18,
+            "h": 3.45
+          },
+          "subtopic": "die Süßwaren"
+        },
+        {
+          "de": "der Lutscher",
+          "art": "der",
+          "en": "lollipop",
+          "pos": "noun",
+          "page": 115,
+          "bboxPct": {
+            "x": 77.89,
+            "y": 61.3,
+            "w": 11.14,
+            "h": 3.45
+          },
+          "subtopic": "die Süßwaren"
+        },
+        {
+          "de": "das Toffee",
+          "art": "das",
+          "en": "toffee",
+          "pos": "noun",
+          "page": 115,
+          "bboxPct": {
+            "x": 12.76,
+            "y": 75.56,
+            "w": 9.1,
+            "h": 3.45
+          },
+          "subtopic": "die Süßwaren"
+        },
+        {
+          "de": "der Nugat",
+          "art": "der",
+          "en": "nougat",
+          "pos": "noun",
+          "page": 115,
+          "bboxPct": {
+            "x": 35.24,
+            "y": 75.56,
+            "w": 8.75,
+            "h": 3.45
+          },
+          "subtopic": "die Süßwaren"
+        },
+        {
+          "de": "das Marshmallow",
+          "art": "das",
+          "en": "marshmallow",
+          "pos": "noun",
+          "page": 115,
+          "bboxPct": {
+            "x": 54.17,
+            "y": 75.56,
+            "w": 15.51,
+            "h": 3.45
+          },
+          "subtopic": "die Süßwaren"
+        },
+        {
+          "de": "das Pfefferminz",
+          "art": "das",
+          "en": "mint",
+          "pos": "noun",
+          "page": 115,
+          "bboxPct": {
+            "x": 76.73,
+            "y": 75.56,
+            "w": 13.75,
+            "h": 3.45
+          },
+          "subtopic": "die Süßwaren"
+        },
+        {
+          "de": "der Kaugummi",
+          "art": "der",
+          "en": "chewing gum",
+          "pos": "noun",
+          "page": 115,
+          "bboxPct": {
+            "x": 10.86,
+            "y": 88.4,
+            "w": 12.9,
+            "h": 3.45
+          },
+          "subtopic": "die Süßwaren"
+        },
+        {
+          "de": "der Geleebonbon",
+          "art": "der",
+          "en": "jellybean",
+          "pos": "noun",
+          "page": 115,
+          "bboxPct": {
+            "x": 31.97,
+            "y": 88.4,
+            "w": 15.3,
+            "h": 3.45
+          },
+          "subtopic": "die Süßwaren"
+        },
+        {
+          "de": "der Fruchtgummi",
+          "art": "der",
+          "en": "gumdrop",
+          "pos": "noun",
+          "page": 115,
+          "bboxPct": {
+            "x": 54.37,
+            "y": 88.4,
+            "w": 15.12,
+            "h": 3.45
+          },
+          "subtopic": "die Süßwaren"
+        },
+        {
+          "de": "die Lakritze",
+          "art": "die",
+          "en": "licorice",
+          "pos": "noun",
+          "page": 115,
+          "bboxPct": {
+            "x": 79.13,
+            "y": 88.4,
+            "w": 10.19,
+            "h": 3.45
+          },
+          "subtopic": "die Süßwaren"
+        }
+      ]
+    },
+    {
+      "slug": "other-stores",
+      "deTitle": "andere Geschäfte",
+      "enTitle": "other stores",
+      "pages": [
+        {
+          "pdfPage": 116,
+          "bookPage": 114,
+          "image": "research/visual-dict/pages/p116.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 117,
+          "bookPage": 115,
+          "image": "research/visual-dict/pages/p117.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "die Bäckerei",
+          "art": "die",
+          "en": "bread shop",
+          "pos": "noun",
+          "page": 116,
+          "bboxPct": {
+            "x": 10.3,
+            "y": 32.59,
+            "w": 10.93,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Konditorei",
+          "art": "die",
+          "en": "bakery",
+          "pos": "noun",
+          "page": 116,
+          "bboxPct": {
+            "x": 31.92,
+            "y": 32.59,
+            "w": 12.3,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Metzgerei",
+          "art": "die",
+          "en": "butcher shop",
+          "pos": "noun",
+          "page": 116,
+          "bboxPct": {
+            "x": 54.44,
+            "y": 32.59,
+            "w": 11.91,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Fischgeschäft",
+          "art": "das",
+          "en": "fish counter",
+          "pos": "noun",
+          "page": 116,
+          "bboxPct": {
+            "x": 74.66,
+            "y": 32.58,
+            "w": 16.1,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Gemüseladen",
+          "art": "der",
+          "en": "produce stand",
+          "pos": "noun",
+          "page": 116,
+          "bboxPct": {
+            "x": 7.98,
+            "y": 59.69,
+            "w": 15.58,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Lebensmittelgeschäft",
+          "art": "das",
+          "en": "grocery store",
+          "pos": "noun",
+          "page": 116,
+          "bboxPct": {
+            "x": 28.61,
+            "y": 59.69,
+            "w": 18.94,
+            "h": 5.33
+          }
+        },
+        {
+          "de": "das Schuhgeschäft",
+          "art": "das",
+          "en": "shoe store",
+          "pos": "noun",
+          "page": 116,
+          "bboxPct": {
+            "x": 51.87,
+            "y": 59.69,
+            "w": 16.94,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Eisenwarenhandlung",
+          "art": "die",
+          "en": "hardware store",
+          "pos": "noun",
+          "page": 116,
+          "bboxPct": {
+            "x": 75.64,
+            "y": 59.69,
+            "w": 14.1,
+            "h": 5.33
+          }
+        },
+        {
+          "de": "der Antiquitätenladen",
+          "art": "der",
+          "en": "antique shop",
+          "pos": "noun",
+          "page": 116,
+          "bboxPct": {
+            "x": 6.31,
+            "y": 86.77,
+            "w": 18.92,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Geschenkartikelladen",
+          "art": "der",
+          "en": "gift shop",
+          "pos": "noun",
+          "page": 116,
+          "bboxPct": {
+            "x": 28.9,
+            "y": 86.77,
+            "w": 18.36,
+            "h": 5.33
+          }
+        },
+        {
+          "de": "das Reisebüro",
+          "art": "das",
+          "en": "travel agency",
+          "pos": "noun",
+          "page": 116,
+          "bboxPct": {
+            "x": 54.06,
+            "y": 86.78,
+            "w": 12.69,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Juweliergeschäft",
+          "art": "das",
+          "en": "jewelry store",
+          "pos": "noun",
+          "page": 116,
+          "bboxPct": {
+            "x": 73.35,
+            "y": 86.78,
+            "w": 18.67,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Buchladen",
+          "art": "der",
+          "en": "bookstore",
+          "pos": "noun",
+          "page": 117,
+          "bboxPct": {
+            "x": 10.88,
+            "y": 28.3,
+            "w": 12.87,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Plattengeschäft",
+          "art": "das",
+          "en": "record store",
+          "pos": "noun",
+          "page": 117,
+          "bboxPct": {
+            "x": 30.82,
+            "y": 28.3,
+            "w": 17.59,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Weinhandlung",
+          "art": "die",
+          "en": "liquor store",
+          "pos": "noun",
+          "page": 117,
+          "bboxPct": {
+            "x": 54.03,
+            "y": 28.3,
+            "w": 15.78,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Tierhandlung",
+          "art": "die",
+          "en": "pet store",
+          "pos": "noun",
+          "page": 117,
+          "bboxPct": {
+            "x": 76.86,
+            "y": 28.3,
+            "w": 14.73,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Gartencenter",
+          "art": "das",
+          "en": "garden center",
+          "pos": "noun",
+          "page": 117,
+          "bboxPct": {
+            "x": 53.84,
+            "y": 39.96,
+            "w": 15.3,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Fotogeschäft",
+          "art": "das",
+          "en": "camera store",
+          "pos": "noun",
+          "page": 117,
+          "bboxPct": {
+            "x": 71.83,
+            "y": 39.97,
+            "w": 15.4,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Reinigung",
+          "art": "die",
+          "en": "dry-cleaner",
+          "pos": "noun",
+          "page": 117,
+          "bboxPct": {
+            "x": 53.84,
+            "y": 45.59,
+            "w": 12.09,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Reformhaus",
+          "art": "das",
+          "en": "health-food store",
+          "pos": "noun",
+          "page": 117,
+          "bboxPct": {
+            "x": 71.83,
+            "y": 45.6,
+            "w": 14.45,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Waschsalon",
+          "art": "der",
+          "en": "laundromat",
+          "pos": "noun",
+          "page": 117,
+          "bboxPct": {
+            "x": 53.84,
+            "y": 51.22,
+            "w": 14.09,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Kunsthandlung",
+          "art": "die",
+          "en": "art store",
+          "pos": "noun",
+          "page": 117,
+          "bboxPct": {
+            "x": 71.83,
+            "y": 51.23,
+            "w": 16.53,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Immobilienmakler",
+          "art": "der",
+          "en": "real estate ofﬁce",
+          "pos": "noun",
+          "page": 117,
+          "bboxPct": {
+            "x": 53.84,
+            "y": 56.85,
+            "w": 15.56,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Gebrauchtwarenhändler",
+          "art": "der",
+          "en": "second-hand store",
+          "pos": "noun",
+          "page": 117,
+          "bboxPct": {
+            "x": 71.83,
+            "y": 56.86,
+            "w": 20.58,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Möbelgeschäft",
+          "art": "das",
+          "en": "furniture store",
+          "pos": "noun",
+          "page": 117,
+          "bboxPct": {
+            "x": 8.87,
+            "y": 59.68,
+            "w": 16.88,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Boutique",
+          "art": "die",
+          "en": "boutique",
+          "pos": "noun",
+          "page": 117,
+          "bboxPct": {
+            "x": 34.01,
+            "y": 59.68,
+            "w": 11.21,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Schneiderei",
+          "art": "die",
+          "en": "tailor shop",
+          "pos": "noun",
+          "page": 117,
+          "bboxPct": {
+            "x": 10.51,
+            "y": 89.62,
+            "w": 13.6,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Frisiersalon",
+          "art": "der",
+          "en": "beauty salon",
+          "pos": "noun",
+          "page": 117,
+          "bboxPct": {
+            "x": 32.84,
+            "y": 89.62,
+            "w": 13.61,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Markt",
+          "art": "der",
+          "en": "market",
+          "pos": "noun",
+          "page": 117,
+          "bboxPct": {
+            "x": 65.12,
+            "y": 92.49,
+            "w": 15.78,
+            "h": 1.59
+          },
+          "subtopic": "Vokabular"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6368 @@
+{
+  "slug": "environment",
+  "enTitle": "Environment",
+  "deTitle": "die Umwelt",
+  "icon": "🌍",
+  "a1Priority": "useful",
+  "topics": [
+    {
+      "slug": "space",
+      "deTitle": "der Weltraum",
+      "enTitle": "space",
+      "pages": [
+        {
+          "pdfPage": 282,
+          "bookPage": 280,
+          "image": "research/visual-dict/pages/p282.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 283,
+          "bookPage": 281,
+          "image": "research/visual-dict/pages/p283.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "der Merkur",
+          "art": "der",
+          "en": "Mercury",
+          "pos": "noun",
+          "page": 282,
+          "bboxPct": {
+            "x": 12.94,
+            "y": 11.29,
+            "w": 8.74,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Erde",
+          "art": "die",
+          "en": "Earth",
+          "pos": "noun",
+          "page": 282,
+          "bboxPct": {
+            "x": 23.99,
+            "y": 11.29,
+            "w": 6.61,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Jupiter",
+          "art": "der",
+          "en": "Jupiter",
+          "pos": "noun",
+          "page": 282,
+          "bboxPct": {
+            "x": 50.14,
+            "y": 11.29,
+            "w": 8.64,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Neptun",
+          "art": "der",
+          "en": "Neptune",
+          "pos": "noun",
+          "page": 282,
+          "bboxPct": {
+            "x": 70.06,
+            "y": 11.29,
+            "w": 8.93,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Mars",
+          "art": "der",
+          "en": "Mars",
+          "pos": "noun",
+          "page": 282,
+          "bboxPct": {
+            "x": 29.55,
+            "y": 14.78,
+            "w": 7.12,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Uranus",
+          "art": "der",
+          "en": "Uranus",
+          "pos": "noun",
+          "page": 282,
+          "bboxPct": {
+            "x": 61.88,
+            "y": 14.94,
+            "w": 8.8,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Pluto",
+          "art": "der",
+          "en": "Pluto",
+          "pos": "noun",
+          "page": 282,
+          "bboxPct": {
+            "x": 83.24,
+            "y": 14.85,
+            "w": 7.27,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Venus",
+          "art": "die",
+          "en": "Venus",
+          "pos": "noun",
+          "page": 282,
+          "bboxPct": {
+            "x": 17.56,
+            "y": 29.42,
+            "w": 7.72,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Sonne",
+          "art": "die",
+          "en": "Sun",
+          "pos": "noun",
+          "page": 282,
+          "bboxPct": {
+            "x": 12.58,
+            "y": 33.57,
+            "w": 8.01,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Sonnensystem",
+          "art": "das",
+          "en": "Saturn",
+          "pos": "noun",
+          "page": 282,
+          "bboxPct": {
+            "x": 62.78,
+            "y": 33.61,
+            "w": 15.17,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Mond",
+          "art": "der",
+          "en": "Moon",
+          "pos": "noun",
+          "page": 282,
+          "bboxPct": {
+            "x": 33.53,
+            "y": 35.0,
+            "w": 7.72,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Schweif",
+          "art": "der",
+          "en": "tail",
+          "pos": "noun",
+          "page": 282,
+          "bboxPct": {
+            "x": 68.01,
+            "y": 39.18,
+            "w": 9.44,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Stern",
+          "art": "der",
+          "en": "star",
+          "pos": "noun",
+          "page": 282,
+          "bboxPct": {
+            "x": 84.89,
+            "y": 39.13,
+            "w": 7.4,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Sonnensystem",
+          "art": "das",
+          "en": "solar system",
+          "pos": "noun",
+          "page": 282,
+          "bboxPct": {
+            "x": 30.51,
+            "y": 41.03,
+            "w": 28.67,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "die Galaxie",
+          "art": "die",
+          "en": "galaxy",
+          "pos": "noun",
+          "page": 282,
+          "bboxPct": {
+            "x": 10.87,
+            "y": 61.2,
+            "w": 9.81,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Nebelfleck",
+          "art": "der",
+          "en": "nebula",
+          "pos": "noun",
+          "page": 282,
+          "bboxPct": {
+            "x": 31.7,
+            "y": 61.18,
+            "w": 12.76,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Asteroid",
+          "art": "der",
+          "en": "asteroid",
+          "pos": "noun",
+          "page": 282,
+          "bboxPct": {
+            "x": 54.97,
+            "y": 61.16,
+            "w": 10.79,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Komet",
+          "art": "der",
+          "en": "comet",
+          "pos": "noun",
+          "page": 282,
+          "bboxPct": {
+            "x": 78.07,
+            "y": 61.18,
+            "w": 9.24,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Planet",
+          "art": "der",
+          "en": "planet",
+          "pos": "noun",
+          "page": 282,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 71.18,
+            "w": 9.03,
+            "h": 3.45
+          },
+          "subtopic": "vokabular"
+        },
+        {
+          "de": "das Universum",
+          "art": "das",
+          "en": "universe",
+          "pos": "noun",
+          "page": 282,
+          "bboxPct": {
+            "x": 19.55,
+            "y": 71.17,
+            "w": 13.15,
+            "h": 3.45
+          },
+          "subtopic": "vokabular"
+        },
+        {
+          "de": "der Vollmond",
+          "art": "der",
+          "en": "full moon",
+          "pos": "noun",
+          "page": 282,
+          "bboxPct": {
+            "x": 34.37,
+            "y": 71.17,
+            "w": 11.59,
+            "h": 3.45
+          },
+          "subtopic": "vokabular"
+        },
+        {
+          "de": "der Meteor",
+          "art": "der",
+          "en": "meteor",
+          "pos": "noun",
+          "page": 282,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 76.8,
+            "w": 9.7,
+            "h": 3.45
+          },
+          "subtopic": "vokabular"
+        },
+        {
+          "de": "die Umlaufbahn",
+          "art": "die",
+          "en": "orbit",
+          "pos": "noun",
+          "page": 282,
+          "bboxPct": {
+            "x": 19.55,
+            "y": 76.8,
+            "w": 13.89,
+            "h": 3.45
+          },
+          "subtopic": "vokabular"
+        },
+        {
+          "de": "der Neumond",
+          "art": "der",
+          "en": "new moon",
+          "pos": "noun",
+          "page": 282,
+          "bboxPct": {
+            "x": 34.37,
+            "y": 76.8,
+            "w": 12.02,
+            "h": 3.45
+          },
+          "subtopic": "vokabular"
+        },
+        {
+          "de": "die Schwerkraft",
+          "art": "die",
+          "en": "gravity",
+          "pos": "noun",
+          "page": 282,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 82.43,
+            "w": 10.56,
+            "h": 5.33
+          },
+          "subtopic": "vokabular"
+        },
+        {
+          "de": "das schwarze Loch",
+          "art": "das",
+          "en": "black hole",
+          "pos": "noun",
+          "page": 282,
+          "bboxPct": {
+            "x": 19.55,
+            "y": 82.43,
+            "w": 12.66,
+            "h": 5.33
+          },
+          "subtopic": "vokabular"
+        },
+        {
+          "de": "die Mondsichel",
+          "art": "die",
+          "en": "crescent moon",
+          "pos": "noun",
+          "page": 282,
+          "bboxPct": {
+            "x": 34.37,
+            "y": 82.43,
+            "w": 12.25,
+            "h": 5.33
+          },
+          "subtopic": "vokabular"
+        },
+        {
+          "de": "die Finsternis",
+          "art": "die",
+          "en": "eclipse",
+          "pos": "noun",
+          "page": 282,
+          "bboxPct": {
+            "x": 61.99,
+            "y": 92.58,
+            "w": 19.09,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "der Radar",
+          "art": "der",
+          "en": "radar",
+          "pos": "noun",
+          "page": 283,
+          "bboxPct": {
+            "x": 83.79,
+            "y": 8.67,
+            "w": 7.91,
+            "h": 3.3
+          },
+          "subtopic": "die Raumforschung"
+        },
+        {
+          "de": "die Raumfähre",
+          "art": "die",
+          "en": "space shuttle",
+          "pos": "noun",
+          "page": 283,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 11.25,
+            "w": 9.91,
+            "h": 5.18
+          },
+          "subtopic": "die Raumforschung"
+        },
+        {
+          "de": "die Steuerrakete",
+          "art": "die",
+          "en": "thruster",
+          "pos": "noun",
+          "page": 283,
+          "bboxPct": {
+            "x": 37.53,
+            "y": 11.15,
+            "w": 13.1,
+            "h": 3.3
+          },
+          "subtopic": "die Raumforschung"
+        },
+        {
+          "de": "die Besatzungsluke",
+          "art": "die",
+          "en": "crew hatch",
+          "pos": "noun",
+          "page": 283,
+          "bboxPct": {
+            "x": 78.29,
+            "y": 13.7,
+            "w": 15.55,
+            "h": 3.3
+          },
+          "subtopic": "die Raumforschung"
+        },
+        {
+          "de": "der Raumanzug",
+          "art": "der",
+          "en": "space suit",
+          "pos": "noun",
+          "page": 283,
+          "bboxPct": {
+            "x": 22.15,
+            "y": 14.89,
+            "w": 9.45,
+            "h": 5.18
+          },
+          "subtopic": "die Raumforschung"
+        },
+        {
+          "de": "der Booster",
+          "art": "der",
+          "en": "booster",
+          "pos": "noun",
+          "page": 283,
+          "bboxPct": {
+            "x": 7.82,
+            "y": 21.13,
+            "w": 9.41,
+            "h": 3.3
+          },
+          "subtopic": "die Raumforschung"
+        },
+        {
+          "de": "der Astronaut",
+          "art": "der",
+          "en": "astronaut",
+          "pos": "noun",
+          "page": 283,
+          "bboxPct": {
+            "x": 28.83,
+            "y": 44.29,
+            "w": 21.23,
+            "h": 1.58
+          },
+          "subtopic": "die Raumforschung"
+        },
+        {
+          "de": "die Mondfähre",
+          "art": "die",
+          "en": "lunar module",
+          "pos": "noun",
+          "page": 283,
+          "bboxPct": {
+            "x": 53.44,
+            "y": 44.31,
+            "w": 24.98,
+            "h": 1.58
+          },
+          "subtopic": "die Raumforschung"
+        },
+        {
+          "de": "die Abschussrampe",
+          "art": "die",
+          "en": "launch pad",
+          "pos": "noun",
+          "page": 283,
+          "bboxPct": {
+            "x": 28.13,
+            "y": 47.51,
+            "w": 13.34,
+            "h": 5.18
+          },
+          "subtopic": "die Raumforschung"
+        },
+        {
+          "de": "der Abschuss",
+          "art": "der",
+          "en": "launch",
+          "pos": "noun",
+          "page": 283,
+          "bboxPct": {
+            "x": 11.55,
+            "y": 66.8,
+            "w": 12.09,
+            "h": 3.45
+          },
+          "subtopic": "die Raumforschung"
+        },
+        {
+          "de": "der Satellit",
+          "art": "der",
+          "en": "satellite",
+          "pos": "noun",
+          "page": 283,
+          "bboxPct": {
+            "x": 39.24,
+            "y": 66.81,
+            "w": 9.45,
+            "h": 3.45
+          },
+          "subtopic": "die Raumforschung"
+        },
+        {
+          "de": "die Raumstation",
+          "art": "die",
+          "en": "space station",
+          "pos": "noun",
+          "page": 283,
+          "bboxPct": {
+            "x": 65.89,
+            "y": 66.81,
+            "w": 14.38,
+            "h": 3.45
+          },
+          "subtopic": "die Raumforschung"
+        },
+        {
+          "de": "das Teleskop",
+          "art": "das",
+          "en": "telescope",
+          "pos": "noun",
+          "page": 283,
+          "bboxPct": {
+            "x": 86.67,
+            "y": 77.21,
+            "w": 7.64,
+            "h": 5.18
+          },
+          "subtopic": "die Astronomie"
+        },
+        {
+          "de": "das Stativ",
+          "art": "das",
+          "en": "tripod",
+          "pos": "noun",
+          "page": 283,
+          "bboxPct": {
+            "x": 79.71,
+            "y": 86.3,
+            "w": 7.94,
+            "h": 3.3
+          },
+          "subtopic": "die Astronomie"
+        },
+        {
+          "de": "das Sternbild",
+          "art": "das",
+          "en": "constellation",
+          "pos": "noun",
+          "page": 283,
+          "bboxPct": {
+            "x": 11.46,
+            "y": 89.61,
+            "w": 11.74,
+            "h": 3.45
+          },
+          "subtopic": "die Astronomie"
+        },
+        {
+          "de": "das Fernglas",
+          "art": "das",
+          "en": "binoculars",
+          "pos": "noun",
+          "page": 283,
+          "bboxPct": {
+            "x": 34.5,
+            "y": 89.61,
+            "w": 11.39,
+            "h": 3.45
+          },
+          "subtopic": "die Astronomie"
+        }
+      ]
+    },
+    {
+      "slug": "earth",
+      "deTitle": "die Erde",
+      "enTitle": "Earth",
+      "pages": [
+        {
+          "pdfPage": 284,
+          "bookPage": 282,
+          "image": "research/visual-dict/pages/p284.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 285,
+          "bookPage": 283,
+          "image": "research/visual-dict/pages/p285.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "der Pol",
+          "art": "der",
+          "en": "pole",
+          "pos": "noun",
+          "page": 284,
+          "bboxPct": {
+            "x": 17.69,
+            "y": 10.64,
+            "w": 5.72,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Land",
+          "art": "das",
+          "en": "land",
+          "pos": "noun",
+          "page": 284,
+          "bboxPct": {
+            "x": 74.4,
+            "y": 16.31,
+            "w": 7.4,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Ozean",
+          "art": "der",
+          "en": "ocean",
+          "pos": "noun",
+          "page": 284,
+          "bboxPct": {
+            "x": 6.23,
+            "y": 22.05,
+            "w": 8.2,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Gebirgskette",
+          "art": "die",
+          "en": "mountain range",
+          "pos": "noun",
+          "page": 284,
+          "bboxPct": {
+            "x": 79.14,
+            "y": 22.85,
+            "w": 13.16,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Halbinsel",
+          "art": "die",
+          "en": "peninsula",
+          "pos": "noun",
+          "page": 284,
+          "bboxPct": {
+            "x": 82.03,
+            "y": 32.3,
+            "w": 10.27,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Meer",
+          "art": "das",
+          "en": "sea",
+          "pos": "noun",
+          "page": 284,
+          "bboxPct": {
+            "x": 6.24,
+            "y": 33.48,
+            "w": 7.47,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Kontinent",
+          "art": "der",
+          "en": "continent",
+          "pos": "noun",
+          "page": 284,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 45.05,
+            "w": 10.81,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Insel",
+          "art": "die",
+          "en": "island",
+          "pos": "noun",
+          "page": 284,
+          "bboxPct": {
+            "x": 83.71,
+            "y": 45.59,
+            "w": 6.67,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Atmosphäre",
+          "art": "die",
+          "en": "atmosphere",
+          "pos": "noun",
+          "page": 284,
+          "bboxPct": {
+            "x": 42.03,
+            "y": 63.4,
+            "w": 12.59,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Erdkruste",
+          "art": "die",
+          "en": "crust",
+          "pos": "noun",
+          "page": 284,
+          "bboxPct": {
+            "x": 81.72,
+            "y": 64.74,
+            "w": 10.59,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Mantel",
+          "art": "der",
+          "en": "mantle",
+          "pos": "noun",
+          "page": 284,
+          "bboxPct": {
+            "x": 41.86,
+            "y": 73.21,
+            "w": 8.55,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der innere Kern",
+          "art": "der",
+          "en": "inner core",
+          "pos": "noun",
+          "page": 284,
+          "bboxPct": {
+            "x": 41.88,
+            "y": 81.39,
+            "w": 8.49,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der äußere Kern",
+          "art": "der",
+          "en": "outer core",
+          "pos": "noun",
+          "page": 284,
+          "bboxPct": {
+            "x": 79.47,
+            "y": 86.24,
+            "w": 12.83,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Längsschnitt",
+          "art": "der",
+          "en": "section",
+          "pos": "noun",
+          "page": 284,
+          "bboxPct": {
+            "x": 64.12,
+            "y": 90.43,
+            "w": 14.77,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Planet",
+          "art": "der",
+          "en": "planet",
+          "pos": "noun",
+          "page": 284,
+          "bboxPct": {
+            "x": 13.61,
+            "y": 91.36,
+            "w": 15.61,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "der nördliche Polarkeis",
+          "art": "der",
+          "en": "Arctic circle",
+          "pos": "noun",
+          "page": 285,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 6.96,
+            "w": 18.34,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Nordpol",
+          "art": "der",
+          "en": "North Pole",
+          "pos": "noun",
+          "page": 285,
+          "bboxPct": {
+            "x": 65.25,
+            "y": 10.44,
+            "w": 9.5,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Wendekreis des Krebses",
+          "art": "der",
+          "en": "tropic of Cancer",
+          "pos": "noun",
+          "page": 285,
+          "bboxPct": {
+            "x": 7.51,
+            "y": 14.39,
+            "w": 12.91,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "die nördliche Halbkugel",
+          "art": "die",
+          "en": "Northern Hemisphere",
+          "pos": "noun",
+          "page": 285,
+          "bboxPct": {
+            "x": 73.63,
+            "y": 16.15,
+            "w": 18.79,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Längengrad",
+          "art": "der",
+          "en": "longitude",
+          "pos": "noun",
+          "page": 285,
+          "bboxPct": {
+            "x": 79.75,
+            "y": 23.42,
+            "w": 12.65,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Breitengrad",
+          "art": "der",
+          "en": "latitude",
+          "pos": "noun",
+          "page": 285,
+          "bboxPct": {
+            "x": 80.5,
+            "y": 35.13,
+            "w": 12.43,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Tropen",
+          "art": "die",
+          "en": "tropics",
+          "pos": "noun",
+          "page": 285,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 40.15,
+            "w": 5.45,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "die südliche Halbkugel",
+          "art": "die",
+          "en": "Southern Hemisphere",
+          "pos": "noun",
+          "page": 285,
+          "bboxPct": {
+            "x": 75.8,
+            "y": 47.6,
+            "w": 18.08,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Äquator",
+          "art": "der",
+          "en": "equator",
+          "pos": "noun",
+          "page": 285,
+          "bboxPct": {
+            "x": 81.29,
+            "y": 53.51,
+            "w": 9.47,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Wendekreis des Steinbocks",
+          "art": "der",
+          "en": "tropic of Capricorn",
+          "pos": "noun",
+          "page": 285,
+          "bboxPct": {
+            "x": 7.75,
+            "y": 55.17,
+            "w": 16.34,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "die Erdzonen",
+          "art": "die",
+          "en": "zones",
+          "pos": "noun",
+          "page": 285,
+          "bboxPct": {
+            "x": 38.42,
+            "y": 60.0,
+            "w": 18.0,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "die Lava",
+          "art": "die",
+          "en": "lava",
+          "pos": "noun",
+          "page": 285,
+          "bboxPct": {
+            "x": 10.5,
+            "y": 63.55,
+            "w": 6.73,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Erdbeben",
+          "art": "das",
+          "en": "earthquake",
+          "pos": "noun",
+          "page": 285,
+          "bboxPct": {
+            "x": 80.61,
+            "y": 64.73,
+            "w": 12.3,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Schlot",
+          "art": "der",
+          "en": "vent",
+          "pos": "noun",
+          "page": 285,
+          "bboxPct": {
+            "x": 37.12,
+            "y": 65.98,
+            "w": 8.2,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Asche",
+          "art": "die",
+          "en": "ash",
+          "pos": "noun",
+          "page": 285,
+          "bboxPct": {
+            "x": 7.7,
+            "y": 68.87,
+            "w": 7.88,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Platte",
+          "art": "die",
+          "en": "plate",
+          "pos": "noun",
+          "page": 285,
+          "bboxPct": {
+            "x": 80.61,
+            "y": 70.36,
+            "w": 8.36,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "ausbrechen",
+          "art": null,
+          "en": "erupt (v)",
+          "pos": "verb",
+          "page": 285,
+          "bboxPct": {
+            "x": 80.61,
+            "y": 75.99,
+            "w": 10.28,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Beben",
+          "art": "das",
+          "en": "tremor",
+          "pos": "noun",
+          "page": 285,
+          "bboxPct": {
+            "x": 80.61,
+            "y": 81.62,
+            "w": 9.49,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Kammer",
+          "art": "die",
+          "en": "chamber",
+          "pos": "noun",
+          "page": 285,
+          "bboxPct": {
+            "x": 7.73,
+            "y": 87.86,
+            "w": 9.63,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Magma",
+          "art": "das",
+          "en": "magma",
+          "pos": "noun",
+          "page": 285,
+          "bboxPct": {
+            "x": 33.11,
+            "y": 87.22,
+            "w": 9.38,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Vulkan",
+          "art": "der",
+          "en": "volcano",
+          "pos": "noun",
+          "page": 285,
+          "bboxPct": {
+            "x": 18.4,
+            "y": 91.35,
+            "w": 17.19,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "der Krater",
+          "art": "der",
+          "en": "crater",
+          "pos": "noun",
+          "page": 285,
+          "bboxPct": {
+            "x": 53.65,
+            "y": 91.35,
+            "w": 15.15,
+            "h": 1.58
+          }
+        }
+      ]
+    },
+    {
+      "slug": "landscape",
+      "deTitle": "die Landschaft",
+      "enTitle": "landscape",
+      "pages": [
+        {
+          "pdfPage": 286,
+          "bookPage": 284,
+          "image": "research/visual-dict/pages/p286.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 287,
+          "bookPage": 285,
+          "image": "research/visual-dict/pages/p287.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "der Berg",
+          "art": "der",
+          "en": "mountain",
+          "pos": "noun",
+          "page": 286,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 10.83,
+            "w": 6.93,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Hang",
+          "art": "der",
+          "en": "slope",
+          "pos": "noun",
+          "page": 286,
+          "bboxPct": {
+            "x": 6.16,
+            "y": 17.91,
+            "w": 7.34,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Ufer",
+          "art": "das",
+          "en": "bank",
+          "pos": "noun",
+          "page": 286,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 25.72,
+            "w": 6.77,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Gletscher",
+          "art": "der",
+          "en": "glacier",
+          "pos": "noun",
+          "page": 286,
+          "bboxPct": {
+            "x": 76.74,
+            "y": 34.02,
+            "w": 11.92,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Fluss",
+          "art": "der",
+          "en": "river",
+          "pos": "noun",
+          "page": 286,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 40.74,
+            "w": 7.34,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Stromschnellen",
+          "art": "die",
+          "en": "rapids",
+          "pos": "noun",
+          "page": 286,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 51.17,
+            "w": 8.2,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "die Felsen",
+          "art": "die",
+          "en": "rocks",
+          "pos": "noun",
+          "page": 286,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 60.92,
+            "w": 8.17,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Tal",
+          "art": "das",
+          "en": "valley",
+          "pos": "noun",
+          "page": 286,
+          "bboxPct": {
+            "x": 76.56,
+            "y": 62.62,
+            "w": 12.25,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "der Hügel",
+          "art": "der",
+          "en": "hill",
+          "pos": "noun",
+          "page": 286,
+          "bboxPct": {
+            "x": 11.48,
+            "y": 89.64,
+            "w": 8.57,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Plateau",
+          "art": "das",
+          "en": "plateau",
+          "pos": "noun",
+          "page": 286,
+          "bboxPct": {
+            "x": 32.89,
+            "y": 89.63,
+            "w": 10.4,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Schlucht",
+          "art": "die",
+          "en": "gorge",
+          "pos": "noun",
+          "page": 286,
+          "bboxPct": {
+            "x": 54.9,
+            "y": 89.64,
+            "w": 10.96,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Höhle",
+          "art": "die",
+          "en": "cave",
+          "pos": "noun",
+          "page": 286,
+          "bboxPct": {
+            "x": 78.51,
+            "y": 89.64,
+            "w": 8.36,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Ebene",
+          "art": "die",
+          "en": "plain",
+          "pos": "noun",
+          "page": 287,
+          "bboxPct": {
+            "x": 10.21,
+            "y": 24.13,
+            "w": 14.2,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "die Wüste",
+          "art": "die",
+          "en": "desert",
+          "pos": "noun",
+          "page": 287,
+          "bboxPct": {
+            "x": 31.86,
+            "y": 24.12,
+            "w": 15.51,
+            "h": 1.59
+          }
+        },
+        {
+          "de": "der Wald",
+          "art": "der",
+          "en": "forest",
+          "pos": "noun",
+          "page": 287,
+          "bboxPct": {
+            "x": 54.91,
+            "y": 24.13,
+            "w": 14.02,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "der Wald",
+          "art": "der",
+          "en": "wood",
+          "pos": "noun",
+          "page": 287,
+          "bboxPct": {
+            "x": 77.2,
+            "y": 24.13,
+            "w": 14.06,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "der Regenwald",
+          "art": "der",
+          "en": "rainforest",
+          "pos": "noun",
+          "page": 287,
+          "bboxPct": {
+            "x": 10.66,
+            "y": 44.0,
+            "w": 13.29,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Sumpf",
+          "art": "der",
+          "en": "swamp",
+          "pos": "noun",
+          "page": 287,
+          "bboxPct": {
+            "x": 35.01,
+            "y": 44.01,
+            "w": 9.2,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Wiese label",
+          "art": "die",
+          "en": "meadow",
+          "pos": "noun",
+          "page": 287,
+          "bboxPct": {
+            "x": 55.23,
+            "y": 44.0,
+            "w": 13.38,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Grasland",
+          "art": "das",
+          "en": "grassland",
+          "pos": "noun",
+          "page": 287,
+          "bboxPct": {
+            "x": 78.4,
+            "y": 44.0,
+            "w": 11.7,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Wasserfall",
+          "art": "der",
+          "en": "waterfall",
+          "pos": "noun",
+          "page": 287,
+          "bboxPct": {
+            "x": 11.05,
+            "y": 66.81,
+            "w": 12.51,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Bach",
+          "art": "der",
+          "en": "stream",
+          "pos": "noun",
+          "page": 287,
+          "bboxPct": {
+            "x": 35.61,
+            "y": 66.81,
+            "w": 8.01,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der See",
+          "art": "der",
+          "en": "lake",
+          "pos": "noun",
+          "page": 287,
+          "bboxPct": {
+            "x": 58.52,
+            "y": 66.82,
+            "w": 6.81,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Geysir",
+          "art": "der",
+          "en": "geyser",
+          "pos": "noun",
+          "page": 287,
+          "bboxPct": {
+            "x": 79.7,
+            "y": 66.82,
+            "w": 9.07,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Küste",
+          "art": "die",
+          "en": "coast",
+          "pos": "noun",
+          "page": 287,
+          "bboxPct": {
+            "x": 13.15,
+            "y": 89.64,
+            "w": 8.32,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Klippe",
+          "art": "die",
+          "en": "cliff",
+          "pos": "noun",
+          "page": 287,
+          "bboxPct": {
+            "x": 35.19,
+            "y": 89.64,
+            "w": 8.85,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Korallenriff",
+          "art": "das",
+          "en": "coral reef",
+          "pos": "noun",
+          "page": 287,
+          "bboxPct": {
+            "x": 55.28,
+            "y": 89.64,
+            "w": 13.28,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Flussmündung",
+          "art": "die",
+          "en": "estuary",
+          "pos": "noun",
+          "page": 287,
+          "bboxPct": {
+            "x": 76.13,
+            "y": 89.63,
+            "w": 16.2,
+            "h": 3.45
+          }
+        }
+      ]
+    },
+    {
+      "slug": "weather",
+      "deTitle": "das Wetter",
+      "enTitle": "weather",
+      "pages": [
+        {
+          "pdfPage": 288,
+          "bookPage": 286,
+          "image": "research/visual-dict/pages/p288.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 289,
+          "bookPage": 287,
+          "image": "research/visual-dict/pages/p289.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "die Exosphäre",
+          "art": "die",
+          "en": "exosphere",
+          "pos": "noun",
+          "page": 288,
+          "bboxPct": {
+            "x": 49.01,
+            "y": 11.21,
+            "w": 11.86,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Polarlicht",
+          "art": "das",
+          "en": "aurora",
+          "pos": "noun",
+          "page": 288,
+          "bboxPct": {
+            "x": 10.87,
+            "y": 19.84,
+            "w": 10.9,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Thermosphäre",
+          "art": "die",
+          "en": "thermosphere",
+          "pos": "noun",
+          "page": 288,
+          "bboxPct": {
+            "x": 47.75,
+            "y": 29.21,
+            "w": 14.44,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Sonnenschein",
+          "art": "der",
+          "en": "sunshine",
+          "pos": "noun",
+          "page": 288,
+          "bboxPct": {
+            "x": 70.92,
+            "y": 33.33,
+            "w": 15.89,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Mesosphäre",
+          "art": "die",
+          "en": "mesosphere",
+          "pos": "noun",
+          "page": 288,
+          "bboxPct": {
+            "x": 49.97,
+            "y": 36.98,
+            "w": 12.75,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Ionosphäre",
+          "art": "die",
+          "en": "ionosphere",
+          "pos": "noun",
+          "page": 288,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 39.15,
+            "w": 11.86,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Ultraviolettstrahlen",
+          "art": "die",
+          "en": "ultraviolet rays",
+          "pos": "noun",
+          "page": 288,
+          "bboxPct": {
+            "x": 6.2,
+            "y": 44.73,
+            "w": 14.99,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "die Stratosphäre",
+          "art": "die",
+          "en": "stratosphere",
+          "pos": "noun",
+          "page": 288,
+          "bboxPct": {
+            "x": 50.3,
+            "y": 50.62,
+            "w": 13.2,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Troposphäre",
+          "art": "die",
+          "en": "troposphere",
+          "pos": "noun",
+          "page": 288,
+          "bboxPct": {
+            "x": 50.65,
+            "y": 55.14,
+            "w": 12.88,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Ozonschicht",
+          "art": "die",
+          "en": "ozone layer",
+          "pos": "noun",
+          "page": 288,
+          "bboxPct": {
+            "x": 5.98,
+            "y": 59.45,
+            "w": 12.88,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Atmosphäre",
+          "art": "die",
+          "en": "atmosphere",
+          "pos": "noun",
+          "page": 288,
+          "bboxPct": {
+            "x": 21.54,
+            "y": 62.84,
+            "w": 25.25,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "der Wind",
+          "art": "der",
+          "en": "wind",
+          "pos": "noun",
+          "page": 288,
+          "bboxPct": {
+            "x": 74.58,
+            "y": 62.54,
+            "w": 7.97,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Schneeregen",
+          "art": "der",
+          "en": "sleet",
+          "pos": "noun",
+          "page": 288,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 71.13,
+            "w": 15.01,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Schauer",
+          "art": "der",
+          "en": "shower",
+          "pos": "noun",
+          "page": 288,
+          "bboxPct": {
+            "x": 26.57,
+            "y": 71.14,
+            "w": 10.72,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "heiß",
+          "art": null,
+          "en": "hot",
+          "pos": "other",
+          "page": 288,
+          "bboxPct": {
+            "x": 41.18,
+            "y": 71.14,
+            "w": 3.7,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "trocken",
+          "art": null,
+          "en": "dry",
+          "pos": "other",
+          "page": 288,
+          "bboxPct": {
+            "x": 49.83,
+            "y": 71.14,
+            "w": 6.62,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "windig",
+          "art": null,
+          "en": "windy",
+          "pos": "other",
+          "page": 288,
+          "bboxPct": {
+            "x": 60.28,
+            "y": 71.14,
+            "w": 5.77,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "Mir ist heiß/kalt.",
+          "art": null,
+          "en": "I’m hot/cold.",
+          "pos": "phrase",
+          "page": 288,
+          "bboxPct": {
+            "x": 76.62,
+            "y": 71.14,
+            "w": 14.11,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Hagel",
+          "art": "der",
+          "en": "hail",
+          "pos": "noun",
+          "page": 288,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 76.76,
+            "w": 8.54,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "sonnig",
+          "art": null,
+          "en": "sunny",
+          "pos": "other",
+          "page": 288,
+          "bboxPct": {
+            "x": 26.57,
+            "y": 76.77,
+            "w": 5.88,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "kalt",
+          "art": null,
+          "en": "cold",
+          "pos": "other",
+          "page": 288,
+          "bboxPct": {
+            "x": 41.18,
+            "y": 76.76,
+            "w": 3.48,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "nass",
+          "art": null,
+          "en": "wet",
+          "pos": "other",
+          "page": 288,
+          "bboxPct": {
+            "x": 49.83,
+            "y": 76.76,
+            "w": 4.12,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Sturm",
+          "art": "der",
+          "en": "gale",
+          "pos": "noun",
+          "page": 288,
+          "bboxPct": {
+            "x": 60.28,
+            "y": 76.77,
+            "w": 8.74,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "Es regnet.",
+          "art": null,
+          "en": "It’s raining.",
+          "pos": "other",
+          "page": 288,
+          "bboxPct": {
+            "x": 76.62,
+            "y": 76.77,
+            "w": 8.89,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Donner",
+          "art": "der",
+          "en": "thunder",
+          "pos": "noun",
+          "page": 288,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 82.39,
+            "w": 9.87,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "bewölkt",
+          "art": null,
+          "en": "cloudy",
+          "pos": "other",
+          "page": 288,
+          "bboxPct": {
+            "x": 26.57,
+            "y": 82.39,
+            "w": 6.93,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "warm",
+          "art": null,
+          "en": "warm",
+          "pos": "other",
+          "page": 288,
+          "bboxPct": {
+            "x": 41.18,
+            "y": 82.39,
+            "w": 4.86,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "feucht",
+          "art": null,
+          "en": "humid",
+          "pos": "other",
+          "page": 288,
+          "bboxPct": {
+            "x": 49.83,
+            "y": 82.39,
+            "w": 5.53,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Temperatur",
+          "art": "die",
+          "en": "temperature",
+          "pos": "noun",
+          "page": 288,
+          "bboxPct": {
+            "x": 60.28,
+            "y": 82.39,
+            "w": 13.21,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "Es sind … Grad.",
+          "art": null,
+          "en": "It’s … degrees.",
+          "pos": "phrase",
+          "page": 288,
+          "bboxPct": {
+            "x": 76.62,
+            "y": 82.39,
+            "w": 14.37,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Blitz",
+          "art": "der",
+          "en": "lightning",
+          "pos": "noun",
+          "page": 289,
+          "bboxPct": {
+            "x": 70.43,
+            "y": 6.19,
+            "w": 6.61,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Wolke",
+          "art": "die",
+          "en": "cloud",
+          "pos": "noun",
+          "page": 289,
+          "bboxPct": {
+            "x": 16.69,
+            "y": 26.17,
+            "w": 8.67,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Regen",
+          "art": "der",
+          "en": "rain",
+          "pos": "noun",
+          "page": 289,
+          "bboxPct": {
+            "x": 46.19,
+            "y": 26.17,
+            "w": 9.14,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Gewitter",
+          "art": "das",
+          "en": "storm",
+          "pos": "noun",
+          "page": 289,
+          "bboxPct": {
+            "x": 74.85,
+            "y": 26.17,
+            "w": 11.21,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der feine Nebel",
+          "art": "der",
+          "en": "mist",
+          "pos": "noun",
+          "page": 289,
+          "bboxPct": {
+            "x": 14.32,
+            "y": 48.27,
+            "w": 13.41,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der dichte Nebel",
+          "art": "der",
+          "en": "fog",
+          "pos": "noun",
+          "page": 289,
+          "bboxPct": {
+            "x": 43.46,
+            "y": 48.26,
+            "w": 14.61,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Regenbogen",
+          "art": "der",
+          "en": "rainbow",
+          "pos": "noun",
+          "page": 289,
+          "bboxPct": {
+            "x": 73.15,
+            "y": 48.28,
+            "w": 14.7,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Eiszapfen",
+          "art": "der",
+          "en": "icicle",
+          "pos": "noun",
+          "page": 289,
+          "bboxPct": {
+            "x": 74.76,
+            "y": 52.57,
+            "w": 10.87,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Schnee",
+          "art": "der",
+          "en": "snow",
+          "pos": "noun",
+          "page": 289,
+          "bboxPct": {
+            "x": 12.28,
+            "y": 68.96,
+            "w": 10.05,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Raureif",
+          "art": "der",
+          "en": "frost",
+          "pos": "noun",
+          "page": 289,
+          "bboxPct": {
+            "x": 34.54,
+            "y": 68.96,
+            "w": 9.7,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Eis",
+          "art": "das",
+          "en": "ice",
+          "pos": "noun",
+          "page": 289,
+          "bboxPct": {
+            "x": 58.71,
+            "y": 68.96,
+            "w": 6.43,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Frost",
+          "art": "der",
+          "en": "freeze",
+          "pos": "noun",
+          "page": 289,
+          "bboxPct": {
+            "x": 80.25,
+            "y": 68.96,
+            "w": 7.97,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Hurrikan",
+          "art": "der",
+          "en": "hurricane",
+          "pos": "noun",
+          "page": 289,
+          "bboxPct": {
+            "x": 11.88,
+            "y": 89.66,
+            "w": 10.89,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Tornado",
+          "art": "der",
+          "en": "tornado",
+          "pos": "noun",
+          "page": 289,
+          "bboxPct": {
+            "x": 34.29,
+            "y": 89.63,
+            "w": 10.65,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Monsun",
+          "art": "der",
+          "en": "monsoon",
+          "pos": "noun",
+          "page": 289,
+          "bboxPct": {
+            "x": 56.64,
+            "y": 89.64,
+            "w": 10.54,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Überschwemmung",
+          "art": "die",
+          "en": "flood",
+          "pos": "noun",
+          "page": 289,
+          "bboxPct": {
+            "x": 74.53,
+            "y": 89.62,
+            "w": 19.31,
+            "h": 3.45
+          }
+        }
+      ]
+    },
+    {
+      "slug": "rocks",
+      "deTitle": "das Gestein",
+      "enTitle": "rocks",
+      "pages": [
+        {
+          "pdfPage": 290,
+          "bookPage": 288,
+          "image": "research/visual-dict/pages/p290.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "der Granit",
+          "art": "der",
+          "en": "granite",
+          "pos": "noun",
+          "page": 290,
+          "bboxPct": {
+            "x": 8.33,
+            "y": 26.44,
+            "w": 8.82,
+            "h": 3.45
+          },
+          "subtopic": "eruptiv"
+        },
+        {
+          "de": "der Obsidian",
+          "art": "der",
+          "en": "obsidian",
+          "pos": "noun",
+          "page": 290,
+          "bboxPct": {
+            "x": 26.51,
+            "y": 26.44,
+            "w": 11.28,
+            "h": 3.45
+          },
+          "subtopic": "eruptiv"
+        },
+        {
+          "de": "der Sandstein",
+          "art": "der",
+          "en": "sandstone",
+          "pos": "noun",
+          "page": 290,
+          "bboxPct": {
+            "x": 43.14,
+            "y": 26.44,
+            "w": 12.23,
+            "h": 3.45
+          },
+          "subtopic": "sedimentär"
+        },
+        {
+          "de": "der Kalkstein",
+          "art": "der",
+          "en": "limestone",
+          "pos": "noun",
+          "page": 290,
+          "bboxPct": {
+            "x": 61.31,
+            "y": 26.44,
+            "w": 11.53,
+            "h": 3.45
+          },
+          "subtopic": "sedimentär"
+        },
+        {
+          "de": "die Kreide",
+          "art": "die",
+          "en": "chalk",
+          "pos": "noun",
+          "page": 290,
+          "bboxPct": {
+            "x": 80.42,
+            "y": 26.44,
+            "w": 8.92,
+            "h": 3.45
+          },
+          "subtopic": "sedimentär"
+        },
+        {
+          "de": "der Basalt",
+          "art": "der",
+          "en": "basalt",
+          "pos": "noun",
+          "page": 290,
+          "bboxPct": {
+            "x": 9.04,
+            "y": 44.98,
+            "w": 9.0,
+            "h": 3.45
+          },
+          "subtopic": "eruptiv"
+        },
+        {
+          "de": "der Bimsstein",
+          "art": "der",
+          "en": "pumice",
+          "pos": "noun",
+          "page": 290,
+          "bboxPct": {
+            "x": 25.32,
+            "y": 44.97,
+            "w": 12.13,
+            "h": 3.45
+          },
+          "subtopic": "eruptiv"
+        },
+        {
+          "de": "der Feuerstein",
+          "art": "der",
+          "en": "flint",
+          "pos": "noun",
+          "page": 290,
+          "bboxPct": {
+            "x": 42.89,
+            "y": 45.0,
+            "w": 12.69,
+            "h": 3.45
+          },
+          "subtopic": "sedimentär"
+        },
+        {
+          "de": "das Konglomerat",
+          "art": "das",
+          "en": "conglomerate",
+          "pos": "noun",
+          "page": 290,
+          "bboxPct": {
+            "x": 61.39,
+            "y": 45.0,
+            "w": 11.3,
+            "h": 5.33
+          },
+          "subtopic": "sedimentär"
+        },
+        {
+          "de": "die Kohle",
+          "art": "die",
+          "en": "coal",
+          "pos": "noun",
+          "page": 290,
+          "bboxPct": {
+            "x": 80.78,
+            "y": 45.01,
+            "w": 8.29,
+            "h": 3.45
+          },
+          "subtopic": "sedimentär"
+        },
+        {
+          "de": "der Aquamarin",
+          "art": "der",
+          "en": "aquamarine",
+          "pos": "noun",
+          "page": 290,
+          "bboxPct": {
+            "x": 80.59,
+            "y": 55.5,
+            "w": 11.73,
+            "h": 3.3
+          },
+          "subtopic": "die Schmucksteine"
+        },
+        {
+          "de": "der Rubin",
+          "art": "der",
+          "en": "ruby",
+          "pos": "noun",
+          "page": 290,
+          "bboxPct": {
+            "x": 41.84,
+            "y": 56.85,
+            "w": 7.78,
+            "h": 3.3
+          },
+          "subtopic": "die Schmucksteine"
+        },
+        {
+          "de": "der Diamant",
+          "art": "der",
+          "en": "diamond",
+          "pos": "noun",
+          "page": 290,
+          "bboxPct": {
+            "x": 59.94,
+            "y": 61.62,
+            "w": 6.62,
+            "h": 5.18
+          },
+          "subtopic": "die Schmucksteine"
+        },
+        {
+          "de": "der Amethyst",
+          "art": "der",
+          "en": "amethyst",
+          "pos": "noun",
+          "page": 290,
+          "bboxPct": {
+            "x": 41.84,
+            "y": 62.46,
+            "w": 10.65,
+            "h": 3.3
+          },
+          "subtopic": "die Schmucksteine"
+        },
+        {
+          "de": "der Jade",
+          "art": "der",
+          "en": "jade",
+          "pos": "noun",
+          "page": 290,
+          "bboxPct": {
+            "x": 85.32,
+            "y": 62.59,
+            "w": 7.02,
+            "h": 3.3
+          },
+          "subtopic": "die Schmucksteine"
+        },
+        {
+          "de": "der Jett",
+          "art": "der",
+          "en": "jet",
+          "pos": "noun",
+          "page": 290,
+          "bboxPct": {
+            "x": 41.92,
+            "y": 70.53,
+            "w": 6.16,
+            "h": 3.3
+          },
+          "subtopic": "die Schmucksteine"
+        },
+        {
+          "de": "der Smaragd",
+          "art": "der",
+          "en": "emerald",
+          "pos": "noun",
+          "page": 290,
+          "bboxPct": {
+            "x": 81.97,
+            "y": 72.05,
+            "w": 10.33,
+            "h": 3.3
+          },
+          "subtopic": "die Schmucksteine"
+        },
+        {
+          "de": "der Schiefer",
+          "art": "der",
+          "en": "slate",
+          "pos": "noun",
+          "page": 290,
+          "bboxPct": {
+            "x": 8.2,
+            "y": 73.5,
+            "w": 10.69,
+            "h": 3.45
+          },
+          "subtopic": "metamorph"
+        },
+        {
+          "de": "der Glimmers",
+          "art": "der",
+          "en": "schist",
+          "pos": "noun",
+          "page": 290,
+          "bboxPct": {
+            "x": 25.46,
+            "y": 73.5,
+            "w": 11.84,
+            "h": 3.45
+          },
+          "subtopic": "metamorph"
+        },
+        {
+          "de": "der Opal",
+          "art": "der",
+          "en": "opal",
+          "pos": "noun",
+          "page": 290,
+          "bboxPct": {
+            "x": 41.84,
+            "y": 79.04,
+            "w": 6.86,
+            "h": 3.3
+          },
+          "subtopic": "die Schmucksteine"
+        },
+        {
+          "de": "der Saphir",
+          "art": "der",
+          "en": "sapphire",
+          "pos": "noun",
+          "page": 290,
+          "bboxPct": {
+            "x": 84.02,
+            "y": 79.48,
+            "w": 8.26,
+            "h": 3.3
+          },
+          "subtopic": "die Schmucksteine"
+        },
+        {
+          "de": "der Turmalin",
+          "art": "der",
+          "en": "tourmaline",
+          "pos": "noun",
+          "page": 290,
+          "bboxPct": {
+            "x": 82.54,
+            "y": 86.07,
+            "w": 9.85,
+            "h": 3.3
+          },
+          "subtopic": "die Schmucksteine"
+        },
+        {
+          "de": "der Topas",
+          "art": "der",
+          "en": "topaz",
+          "pos": "noun",
+          "page": 290,
+          "bboxPct": {
+            "x": 70.81,
+            "y": 87.58,
+            "w": 7.88,
+            "h": 3.3
+          },
+          "subtopic": "die Schmucksteine"
+        },
+        {
+          "de": "der Gneis",
+          "art": "der",
+          "en": "gneiss",
+          "pos": "noun",
+          "page": 290,
+          "bboxPct": {
+            "x": 9.29,
+            "y": 89.07,
+            "w": 8.5,
+            "h": 3.45
+          },
+          "subtopic": "metamorph"
+        },
+        {
+          "de": "der Marmor",
+          "art": "der",
+          "en": "marble",
+          "pos": "noun",
+          "page": 290,
+          "bboxPct": {
+            "x": 26.22,
+            "y": 89.04,
+            "w": 10.33,
+            "h": 3.45
+          },
+          "subtopic": "metamorph"
+        },
+        {
+          "de": "der Mondstein",
+          "art": "der",
+          "en": "moonstone",
+          "pos": "noun",
+          "page": 290,
+          "bboxPct": {
+            "x": 42.02,
+            "y": 88.7,
+            "w": 11.54,
+            "h": 3.3
+          },
+          "subtopic": "die Schmucksteine"
+        },
+        {
+          "de": "der Granat",
+          "art": "der",
+          "en": "garnet",
+          "pos": "noun",
+          "page": 290,
+          "bboxPct": {
+            "x": 62.32,
+            "y": 90.63,
+            "w": 8.51,
+            "h": 3.3
+          },
+          "subtopic": "die Schmucksteine"
+        }
+      ]
+    },
+    {
+      "slug": "minerals",
+      "deTitle": "die Mineralien",
+      "enTitle": "minerals",
+      "pages": [
+        {
+          "pdfPage": 291,
+          "bookPage": 289,
+          "image": "research/visual-dict/pages/p291.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "der Quarz",
+          "art": "der",
+          "en": "quartz",
+          "pos": "noun",
+          "page": 291,
+          "bboxPct": {
+            "x": 10.85,
+            "y": 26.46,
+            "w": 8.68,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Glimmer",
+          "art": "der",
+          "en": "mica",
+          "pos": "noun",
+          "page": 291,
+          "bboxPct": {
+            "x": 27.7,
+            "y": 26.46,
+            "w": 10.86,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Schwefel",
+          "art": "der",
+          "en": "sulfur",
+          "pos": "noun",
+          "page": 291,
+          "bboxPct": {
+            "x": 45.17,
+            "y": 26.46,
+            "w": 11.49,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Hämatit",
+          "art": "der",
+          "en": "hematite",
+          "pos": "noun",
+          "page": 291,
+          "bboxPct": {
+            "x": 63.48,
+            "y": 26.46,
+            "w": 10.33,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Kalzit",
+          "art": "der",
+          "en": "calcite",
+          "pos": "noun",
+          "page": 291,
+          "bboxPct": {
+            "x": 80.97,
+            "y": 26.45,
+            "w": 8.32,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Malachit",
+          "art": "der",
+          "en": "malachite",
+          "pos": "noun",
+          "page": 291,
+          "bboxPct": {
+            "x": 9.54,
+            "y": 44.99,
+            "w": 10.97,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Türkis",
+          "art": "der",
+          "en": "turquoise",
+          "pos": "noun",
+          "page": 291,
+          "bboxPct": {
+            "x": 28.56,
+            "y": 44.99,
+            "w": 8.73,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Onyx",
+          "art": "der",
+          "en": "onyx",
+          "pos": "noun",
+          "page": 291,
+          "bboxPct": {
+            "x": 46.77,
+            "y": 45.0,
+            "w": 8.01,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Achat",
+          "art": "der",
+          "en": "agate",
+          "pos": "noun",
+          "page": 291,
+          "bboxPct": {
+            "x": 64.33,
+            "y": 44.99,
+            "w": 8.57,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Graphit",
+          "art": "der",
+          "en": "graphite",
+          "pos": "noun",
+          "page": 291,
+          "bboxPct": {
+            "x": 82.26,
+            "y": 44.98,
+            "w": 9.98,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Gold",
+          "art": "das",
+          "en": "gold",
+          "pos": "noun",
+          "page": 291,
+          "bboxPct": {
+            "x": 11.11,
+            "y": 70.64,
+            "w": 7.97,
+            "h": 3.45
+          },
+          "subtopic": "die Metalle"
+        },
+        {
+          "de": "das Silber",
+          "art": "das",
+          "en": "silver",
+          "pos": "noun",
+          "page": 291,
+          "bboxPct": {
+            "x": 28.35,
+            "y": 70.66,
+            "w": 8.82,
+            "h": 3.45
+          },
+          "subtopic": "die Metalle"
+        },
+        {
+          "de": "das Platin",
+          "art": "das",
+          "en": "platinum",
+          "pos": "noun",
+          "page": 291,
+          "bboxPct": {
+            "x": 46.4,
+            "y": 70.67,
+            "w": 8.75,
+            "h": 3.45
+          },
+          "subtopic": "die Metalle"
+        },
+        {
+          "de": "das Nickel",
+          "art": "das",
+          "en": "nickel",
+          "pos": "noun",
+          "page": 291,
+          "bboxPct": {
+            "x": 63.96,
+            "y": 70.66,
+            "w": 9.21,
+            "h": 3.45
+          },
+          "subtopic": "die Metalle"
+        },
+        {
+          "de": "das Eisen",
+          "art": "das",
+          "en": "iron",
+          "pos": "noun",
+          "page": 291,
+          "bboxPct": {
+            "x": 82.17,
+            "y": 70.66,
+            "w": 8.57,
+            "h": 3.45
+          },
+          "subtopic": "die Metalle"
+        },
+        {
+          "de": "das Kupfer",
+          "art": "das",
+          "en": "copper",
+          "pos": "noun",
+          "page": 291,
+          "bboxPct": {
+            "x": 10.54,
+            "y": 89.05,
+            "w": 9.66,
+            "h": 3.45
+          },
+          "subtopic": "die Metalle"
+        },
+        {
+          "de": "das Zinn",
+          "art": "das",
+          "en": "tin",
+          "pos": "noun",
+          "page": 291,
+          "bboxPct": {
+            "x": 29.34,
+            "y": 89.05,
+            "w": 7.62,
+            "h": 3.45
+          },
+          "subtopic": "die Metalle"
+        },
+        {
+          "de": "das Aluminium",
+          "art": "das",
+          "en": "aluminum",
+          "pos": "noun",
+          "page": 291,
+          "bboxPct": {
+            "x": 45.11,
+            "y": 89.06,
+            "w": 13.0,
+            "h": 3.45
+          },
+          "subtopic": "die Metalle"
+        },
+        {
+          "de": "das Quecksilber",
+          "art": "das",
+          "en": "mercury",
+          "pos": "noun",
+          "page": 291,
+          "bboxPct": {
+            "x": 61.89,
+            "y": 89.05,
+            "w": 14.24,
+            "h": 3.45
+          },
+          "subtopic": "die Metalle"
+        },
+        {
+          "de": "das Zink",
+          "art": "das",
+          "en": "zinc",
+          "pos": "noun",
+          "page": 291,
+          "bboxPct": {
+            "x": 82.71,
+            "y": 89.07,
+            "w": 7.55,
+            "h": 3.45
+          },
+          "subtopic": "die Metalle"
+        }
+      ]
+    },
+    {
+      "slug": "animals",
+      "deTitle": "die Tiere",
+      "enTitle": "animals",
+      "pages": [
+        {
+          "pdfPage": 292,
+          "bookPage": 290,
+          "image": "research/visual-dict/pages/p292.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 293,
+          "bookPage": 291,
+          "image": "research/visual-dict/pages/p293.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 294,
+          "bookPage": 292,
+          "image": "research/visual-dict/pages/p294.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 295,
+          "bookPage": 293,
+          "image": "research/visual-dict/pages/p295.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 296,
+          "bookPage": 294,
+          "image": "research/visual-dict/pages/p296.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 297,
+          "bookPage": 295,
+          "image": "research/visual-dict/pages/p297.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "die Schnurrhaare",
+          "art": "die",
+          "en": "whiskers",
+          "pos": "noun",
+          "page": 292,
+          "bboxPct": {
+            "x": 43.33,
+            "y": 12.04,
+            "w": 13.61,
+            "h": 3.3
+          },
+          "subtopic": "die Säugetiere"
+        },
+        {
+          "de": "der Schwanz",
+          "art": "der",
+          "en": "tail",
+          "pos": "noun",
+          "page": 292,
+          "bboxPct": {
+            "x": 57.73,
+            "y": 15.88,
+            "w": 10.33,
+            "h": 3.3
+          },
+          "subtopic": "die Säugetiere"
+        },
+        {
+          "de": "das Kaninchen",
+          "art": "das",
+          "en": "rabbit",
+          "pos": "noun",
+          "page": 292,
+          "bboxPct": {
+            "x": 7.0,
+            "y": 26.29,
+            "w": 13.08,
+            "h": 3.45
+          },
+          "subtopic": "die Säugetiere"
+        },
+        {
+          "de": "der Hamster",
+          "art": "der",
+          "en": "hamster",
+          "pos": "noun",
+          "page": 292,
+          "bboxPct": {
+            "x": 27.03,
+            "y": 26.28,
+            "w": 10.89,
+            "h": 3.45
+          },
+          "subtopic": "die Säugetiere"
+        },
+        {
+          "de": "die Maus",
+          "art": "die",
+          "en": "mouse",
+          "pos": "noun",
+          "page": 292,
+          "bboxPct": {
+            "x": 44.7,
+            "y": 26.29,
+            "w": 8.08,
+            "h": 3.45
+          },
+          "subtopic": "die Säugetiere"
+        },
+        {
+          "de": "die Ratte",
+          "art": "die",
+          "en": "rat",
+          "pos": "noun",
+          "page": 292,
+          "bboxPct": {
+            "x": 63.31,
+            "y": 26.29,
+            "w": 7.97,
+            "h": 3.45
+          },
+          "subtopic": "die Säugetiere"
+        },
+        {
+          "de": "der Igel",
+          "art": "der",
+          "en": "hedgehog",
+          "pos": "noun",
+          "page": 292,
+          "bboxPct": {
+            "x": 80.78,
+            "y": 26.29,
+            "w": 8.27,
+            "h": 3.45
+          },
+          "subtopic": "die Säugetiere"
+        },
+        {
+          "de": "das Eichhörnchen",
+          "art": "das",
+          "en": "squirrel",
+          "pos": "noun",
+          "page": 292,
+          "bboxPct": {
+            "x": 7.79,
+            "y": 44.83,
+            "w": 12.11,
+            "h": 5.33
+          },
+          "subtopic": "die Säugetiere"
+        },
+        {
+          "de": "die Fledermaus",
+          "art": "die",
+          "en": "bat",
+          "pos": "noun",
+          "page": 292,
+          "bboxPct": {
+            "x": 25.09,
+            "y": 44.83,
+            "w": 13.57,
+            "h": 3.45
+          },
+          "subtopic": "die Säugetiere"
+        },
+        {
+          "de": "der Waschbär",
+          "art": "der",
+          "en": "raccoon",
+          "pos": "noun",
+          "page": 292,
+          "bboxPct": {
+            "x": 43.61,
+            "y": 44.83,
+            "w": 12.26,
+            "h": 3.45
+          },
+          "subtopic": "die Säugetiere"
+        },
+        {
+          "de": "der Fuchs",
+          "art": "der",
+          "en": "fox",
+          "pos": "noun",
+          "page": 292,
+          "bboxPct": {
+            "x": 62.73,
+            "y": 44.83,
+            "w": 8.82,
+            "h": 3.45
+          },
+          "subtopic": "die Säugetiere"
+        },
+        {
+          "de": "der Wolf",
+          "art": "der",
+          "en": "wolf",
+          "pos": "noun",
+          "page": 292,
+          "bboxPct": {
+            "x": 82.42,
+            "y": 44.83,
+            "w": 7.41,
+            "h": 3.45
+          },
+          "subtopic": "die Säugetiere"
+        },
+        {
+          "de": "der Welpe",
+          "art": "der",
+          "en": "puppy",
+          "pos": "noun",
+          "page": 292,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 53.54,
+            "w": 8.1,
+            "h": 3.3
+          },
+          "subtopic": "die Säugetiere"
+        },
+        {
+          "de": "das Kätzchen",
+          "art": "das",
+          "en": "kitten",
+          "pos": "noun",
+          "page": 292,
+          "bboxPct": {
+            "x": 37.65,
+            "y": 53.54,
+            "w": 10.87,
+            "h": 3.3
+          },
+          "subtopic": "die Säugetiere"
+        },
+        {
+          "de": "das Junge",
+          "art": "das",
+          "en": "pup",
+          "pos": "noun",
+          "page": 292,
+          "bboxPct": {
+            "x": 64.87,
+            "y": 53.5,
+            "w": 8.29,
+            "h": 3.3
+          },
+          "subtopic": "die Säugetiere"
+        },
+        {
+          "de": "der Hund",
+          "art": "der",
+          "en": "dog",
+          "pos": "noun",
+          "page": 292,
+          "bboxPct": {
+            "x": 12.91,
+            "y": 67.64,
+            "w": 8.18,
+            "h": 3.45
+          },
+          "subtopic": "die Säugetiere"
+        },
+        {
+          "de": "die Katze",
+          "art": "die",
+          "en": "cat",
+          "pos": "noun",
+          "page": 292,
+          "bboxPct": {
+            "x": 33.94,
+            "y": 67.64,
+            "w": 8.25,
+            "h": 3.45
+          },
+          "subtopic": "die Säugetiere"
+        },
+        {
+          "de": "der Otter",
+          "art": "der",
+          "en": "otter",
+          "pos": "noun",
+          "page": 292,
+          "bboxPct": {
+            "x": 56.98,
+            "y": 67.65,
+            "w": 7.9,
+            "h": 3.45
+          },
+          "subtopic": "die Säugetiere"
+        },
+        {
+          "de": "die Robbe",
+          "art": "die",
+          "en": "seal",
+          "pos": "noun",
+          "page": 292,
+          "bboxPct": {
+            "x": 78.64,
+            "y": 67.65,
+            "w": 9.1,
+            "h": 3.45
+          },
+          "subtopic": "die Säugetiere"
+        },
+        {
+          "de": "die Flosse",
+          "art": "die",
+          "en": "flipper",
+          "pos": "noun",
+          "page": 292,
+          "bboxPct": {
+            "x": 25.83,
+            "y": 73.51,
+            "w": 8.14,
+            "h": 3.3
+          },
+          "subtopic": "die Säugetiere"
+        },
+        {
+          "de": "das Atemloch",
+          "art": "das",
+          "en": "blowhole",
+          "pos": "noun",
+          "page": 292,
+          "bboxPct": {
+            "x": 44.03,
+            "y": 73.51,
+            "w": 10.97,
+            "h": 3.3
+          },
+          "subtopic": "die Säugetiere"
+        },
+        {
+          "de": "der Seelöwe",
+          "art": "der",
+          "en": "sea lion",
+          "pos": "noun",
+          "page": 292,
+          "bboxPct": {
+            "x": 7.59,
+            "y": 90.31,
+            "w": 10.93,
+            "h": 3.45
+          },
+          "subtopic": "die Säugetiere"
+        },
+        {
+          "de": "das Walross",
+          "art": "das",
+          "en": "walrus",
+          "pos": "noun",
+          "page": 292,
+          "bboxPct": {
+            "x": 27.1,
+            "y": 90.31,
+            "w": 10.75,
+            "h": 3.45
+          },
+          "subtopic": "die Säugetiere"
+        },
+        {
+          "de": "der Wal",
+          "art": "der",
+          "en": "whale",
+          "pos": "noun",
+          "page": 292,
+          "bboxPct": {
+            "x": 54.35,
+            "y": 90.31,
+            "w": 6.7,
+            "h": 3.45
+          },
+          "subtopic": "die Säugetiere"
+        },
+        {
+          "de": "der Delphin",
+          "art": "der",
+          "en": "dolphin",
+          "pos": "noun",
+          "page": 292,
+          "bboxPct": {
+            "x": 82.09,
+            "y": 90.31,
+            "w": 10.15,
+            "h": 3.45
+          },
+          "subtopic": "die Säugetiere"
+        },
+        {
+          "de": "das Geweih",
+          "art": "das",
+          "en": "antler",
+          "pos": "noun",
+          "page": 293,
+          "bboxPct": {
+            "x": 24.03,
+            "y": 7.94,
+            "w": 9.38,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Mähne",
+          "art": "die",
+          "en": "mane",
+          "pos": "noun",
+          "page": 293,
+          "bboxPct": {
+            "x": 35.62,
+            "y": 7.92,
+            "w": 8.36,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Höcker",
+          "art": "der",
+          "en": "hump",
+          "pos": "noun",
+          "page": 293,
+          "bboxPct": {
+            "x": 78.38,
+            "y": 7.92,
+            "w": 8.83,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Huf",
+          "art": "der",
+          "en": "hoof",
+          "pos": "noun",
+          "page": 293,
+          "bboxPct": {
+            "x": 49.48,
+            "y": 20.72,
+            "w": 5.9,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Hirsch",
+          "art": "der",
+          "en": "deer",
+          "pos": "noun",
+          "page": 293,
+          "bboxPct": {
+            "x": 12.76,
+            "y": 26.3,
+            "w": 9.1,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Zebra",
+          "art": "das",
+          "en": "zebra",
+          "pos": "noun",
+          "page": 293,
+          "bboxPct": {
+            "x": 33.76,
+            "y": 26.3,
+            "w": 8.92,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Giraffe",
+          "art": "die",
+          "en": "giraffe",
+          "pos": "noun",
+          "page": 293,
+          "bboxPct": {
+            "x": 59.28,
+            "y": 26.3,
+            "w": 9.1,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Kamel",
+          "art": "das",
+          "en": "camel",
+          "pos": "noun",
+          "page": 293,
+          "bboxPct": {
+            "x": 80.12,
+            "y": 26.3,
+            "w": 9.31,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Rüssel",
+          "art": "der",
+          "en": "trunk",
+          "pos": "noun",
+          "page": 293,
+          "bboxPct": {
+            "x": 23.85,
+            "y": 32.19,
+            "w": 8.49,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Horn",
+          "art": "das",
+          "en": "horn",
+          "pos": "noun",
+          "page": 293,
+          "bboxPct": {
+            "x": 61.86,
+            "y": 32.12,
+            "w": 7.31,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Stoßzahn",
+          "art": "der",
+          "en": "tusk",
+          "pos": "noun",
+          "page": 293,
+          "bboxPct": {
+            "x": 25.51,
+            "y": 36.35,
+            "w": 10.61,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Nilpferd",
+          "art": "das",
+          "en": "hippopotamus",
+          "pos": "noun",
+          "page": 293,
+          "bboxPct": {
+            "x": 11.52,
+            "y": 46.25,
+            "w": 11.82,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Elefant",
+          "art": "der",
+          "en": "elephant",
+          "pos": "noun",
+          "page": 293,
+          "bboxPct": {
+            "x": 39.45,
+            "y": 46.25,
+            "w": 9.56,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Nashorn",
+          "art": "das",
+          "en": "rhinoceros",
+          "pos": "noun",
+          "page": 293,
+          "bboxPct": {
+            "x": 55.67,
+            "y": 46.25,
+            "w": 11.21,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Tiger",
+          "art": "der",
+          "en": "tiger",
+          "pos": "noun",
+          "page": 293,
+          "bboxPct": {
+            "x": 79.51,
+            "y": 46.25,
+            "w": 7.9,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Mähne",
+          "art": "die",
+          "en": "mane",
+          "pos": "noun",
+          "page": 293,
+          "bboxPct": {
+            "x": 18.04,
+            "y": 51.95,
+            "w": 8.36,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Koalabär",
+          "art": "der",
+          "en": "koala",
+          "pos": "noun",
+          "page": 293,
+          "bboxPct": {
+            "x": 74.26,
+            "y": 69.0,
+            "w": 11.35,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Löwe",
+          "art": "der",
+          "en": "lion",
+          "pos": "noun",
+          "page": 293,
+          "bboxPct": {
+            "x": 12.22,
+            "y": 69.07,
+            "w": 8.22,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Affe",
+          "art": "der",
+          "en": "monkey",
+          "pos": "noun",
+          "page": 293,
+          "bboxPct": {
+            "x": 41.68,
+            "y": 69.08,
+            "w": 6.95,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Gorilla",
+          "art": "der",
+          "en": "gorilla",
+          "pos": "noun",
+          "page": 293,
+          "bboxPct": {
+            "x": 57.89,
+            "y": 69.07,
+            "w": 9.13,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Beutel",
+          "art": "der",
+          "en": "pouch",
+          "pos": "noun",
+          "page": 293,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 73.49,
+            "w": 8.23,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Pandabär",
+          "art": "der",
+          "en": "panda",
+          "pos": "noun",
+          "page": 293,
+          "bboxPct": {
+            "x": 70.58,
+            "y": 76.35,
+            "w": 11.99,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Klaue",
+          "art": "die",
+          "en": "claw",
+          "pos": "noun",
+          "page": 293,
+          "bboxPct": {
+            "x": 45.16,
+            "y": 87.55,
+            "w": 7.43,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Känguru",
+          "art": "das",
+          "en": "kangaroo",
+          "pos": "noun",
+          "page": 293,
+          "bboxPct": {
+            "x": 11.22,
+            "y": 90.31,
+            "w": 11.21,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Bär",
+          "art": "der",
+          "en": "bear",
+          "pos": "noun",
+          "page": 293,
+          "bboxPct": {
+            "x": 33.69,
+            "y": 90.32,
+            "w": 6.53,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Eisbär",
+          "art": "der",
+          "en": "polar bear",
+          "pos": "noun",
+          "page": 293,
+          "bboxPct": {
+            "x": 57.61,
+            "y": 90.32,
+            "w": 9.0,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Schwanz",
+          "art": "der",
+          "en": "tail",
+          "pos": "noun",
+          "page": 294,
+          "bboxPct": {
+            "x": 71.33,
+            "y": 11.59,
+            "w": 10.33,
+            "h": 3.3
+          },
+          "subtopic": "die Vögel"
+        },
+        {
+          "de": "der Kanarienvogel",
+          "art": "der",
+          "en": "canary",
+          "pos": "noun",
+          "page": 294,
+          "bboxPct": {
+            "x": 6.35,
+            "y": 26.3,
+            "w": 16.0,
+            "h": 3.45
+          },
+          "subtopic": "die Vögel"
+        },
+        {
+          "de": "der Spatz",
+          "art": "der",
+          "en": "sparrow",
+          "pos": "noun",
+          "page": 294,
+          "bboxPct": {
+            "x": 27.25,
+            "y": 26.3,
+            "w": 8.5,
+            "h": 3.45
+          },
+          "subtopic": "die Vögel"
+        },
+        {
+          "de": "der Kolibri",
+          "art": "der",
+          "en": "hummingbird",
+          "pos": "noun",
+          "page": 294,
+          "bboxPct": {
+            "x": 46.36,
+            "y": 26.3,
+            "w": 10.73,
+            "h": 3.45
+          },
+          "subtopic": "die Vögel"
+        },
+        {
+          "de": "die Schwalbe",
+          "art": "die",
+          "en": "swallow",
+          "pos": "noun",
+          "page": 294,
+          "bboxPct": {
+            "x": 62.5,
+            "y": 26.29,
+            "w": 11.85,
+            "h": 3.45
+          },
+          "subtopic": "die Vögel"
+        },
+        {
+          "de": "die Krähe",
+          "art": "die",
+          "en": "crow",
+          "pos": "noun",
+          "page": 294,
+          "bboxPct": {
+            "x": 80.79,
+            "y": 26.3,
+            "w": 8.43,
+            "h": 3.45
+          },
+          "subtopic": "die Vögel"
+        },
+        {
+          "de": "die Taube",
+          "art": "die",
+          "en": "pigeon",
+          "pos": "noun",
+          "page": 294,
+          "bboxPct": {
+            "x": 8.72,
+            "y": 47.67,
+            "w": 8.56,
+            "h": 3.45
+          },
+          "subtopic": "die Vögel"
+        },
+        {
+          "de": "der Specht",
+          "art": "der",
+          "en": "woodpecker",
+          "pos": "noun",
+          "page": 294,
+          "bboxPct": {
+            "x": 25.42,
+            "y": 47.67,
+            "w": 10.21,
+            "h": 3.45
+          },
+          "subtopic": "die Vögel"
+        },
+        {
+          "de": "der Falke",
+          "art": "der",
+          "en": "falcon",
+          "pos": "noun",
+          "page": 294,
+          "bboxPct": {
+            "x": 42.94,
+            "y": 47.67,
+            "w": 8.19,
+            "h": 3.45
+          },
+          "subtopic": "die Vögel"
+        },
+        {
+          "de": "die Eule",
+          "art": "die",
+          "en": "owl",
+          "pos": "noun",
+          "page": 294,
+          "bboxPct": {
+            "x": 63.62,
+            "y": 47.67,
+            "w": 7.06,
+            "h": 3.45
+          },
+          "subtopic": "die Vögel"
+        },
+        {
+          "de": "die Möwe",
+          "art": "die",
+          "en": "gull",
+          "pos": "noun",
+          "page": 294,
+          "bboxPct": {
+            "x": 80.74,
+            "y": 47.67,
+            "w": 8.6,
+            "h": 3.45
+          },
+          "subtopic": "die Vögel"
+        },
+        {
+          "de": "der Adler",
+          "art": "der",
+          "en": "eagle",
+          "pos": "noun",
+          "page": 294,
+          "bboxPct": {
+            "x": 9.64,
+            "y": 57.81,
+            "w": 8.08,
+            "h": 3.45
+          },
+          "subtopic": "die Vögel"
+        },
+        {
+          "de": "der Pelikan",
+          "art": "der",
+          "en": "pelican",
+          "pos": "noun",
+          "page": 294,
+          "bboxPct": {
+            "x": 44.36,
+            "y": 69.07,
+            "w": 9.88,
+            "h": 3.45
+          },
+          "subtopic": "die Vögel"
+        },
+        {
+          "de": "der Flamingo",
+          "art": "der",
+          "en": "flamingo",
+          "pos": "noun",
+          "page": 294,
+          "bboxPct": {
+            "x": 61.39,
+            "y": 69.08,
+            "w": 11.56,
+            "h": 3.45
+          },
+          "subtopic": "die Vögel"
+        },
+        {
+          "de": "der Storch",
+          "art": "der",
+          "en": "stork",
+          "pos": "noun",
+          "page": 294,
+          "bboxPct": {
+            "x": 80.53,
+            "y": 69.08,
+            "w": 9.24,
+            "h": 3.45
+          },
+          "subtopic": "die Vögel"
+        },
+        {
+          "de": "der Kranich",
+          "art": "der",
+          "en": "crane",
+          "pos": "noun",
+          "page": 294,
+          "bboxPct": {
+            "x": 44.16,
+            "y": 90.47,
+            "w": 10.19,
+            "h": 3.45
+          },
+          "subtopic": "die Vögel"
+        },
+        {
+          "de": "der Pinguin",
+          "art": "der",
+          "en": "penguin",
+          "pos": "noun",
+          "page": 294,
+          "bboxPct": {
+            "x": 62.14,
+            "y": 90.47,
+            "w": 10.05,
+            "h": 3.45
+          },
+          "subtopic": "die Vögel"
+        },
+        {
+          "de": "der Strauß",
+          "art": "der",
+          "en": "ostrich",
+          "pos": "noun",
+          "page": 294,
+          "bboxPct": {
+            "x": 80.39,
+            "y": 90.47,
+            "w": 9.24,
+            "h": 3.45
+          },
+          "subtopic": "die Vögel"
+        },
+        {
+          "de": "die Schuppen",
+          "art": "die",
+          "en": "scales",
+          "pos": "noun",
+          "page": 295,
+          "bboxPct": {
+            "x": 54.38,
+            "y": 11.89,
+            "w": 11.03,
+            "h": 3.3
+          },
+          "subtopic": "die Reptilien"
+        },
+        {
+          "de": "der Alligator",
+          "art": "der",
+          "en": "alligator",
+          "pos": "noun",
+          "page": 295,
+          "bboxPct": {
+            "x": 71.58,
+            "y": 25.32,
+            "w": 10.72,
+            "h": 3.45
+          },
+          "subtopic": "die Reptilien"
+        },
+        {
+          "de": "die Gans",
+          "art": "die",
+          "en": "goose",
+          "pos": "noun",
+          "page": 295,
+          "bboxPct": {
+            "x": 10.08,
+            "y": 26.46,
+            "w": 14.48,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "der Schwan",
+          "art": "der",
+          "en": "swan",
+          "pos": "noun",
+          "page": 295,
+          "bboxPct": {
+            "x": 35.25,
+            "y": 26.46,
+            "w": 10.47,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Fasan",
+          "art": "der",
+          "en": "pheasant",
+          "pos": "noun",
+          "page": 295,
+          "bboxPct": {
+            "x": 32.28,
+            "y": 39.12,
+            "w": 8.78,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Eidechse",
+          "art": "die",
+          "en": "lizard",
+          "pos": "noun",
+          "page": 295,
+          "bboxPct": {
+            "x": 58.78,
+            "y": 39.58,
+            "w": 11.32,
+            "h": 3.45
+          },
+          "subtopic": "die Reptilien"
+        },
+        {
+          "de": "der Leguan",
+          "art": "der",
+          "en": "iguana",
+          "pos": "noun",
+          "page": 295,
+          "bboxPct": {
+            "x": 80.68,
+            "y": 39.57,
+            "w": 9.98,
+            "h": 3.45
+          },
+          "subtopic": "die Reptilien"
+        },
+        {
+          "de": "der Panzer",
+          "art": "der",
+          "en": "shell",
+          "pos": "noun",
+          "page": 295,
+          "bboxPct": {
+            "x": 71.67,
+            "y": 43.89,
+            "w": 8.64,
+            "h": 3.3
+          },
+          "subtopic": "die Reptilien"
+        },
+        {
+          "de": "der Pfau",
+          "art": "der",
+          "en": "peacock",
+          "pos": "noun",
+          "page": 295,
+          "bboxPct": {
+            "x": 13.5,
+            "y": 47.69,
+            "w": 7.48,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Truthahn",
+          "art": "der",
+          "en": "turkey",
+          "pos": "noun",
+          "page": 295,
+          "bboxPct": {
+            "x": 34.12,
+            "y": 57.63,
+            "w": 11.14,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Wasserschildkröte",
+          "art": "die",
+          "en": "turtle",
+          "pos": "noun",
+          "page": 295,
+          "bboxPct": {
+            "x": 53.66,
+            "y": 57.67,
+            "w": 19.41,
+            "h": 3.45
+          },
+          "subtopic": "die Reptilien"
+        },
+        {
+          "de": "die Schildkröte",
+          "art": "die",
+          "en": "tortoise",
+          "pos": "noun",
+          "page": 295,
+          "bboxPct": {
+            "x": 79.03,
+            "y": 57.67,
+            "w": 13.18,
+            "h": 3.45
+          },
+          "subtopic": "die Reptilien"
+        },
+        {
+          "de": "der Schnabel",
+          "art": "der",
+          "en": "bill",
+          "pos": "noun",
+          "page": 295,
+          "bboxPct": {
+            "x": 25.76,
+            "y": 62.33,
+            "w": 10.55,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Schlange",
+          "art": "die",
+          "en": "snake",
+          "pos": "noun",
+          "page": 295,
+          "bboxPct": {
+            "x": 53.65,
+            "y": 62.97,
+            "w": 11.42,
+            "h": 3.45
+          },
+          "subtopic": "die Reptilien"
+        },
+        {
+          "de": "die Feder",
+          "art": "die",
+          "en": "feather",
+          "pos": "noun",
+          "page": 295,
+          "bboxPct": {
+            "x": 39.55,
+            "y": 67.63,
+            "w": 7.53,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Flügel",
+          "art": "der",
+          "en": "wing",
+          "pos": "noun",
+          "page": 295,
+          "bboxPct": {
+            "x": 44.42,
+            "y": 73.04,
+            "w": 5.29,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Kakadu",
+          "art": "der",
+          "en": "cockatoo",
+          "pos": "noun",
+          "page": 295,
+          "bboxPct": {
+            "x": 7.79,
+            "y": 79.23,
+            "w": 10.15,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Schnauze",
+          "art": "die",
+          "en": "snout",
+          "pos": "noun",
+          "page": 295,
+          "bboxPct": {
+            "x": 58.4,
+            "y": 78.83,
+            "w": 10.74,
+            "h": 3.3
+          },
+          "subtopic": "die Reptilien"
+        },
+        {
+          "de": "die Kralle",
+          "art": "die",
+          "en": "claw",
+          "pos": "noun",
+          "page": 295,
+          "bboxPct": {
+            "x": 17.86,
+            "y": 82.07,
+            "w": 7.47,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Papagei",
+          "art": "der",
+          "en": "parrot",
+          "pos": "noun",
+          "page": 295,
+          "bboxPct": {
+            "x": 11.57,
+            "y": 89.18,
+            "w": 10.65,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Krokodil",
+          "art": "das",
+          "en": "crocodile",
+          "pos": "noun",
+          "page": 295,
+          "bboxPct": {
+            "x": 81.61,
+            "y": 90.47,
+            "w": 11.07,
+            "h": 3.45
+          },
+          "subtopic": "die Reptilien"
+        },
+        {
+          "de": "der Frosch",
+          "art": "der",
+          "en": "frog",
+          "pos": "noun",
+          "page": 296,
+          "bboxPct": {
+            "x": 10.44,
+            "y": 27.72,
+            "w": 9.49,
+            "h": 3.45
+          },
+          "subtopic": "die Amphibien"
+        },
+        {
+          "de": "die Kröte",
+          "art": "die",
+          "en": "toad",
+          "pos": "noun",
+          "page": 296,
+          "bboxPct": {
+            "x": 34.67,
+            "y": 27.72,
+            "w": 8.01,
+            "h": 3.45
+          },
+          "subtopic": "die Amphibien"
+        },
+        {
+          "de": "die Kaulquappe",
+          "art": "die",
+          "en": "tadpole",
+          "pos": "noun",
+          "page": 296,
+          "bboxPct": {
+            "x": 52.34,
+            "y": 27.71,
+            "w": 13.85,
+            "h": 3.45
+          },
+          "subtopic": "die Amphibien"
+        },
+        {
+          "de": "der Salamander",
+          "art": "der",
+          "en": "salamander",
+          "pos": "noun",
+          "page": 296,
+          "bboxPct": {
+            "x": 75.9,
+            "y": 27.72,
+            "w": 13.96,
+            "h": 3.45
+          },
+          "subtopic": "die Amphibien"
+        },
+        {
+          "de": "der Aal",
+          "art": "der",
+          "en": "eel",
+          "pos": "noun",
+          "page": 296,
+          "bboxPct": {
+            "x": 19.72,
+            "y": 42.44,
+            "w": 6.25,
+            "h": 3.45
+          },
+          "subtopic": "die Fische"
+        },
+        {
+          "de": "der Haifisch",
+          "art": "der",
+          "en": "shark",
+          "pos": "noun",
+          "page": 296,
+          "bboxPct": {
+            "x": 72.51,
+            "y": 52.41,
+            "w": 10.54,
+            "h": 3.45
+          },
+          "subtopic": "die Fische"
+        },
+        {
+          "de": "das Seepferd",
+          "art": "das",
+          "en": "sea horse",
+          "pos": "noun",
+          "page": 296,
+          "bboxPct": {
+            "x": 6.25,
+            "y": 70.66,
+            "w": 11.74,
+            "h": 3.45
+          },
+          "subtopic": "die Fische"
+        },
+        {
+          "de": "der Glattrochen",
+          "art": "der",
+          "en": "skate",
+          "pos": "noun",
+          "page": 296,
+          "bboxPct": {
+            "x": 20.63,
+            "y": 70.66,
+            "w": 13.74,
+            "h": 3.45
+          },
+          "subtopic": "die Fische"
+        },
+        {
+          "de": "der Rochen",
+          "art": "der",
+          "en": "ray",
+          "pos": "noun",
+          "page": 296,
+          "bboxPct": {
+            "x": 44.23,
+            "y": 70.66,
+            "w": 10.23,
+            "h": 3.45
+          },
+          "subtopic": "die Fische"
+        },
+        {
+          "de": "der Goldfisch",
+          "art": "der",
+          "en": "goldfish",
+          "pos": "noun",
+          "page": 296,
+          "bboxPct": {
+            "x": 62.14,
+            "y": 70.66,
+            "w": 11.85,
+            "h": 3.45
+          },
+          "subtopic": "die Fische"
+        },
+        {
+          "de": "der Schwanz",
+          "art": "der",
+          "en": "tail",
+          "pos": "noun",
+          "page": 296,
+          "bboxPct": {
+            "x": 78.98,
+            "y": 74.8,
+            "w": 10.33,
+            "h": 3.3
+          },
+          "subtopic": "die Fische"
+        },
+        {
+          "de": "die Rückenflosse",
+          "art": "die",
+          "en": "dorsal fin",
+          "pos": "noun",
+          "page": 296,
+          "bboxPct": {
+            "x": 33.22,
+            "y": 76.1,
+            "w": 13.68,
+            "h": 3.3
+          },
+          "subtopic": "die Fische"
+        },
+        {
+          "de": "die Brustflosse",
+          "art": "die",
+          "en": "pectoral fin",
+          "pos": "noun",
+          "page": 296,
+          "bboxPct": {
+            "x": 52.38,
+            "y": 76.07,
+            "w": 11.92,
+            "h": 3.3
+          },
+          "subtopic": "die Fische"
+        },
+        {
+          "de": "die Schuppe",
+          "art": "die",
+          "en": "scale",
+          "pos": "noun",
+          "page": 296,
+          "bboxPct": {
+            "x": 84.48,
+            "y": 83.27,
+            "w": 7.58,
+            "h": 5.18
+          },
+          "subtopic": "die Fische"
+        },
+        {
+          "de": "die Kieme",
+          "art": "die",
+          "en": "gill",
+          "pos": "noun",
+          "page": 296,
+          "bboxPct": {
+            "x": 36.99,
+            "y": 86.86,
+            "w": 7.94,
+            "h": 3.3
+          },
+          "subtopic": "die Fische"
+        },
+        {
+          "de": "der Schwertfisch",
+          "art": "der",
+          "en": "swordfish",
+          "pos": "noun",
+          "page": 296,
+          "bboxPct": {
+            "x": 7.27,
+            "y": 90.48,
+            "w": 14.87,
+            "h": 3.45
+          },
+          "subtopic": "die Fische"
+        },
+        {
+          "de": "der Koikarpfen",
+          "art": "der",
+          "en": "koi carp",
+          "pos": "noun",
+          "page": 296,
+          "bboxPct": {
+            "x": 76.37,
+            "y": 90.48,
+            "w": 13.01,
+            "h": 3.45
+          },
+          "subtopic": "die Fische"
+        },
+        {
+          "de": "die Ameise",
+          "art": "die",
+          "en": "ant",
+          "pos": "noun",
+          "page": 297,
+          "bboxPct": {
+            "x": 8.76,
+            "y": 17.58,
+            "w": 9.73,
+            "h": 3.45
+          },
+          "subtopic": "die Wirbellosen"
+        },
+        {
+          "de": "die Termite",
+          "art": "die",
+          "en": "termite",
+          "pos": "noun",
+          "page": 297,
+          "bboxPct": {
+            "x": 27.18,
+            "y": 17.57,
+            "w": 9.7,
+            "h": 3.45
+          },
+          "subtopic": "die Wirbellosen"
+        },
+        {
+          "de": "die Biene",
+          "art": "die",
+          "en": "bee",
+          "pos": "noun",
+          "page": 297,
+          "bboxPct": {
+            "x": 46.66,
+            "y": 17.57,
+            "w": 8.26,
+            "h": 3.45
+          },
+          "subtopic": "die Wirbellosen"
+        },
+        {
+          "de": "die Wespe",
+          "art": "die",
+          "en": "wasp",
+          "pos": "noun",
+          "page": 297,
+          "bboxPct": {
+            "x": 63.98,
+            "y": 17.58,
+            "w": 9.27,
+            "h": 3.45
+          },
+          "subtopic": "die Wirbellosen"
+        },
+        {
+          "de": "der Käfer",
+          "art": "der",
+          "en": "beetle",
+          "pos": "noun",
+          "page": 297,
+          "bboxPct": {
+            "x": 80.78,
+            "y": 17.58,
+            "w": 8.15,
+            "h": 3.45
+          },
+          "subtopic": "die Wirbellosen"
+        },
+        {
+          "de": "der Fühler",
+          "art": "der",
+          "en": "antenna",
+          "pos": "noun",
+          "page": 297,
+          "bboxPct": {
+            "x": 55.63,
+            "y": 23.17,
+            "w": 8.1,
+            "h": 3.3
+          },
+          "subtopic": "die Wirbellosen"
+        },
+        {
+          "de": "der Kakerlak",
+          "art": "der",
+          "en": "cockroach",
+          "pos": "noun",
+          "page": 297,
+          "bboxPct": {
+            "x": 9.54,
+            "y": 31.84,
+            "w": 11.11,
+            "h": 3.45
+          },
+          "subtopic": "die Wirbellosen"
+        },
+        {
+          "de": "die Motte",
+          "art": "die",
+          "en": "moth",
+          "pos": "noun",
+          "page": 297,
+          "bboxPct": {
+            "x": 28.4,
+            "y": 31.83,
+            "w": 8.39,
+            "h": 3.45
+          },
+          "subtopic": "die Wirbellosen"
+        },
+        {
+          "de": "der Schmetterling",
+          "art": "der",
+          "en": "butterfly",
+          "pos": "noun",
+          "page": 297,
+          "bboxPct": {
+            "x": 42.34,
+            "y": 31.84,
+            "w": 15.68,
+            "h": 3.45
+          },
+          "subtopic": "die Wirbellosen"
+        },
+        {
+          "de": "der Kokon",
+          "art": "der",
+          "en": "cocoon",
+          "pos": "noun",
+          "page": 297,
+          "bboxPct": {
+            "x": 65.19,
+            "y": 31.84,
+            "w": 9.13,
+            "h": 3.45
+          },
+          "subtopic": "die Wirbellosen"
+        },
+        {
+          "de": "die Raupe",
+          "art": "die",
+          "en": "caterpillar",
+          "pos": "noun",
+          "page": 297,
+          "bboxPct": {
+            "x": 82.72,
+            "y": 31.84,
+            "w": 8.96,
+            "h": 3.45
+          },
+          "subtopic": "die Wirbellosen"
+        },
+        {
+          "de": "der Stachel",
+          "art": "der",
+          "en": "sting",
+          "pos": "noun",
+          "page": 297,
+          "bboxPct": {
+            "x": 69.0,
+            "y": 37.76,
+            "w": 7.38,
+            "h": 4.88
+          },
+          "subtopic": "die Wirbellosen"
+        },
+        {
+          "de": "die Grille",
+          "art": "die",
+          "en": "cricket",
+          "pos": "noun",
+          "page": 297,
+          "bboxPct": {
+            "x": 10.83,
+            "y": 46.1,
+            "w": 7.8,
+            "h": 3.45
+          },
+          "subtopic": "die Wirbellosen"
+        },
+        {
+          "de": "die Heuschrecke",
+          "art": "die",
+          "en": "grasshopper",
+          "pos": "noun",
+          "page": 297,
+          "bboxPct": {
+            "x": 23.54,
+            "y": 46.1,
+            "w": 14.73,
+            "h": 3.45
+          },
+          "subtopic": "die Wirbellosen"
+        },
+        {
+          "de": "die Gottesanbeterin",
+          "art": "die",
+          "en": "praying mantis",
+          "pos": "noun",
+          "page": 297,
+          "bboxPct": {
+            "x": 41.52,
+            "y": 46.1,
+            "w": 17.41,
+            "h": 3.45
+          },
+          "subtopic": "die Wirbellosen"
+        },
+        {
+          "de": "der Skorpion",
+          "art": "der",
+          "en": "scorpion",
+          "pos": "noun",
+          "page": 297,
+          "bboxPct": {
+            "x": 62.03,
+            "y": 46.09,
+            "w": 11.35,
+            "h": 3.45
+          },
+          "subtopic": "die Wirbellosen"
+        },
+        {
+          "de": "der Tausendfüßer",
+          "art": "der",
+          "en": "centipede",
+          "pos": "noun",
+          "page": 297,
+          "bboxPct": {
+            "x": 80.55,
+            "y": 46.1,
+            "w": 11.88,
+            "h": 5.33
+          },
+          "subtopic": "die Wirbellosen"
+        },
+        {
+          "de": "die Libelle",
+          "art": "die",
+          "en": "dragonfly",
+          "pos": "noun",
+          "page": 297,
+          "bboxPct": {
+            "x": 10.49,
+            "y": 60.96,
+            "w": 8.99,
+            "h": 3.45
+          },
+          "subtopic": "die Wirbellosen"
+        },
+        {
+          "de": "die Fliege",
+          "art": "die",
+          "en": "fly",
+          "pos": "noun",
+          "page": 297,
+          "bboxPct": {
+            "x": 26.84,
+            "y": 60.96,
+            "w": 8.54,
+            "h": 3.45
+          },
+          "subtopic": "die Wirbellosen"
+        },
+        {
+          "de": "die Stechmücke",
+          "art": "die",
+          "en": "mosquito",
+          "pos": "noun",
+          "page": 297,
+          "bboxPct": {
+            "x": 43.67,
+            "y": 60.96,
+            "w": 14.2,
+            "h": 3.45
+          },
+          "subtopic": "die Wirbellosen"
+        },
+        {
+          "de": "der Marienkäfer",
+          "art": "der",
+          "en": "ladybug",
+          "pos": "noun",
+          "page": 297,
+          "bboxPct": {
+            "x": 60.99,
+            "y": 60.96,
+            "w": 13.89,
+            "h": 3.45
+          },
+          "subtopic": "die Wirbellosen"
+        },
+        {
+          "de": "die Spinne",
+          "art": "die",
+          "en": "spider",
+          "pos": "noun",
+          "page": 297,
+          "bboxPct": {
+            "x": 81.78,
+            "y": 60.96,
+            "w": 9.34,
+            "h": 3.45
+          },
+          "subtopic": "die Wirbellosen"
+        },
+        {
+          "de": "die Wegschnecke",
+          "art": "die",
+          "en": "slug",
+          "pos": "noun",
+          "page": 297,
+          "bboxPct": {
+            "x": 8.9,
+            "y": 74.79,
+            "w": 12.35,
+            "h": 5.33
+          },
+          "subtopic": "die Wirbellosen"
+        },
+        {
+          "de": "die Schnecke",
+          "art": "die",
+          "en": "snail",
+          "pos": "noun",
+          "page": 297,
+          "bboxPct": {
+            "x": 26.98,
+            "y": 74.79,
+            "w": 11.92,
+            "h": 3.45
+          },
+          "subtopic": "die Wirbellosen"
+        },
+        {
+          "de": "der Wurm",
+          "art": "der",
+          "en": "worm",
+          "pos": "noun",
+          "page": 297,
+          "bboxPct": {
+            "x": 46.46,
+            "y": 74.79,
+            "w": 8.64,
+            "h": 3.45
+          },
+          "subtopic": "die Wirbellosen"
+        },
+        {
+          "de": "der Seestern",
+          "art": "der",
+          "en": "starfish",
+          "pos": "noun",
+          "page": 297,
+          "bboxPct": {
+            "x": 61.89,
+            "y": 74.79,
+            "w": 11.28,
+            "h": 3.45
+          },
+          "subtopic": "die Wirbellosen"
+        },
+        {
+          "de": "die Muschel",
+          "art": "die",
+          "en": "mussel",
+          "pos": "noun",
+          "page": 297,
+          "bboxPct": {
+            "x": 80.23,
+            "y": 74.78,
+            "w": 10.68,
+            "h": 3.45
+          },
+          "subtopic": "die Wirbellosen"
+        },
+        {
+          "de": "der Krebs",
+          "art": "der",
+          "en": "crab",
+          "pos": "noun",
+          "page": 297,
+          "bboxPct": {
+            "x": 8.81,
+            "y": 90.46,
+            "w": 8.6,
+            "h": 3.45
+          },
+          "subtopic": "die Wirbellosen"
+        },
+        {
+          "de": "der Hummer",
+          "art": "der",
+          "en": "lobster",
+          "pos": "noun",
+          "page": 297,
+          "bboxPct": {
+            "x": 26.25,
+            "y": 90.45,
+            "w": 10.96,
+            "h": 3.45
+          },
+          "subtopic": "die Wirbellosen"
+        },
+        {
+          "de": "der Krake",
+          "art": "der",
+          "en": "octopus",
+          "pos": "noun",
+          "page": 297,
+          "bboxPct": {
+            "x": 46.5,
+            "y": 90.46,
+            "w": 8.57,
+            "h": 3.45
+          },
+          "subtopic": "die Wirbellosen"
+        },
+        {
+          "de": "der Tintenfisch",
+          "art": "der",
+          "en": "squid",
+          "pos": "noun",
+          "page": 297,
+          "bboxPct": {
+            "x": 62.09,
+            "y": 90.46,
+            "w": 13.11,
+            "h": 3.45
+          },
+          "subtopic": "die Wirbellosen"
+        },
+        {
+          "de": "die Qualle",
+          "art": "die",
+          "en": "jellyfish",
+          "pos": "noun",
+          "page": 297,
+          "bboxPct": {
+            "x": 82.03,
+            "y": 90.46,
+            "w": 8.82,
+            "h": 3.45
+          },
+          "subtopic": "die Wirbellosen"
+        }
+      ]
+    },
+    {
+      "slug": "plants",
+      "deTitle": "die Pflanzen",
+      "enTitle": "plants",
+      "pages": [
+        {
+          "pdfPage": 298,
+          "bookPage": 296,
+          "image": "research/visual-dict/pages/p298.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 299,
+          "bookPage": 297,
+          "image": "research/visual-dict/pages/p299.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "das Blatt",
+          "art": "das",
+          "en": "leaf",
+          "pos": "noun",
+          "page": 298,
+          "bboxPct": {
+            "x": 69.94,
+            "y": 6.95,
+            "w": 7.15,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Ast",
+          "art": "der",
+          "en": "branch",
+          "pos": "noun",
+          "page": 298,
+          "bboxPct": {
+            "x": 6.16,
+            "y": 16.08,
+            "w": 5.75,
+            "h": 3.3
+          },
+          "subtopic": "der Baum"
+        },
+        {
+          "de": "der Zweig",
+          "art": "der",
+          "en": "twig",
+          "pos": "noun",
+          "page": 298,
+          "bboxPct": {
+            "x": 66.53,
+            "y": 17.99,
+            "w": 7.95,
+            "h": 3.3
+          },
+          "subtopic": "der Baum"
+        },
+        {
+          "de": "die Rinde",
+          "art": "die",
+          "en": "bark",
+          "pos": "noun",
+          "page": 298,
+          "bboxPct": {
+            "x": 52.31,
+            "y": 22.5,
+            "w": 7.56,
+            "h": 3.3
+          },
+          "subtopic": "der Baum"
+        },
+        {
+          "de": "die Weide",
+          "art": "die",
+          "en": "willow",
+          "pos": "noun",
+          "page": 298,
+          "bboxPct": {
+            "x": 80.55,
+            "y": 22.8,
+            "w": 8.75,
+            "h": 3.45
+          },
+          "subtopic": "der Baum"
+        },
+        {
+          "de": "die Wurzel",
+          "art": "die",
+          "en": "root",
+          "pos": "noun",
+          "page": 298,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 40.1,
+            "w": 8.36,
+            "h": 3.3
+          },
+          "subtopic": "der Baum"
+        },
+        {
+          "de": "der Stamm",
+          "art": "der",
+          "en": "trunk",
+          "pos": "noun",
+          "page": 298,
+          "bboxPct": {
+            "x": 49.01,
+            "y": 39.73,
+            "w": 8.77,
+            "h": 3.3
+          },
+          "subtopic": "der Baum"
+        },
+        {
+          "de": "die Pappel",
+          "art": "die",
+          "en": "poplar",
+          "pos": "noun",
+          "page": 298,
+          "bboxPct": {
+            "x": 62.37,
+            "y": 45.62,
+            "w": 9.42,
+            "h": 3.45
+          },
+          "subtopic": "der Baum"
+        },
+        {
+          "de": "der Eukalyptus",
+          "art": "der",
+          "en": "eucalyptus",
+          "pos": "noun",
+          "page": 298,
+          "bboxPct": {
+            "x": 78.35,
+            "y": 45.62,
+            "w": 13.15,
+            "h": 3.45
+          },
+          "subtopic": "der Baum"
+        },
+        {
+          "de": "die Eiche",
+          "art": "die",
+          "en": "oak",
+          "pos": "noun",
+          "page": 298,
+          "bboxPct": {
+            "x": 27.31,
+            "y": 47.04,
+            "w": 8.12,
+            "h": 3.45
+          },
+          "subtopic": "der Baum"
+        },
+        {
+          "de": "die Lärche",
+          "art": "die",
+          "en": "larch",
+          "pos": "noun",
+          "page": 298,
+          "bboxPct": {
+            "x": 9.01,
+            "y": 68.43,
+            "w": 9.24,
+            "h": 3.45
+          },
+          "subtopic": "der Baum"
+        },
+        {
+          "de": "die Buche",
+          "art": "die",
+          "en": "beech",
+          "pos": "noun",
+          "page": 298,
+          "bboxPct": {
+            "x": 27.04,
+            "y": 68.43,
+            "w": 8.89,
+            "h": 3.45
+          },
+          "subtopic": "der Baum"
+        },
+        {
+          "de": "die Birke",
+          "art": "die",
+          "en": "birch",
+          "pos": "noun",
+          "page": 298,
+          "bboxPct": {
+            "x": 45.44,
+            "y": 68.43,
+            "w": 7.8,
+            "h": 3.45
+          },
+          "subtopic": "der Baum"
+        },
+        {
+          "de": "die Kiefer",
+          "art": "die",
+          "en": "pine",
+          "pos": "noun",
+          "page": 298,
+          "bboxPct": {
+            "x": 62.97,
+            "y": 68.43,
+            "w": 8.4,
+            "h": 3.45
+          },
+          "subtopic": "der Baum"
+        },
+        {
+          "de": "die Zeder",
+          "art": "die",
+          "en": "cedar",
+          "pos": "noun",
+          "page": 298,
+          "bboxPct": {
+            "x": 80.82,
+            "y": 68.43,
+            "w": 8.4,
+            "h": 3.45
+          },
+          "subtopic": "der Baum"
+        },
+        {
+          "de": "die Beere",
+          "art": "die",
+          "en": "berry",
+          "pos": "noun",
+          "page": 298,
+          "bboxPct": {
+            "x": 73.34,
+            "y": 84.8,
+            "w": 7.6,
+            "h": 3.3
+          },
+          "subtopic": "der Baum"
+        },
+        {
+          "de": "der Ahorn",
+          "art": "der",
+          "en": "maple",
+          "pos": "noun",
+          "page": 298,
+          "bboxPct": {
+            "x": 9.24,
+            "y": 89.82,
+            "w": 8.74,
+            "h": 3.45
+          },
+          "subtopic": "der Baum"
+        },
+        {
+          "de": "die Ulme",
+          "art": "die",
+          "en": "elm",
+          "pos": "noun",
+          "page": 298,
+          "bboxPct": {
+            "x": 27.58,
+            "y": 89.82,
+            "w": 7.8,
+            "h": 3.45
+          },
+          "subtopic": "der Baum"
+        },
+        {
+          "de": "die Linde",
+          "art": "die",
+          "en": "lime",
+          "pos": "noun",
+          "page": 298,
+          "bboxPct": {
+            "x": 44.74,
+            "y": 89.82,
+            "w": 8.11,
+            "h": 3.45
+          },
+          "subtopic": "der Baum"
+        },
+        {
+          "de": "die Stechpalme",
+          "art": "die",
+          "en": "holly",
+          "pos": "noun",
+          "page": 298,
+          "bboxPct": {
+            "x": 59.23,
+            "y": 89.82,
+            "w": 13.71,
+            "h": 3.45
+          },
+          "subtopic": "der Baum"
+        },
+        {
+          "de": "die Palme",
+          "art": "die",
+          "en": "palm",
+          "pos": "noun",
+          "page": 298,
+          "bboxPct": {
+            "x": 80.73,
+            "y": 89.82,
+            "w": 8.75,
+            "h": 3.45
+          },
+          "subtopic": "der Baum"
+        },
+        {
+          "de": "das Staubgefäß",
+          "art": "das",
+          "en": "stamen",
+          "pos": "noun",
+          "page": 299,
+          "bboxPct": {
+            "x": 49.02,
+            "y": 11.67,
+            "w": 9.61,
+            "h": 5.18
+          },
+          "subtopic": "die blühende Pflanze"
+        },
+        {
+          "de": "die Blüte",
+          "art": "die",
+          "en": "flower",
+          "pos": "noun",
+          "page": 299,
+          "bboxPct": {
+            "x": 10.77,
+            "y": 14.18,
+            "w": 7.08,
+            "h": 3.3
+          },
+          "subtopic": "die blühende Pflanze"
+        },
+        {
+          "de": "das Blütenblatt",
+          "art": "das",
+          "en": "petal",
+          "pos": "noun",
+          "page": 299,
+          "bboxPct": {
+            "x": 49.46,
+            "y": 21.53,
+            "w": 9.17,
+            "h": 5.18
+          },
+          "subtopic": "die blühende Pflanze"
+        },
+        {
+          "de": "der Hahnenfuß",
+          "art": "der",
+          "en": "buttercup",
+          "pos": "noun",
+          "page": 299,
+          "bboxPct": {
+            "x": 62.11,
+            "y": 24.22,
+            "w": 13.0,
+            "h": 3.45
+          },
+          "subtopic": "die blühende Pflanze"
+        },
+        {
+          "de": "das Gänseblümchen",
+          "art": "das",
+          "en": "daisy",
+          "pos": "noun",
+          "page": 299,
+          "bboxPct": {
+            "x": 79.32,
+            "y": 24.23,
+            "w": 14.29,
+            "h": 5.33
+          },
+          "subtopic": "die blühende Pflanze"
+        },
+        {
+          "de": "der Kelch",
+          "art": "der",
+          "en": "calyx",
+          "pos": "noun",
+          "page": 299,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 28.62,
+            "w": 7.62,
+            "h": 3.3
+          },
+          "subtopic": "die blühende Pflanze"
+        },
+        {
+          "de": "der Stängel",
+          "art": "der",
+          "en": "stalk",
+          "pos": "noun",
+          "page": 299,
+          "bboxPct": {
+            "x": 42.5,
+            "y": 33.46,
+            "w": 9.15,
+            "h": 3.3
+          },
+          "subtopic": "die blühende Pflanze"
+        },
+        {
+          "de": "der Stiel",
+          "art": "der",
+          "en": "stem",
+          "pos": "noun",
+          "page": 299,
+          "bboxPct": {
+            "x": 40.86,
+            "y": 41.08,
+            "w": 6.61,
+            "h": 3.3
+          },
+          "subtopic": "die blühende Pflanze"
+        },
+        {
+          "de": "die Knospe",
+          "art": "die",
+          "en": "bud",
+          "pos": "noun",
+          "page": 299,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 43.65,
+            "w": 9.03,
+            "h": 3.3
+          },
+          "subtopic": "die blühende Pflanze"
+        },
+        {
+          "de": "die Distel",
+          "art": "die",
+          "en": "thistle",
+          "pos": "noun",
+          "page": 299,
+          "bboxPct": {
+            "x": 64.5,
+            "y": 45.62,
+            "w": 8.22,
+            "h": 3.45
+          },
+          "subtopic": "die blühende Pflanze"
+        },
+        {
+          "de": "der Löwenzahn",
+          "art": "der",
+          "en": "dandelion",
+          "pos": "noun",
+          "page": 299,
+          "bboxPct": {
+            "x": 79.71,
+            "y": 45.62,
+            "w": 13.5,
+            "h": 3.45
+          },
+          "subtopic": "die blühende Pflanze"
+        },
+        {
+          "de": "das Heidekraut",
+          "art": "das",
+          "en": "heather",
+          "pos": "noun",
+          "page": 299,
+          "bboxPct": {
+            "x": 8.42,
+            "y": 67.01,
+            "w": 13.36,
+            "h": 3.45
+          },
+          "subtopic": "die blühende Pflanze"
+        },
+        {
+          "de": "der Klatschmohn",
+          "art": "der",
+          "en": "poppy",
+          "pos": "noun",
+          "page": 299,
+          "bboxPct": {
+            "x": 27.15,
+            "y": 67.01,
+            "w": 11.55,
+            "h": 5.33
+          },
+          "subtopic": "die blühende Pflanze"
+        },
+        {
+          "de": "der Fingerhut",
+          "art": "der",
+          "en": "foxglove",
+          "pos": "noun",
+          "page": 299,
+          "bboxPct": {
+            "x": 44.87,
+            "y": 67.0,
+            "w": 11.81,
+            "h": 3.45
+          },
+          "subtopic": "die blühende Pflanze"
+        },
+        {
+          "de": "das Geißblatt",
+          "art": "das",
+          "en": "honeysuckle",
+          "pos": "noun",
+          "page": 299,
+          "bboxPct": {
+            "x": 62.73,
+            "y": 67.01,
+            "w": 11.77,
+            "h": 3.45
+          },
+          "subtopic": "die blühende Pflanze"
+        },
+        {
+          "de": "die Sonnenblume",
+          "art": "die",
+          "en": "sunflower",
+          "pos": "noun",
+          "page": 299,
+          "bboxPct": {
+            "x": 80.41,
+            "y": 67.0,
+            "w": 12.11,
+            "h": 5.33
+          },
+          "subtopic": "die blühende Pflanze"
+        },
+        {
+          "de": "der Klee",
+          "art": "der",
+          "en": "clover",
+          "pos": "noun",
+          "page": 299,
+          "bboxPct": {
+            "x": 11.41,
+            "y": 88.4,
+            "w": 7.34,
+            "h": 3.45
+          },
+          "subtopic": "die blühende Pflanze"
+        },
+        {
+          "de": "die Sternhyazinthen",
+          "art": "die",
+          "en": "bluebells",
+          "pos": "noun",
+          "page": 299,
+          "bboxPct": {
+            "x": 25.86,
+            "y": 88.4,
+            "w": 14.22,
+            "h": 5.33
+          },
+          "subtopic": "die blühende Pflanze"
+        },
+        {
+          "de": "die Schlüsselblume",
+          "art": "die",
+          "en": "primrose",
+          "pos": "noun",
+          "page": 299,
+          "bboxPct": {
+            "x": 43.85,
+            "y": 88.4,
+            "w": 13.84,
+            "h": 5.33
+          },
+          "subtopic": "die blühende Pflanze"
+        },
+        {
+          "de": "die Lupinen",
+          "art": "die",
+          "en": "lupines",
+          "pos": "noun",
+          "page": 299,
+          "bboxPct": {
+            "x": 63.47,
+            "y": 88.4,
+            "w": 10.29,
+            "h": 3.45
+          },
+          "subtopic": "die blühende Pflanze"
+        },
+        {
+          "de": "die Nessel",
+          "art": "die",
+          "en": "nettle",
+          "pos": "noun",
+          "page": 299,
+          "bboxPct": {
+            "x": 81.87,
+            "y": 88.4,
+            "w": 9.17,
+            "h": 3.45
+          },
+          "subtopic": "die blühende Pflanze"
+        }
+      ]
+    },
+    {
+      "slug": "town",
+      "deTitle": "die Stadt",
+      "enTitle": "town",
+      "pages": [
+        {
+          "pdfPage": 300,
+          "bookPage": 298,
+          "image": "research/visual-dict/pages/p300.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 301,
+          "bookPage": 299,
+          "image": "research/visual-dict/pages/p301.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "die Straße",
+          "art": "die",
+          "en": "street",
+          "pos": "noun",
+          "page": 300,
+          "bboxPct": {
+            "x": 9.68,
+            "y": 11.34,
+            "w": 8.13,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Bordkante",
+          "art": "die",
+          "en": "curb",
+          "pos": "noun",
+          "page": 300,
+          "bboxPct": {
+            "x": 33.62,
+            "y": 11.34,
+            "w": 11.19,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Straßenecke",
+          "art": "die",
+          "en": "street corner",
+          "pos": "noun",
+          "page": 300,
+          "bboxPct": {
+            "x": 53.23,
+            "y": 11.33,
+            "w": 12.91,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Laden",
+          "art": "der",
+          "en": "shop",
+          "pos": "noun",
+          "page": 300,
+          "bboxPct": {
+            "x": 77.91,
+            "y": 11.36,
+            "w": 8.07,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Kreuzung",
+          "art": "die",
+          "en": "intersection",
+          "pos": "noun",
+          "page": 300,
+          "bboxPct": {
+            "x": 81.81,
+            "y": 25.62,
+            "w": 10.49,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Einbahnstraße",
+          "art": "die",
+          "en": "one-way system",
+          "pos": "noun",
+          "page": 300,
+          "bboxPct": {
+            "x": 83.48,
+            "y": 36.01,
+            "w": 9.88,
+            "h": 7.06
+          }
+        },
+        {
+          "de": "der Bürgersteig",
+          "art": "der",
+          "en": "sidewalk",
+          "pos": "noun",
+          "page": 300,
+          "bboxPct": {
+            "x": 83.04,
+            "y": 51.03,
+            "w": 9.71,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "das Bürogebäude",
+          "art": "das",
+          "en": "office building",
+          "pos": "noun",
+          "page": 300,
+          "bboxPct": {
+            "x": 81.5,
+            "y": 60.49,
+            "w": 11.24,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Wohnblock",
+          "art": "der",
+          "en": "apartment building",
+          "pos": "noun",
+          "page": 300,
+          "bboxPct": {
+            "x": 83.38,
+            "y": 74.78,
+            "w": 9.42,
+            "h": 7.06
+          }
+        },
+        {
+          "de": "die Gasse",
+          "art": "die",
+          "en": "alley",
+          "pos": "noun",
+          "page": 300,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 87.72,
+            "w": 7.94,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Parkplatz",
+          "art": "der",
+          "en": "parking lot",
+          "pos": "noun",
+          "page": 300,
+          "bboxPct": {
+            "x": 19.42,
+            "y": 87.72,
+            "w": 10.62,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Straßenschild",
+          "art": "das",
+          "en": "street sign",
+          "pos": "noun",
+          "page": 300,
+          "bboxPct": {
+            "x": 36.9,
+            "y": 87.94,
+            "w": 14.31,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Poller",
+          "art": "der",
+          "en": "barrier",
+          "pos": "noun",
+          "page": 300,
+          "bboxPct": {
+            "x": 62.43,
+            "y": 87.72,
+            "w": 7.69,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Straßenlaterne",
+          "art": "die",
+          "en": "street light",
+          "pos": "noun",
+          "page": 300,
+          "bboxPct": {
+            "x": 76.17,
+            "y": 87.72,
+            "w": 14.6,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Rathaus",
+          "art": "das",
+          "en": "town hall",
+          "pos": "noun",
+          "page": 301,
+          "bboxPct": {
+            "x": 11.59,
+            "y": 25.43,
+            "w": 11.04,
+            "h": 3.45
+          },
+          "subtopic": "die Gebäude"
+        },
+        {
+          "de": "die Bibliothek",
+          "art": "die",
+          "en": "library",
+          "pos": "noun",
+          "page": 301,
+          "bboxPct": {
+            "x": 33.6,
+            "y": 25.44,
+            "w": 12.06,
+            "h": 3.45
+          },
+          "subtopic": "die Gebäude"
+        },
+        {
+          "de": "das Kino",
+          "art": "das",
+          "en": "movie theater",
+          "pos": "noun",
+          "page": 301,
+          "bboxPct": {
+            "x": 56.35,
+            "y": 25.43,
+            "w": 11.14,
+            "h": 3.45
+          },
+          "subtopic": "die Gebäude"
+        },
+        {
+          "de": "das Theater",
+          "art": "das",
+          "en": "theater",
+          "pos": "noun",
+          "page": 301,
+          "bboxPct": {
+            "x": 78.96,
+            "y": 25.44,
+            "w": 10.47,
+            "h": 3.45
+          },
+          "subtopic": "die Gebäude"
+        },
+        {
+          "de": "die Universität",
+          "art": "die",
+          "en": "university",
+          "pos": "noun",
+          "page": 301,
+          "bboxPct": {
+            "x": 10.99,
+            "y": 48.3,
+            "w": 12.66,
+            "h": 3.45
+          },
+          "subtopic": "die Gebäude"
+        },
+        {
+          "de": "das Industriegebiet",
+          "art": "das",
+          "en": "industrial park",
+          "pos": "noun",
+          "page": 301,
+          "bboxPct": {
+            "x": 53.45,
+            "y": 49.69,
+            "w": 16.95,
+            "h": 3.45
+          },
+          "subtopic": "die Wohngegend"
+        },
+        {
+          "de": "die Stadt",
+          "art": "die",
+          "en": "city",
+          "pos": "noun",
+          "page": 301,
+          "bboxPct": {
+            "x": 80.24,
+            "y": 49.69,
+            "w": 7.97,
+            "h": 3.45
+          },
+          "subtopic": "die Wohngegend"
+        },
+        {
+          "de": "die Schule",
+          "art": "die",
+          "en": "school",
+          "pos": "noun",
+          "page": 301,
+          "bboxPct": {
+            "x": 12.69,
+            "y": 69.69,
+            "w": 9.24,
+            "h": 3.45
+          },
+          "subtopic": "die Gebäude"
+        },
+        {
+          "de": "der Wolkenkratzer",
+          "art": "der",
+          "en": "skyscraper",
+          "pos": "noun",
+          "page": 301,
+          "bboxPct": {
+            "x": 31.6,
+            "y": 69.67,
+            "w": 16.03,
+            "h": 3.45
+          },
+          "subtopic": "die Gebäude"
+        },
+        {
+          "de": "der Vorort",
+          "art": "der",
+          "en": "suburb",
+          "pos": "noun",
+          "page": 301,
+          "bboxPct": {
+            "x": 57.61,
+            "y": 69.69,
+            "w": 8.71,
+            "h": 3.45
+          },
+          "subtopic": "die Wohngegend"
+        },
+        {
+          "de": "das Dorf",
+          "art": "das",
+          "en": "village",
+          "pos": "noun",
+          "page": 301,
+          "bboxPct": {
+            "x": 80.45,
+            "y": 69.67,
+            "w": 7.55,
+            "h": 3.45
+          },
+          "subtopic": "die Wohngegend"
+        },
+        {
+          "de": "die Fußgängerzone",
+          "art": "die",
+          "en": "pedestrian zone",
+          "pos": "noun",
+          "page": 301,
+          "bboxPct": {
+            "x": 9.6,
+            "y": 79.63,
+            "w": 16.92,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Seitenstraße",
+          "art": "die",
+          "en": "side street",
+          "pos": "noun",
+          "page": 301,
+          "bboxPct": {
+            "x": 30.62,
+            "y": 79.64,
+            "w": 14.28,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Kanalschacht",
+          "art": "der",
+          "en": "utility cover",
+          "pos": "noun",
+          "page": 301,
+          "bboxPct": {
+            "x": 48.65,
+            "y": 79.64,
+            "w": 15.4,
+            "h": 3.45
+          },
+          "subtopic": "die Wohngegend"
+        },
+        {
+          "de": "der Rinnstein",
+          "art": "der",
+          "en": "gutter",
+          "pos": "noun",
+          "page": 301,
+          "bboxPct": {
+            "x": 68.02,
+            "y": 79.64,
+            "w": 11.67,
+            "h": 3.45
+          },
+          "subtopic": "die Wohngegend"
+        },
+        {
+          "de": "die Kirche",
+          "art": "die",
+          "en": "church",
+          "pos": "noun",
+          "page": 301,
+          "bboxPct": {
+            "x": 83.43,
+            "y": 79.64,
+            "w": 8.85,
+            "h": 3.45
+          },
+          "subtopic": "die Wohngegend"
+        },
+        {
+          "de": "die Allee",
+          "art": "die",
+          "en": "avenue",
+          "pos": "noun",
+          "page": 301,
+          "bboxPct": {
+            "x": 9.6,
+            "y": 85.26,
+            "w": 7.55,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Platz",
+          "art": "der",
+          "en": "square",
+          "pos": "noun",
+          "page": 301,
+          "bboxPct": {
+            "x": 30.62,
+            "y": 85.27,
+            "w": 7.83,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Bushaltestelle",
+          "art": "die",
+          "en": "bus stop",
+          "pos": "noun",
+          "page": 301,
+          "bboxPct": {
+            "x": 48.65,
+            "y": 85.26,
+            "w": 15.61,
+            "h": 3.45
+          },
+          "subtopic": "die Wohngegend"
+        },
+        {
+          "de": "die Fabrik",
+          "art": "die",
+          "en": "factory",
+          "pos": "noun",
+          "page": 301,
+          "bboxPct": {
+            "x": 68.02,
+            "y": 85.26,
+            "w": 8.75,
+            "h": 3.45
+          },
+          "subtopic": "die Wohngegend"
+        },
+        {
+          "de": "der Kanal",
+          "art": "der",
+          "en": "drain",
+          "pos": "noun",
+          "page": 301,
+          "bboxPct": {
+            "x": 83.43,
+            "y": 85.27,
+            "w": 8.43,
+            "h": 3.45
+          },
+          "subtopic": "die Wohngegend"
+        }
+      ]
+    },
+    {
+      "slug": "architecture",
+      "deTitle": "die Architektur",
+      "enTitle": "architecture",
+      "pages": [
+        {
+          "pdfPage": 302,
+          "bookPage": 300,
+          "image": "research/visual-dict/pages/p302.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 303,
+          "bookPage": 301,
+          "image": "research/visual-dict/pages/p303.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "die Kreuzblume",
+          "art": "die",
+          "en": "finial",
+          "pos": "noun",
+          "page": 302,
+          "bboxPct": {
+            "x": 82.86,
+            "y": 9.3,
+            "w": 9.93,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Mauerturm",
+          "art": "der",
+          "en": "turret",
+          "pos": "noun",
+          "page": 302,
+          "bboxPct": {
+            "x": 52.21,
+            "y": 17.05,
+            "w": 11.83,
+            "h": 3.3
+          },
+          "subtopic": "die Gebäude und Strukturen"
+        },
+        {
+          "de": "die Turmspitze",
+          "art": "die",
+          "en": "spire",
+          "pos": "noun",
+          "page": 302,
+          "bboxPct": {
+            "x": 83.61,
+            "y": 17.24,
+            "w": 9.17,
+            "h": 5.18
+          },
+          "subtopic": "die Gebäude und Strukturen"
+        },
+        {
+          "de": "der Burggraben",
+          "art": "der",
+          "en": "moat",
+          "pos": "noun",
+          "page": 302,
+          "bboxPct": {
+            "x": 53.68,
+            "y": 27.05,
+            "w": 12.53,
+            "h": 3.3
+          },
+          "subtopic": "die Gebäude und Strukturen"
+        },
+        {
+          "de": "der Wolkenkratzer",
+          "art": "der",
+          "en": "skyscraper",
+          "pos": "noun",
+          "page": 302,
+          "bboxPct": {
+            "x": 7.79,
+            "y": 35.38,
+            "w": 16.03,
+            "h": 3.45
+          },
+          "subtopic": "die Gebäude und Strukturen"
+        },
+        {
+          "de": "die Burg",
+          "art": "die",
+          "en": "castle",
+          "pos": "noun",
+          "page": 302,
+          "bboxPct": {
+            "x": 34.34,
+            "y": 35.39,
+            "w": 7.48,
+            "h": 3.45
+          },
+          "subtopic": "die Gebäude und Strukturen"
+        },
+        {
+          "de": "der Giebel",
+          "art": "der",
+          "en": "gable",
+          "pos": "noun",
+          "page": 302,
+          "bboxPct": {
+            "x": 53.96,
+            "y": 35.54,
+            "w": 8.23,
+            "h": 3.3
+          },
+          "subtopic": "die Gebäude und Strukturen"
+        },
+        {
+          "de": "die Kuppel",
+          "art": "die",
+          "en": "dome",
+          "pos": "noun",
+          "page": 302,
+          "bboxPct": {
+            "x": 44.06,
+            "y": 39.97,
+            "w": 8.58,
+            "h": 3.3
+          },
+          "subtopic": "die Gebäude und Strukturen"
+        },
+        {
+          "de": "der Turm",
+          "art": "der",
+          "en": "tower",
+          "pos": "noun",
+          "page": 302,
+          "bboxPct": {
+            "x": 50.78,
+            "y": 45.5,
+            "w": 7.08,
+            "h": 3.3
+          },
+          "subtopic": "die Gebäude und Strukturen"
+        },
+        {
+          "de": "die Kirche",
+          "art": "die",
+          "en": "church",
+          "pos": "noun",
+          "page": 302,
+          "bboxPct": {
+            "x": 11.34,
+            "y": 55.42,
+            "w": 8.85,
+            "h": 3.45
+          },
+          "subtopic": "die Gebäude und Strukturen"
+        },
+        {
+          "de": "die Moschee",
+          "art": "die",
+          "en": "mosque",
+          "pos": "noun",
+          "page": 302,
+          "bboxPct": {
+            "x": 32.42,
+            "y": 55.42,
+            "w": 11.32,
+            "h": 3.45
+          },
+          "subtopic": "die Gebäude und Strukturen"
+        },
+        {
+          "de": "das Gewölbe",
+          "art": "das",
+          "en": "vault",
+          "pos": "noun",
+          "page": 302,
+          "bboxPct": {
+            "x": 49.3,
+            "y": 55.54,
+            "w": 10.46,
+            "h": 3.3
+          },
+          "subtopic": "die Gebäude und Strukturen"
+        },
+        {
+          "de": "das Gesims",
+          "art": "das",
+          "en": "cornice",
+          "pos": "noun",
+          "page": 302,
+          "bboxPct": {
+            "x": 50.77,
+            "y": 66.93,
+            "w": 9.38,
+            "h": 3.3
+          },
+          "subtopic": "die Gebäude und Strukturen"
+        },
+        {
+          "de": "der Tempel",
+          "art": "der",
+          "en": "temple",
+          "pos": "noun",
+          "page": 302,
+          "bboxPct": {
+            "x": 10.94,
+            "y": 73.96,
+            "w": 9.77,
+            "h": 3.45
+          },
+          "subtopic": "die Gebäude und Strukturen"
+        },
+        {
+          "de": "die Synagoge",
+          "art": "die",
+          "en": "synagogue",
+          "pos": "noun",
+          "page": 302,
+          "bboxPct": {
+            "x": 32.05,
+            "y": 73.97,
+            "w": 12.06,
+            "h": 3.45
+          },
+          "subtopic": "die Gebäude und Strukturen"
+        },
+        {
+          "de": "die Säule",
+          "art": "die",
+          "en": "pillar",
+          "pos": "noun",
+          "page": 302,
+          "bboxPct": {
+            "x": 50.69,
+            "y": 81.94,
+            "w": 7.37,
+            "h": 3.3
+          },
+          "subtopic": "die Gebäude und Strukturen"
+        },
+        {
+          "de": "der Staudamm",
+          "art": "der",
+          "en": "dam",
+          "pos": "noun",
+          "page": 302,
+          "bboxPct": {
+            "x": 9.27,
+            "y": 89.57,
+            "w": 13.0,
+            "h": 3.45
+          },
+          "subtopic": "die Gebäude und Strukturen"
+        },
+        {
+          "de": "die Brücke",
+          "art": "die",
+          "en": "bridge",
+          "pos": "noun",
+          "page": 302,
+          "bboxPct": {
+            "x": 33.33,
+            "y": 89.57,
+            "w": 9.49,
+            "h": 3.45
+          },
+          "subtopic": "die Gebäude und Strukturen"
+        },
+        {
+          "de": "die Kathedrale",
+          "art": "die",
+          "en": "cathedral",
+          "pos": "noun",
+          "page": 302,
+          "bboxPct": {
+            "x": 64.79,
+            "y": 91.15,
+            "w": 21.94,
+            "h": 1.58
+          },
+          "subtopic": "die Gebäude und Strukturen"
+        },
+        {
+          "de": "der Architrav",
+          "art": "der",
+          "en": "architrave",
+          "pos": "noun",
+          "page": 303,
+          "bboxPct": {
+            "x": 32.06,
+            "y": 16.76,
+            "w": 10.24,
+            "h": 3.3
+          },
+          "subtopic": "die Baustile"
+        },
+        {
+          "de": "barock",
+          "art": null,
+          "en": "baroque",
+          "pos": "other",
+          "page": 303,
+          "bboxPct": {
+            "x": 77.11,
+            "y": 28.31,
+            "w": 6.79,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "gotisch",
+          "art": null,
+          "en": "gothic",
+          "pos": "other",
+          "page": 303,
+          "bboxPct": {
+            "x": 15.77,
+            "y": 32.58,
+            "w": 6.48,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "Renaissance",
+          "art": null,
+          "en": "Renaissance",
+          "pos": "noun",
+          "page": 303,
+          "bboxPct": {
+            "x": 48.52,
+            "y": 32.58,
+            "w": 11.23,
+            "h": 3.45
+          },
+          "subtopic": "die Baustile"
+        },
+        {
+          "de": "der Bogen",
+          "art": "der",
+          "en": "arch",
+          "pos": "noun",
+          "page": 303,
+          "bboxPct": {
+            "x": 27.57,
+            "y": 36.9,
+            "w": 8.33,
+            "h": 3.3
+          },
+          "subtopic": "die Baustile"
+        },
+        {
+          "de": "der Fries",
+          "art": "der",
+          "en": "frieze",
+          "pos": "noun",
+          "page": 303,
+          "bboxPct": {
+            "x": 42.02,
+            "y": 39.58,
+            "w": 7.02,
+            "h": 3.3
+          },
+          "subtopic": "die Baustile"
+        },
+        {
+          "de": "der Chor",
+          "art": "der",
+          "en": "choir",
+          "pos": "noun",
+          "page": 303,
+          "bboxPct": {
+            "x": 54.75,
+            "y": 39.12,
+            "w": 6.99,
+            "h": 3.3
+          },
+          "subtopic": "die Baustile"
+        },
+        {
+          "de": "Rokoko",
+          "art": null,
+          "en": "rococo",
+          "pos": "noun",
+          "page": 303,
+          "bboxPct": {
+            "x": 77.16,
+            "y": 48.21,
+            "w": 6.76,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Giebeldreieck",
+          "art": "das",
+          "en": "pediment",
+          "pos": "noun",
+          "page": 303,
+          "bboxPct": {
+            "x": 54.17,
+            "y": 50.74,
+            "w": 14.34,
+            "h": 3.3
+          },
+          "subtopic": "die Baustile"
+        },
+        {
+          "de": "der Strebepfeiler",
+          "art": "der",
+          "en": "buttress",
+          "pos": "noun",
+          "page": 303,
+          "bboxPct": {
+            "x": 51.02,
+            "y": 66.25,
+            "w": 13.29,
+            "h": 3.3
+          },
+          "subtopic": "die Baustile"
+        },
+        {
+          "de": "klassizistisch",
+          "art": null,
+          "en": "neoclassical",
+          "pos": "other",
+          "page": 303,
+          "bboxPct": {
+            "x": 74.7,
+            "y": 68.27,
+            "w": 11.58,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Jugendstil",
+          "art": "der",
+          "en": "Art Nouveau",
+          "pos": "noun",
+          "page": 303,
+          "bboxPct": {
+            "x": 55.65,
+            "y": 89.62,
+            "w": 12.55,
+            "h": 3.45
+          },
+          "subtopic": "die Baustile"
+        },
+        {
+          "de": "Art-déco",
+          "art": null,
+          "en": "Art Deco",
+          "pos": "noun",
+          "page": 303,
+          "bboxPct": {
+            "x": 80.39,
+            "y": 89.62,
+            "w": 7.71,
+            "h": 3.45
+          }
+        }
+      ]
+    }
+  ]
+}

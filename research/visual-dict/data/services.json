@@ -1,0 +1,2768 @@
+{
+  "slug": "services",
+  "enTitle": "Services",
+  "deTitle": "die Dienstleistungen",
+  "icon": "🏦",
+  "a1Priority": "useful",
+  "topics": [
+    {
+      "slug": "emergency-services",
+      "deTitle": "die Notdienste",
+      "enTitle": "emergency services",
+      "pages": [
+        {
+          "pdfPage": 96,
+          "bookPage": 94,
+          "image": "research/visual-dict/pages/p096.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 97,
+          "bookPage": 95,
+          "image": "research/visual-dict/pages/p097.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "die Tragbahre",
+          "art": "die",
+          "en": "stretcher",
+          "pos": "noun",
+          "page": 96,
+          "bboxPct": {
+            "x": 81.39,
+            "y": 23.66,
+            "w": 10.91,
+            "h": 3.3
+          },
+          "subtopic": "die Notdienste"
+        },
+        {
+          "de": "der Krankenwagen",
+          "art": "der",
+          "en": "ambulance",
+          "pos": "noun",
+          "page": 96,
+          "bboxPct": {
+            "x": 18.65,
+            "y": 32.79,
+            "w": 16.56,
+            "h": 3.45
+          },
+          "subtopic": "die Notdienste"
+        },
+        {
+          "de": "der Rettungssanitäter",
+          "art": "der",
+          "en": "paramedic",
+          "pos": "noun",
+          "page": 96,
+          "bboxPct": {
+            "x": 62.01,
+            "y": 32.79,
+            "w": 19.06,
+            "h": 3.45
+          },
+          "subtopic": "die Notdienste"
+        },
+        {
+          "de": "das Licht",
+          "art": "das",
+          "en": "lights",
+          "pos": "noun",
+          "page": 96,
+          "bboxPct": {
+            "x": 61.38,
+            "y": 39.35,
+            "w": 7.34,
+            "h": 3.3
+          },
+          "subtopic": "die Polizei"
+        },
+        {
+          "de": "die Kennmarke",
+          "art": "die",
+          "en": "badge",
+          "pos": "noun",
+          "page": 96,
+          "bboxPct": {
+            "x": 6.17,
+            "y": 41.43,
+            "w": 4.93,
+            "h": 7.06
+          },
+          "subtopic": "die Polizei"
+        },
+        {
+          "de": "die Uniform",
+          "art": "die",
+          "en": "uniform",
+          "pos": "noun",
+          "page": 96,
+          "bboxPct": {
+            "x": 28.34,
+            "y": 41.21,
+            "w": 9.25,
+            "h": 3.3
+          },
+          "subtopic": "die Polizei"
+        },
+        {
+          "de": "die Sirene",
+          "art": "die",
+          "en": "siren",
+          "pos": "noun",
+          "page": 96,
+          "bboxPct": {
+            "x": 41.57,
+            "y": 41.2,
+            "w": 7.94,
+            "h": 3.3
+          },
+          "subtopic": "die Polizei"
+        },
+        {
+          "de": "die Polizeiwache",
+          "art": "die",
+          "en": "police station",
+          "pos": "noun",
+          "page": 96,
+          "bboxPct": {
+            "x": 75.32,
+            "y": 59.87,
+            "w": 14.77,
+            "h": 3.45
+          },
+          "subtopic": "die Polizei"
+        },
+        {
+          "de": "der Gummiknüppel",
+          "art": "der",
+          "en": "nightstick",
+          "pos": "noun",
+          "page": 96,
+          "bboxPct": {
+            "x": 32.08,
+            "y": 60.94,
+            "w": 12.54,
+            "h": 5.18
+          },
+          "subtopic": "die Polizei"
+        },
+        {
+          "de": "das Polizeiauto",
+          "art": "das",
+          "en": "police car",
+          "pos": "noun",
+          "page": 96,
+          "bboxPct": {
+            "x": 48.52,
+            "y": 60.93,
+            "w": 13.47,
+            "h": 3.45
+          },
+          "subtopic": "die Polizei"
+        },
+        {
+          "de": "der Inspektor",
+          "art": "der",
+          "en": "inspector",
+          "pos": "noun",
+          "page": 96,
+          "bboxPct": {
+            "x": 43.38,
+            "y": 71.12,
+            "w": 8.27,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Verbrechen",
+          "art": "das",
+          "en": "crime",
+          "pos": "noun",
+          "page": 96,
+          "bboxPct": {
+            "x": 55.83,
+            "y": 71.11,
+            "w": 9.92,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Beschwerde",
+          "art": "die",
+          "en": "complaint",
+          "pos": "noun",
+          "page": 96,
+          "bboxPct": {
+            "x": 69.04,
+            "y": 71.12,
+            "w": 10.91,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Festnahme",
+          "art": "die",
+          "en": "arrest",
+          "pos": "noun",
+          "page": 96,
+          "bboxPct": {
+            "x": 81.06,
+            "y": 71.12,
+            "w": 9.75,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Pistole",
+          "art": "die",
+          "en": "gun",
+          "pos": "noun",
+          "page": 96,
+          "bboxPct": {
+            "x": 6.21,
+            "y": 73.94,
+            "w": 5.41,
+            "h": 5.18
+          },
+          "subtopic": "die Polizei"
+        },
+        {
+          "de": "der Kriminalbeamte",
+          "art": "der",
+          "en": "detective",
+          "pos": "noun",
+          "page": 96,
+          "bboxPct": {
+            "x": 43.38,
+            "y": 78.62,
+            "w": 11.35,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Einbruchdiebstahl",
+          "art": "der",
+          "en": "burglary",
+          "pos": "noun",
+          "page": 96,
+          "bboxPct": {
+            "x": 55.83,
+            "y": 78.62,
+            "w": 12.02,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Ermittlung",
+          "art": "die",
+          "en": "investigation",
+          "pos": "noun",
+          "page": 96,
+          "bboxPct": {
+            "x": 69.04,
+            "y": 78.62,
+            "w": 10.1,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Anklage",
+          "art": "die",
+          "en": "charge",
+          "pos": "noun",
+          "page": 96,
+          "bboxPct": {
+            "x": 81.06,
+            "y": 78.62,
+            "w": 7.08,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Handschellen",
+          "art": "die",
+          "en": "handcuffs",
+          "pos": "noun",
+          "page": 96,
+          "bboxPct": {
+            "x": 27.81,
+            "y": 82.68,
+            "w": 11.94,
+            "h": 5.33
+          },
+          "subtopic": "die Polizei"
+        },
+        {
+          "de": "die Polizeizelle",
+          "art": "die",
+          "en": "cell",
+          "pos": "noun",
+          "page": 96,
+          "bboxPct": {
+            "x": 43.38,
+            "y": 86.13,
+            "w": 9.75,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Körperverletzung",
+          "art": "die",
+          "en": "assault",
+          "pos": "noun",
+          "page": 96,
+          "bboxPct": {
+            "x": 55.83,
+            "y": 86.12,
+            "w": 12.02,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Verdächtige",
+          "art": "der",
+          "en": "suspect",
+          "pos": "noun",
+          "page": 96,
+          "bboxPct": {
+            "x": 69.04,
+            "y": 86.13,
+            "w": 10.38,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Fingerabdruck",
+          "art": "der",
+          "en": "ﬁngerprint",
+          "pos": "noun",
+          "page": 96,
+          "bboxPct": {
+            "x": 81.06,
+            "y": 86.13,
+            "w": 9.52,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Polizist",
+          "art": "der",
+          "en": "police officer",
+          "pos": "noun",
+          "page": 96,
+          "bboxPct": {
+            "x": 15.82,
+            "y": 90.74,
+            "w": 10.33,
+            "h": 3.45
+          },
+          "subtopic": "die Polizei"
+        },
+        {
+          "de": "der Schutzhelm",
+          "art": "der",
+          "en": "helmet",
+          "pos": "noun",
+          "page": 97,
+          "bboxPct": {
+            "x": 73.18,
+            "y": 7.2,
+            "w": 12.46,
+            "h": 3.3
+          },
+          "subtopic": "die Feuerwehr"
+        },
+        {
+          "de": "der Rauch",
+          "art": "der",
+          "en": "smoke",
+          "pos": "noun",
+          "page": 97,
+          "bboxPct": {
+            "x": 50.19,
+            "y": 12.85,
+            "w": 8.23,
+            "h": 3.3
+          },
+          "subtopic": "die Feuerwehr"
+        },
+        {
+          "de": "der Schlauch",
+          "art": "der",
+          "en": "hose",
+          "pos": "noun",
+          "page": 97,
+          "bboxPct": {
+            "x": 58.47,
+            "y": 17.34,
+            "w": 10.49,
+            "h": 3.3
+          },
+          "subtopic": "die Feuerwehr"
+        },
+        {
+          "de": "der Auslegerkorb",
+          "art": "der",
+          "en": "basket",
+          "pos": "noun",
+          "page": 97,
+          "bboxPct": {
+            "x": 50.69,
+            "y": 27.14,
+            "w": 11.05,
+            "h": 5.18
+          },
+          "subtopic": "die Feuerwehr"
+        },
+        {
+          "de": "die Feuerwehrleute",
+          "art": "die",
+          "en": "firefighters",
+          "pos": "noun",
+          "page": 97,
+          "bboxPct": {
+            "x": 76.44,
+            "y": 28.5,
+            "w": 16.84,
+            "h": 3.45
+          },
+          "subtopic": "die Feuerwehr"
+        },
+        {
+          "de": "der Wasserstrahl",
+          "art": "der",
+          "en": "water jet",
+          "pos": "noun",
+          "page": 97,
+          "bboxPct": {
+            "x": 65.08,
+            "y": 31.46,
+            "w": 10.76,
+            "h": 5.18
+          },
+          "subtopic": "die Feuerwehr"
+        },
+        {
+          "de": "die Fahrerkabine",
+          "art": "die",
+          "en": "cab",
+          "pos": "noun",
+          "page": 97,
+          "bboxPct": {
+            "x": 87.9,
+            "y": 34.48,
+            "w": 6.15,
+            "h": 7.06
+          },
+          "subtopic": "die Feuerwehr"
+        },
+        {
+          "de": "der Ausleger",
+          "art": "der",
+          "en": "boom",
+          "pos": "noun",
+          "page": 97,
+          "bboxPct": {
+            "x": 52.86,
+            "y": 38.76,
+            "w": 7.45,
+            "h": 5.18
+          },
+          "subtopic": "die Feuerwehr"
+        },
+        {
+          "de": "die Leiter",
+          "art": "die",
+          "en": "ladder",
+          "pos": "noun",
+          "page": 97,
+          "bboxPct": {
+            "x": 70.08,
+            "y": 38.47,
+            "w": 7.43,
+            "h": 3.3
+          },
+          "subtopic": "die Feuerwehr"
+        },
+        {
+          "de": "der Brand",
+          "art": "der",
+          "en": "fire",
+          "pos": "noun",
+          "page": 97,
+          "bboxPct": {
+            "x": 22.08,
+            "y": 45.52,
+            "w": 12.76,
+            "h": 1.58
+          },
+          "subtopic": "die Feuerwehr"
+        },
+        {
+          "de": "die Feuerwache",
+          "art": "die",
+          "en": "fire station",
+          "pos": "noun",
+          "page": 97,
+          "bboxPct": {
+            "x": 10.3,
+            "y": 59.91,
+            "w": 14.0,
+            "h": 3.45
+          },
+          "subtopic": "die Feuerwehr"
+        },
+        {
+          "de": "die Feuertreppe",
+          "art": "die",
+          "en": "fire escape",
+          "pos": "noun",
+          "page": 97,
+          "bboxPct": {
+            "x": 32.64,
+            "y": 59.91,
+            "w": 13.96,
+            "h": 3.45
+          },
+          "subtopic": "die Feuerwehr"
+        },
+        {
+          "de": "das Löschfahrzeug",
+          "art": "das",
+          "en": "fire engine",
+          "pos": "noun",
+          "page": 97,
+          "bboxPct": {
+            "x": 64.69,
+            "y": 59.88,
+            "w": 16.78,
+            "h": 3.45
+          },
+          "subtopic": "die Feuerwehr"
+        },
+        {
+          "de": "der Rauchmelder",
+          "art": "der",
+          "en": "smoke alarm",
+          "pos": "noun",
+          "page": 97,
+          "bboxPct": {
+            "x": 8.03,
+            "y": 75.53,
+            "w": 15.15,
+            "h": 3.45
+          },
+          "subtopic": "die Feuerwehr"
+        },
+        {
+          "de": "der Feuermelder",
+          "art": "der",
+          "en": "fire alarm",
+          "pos": "noun",
+          "page": 97,
+          "bboxPct": {
+            "x": 25.59,
+            "y": 75.55,
+            "w": 14.52,
+            "h": 3.45
+          },
+          "subtopic": "die Feuerwehr"
+        },
+        {
+          "de": "das Beil",
+          "art": "das",
+          "en": "ax",
+          "pos": "noun",
+          "page": 97,
+          "bboxPct": {
+            "x": 47.22,
+            "y": 75.54,
+            "w": 7.09,
+            "h": 3.45
+          },
+          "subtopic": "die Feuerwehr"
+        },
+        {
+          "de": "der Feuerlöscher",
+          "art": "der",
+          "en": "fire extinguisher",
+          "pos": "noun",
+          "page": 97,
+          "bboxPct": {
+            "x": 62.24,
+            "y": 75.55,
+            "w": 12.75,
+            "h": 5.33
+          },
+          "subtopic": "die Feuerwehr"
+        },
+        {
+          "de": "der Hydrant",
+          "art": "der",
+          "en": "hydrant",
+          "pos": "noun",
+          "page": 97,
+          "bboxPct": {
+            "x": 81.24,
+            "y": 75.55,
+            "w": 10.44,
+            "h": 3.45
+          },
+          "subtopic": "die Feuerwehr"
+        },
+        {
+          "de": "Die Polizei/die Feuerwehr/einen Krankenwagen, bitte.",
+          "art": null,
+          "en": "I need the police/ﬁre department/ambulance.",
+          "pos": "phrase",
+          "page": 97,
+          "bboxPct": {
+            "x": 9.24,
+            "y": 85.43,
+            "w": 28.41,
+            "h": 7.2
+          },
+          "subtopic": "die Feuerwehr"
+        },
+        {
+          "de": "Es brennt in…",
+          "art": null,
+          "en": "There’s a ﬁre at…",
+          "pos": "phrase",
+          "page": 97,
+          "bboxPct": {
+            "x": 39.8,
+            "y": 85.43,
+            "w": 14.25,
+            "h": 3.45
+          },
+          "subtopic": "die Feuerwehr"
+        },
+        {
+          "de": "Es ist ein Unfallpassiert.",
+          "art": null,
+          "en": "There’s been an accident.",
+          "pos": "phrase",
+          "page": 97,
+          "bboxPct": {
+            "x": 56.63,
+            "y": 85.42,
+            "w": 21.01,
+            "h": 5.33
+          },
+          "subtopic": "die Feuerwehr"
+        },
+        {
+          "de": "Rufen Sie die Polizei!",
+          "art": null,
+          "en": "Call the police!",
+          "pos": "phrase",
+          "page": 97,
+          "bboxPct": {
+            "x": 80.41,
+            "y": 85.42,
+            "w": 12.28,
+            "h": 5.33
+          },
+          "subtopic": "die Feuerwehr"
+        }
+      ]
+    },
+    {
+      "slug": "bank",
+      "deTitle": "die Bank",
+      "enTitle": "bank",
+      "pages": [
+        {
+          "pdfPage": 98,
+          "bookPage": 96,
+          "image": "research/visual-dict/pages/p098.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 99,
+          "bookPage": 97,
+          "image": "research/visual-dict/pages/p099.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "der Kunde",
+          "art": "der",
+          "en": "customer",
+          "pos": "noun",
+          "page": 98,
+          "bboxPct": {
+            "x": 11.36,
+            "y": 10.77,
+            "w": 8.29,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Broschüren",
+          "art": "die",
+          "en": "brochures",
+          "pos": "noun",
+          "page": 98,
+          "bboxPct": {
+            "x": 80.22,
+            "y": 10.79,
+            "w": 12.09,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Schalter",
+          "art": "der",
+          "en": "window",
+          "pos": "noun",
+          "page": 98,
+          "bboxPct": {
+            "x": 11.32,
+            "y": 17.62,
+            "w": 9.69,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Schalter",
+          "art": "der",
+          "en": "counter",
+          "pos": "noun",
+          "page": 98,
+          "bboxPct": {
+            "x": 82.6,
+            "y": 19.54,
+            "w": 9.69,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Einzahlungsscheine",
+          "art": "die",
+          "en": "deposit slips",
+          "pos": "noun",
+          "page": 98,
+          "bboxPct": {
+            "x": 79.78,
+            "y": 27.93,
+            "w": 13.0,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Kassierer",
+          "art": "der",
+          "en": "teller",
+          "pos": "noun",
+          "page": 98,
+          "bboxPct": {
+            "x": 11.31,
+            "y": 28.43,
+            "w": 10.56,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die EC-Karte",
+          "art": "die",
+          "en": "debit card",
+          "pos": "noun",
+          "page": 98,
+          "bboxPct": {
+            "x": 21.73,
+            "y": 37.0,
+            "w": 10.2,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Abschnitt",
+          "art": "der",
+          "en": "stub",
+          "pos": "noun",
+          "page": 98,
+          "bboxPct": {
+            "x": 40.28,
+            "y": 37.01,
+            "w": 7.57,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "die Kontonummer",
+          "art": "die",
+          "en": "account number",
+          "pos": "noun",
+          "page": 98,
+          "bboxPct": {
+            "x": 53.06,
+            "y": 37.0,
+            "w": 12.21,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "die Unterschrift",
+          "art": "die",
+          "en": "signature",
+          "pos": "noun",
+          "page": 98,
+          "bboxPct": {
+            "x": 67.77,
+            "y": 37.0,
+            "w": 9.32,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Betrag",
+          "art": "der",
+          "en": "amount",
+          "pos": "noun",
+          "page": 98,
+          "bboxPct": {
+            "x": 83.84,
+            "y": 37.0,
+            "w": 8.45,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Filialleiter",
+          "art": "der",
+          "en": "bank manager",
+          "pos": "noun",
+          "page": 98,
+          "bboxPct": {
+            "x": 7.44,
+            "y": 59.73,
+            "w": 11.84,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Kreditkarte",
+          "art": "die",
+          "en": "credit card",
+          "pos": "noun",
+          "page": 98,
+          "bboxPct": {
+            "x": 28.84,
+            "y": 59.73,
+            "w": 12.93,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Scheckheft",
+          "art": "das",
+          "en": "checkbook",
+          "pos": "noun",
+          "page": 98,
+          "bboxPct": {
+            "x": 57.58,
+            "y": 59.73,
+            "w": 13.68,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Scheck",
+          "art": "der",
+          "en": "check",
+          "pos": "noun",
+          "page": 98,
+          "bboxPct": {
+            "x": 82.22,
+            "y": 60.48,
+            "w": 9.03,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Steuer",
+          "art": "die",
+          "en": "tax",
+          "pos": "noun",
+          "page": 98,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 70.98,
+            "w": 8.99,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Hypothek",
+          "art": "die",
+          "en": "mortgage",
+          "pos": "noun",
+          "page": 98,
+          "bboxPct": {
+            "x": 21.54,
+            "y": 70.98,
+            "w": 11.7,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Zahlung",
+          "art": "die",
+          "en": "payment",
+          "pos": "noun",
+          "page": 98,
+          "bboxPct": {
+            "x": 39.85,
+            "y": 70.98,
+            "w": 10.37,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "einzahlen",
+          "art": null,
+          "en": "deposit (v)",
+          "pos": "verb",
+          "page": 98,
+          "bboxPct": {
+            "x": 59.42,
+            "y": 70.98,
+            "w": 8.38,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Girokonto",
+          "art": "das",
+          "en": "checking account",
+          "pos": "noun",
+          "page": 98,
+          "bboxPct": {
+            "x": 77.5,
+            "y": 70.98,
+            "w": 12.44,
+            "h": 5.33
+          }
+        },
+        {
+          "de": "das Darlehen",
+          "art": "das",
+          "en": "loan",
+          "pos": "noun",
+          "page": 98,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 76.6,
+            "w": 11.63,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Zinssatz",
+          "art": "der",
+          "en": "interest rate",
+          "pos": "noun",
+          "page": 98,
+          "bboxPct": {
+            "x": 21.54,
+            "y": 76.61,
+            "w": 10.83,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Einzugsauftrag",
+          "art": "der",
+          "en": "automatic payment",
+          "pos": "noun",
+          "page": 98,
+          "bboxPct": {
+            "x": 39.85,
+            "y": 76.61,
+            "w": 16.6,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Bankgebühr",
+          "art": "die",
+          "en": "bank charge",
+          "pos": "noun",
+          "page": 98,
+          "bboxPct": {
+            "x": 59.42,
+            "y": 76.61,
+            "w": 13.96,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Sparkonto",
+          "art": "das",
+          "en": "savings account",
+          "pos": "noun",
+          "page": 98,
+          "bboxPct": {
+            "x": 77.5,
+            "y": 78.49,
+            "w": 13.21,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Spareinlagen",
+          "art": "die",
+          "en": "savings",
+          "pos": "noun",
+          "page": 98,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 82.23,
+            "w": 11.48,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Kontoüberziehung",
+          "art": "die",
+          "en": "overdraft",
+          "pos": "noun",
+          "page": 98,
+          "bboxPct": {
+            "x": 21.54,
+            "y": 82.24,
+            "w": 16.12,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Abhebungsformular",
+          "art": "das",
+          "en": "withdrawal slip",
+          "pos": "noun",
+          "page": 98,
+          "bboxPct": {
+            "x": 39.85,
+            "y": 82.24,
+            "w": 17.36,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Banküberweisung",
+          "art": "die",
+          "en": "electronic transfer",
+          "pos": "noun",
+          "page": 98,
+          "bboxPct": {
+            "x": 59.42,
+            "y": 82.24,
+            "w": 15.77,
+            "h": 5.33
+          }
+        },
+        {
+          "de": "der PIN-Kode",
+          "art": "der",
+          "en": "PIN",
+          "pos": "noun",
+          "page": 98,
+          "bboxPct": {
+            "x": 77.5,
+            "y": 84.12,
+            "w": 12.02,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Münze",
+          "art": "die",
+          "en": "coin",
+          "pos": "noun",
+          "page": 99,
+          "bboxPct": {
+            "x": 7.8,
+            "y": 7.08,
+            "w": 8.26,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Bildschirm",
+          "art": "der",
+          "en": "screen",
+          "pos": "noun",
+          "page": 99,
+          "bboxPct": {
+            "x": 42.67,
+            "y": 8.48,
+            "w": 8.44,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Kartenschlitz",
+          "art": "der",
+          "en": "card slot",
+          "pos": "noun",
+          "page": 99,
+          "bboxPct": {
+            "x": 82.76,
+            "y": 10.99,
+            "w": 10.82,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Schein",
+          "art": "der",
+          "en": "bill",
+          "pos": "noun",
+          "page": 99,
+          "bboxPct": {
+            "x": 29.18,
+            "y": 13.41,
+            "w": 8.55,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Tastenfeld",
+          "art": "das",
+          "en": "key pad",
+          "pos": "noun",
+          "page": 99,
+          "bboxPct": {
+            "x": 42.7,
+            "y": 15.73,
+            "w": 8.17,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "das Geld",
+          "art": "das",
+          "en": "money",
+          "pos": "noun",
+          "page": 99,
+          "bboxPct": {
+            "x": 14.76,
+            "y": 26.94,
+            "w": 7.9,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Geldautomat",
+          "art": "der",
+          "en": "ATM",
+          "pos": "noun",
+          "page": 99,
+          "bboxPct": {
+            "x": 59.98,
+            "y": 27.0,
+            "w": 14.84,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "einlösen",
+          "art": null,
+          "en": "cash (v)",
+          "pos": "verb",
+          "page": 99,
+          "bboxPct": {
+            "x": 59.69,
+            "y": 35.47,
+            "w": 7.32,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Aktien",
+          "art": "die",
+          "en": "shares",
+          "pos": "noun",
+          "page": 99,
+          "bboxPct": {
+            "x": 76.67,
+            "y": 35.45,
+            "w": 8.78,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Nennwert",
+          "art": "der",
+          "en": "denomination",
+          "pos": "noun",
+          "page": 99,
+          "bboxPct": {
+            "x": 59.69,
+            "y": 41.09,
+            "w": 11.91,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Gewinnanteile",
+          "art": "die",
+          "en": "dividends",
+          "pos": "noun",
+          "page": 99,
+          "bboxPct": {
+            "x": 76.67,
+            "y": 41.08,
+            "w": 15.68,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Reisescheck",
+          "art": "der",
+          "en": "traveler’s check",
+          "pos": "noun",
+          "page": 99,
+          "bboxPct": {
+            "x": 40.64,
+            "y": 42.61,
+            "w": 14.63,
+            "h": 3.45
+          },
+          "subtopic": "die Währung"
+        },
+        {
+          "de": "die Provision",
+          "art": "die",
+          "en": "commission",
+          "pos": "noun",
+          "page": 99,
+          "bboxPct": {
+            "x": 59.69,
+            "y": 46.72,
+            "w": 11.39,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Portefeuille",
+          "art": "das",
+          "en": "portfolio",
+          "pos": "noun",
+          "page": 99,
+          "bboxPct": {
+            "x": 76.67,
+            "y": 46.71,
+            "w": 13.71,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Wertpapiere",
+          "art": "die",
+          "en": "stocks",
+          "pos": "noun",
+          "page": 99,
+          "bboxPct": {
+            "x": 59.69,
+            "y": 52.35,
+            "w": 13.95,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Stammaktie",
+          "art": "die",
+          "en": "equity",
+          "pos": "noun",
+          "page": 99,
+          "bboxPct": {
+            "x": 76.67,
+            "y": 52.34,
+            "w": 13.71,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Kapitalanlage",
+          "art": "die",
+          "en": "investment",
+          "pos": "noun",
+          "page": 99,
+          "bboxPct": {
+            "x": 59.69,
+            "y": 57.98,
+            "w": 11.97,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Wirtschaftsprüfer",
+          "art": "der",
+          "en": "accountant",
+          "pos": "noun",
+          "page": 99,
+          "bboxPct": {
+            "x": 76.67,
+            "y": 57.97,
+            "w": 15.21,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Wechselstube",
+          "art": "die",
+          "en": "bureau de change",
+          "pos": "noun",
+          "page": 99,
+          "bboxPct": {
+            "x": 14.65,
+            "y": 58.39,
+            "w": 15.64,
+            "h": 3.45
+          },
+          "subtopic": "die Währung"
+        },
+        {
+          "de": "der Wechselkurs",
+          "art": "der",
+          "en": "exchange rate",
+          "pos": "noun",
+          "page": 99,
+          "bboxPct": {
+            "x": 40.37,
+            "y": 58.32,
+            "w": 14.69,
+            "h": 3.45
+          },
+          "subtopic": "die Währung"
+        },
+        {
+          "de": "die ausländische Währung",
+          "art": "die",
+          "en": "foreign currency",
+          "pos": "noun",
+          "page": 99,
+          "bboxPct": {
+            "x": 59.68,
+            "y": 65.48,
+            "w": 15.33,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Aktienpreis",
+          "art": "der",
+          "en": "share price",
+          "pos": "noun",
+          "page": 99,
+          "bboxPct": {
+            "x": 19.8,
+            "y": 71.24,
+            "w": 12.02,
+            "h": 3.3
+          },
+          "subtopic": "die Geldwirtschaft"
+        },
+        {
+          "de": "der Börsenmakler",
+          "art": "der",
+          "en": "stockbroker",
+          "pos": "noun",
+          "page": 99,
+          "bboxPct": {
+            "x": 38.72,
+            "y": 71.21,
+            "w": 11.01,
+            "h": 5.18
+          },
+          "subtopic": "die Geldwirtschaft"
+        },
+        {
+          "de": "Könnte ich das bitte wechseln?",
+          "art": null,
+          "en": "Can I change this, please?",
+          "pos": "phrase",
+          "page": 99,
+          "bboxPct": {
+            "x": 59.67,
+            "y": 73.07,
+            "w": 27.7,
+            "h": 3.45
+          },
+          "subtopic": "die Geldwirtschaft"
+        },
+        {
+          "de": "Wie ist der heutige Wechselkurs?",
+          "art": null,
+          "en": "What’s today’s exchange rate?",
+          "pos": "phrase",
+          "page": 99,
+          "bboxPct": {
+            "x": 59.67,
+            "y": 78.7,
+            "w": 29.39,
+            "h": 3.45
+          },
+          "subtopic": "die Geldwirtschaft"
+        },
+        {
+          "de": "die Finanzberaterin",
+          "art": "die",
+          "en": "financial advisor",
+          "pos": "noun",
+          "page": 99,
+          "bboxPct": {
+            "x": 9.66,
+            "y": 88.24,
+            "w": 16.88,
+            "h": 3.45
+          },
+          "subtopic": "die Geldwirtschaft"
+        },
+        {
+          "de": "die Börse",
+          "art": "die",
+          "en": "stock exchange",
+          "pos": "noun",
+          "page": 99,
+          "bboxPct": {
+            "x": 31.41,
+            "y": 91.37,
+            "w": 22.93,
+            "h": 1.58
+          },
+          "subtopic": "die Geldwirtschaft"
+        }
+      ]
+    },
+    {
+      "slug": "communications",
+      "deTitle": "die Kommunikation",
+      "enTitle": "communications",
+      "pages": [
+        {
+          "pdfPage": 100,
+          "bookPage": 98,
+          "image": "research/visual-dict/pages/p100.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 101,
+          "bookPage": 99,
+          "image": "research/visual-dict/pages/p101.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "der Postbeamte",
+          "art": "der",
+          "en": "postal worker",
+          "pos": "noun",
+          "page": 100,
+          "bboxPct": {
+            "x": 6.18,
+            "y": 14.72,
+            "w": 12.75,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Schalter",
+          "art": "der",
+          "en": "window",
+          "pos": "noun",
+          "page": 100,
+          "bboxPct": {
+            "x": 6.18,
+            "y": 23.5,
+            "w": 9.69,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Waage",
+          "art": "die",
+          "en": "scale",
+          "pos": "noun",
+          "page": 100,
+          "bboxPct": {
+            "x": 6.18,
+            "y": 32.01,
+            "w": 8.39,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Schalter",
+          "art": "der",
+          "en": "counter",
+          "pos": "noun",
+          "page": 100,
+          "bboxPct": {
+            "x": 6.17,
+            "y": 41.15,
+            "w": 9.69,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Post",
+          "art": "die",
+          "en": "post office",
+          "pos": "noun",
+          "page": 100,
+          "bboxPct": {
+            "x": 37.63,
+            "y": 42.88,
+            "w": 17.38,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "der Poststempel",
+          "art": "der",
+          "en": "postmark",
+          "pos": "noun",
+          "page": 100,
+          "bboxPct": {
+            "x": 13.79,
+            "y": 46.98,
+            "w": 13.1,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Briefmarke",
+          "art": "die",
+          "en": "stamp",
+          "pos": "noun",
+          "page": 100,
+          "bboxPct": {
+            "x": 52.23,
+            "y": 47.65,
+            "w": 11.61,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Postleitzahl",
+          "art": "die",
+          "en": "ZIPcode",
+          "pos": "noun",
+          "page": 100,
+          "bboxPct": {
+            "x": 53.42,
+            "y": 54.69,
+            "w": 12.15,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Adresse",
+          "art": "die",
+          "en": "address",
+          "pos": "noun",
+          "page": 100,
+          "bboxPct": {
+            "x": 6.22,
+            "y": 57.0,
+            "w": 9.41,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Briefträger",
+          "art": "der",
+          "en": "mail carrier",
+          "pos": "noun",
+          "page": 100,
+          "bboxPct": {
+            "x": 71.15,
+            "y": 61.3,
+            "w": 12.8,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Umschlag",
+          "art": "der",
+          "en": "envelope",
+          "pos": "noun",
+          "page": 100,
+          "bboxPct": {
+            "x": 23.07,
+            "y": 64.27,
+            "w": 21.2,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "der Brief",
+          "art": "der",
+          "en": "letter",
+          "pos": "noun",
+          "page": 100,
+          "bboxPct": {
+            "x": 7.75,
+            "y": 71.11,
+            "w": 7.59,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Absender",
+          "art": "der",
+          "en": "return address",
+          "pos": "noun",
+          "page": 100,
+          "bboxPct": {
+            "x": 25.77,
+            "y": 71.11,
+            "w": 11.92,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Zustellung",
+          "art": "die",
+          "en": "delivery",
+          "pos": "noun",
+          "page": 100,
+          "bboxPct": {
+            "x": 42.25,
+            "y": 71.11,
+            "w": 12.45,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "zerbrechlich",
+          "art": null,
+          "en": "fragile",
+          "pos": "other",
+          "page": 100,
+          "bboxPct": {
+            "x": 61.83,
+            "y": 71.11,
+            "w": 10.74,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "nicht falten",
+          "art": null,
+          "en": "do not bend (v)",
+          "pos": "verb",
+          "page": 100,
+          "bboxPct": {
+            "x": 78.25,
+            "y": 71.11,
+            "w": 12.36,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "per Luftpost",
+          "art": null,
+          "en": "by airmail",
+          "pos": "other",
+          "page": 100,
+          "bboxPct": {
+            "x": 7.75,
+            "y": 76.74,
+            "w": 10.79,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Unterschrift",
+          "art": "die",
+          "en": "signature",
+          "pos": "noun",
+          "page": 100,
+          "bboxPct": {
+            "x": 25.77,
+            "y": 76.74,
+            "w": 13.57,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Postgebühr",
+          "art": "die",
+          "en": "postage",
+          "pos": "noun",
+          "page": 100,
+          "bboxPct": {
+            "x": 42.25,
+            "y": 76.74,
+            "w": 13.47,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Postsack",
+          "art": "der",
+          "en": "mailbag",
+          "pos": "noun",
+          "page": 100,
+          "bboxPct": {
+            "x": 61.83,
+            "y": 76.74,
+            "w": 11.6,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "oben",
+          "art": null,
+          "en": "this way up",
+          "pos": "other",
+          "page": 100,
+          "bboxPct": {
+            "x": 78.25,
+            "y": 76.74,
+            "w": 9.29,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Einschreiben",
+          "art": "das",
+          "en": "registered mail",
+          "pos": "noun",
+          "page": 100,
+          "bboxPct": {
+            "x": 7.75,
+            "y": 82.37,
+            "w": 15.12,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Leerung",
+          "art": "die",
+          "en": "pickup",
+          "pos": "noun",
+          "page": 100,
+          "bboxPct": {
+            "x": 25.77,
+            "y": 82.37,
+            "w": 10.44,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Postanweisung",
+          "art": "die",
+          "en": "money order",
+          "pos": "noun",
+          "page": 100,
+          "bboxPct": {
+            "x": 42.25,
+            "y": 82.37,
+            "w": 16.67,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Telegramm",
+          "art": "das",
+          "en": "telegram",
+          "pos": "noun",
+          "page": 100,
+          "bboxPct": {
+            "x": 61.83,
+            "y": 82.37,
+            "w": 13.43,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Fax",
+          "art": "das",
+          "en": "fax",
+          "pos": "noun",
+          "page": 100,
+          "bboxPct": {
+            "x": 78.25,
+            "y": 82.37,
+            "w": 6.99,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Briefkasten",
+          "art": "der",
+          "en": "mailbox",
+          "pos": "noun",
+          "page": 101,
+          "bboxPct": {
+            "x": 10.59,
+            "y": 18.51,
+            "w": 13.43,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Hausbriefkasten",
+          "art": "der",
+          "en": "letter slot",
+          "pos": "noun",
+          "page": 101,
+          "bboxPct": {
+            "x": 30.73,
+            "y": 18.52,
+            "w": 17.76,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Paket",
+          "art": "das",
+          "en": "package",
+          "pos": "noun",
+          "page": 101,
+          "bboxPct": {
+            "x": 56.93,
+            "y": 18.51,
+            "w": 8.82,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Kurierdienst",
+          "art": "der",
+          "en": "courier",
+          "pos": "noun",
+          "page": 101,
+          "bboxPct": {
+            "x": 77.21,
+            "y": 18.52,
+            "w": 14.06,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Hörer",
+          "art": "der",
+          "en": "handset",
+          "pos": "noun",
+          "page": 101,
+          "bboxPct": {
+            "x": 7.7,
+            "y": 29.86,
+            "w": 7.53,
+            "h": 3.3
+          },
+          "subtopic": "das Telefon"
+        },
+        {
+          "de": "der Anrufbeantworter",
+          "art": "der",
+          "en": "answering machine",
+          "pos": "noun",
+          "page": 101,
+          "bboxPct": {
+            "x": 33.68,
+            "y": 31.29,
+            "w": 17.01,
+            "h": 3.3
+          },
+          "subtopic": "das Telefon"
+        },
+        {
+          "de": "die Basis",
+          "art": "die",
+          "en": "base station",
+          "pos": "noun",
+          "page": 101,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 37.43,
+            "w": 9.05,
+            "h": 3.3
+          },
+          "subtopic": "das Telefon"
+        },
+        {
+          "de": "das Fernsehtelefon",
+          "art": "das",
+          "en": "video phone",
+          "pos": "noun",
+          "page": 101,
+          "bboxPct": {
+            "x": 53.47,
+            "y": 38.28,
+            "w": 16.91,
+            "h": 3.45
+          },
+          "subtopic": "das Telefon"
+        },
+        {
+          "de": "die Telefonzelle",
+          "art": "die",
+          "en": "telephone booth",
+          "pos": "noun",
+          "page": 101,
+          "bboxPct": {
+            "x": 76.68,
+            "y": 38.23,
+            "w": 13.54,
+            "h": 3.45
+          },
+          "subtopic": "das Telefon"
+        },
+        {
+          "de": "das schnurlose Telefon",
+          "art": "das",
+          "en": "cordless phone",
+          "pos": "noun",
+          "page": 101,
+          "bboxPct": {
+            "x": 16.64,
+            "y": 41.55,
+            "w": 20.27,
+            "h": 3.45
+          },
+          "subtopic": "das Telefon"
+        },
+        {
+          "de": "das Tastenfeld",
+          "art": "das",
+          "en": "keypad",
+          "pos": "noun",
+          "page": 101,
+          "bboxPct": {
+            "x": 41.94,
+            "y": 51.71,
+            "w": 11.59,
+            "h": 3.3
+          },
+          "subtopic": "das Telefon"
+        },
+        {
+          "de": "der Hörer",
+          "art": "der",
+          "en": "receiver",
+          "pos": "noun",
+          "page": 101,
+          "bboxPct": {
+            "x": 79.39,
+            "y": 51.21,
+            "w": 7.53,
+            "h": 3.3
+          },
+          "subtopic": "das Telefon"
+        },
+        {
+          "de": "die Münzrückgabe",
+          "art": "die",
+          "en": "coin return",
+          "pos": "noun",
+          "page": 101,
+          "bboxPct": {
+            "x": 72.16,
+            "y": 56.23,
+            "w": 14.76,
+            "h": 3.3
+          },
+          "subtopic": "das Telefon"
+        },
+        {
+          "de": "das Smartphone",
+          "art": "das",
+          "en": "smartphone",
+          "pos": "noun",
+          "page": 101,
+          "bboxPct": {
+            "x": 8.69,
+            "y": 61.25,
+            "w": 14.55,
+            "h": 3.45
+          },
+          "subtopic": "das Telefon"
+        },
+        {
+          "de": "das Handy",
+          "art": "das",
+          "en": "mobile phone",
+          "pos": "noun",
+          "page": 101,
+          "bboxPct": {
+            "x": 29.35,
+            "y": 61.25,
+            "w": 11.17,
+            "h": 3.45
+          },
+          "subtopic": "das Telefon"
+        },
+        {
+          "de": "der Münzfernsprecher",
+          "art": "der",
+          "en": "payphone",
+          "pos": "noun",
+          "page": 101,
+          "bboxPct": {
+            "x": 72.99,
+            "y": 61.25,
+            "w": 19.44,
+            "h": 3.45
+          },
+          "subtopic": "das Telefon"
+        },
+        {
+          "de": "abheben",
+          "art": null,
+          "en": "answer (v)",
+          "pos": "verb",
+          "page": 101,
+          "bboxPct": {
+            "x": 9.25,
+            "y": 71.11,
+            "w": 8.24,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Auskunft",
+          "art": "die",
+          "en": "directory assistance",
+          "pos": "noun",
+          "page": 101,
+          "bboxPct": {
+            "x": 27.37,
+            "y": 71.13,
+            "w": 11.03,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "besetzt",
+          "art": null,
+          "en": "busy",
+          "pos": "other",
+          "page": 101,
+          "bboxPct": {
+            "x": 45.85,
+            "y": 71.12,
+            "w": 6.48,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "Können Sie mir die Nummerfür…geben?",
+          "art": null,
+          "en": "Can you give me the number for...?",
+          "pos": "phrase",
+          "page": 101,
+          "bboxPct": {
+            "x": 63.19,
+            "y": 71.12,
+            "w": 28.75,
+            "h": 5.33
+          },
+          "subtopic": "das Telefon"
+        },
+        {
+          "de": "wählen",
+          "art": null,
+          "en": "dial (v)",
+          "pos": "verb",
+          "page": 101,
+          "bboxPct": {
+            "x": 9.25,
+            "y": 76.74,
+            "w": 6.05,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "unterbrochen",
+          "art": null,
+          "en": "disconnected",
+          "pos": "other",
+          "page": 101,
+          "bboxPct": {
+            "x": 45.85,
+            "y": 76.75,
+            "w": 11.75,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die SMS",
+          "art": "die",
+          "en": "text (SMS)",
+          "pos": "noun",
+          "page": 101,
+          "bboxPct": {
+            "x": 27.37,
+            "y": 78.63,
+            "w": 8.45,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "Was ist die Vorwahl für…?",
+          "art": null,
+          "en": "What is the area code for...?",
+          "pos": "phrase",
+          "page": 101,
+          "bboxPct": {
+            "x": 63.19,
+            "y": 78.62,
+            "w": 23.09,
+            "h": 3.45
+          },
+          "subtopic": "das Telefon"
+        },
+        {
+          "de": "das R-Gespräch",
+          "art": "das",
+          "en": "collect call",
+          "pos": "noun",
+          "page": 101,
+          "bboxPct": {
+            "x": 9.25,
+            "y": 82.37,
+            "w": 14.38,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Vermittlung",
+          "art": "die",
+          "en": "operator",
+          "pos": "noun",
+          "page": 101,
+          "bboxPct": {
+            "x": 45.85,
+            "y": 82.37,
+            "w": 13.18,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Sprachmitteilung",
+          "art": "die",
+          "en": "voice message",
+          "pos": "noun",
+          "page": 101,
+          "bboxPct": {
+            "x": 27.37,
+            "y": 84.26,
+            "w": 14.93,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "Schick mir eine SMS!",
+          "art": null,
+          "en": "Text me!",
+          "pos": "phrase",
+          "page": 101,
+          "bboxPct": {
+            "x": 63.19,
+            "y": 84.25,
+            "w": 18.78,
+            "h": 3.45
+          },
+          "subtopic": "das Telefon"
+        },
+        {
+          "de": "die App",
+          "art": "die",
+          "en": "app",
+          "pos": "noun",
+          "page": 101,
+          "bboxPct": {
+            "x": 9.25,
+            "y": 88.0,
+            "w": 6.74,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Passcode",
+          "art": "der",
+          "en": "passcode",
+          "pos": "noun",
+          "page": 101,
+          "bboxPct": {
+            "x": 45.85,
+            "y": 88.0,
+            "w": 11.97,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        }
+      ]
+    },
+    {
+      "slug": "hotel",
+      "deTitle": "das Hotel",
+      "enTitle": "hotel",
+      "pages": [
+        {
+          "pdfPage": 102,
+          "bookPage": 100,
+          "image": "research/visual-dict/pages/p102.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 103,
+          "bookPage": 101,
+          "image": "research/visual-dict/pages/p103.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "die Nachrichten",
+          "art": "die",
+          "en": "messages",
+          "pos": "noun",
+          "page": 102,
+          "bboxPct": {
+            "x": 63.6,
+            "y": 11.18,
+            "w": 12.56,
+            "h": 3.3
+          },
+          "subtopic": "die Empfangshalle"
+        },
+        {
+          "de": "der Gast",
+          "art": "der",
+          "en": "guest",
+          "pos": "noun",
+          "page": 102,
+          "bboxPct": {
+            "x": 6.17,
+            "y": 14.01,
+            "w": 6.86,
+            "h": 3.3
+          },
+          "subtopic": "die Empfangshalle"
+        },
+        {
+          "de": "der Zimmerschlüssel",
+          "art": "der",
+          "en": "room key",
+          "pos": "noun",
+          "page": 102,
+          "bboxPct": {
+            "x": 37.47,
+            "y": 14.03,
+            "w": 16.57,
+            "h": 3.3
+          },
+          "subtopic": "die Empfangshalle"
+        },
+        {
+          "de": "das Fach",
+          "art": "das",
+          "en": "pigeonhole",
+          "pos": "noun",
+          "page": 102,
+          "bboxPct": {
+            "x": 84.18,
+            "y": 14.04,
+            "w": 8.12,
+            "h": 3.3
+          },
+          "subtopic": "die Empfangshalle"
+        },
+        {
+          "de": "die Empfangsdame",
+          "art": "die",
+          "en": "receptionist",
+          "pos": "noun",
+          "page": 102,
+          "bboxPct": {
+            "x": 79.82,
+            "y": 24.96,
+            "w": 12.96,
+            "h": 5.18
+          },
+          "subtopic": "die Empfangshalle"
+        },
+        {
+          "de": "das Gästebuch",
+          "art": "das",
+          "en": "register",
+          "pos": "noun",
+          "page": 102,
+          "bboxPct": {
+            "x": 83.65,
+            "y": 33.95,
+            "w": 9.14,
+            "h": 5.18
+          },
+          "subtopic": "die Empfangshalle"
+        },
+        {
+          "de": "der Schalter",
+          "art": "der",
+          "en": "counter",
+          "pos": "noun",
+          "page": 102,
+          "bboxPct": {
+            "x": 82.61,
+            "y": 46.41,
+            "w": 9.69,
+            "h": 3.3
+          },
+          "subtopic": "die Empfangshalle"
+        },
+        {
+          "de": "der Empfang",
+          "art": "der",
+          "en": "reception",
+          "pos": "noun",
+          "page": 102,
+          "bboxPct": {
+            "x": 31.69,
+            "y": 49.8,
+            "w": 20.53,
+            "h": 1.58
+          },
+          "subtopic": "die Empfangshalle"
+        },
+        {
+          "de": "das Gepäck",
+          "art": "das",
+          "en": "luggage",
+          "pos": "noun",
+          "page": 102,
+          "bboxPct": {
+            "x": 33.6,
+            "y": 53.61,
+            "w": 6.62,
+            "h": 5.18
+          },
+          "subtopic": "die Empfangshalle"
+        },
+        {
+          "de": "der Kofferkuli",
+          "art": "der",
+          "en": "cart",
+          "pos": "noun",
+          "page": 102,
+          "bboxPct": {
+            "x": 28.82,
+            "y": 62.67,
+            "w": 10.68,
+            "h": 3.3
+          },
+          "subtopic": "die Empfangshalle"
+        },
+        {
+          "de": "die Zimmernummer",
+          "art": "die",
+          "en": "room number",
+          "pos": "noun",
+          "page": 102,
+          "bboxPct": {
+            "x": 72.12,
+            "y": 63.94,
+            "w": 17.19,
+            "h": 3.45
+          },
+          "subtopic": "die Empfangshalle"
+        },
+        {
+          "de": "der Hoteldiener",
+          "art": "der",
+          "en": "porter",
+          "pos": "noun",
+          "page": 102,
+          "bboxPct": {
+            "x": 10.51,
+            "y": 66.8,
+            "w": 13.61,
+            "h": 3.45
+          },
+          "subtopic": "die Empfangshalle"
+        },
+        {
+          "de": "der Fahrstuhl",
+          "art": "der",
+          "en": "elevator",
+          "pos": "noun",
+          "page": 102,
+          "bboxPct": {
+            "x": 47.4,
+            "y": 66.8,
+            "w": 11.67,
+            "h": 3.45
+          },
+          "subtopic": "die Empfangshalle"
+        },
+        {
+          "de": "das Einzelzimmer",
+          "art": "das",
+          "en": "single room",
+          "pos": "noun",
+          "page": 102,
+          "bboxPct": {
+            "x": 8.09,
+            "y": 86.76,
+            "w": 15.44,
+            "h": 3.45
+          },
+          "subtopic": "die Zimmer"
+        },
+        {
+          "de": "das Doppelzimmer",
+          "art": "das",
+          "en": "double room",
+          "pos": "noun",
+          "page": 102,
+          "bboxPct": {
+            "x": 29.81,
+            "y": 86.76,
+            "w": 16.56,
+            "h": 3.45
+          },
+          "subtopic": "die Zimmer"
+        },
+        {
+          "de": "das Zweibettzimmer",
+          "art": "das",
+          "en": "twin room",
+          "pos": "noun",
+          "page": 102,
+          "bboxPct": {
+            "x": 51.53,
+            "y": 86.76,
+            "w": 17.9,
+            "h": 3.45
+          },
+          "subtopic": "die Zimmer"
+        },
+        {
+          "de": "das Privatbadezimmer",
+          "art": "das",
+          "en": "private bathroom",
+          "pos": "noun",
+          "page": 102,
+          "bboxPct": {
+            "x": 74.72,
+            "y": 86.76,
+            "w": 15.95,
+            "h": 5.33
+          },
+          "subtopic": "die Zimmer"
+        },
+        {
+          "de": "das Frühstückstablett",
+          "art": "das",
+          "en": "breakfast tray",
+          "pos": "noun",
+          "page": 103,
+          "bboxPct": {
+            "x": 60.42,
+            "y": 6.9,
+            "w": 17.33,
+            "h": 3.3
+          },
+          "subtopic": "die Dienstleistungen"
+        },
+        {
+          "de": "die Zimmerreinigung",
+          "art": "die",
+          "en": "maid service",
+          "pos": "noun",
+          "page": 103,
+          "bboxPct": {
+            "x": 8.29,
+            "y": 29.71,
+            "w": 18.07,
+            "h": 3.45
+          },
+          "subtopic": "die Dienstleistungen"
+        },
+        {
+          "de": "der Wäschedienst",
+          "art": "der",
+          "en": "laundry service",
+          "pos": "noun",
+          "page": 103,
+          "bboxPct": {
+            "x": 31.66,
+            "y": 29.72,
+            "w": 15.84,
+            "h": 3.45
+          },
+          "subtopic": "die Dienstleistungen"
+        },
+        {
+          "de": "der Zimmerservice",
+          "art": "der",
+          "en": "room service",
+          "pos": "noun",
+          "page": 103,
+          "bboxPct": {
+            "x": 58.81,
+            "y": 34.11,
+            "w": 28.54,
+            "h": 1.58
+          },
+          "subtopic": "die Dienstleistungen"
+        },
+        {
+          "de": "das Restaurant",
+          "art": "das",
+          "en": "restaurant",
+          "pos": "noun",
+          "page": 103,
+          "bboxPct": {
+            "x": 32.91,
+            "y": 59.66,
+            "w": 13.39,
+            "h": 3.45
+          },
+          "subtopic": "die Dienstleistungen"
+        },
+        {
+          "de": "der Fitnessraum",
+          "art": "der",
+          "en": "gym",
+          "pos": "noun",
+          "page": 103,
+          "bboxPct": {
+            "x": 54.78,
+            "y": 59.66,
+            "w": 14.27,
+            "h": 3.45
+          },
+          "subtopic": "die Dienstleistungen"
+        },
+        {
+          "de": "das Schwimmbad",
+          "art": "das",
+          "en": "swimming pool",
+          "pos": "noun",
+          "page": 103,
+          "bboxPct": {
+            "x": 76.34,
+            "y": 59.67,
+            "w": 15.78,
+            "h": 3.45
+          },
+          "subtopic": "die Dienstleistungen"
+        },
+        {
+          "de": "die Minibar",
+          "art": "die",
+          "en": "mini bar",
+          "pos": "noun",
+          "page": 103,
+          "bboxPct": {
+            "x": 12.4,
+            "y": 61.09,
+            "w": 9.84,
+            "h": 3.45
+          },
+          "subtopic": "die Dienstleistungen"
+        },
+        {
+          "de": "die Vollpension",
+          "art": "die",
+          "en": "full board",
+          "pos": "noun",
+          "page": 103,
+          "bboxPct": {
+            "x": 9.23,
+            "y": 71.12,
+            "w": 13.32,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "Haben Sie ein Zimmer frei?",
+          "art": null,
+          "en": "Do you have any vacancies?",
+          "pos": "phrase",
+          "page": 103,
+          "bboxPct": {
+            "x": 31.53,
+            "y": 71.12,
+            "w": 23.33,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "Ich möchte ein Zimmer für drei Nächte.",
+          "art": null,
+          "en": "I’d like a room for three nights.",
+          "pos": "phrase",
+          "page": 103,
+          "bboxPct": {
+            "x": 61.21,
+            "y": 71.12,
+            "w": 27.68,
+            "h": 5.33
+          },
+          "subtopic": "die Dienstleistungen"
+        },
+        {
+          "de": "die Halbpension",
+          "art": "die",
+          "en": "half-board",
+          "pos": "noun",
+          "page": 103,
+          "bboxPct": {
+            "x": 9.23,
+            "y": 76.75,
+            "w": 14.27,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "Ich möchte ein Einzelzimmer.",
+          "art": null,
+          "en": "I’d like a single room.",
+          "pos": "phrase",
+          "page": 103,
+          "bboxPct": {
+            "x": 31.53,
+            "y": 76.75,
+            "w": 25.63,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "Was kostet das Zimmer pro Nacht?",
+          "art": null,
+          "en": "What is the charge per night?",
+          "pos": "phrase",
+          "page": 103,
+          "bboxPct": {
+            "x": 61.21,
+            "y": 78.63,
+            "w": 31.2,
+            "h": 3.45
+          },
+          "subtopic": "die Dienstleistungen"
+        },
+        {
+          "de": "die Übernachtung mit Frühstück",
+          "art": "die",
+          "en": "bed and breakfast",
+          "pos": "noun",
+          "page": 103,
+          "bboxPct": {
+            "x": 9.23,
+            "y": 82.38,
+            "w": 19.63,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "Ich habe ein Zimmerreserviert.",
+          "art": null,
+          "en": "I have a reservation.",
+          "pos": "phrase",
+          "page": 103,
+          "bboxPct": {
+            "x": 31.53,
+            "y": 82.38,
+            "w": 18.6,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "Wann muss ich das Zimmerräumen?",
+          "art": null,
+          "en": "When do I have to check out?",
+          "pos": "phrase",
+          "page": 103,
+          "bboxPct": {
+            "x": 61.21,
+            "y": 84.26,
+            "w": 25.02,
+            "h": 5.33
+          },
+          "subtopic": "die Dienstleistungen"
+        }
+      ]
+    }
+  ]
+}

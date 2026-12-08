@@ -1,0 +1,4454 @@
+{
+  "slug": "people",
+  "enTitle": "People",
+  "deTitle": "die Menschen",
+  "icon": "👨‍👩‍👧‍👦",
+  "a1Priority": "core",
+  "topics": [
+    {
+      "slug": "body",
+      "deTitle": "der Körper",
+      "enTitle": "body",
+      "pages": [
+        {
+          "pdfPage": 14,
+          "bookPage": 12,
+          "image": "research/visual-dict/pages/p014.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 15,
+          "bookPage": 13,
+          "image": "research/visual-dict/pages/p015.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "der Hals",
+          "art": "der",
+          "en": "neck",
+          "pos": "noun",
+          "page": 14,
+          "bboxPct": {
+            "x": 20.66,
+            "y": 16.76,
+            "w": 6.64,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Kopf",
+          "art": "der",
+          "en": "head",
+          "pos": "noun",
+          "page": 14,
+          "bboxPct": {
+            "x": 69.79,
+            "y": 17.86,
+            "w": 6.92,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Brustwarze",
+          "art": "die",
+          "en": "nipple",
+          "pos": "noun",
+          "page": 14,
+          "bboxPct": {
+            "x": 43.93,
+            "y": 19.59,
+            "w": 11.92,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Brust",
+          "art": "die",
+          "en": "chest",
+          "pos": "noun",
+          "page": 14,
+          "bboxPct": {
+            "x": 14.36,
+            "y": 25.91,
+            "w": 7.21,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Brust",
+          "art": "die",
+          "en": "breast",
+          "pos": "noun",
+          "page": 14,
+          "bboxPct": {
+            "x": 75.72,
+            "y": 28.13,
+            "w": 7.21,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Bauch",
+          "art": "der",
+          "en": "abdomen",
+          "pos": "noun",
+          "page": 14,
+          "bboxPct": {
+            "x": 12.87,
+            "y": 37.5,
+            "w": 8.23,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Taille",
+          "art": "die",
+          "en": "waist",
+          "pos": "noun",
+          "page": 14,
+          "bboxPct": {
+            "x": 78.16,
+            "y": 36.8,
+            "w": 6.95,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Nabel",
+          "art": "der",
+          "en": "navel",
+          "pos": "noun",
+          "page": 14,
+          "bboxPct": {
+            "x": 79.56,
+            "y": 42.84,
+            "w": 7.75,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Hüfte",
+          "art": "die",
+          "en": "hip",
+          "pos": "noun",
+          "page": 14,
+          "bboxPct": {
+            "x": 10.03,
+            "y": 46.75,
+            "w": 7.24,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Unterarm",
+          "art": "der",
+          "en": "forearm",
+          "pos": "noun",
+          "page": 14,
+          "bboxPct": {
+            "x": 79.98,
+            "y": 49.78,
+            "w": 10.55,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Oberschenkel",
+          "art": "der",
+          "en": "thigh",
+          "pos": "noun",
+          "page": 14,
+          "bboxPct": {
+            "x": 73.49,
+            "y": 60.46,
+            "w": 14.12,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Geschlechtsteile",
+          "art": "die",
+          "en": "genitals",
+          "pos": "noun",
+          "page": 14,
+          "bboxPct": {
+            "x": 7.56,
+            "y": 61.46,
+            "w": 16.12,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Leiste",
+          "art": "die",
+          "en": "groin",
+          "pos": "noun",
+          "page": 14,
+          "bboxPct": {
+            "x": 44.82,
+            "y": 61.9,
+            "w": 7.72,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Knie",
+          "art": "das",
+          "en": "knee",
+          "pos": "noun",
+          "page": 14,
+          "bboxPct": {
+            "x": 71.39,
+            "y": 69.19,
+            "w": 6.96,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Bein",
+          "art": "das",
+          "en": "leg",
+          "pos": "noun",
+          "page": 14,
+          "bboxPct": {
+            "x": 44.74,
+            "y": 71.81,
+            "w": 6.99,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Schienbein",
+          "art": "das",
+          "en": "shin",
+          "pos": "noun",
+          "page": 14,
+          "bboxPct": {
+            "x": 10.2,
+            "y": 73.9,
+            "w": 12.24,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Fuß",
+          "art": "der",
+          "en": "foot",
+          "pos": "noun",
+          "page": 14,
+          "bboxPct": {
+            "x": 77.13,
+            "y": 84.41,
+            "w": 6.13,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Mann",
+          "art": "der",
+          "en": "male",
+          "pos": "noun",
+          "page": 14,
+          "bboxPct": {
+            "x": 35.57,
+            "y": 87.76,
+            "w": 8.39,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Frau",
+          "art": "die",
+          "en": "female",
+          "pos": "noun",
+          "page": 14,
+          "bboxPct": {
+            "x": 61.7,
+            "y": 90.46,
+            "w": 7.2,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Nacken",
+          "art": "der",
+          "en": "nape of neck",
+          "pos": "noun",
+          "page": 15,
+          "bboxPct": {
+            "x": 46.34,
+            "y": 16.9,
+            "w": 6.49,
+            "h": 7.06
+          }
+        },
+        {
+          "de": "der Rücken",
+          "art": "der",
+          "en": "back",
+          "pos": "noun",
+          "page": 15,
+          "bboxPct": {
+            "x": 72.75,
+            "y": 16.74,
+            "w": 9.15,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Schulter",
+          "art": "die",
+          "en": "shoulder",
+          "pos": "noun",
+          "page": 15,
+          "bboxPct": {
+            "x": 19.97,
+            "y": 20.5,
+            "w": 9.53,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Arm",
+          "art": "der",
+          "en": "arm",
+          "pos": "noun",
+          "page": 15,
+          "bboxPct": {
+            "x": 19.58,
+            "y": 28.99,
+            "w": 6.38,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Achselhöhle",
+          "art": "die",
+          "en": "armpit",
+          "pos": "noun",
+          "page": 15,
+          "bboxPct": {
+            "x": 75.82,
+            "y": 29.2,
+            "w": 12.66,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Ellbogen",
+          "art": "der",
+          "en": "elbow",
+          "pos": "noun",
+          "page": 15,
+          "bboxPct": {
+            "x": 15.73,
+            "y": 40.61,
+            "w": 10.08,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Kreuz",
+          "art": "das",
+          "en": "small of back",
+          "pos": "noun",
+          "page": 15,
+          "bboxPct": {
+            "x": 78.1,
+            "y": 42.49,
+            "w": 9.87,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Handgelenk",
+          "art": "das",
+          "en": "wrist",
+          "pos": "noun",
+          "page": 15,
+          "bboxPct": {
+            "x": 9.57,
+            "y": 50.37,
+            "w": 12.91,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Hinterbacke",
+          "art": "die",
+          "en": "buttock",
+          "pos": "noun",
+          "page": 15,
+          "bboxPct": {
+            "x": 75.44,
+            "y": 54.62,
+            "w": 12.56,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Hand",
+          "art": "die",
+          "en": "hand",
+          "pos": "noun",
+          "page": 15,
+          "bboxPct": {
+            "x": 14.63,
+            "y": 61.4,
+            "w": 7.18,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Wade",
+          "art": "die",
+          "en": "calf",
+          "pos": "noun",
+          "page": 15,
+          "bboxPct": {
+            "x": 75.27,
+            "y": 71.96,
+            "w": 7.47,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Knöchel",
+          "art": "der",
+          "en": "ankle",
+          "pos": "noun",
+          "page": 15,
+          "bboxPct": {
+            "x": 18.74,
+            "y": 79.63,
+            "w": 9.63,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Ferse",
+          "art": "die",
+          "en": "heel",
+          "pos": "noun",
+          "page": 15,
+          "bboxPct": {
+            "x": 75.69,
+            "y": 85.21,
+            "w": 7.37,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Frau",
+          "art": "die",
+          "en": "female",
+          "pos": "noun",
+          "page": 15,
+          "bboxPct": {
+            "x": 36.12,
+            "y": 87.76,
+            "w": 7.2,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Mann",
+          "art": "der",
+          "en": "male",
+          "pos": "noun",
+          "page": 15,
+          "bboxPct": {
+            "x": 59.64,
+            "y": 90.44,
+            "w": 8.39,
+            "h": 3.45
+          }
+        }
+      ]
+    },
+    {
+      "slug": "face",
+      "deTitle": "das Gesicht",
+      "enTitle": "face",
+      "pages": [
+        {
+          "pdfPage": 16,
+          "bookPage": 14,
+          "image": "research/visual-dict/pages/p016.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "das Haar",
+          "art": "das",
+          "en": "hair",
+          "pos": "noun",
+          "page": 16,
+          "bboxPct": {
+            "x": 27.68,
+            "y": 11.72,
+            "w": 7.18,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Haut",
+          "art": "die",
+          "en": "skin",
+          "pos": "noun",
+          "page": 16,
+          "bboxPct": {
+            "x": 20.08,
+            "y": 19.67,
+            "w": 6.7,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Stirn",
+          "art": "die",
+          "en": "forehead",
+          "pos": "noun",
+          "page": 16,
+          "bboxPct": {
+            "x": 74.93,
+            "y": 23.16,
+            "w": 6.67,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Augenbraue",
+          "art": "die",
+          "en": "eyebrow",
+          "pos": "noun",
+          "page": 16,
+          "bboxPct": {
+            "x": 7.63,
+            "y": 27.72,
+            "w": 12.59,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Schläfe",
+          "art": "die",
+          "en": "temple",
+          "pos": "noun",
+          "page": 16,
+          "bboxPct": {
+            "x": 81.14,
+            "y": 34.06,
+            "w": 8.87,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Wimper",
+          "art": "die",
+          "en": "eyelash",
+          "pos": "noun",
+          "page": 16,
+          "bboxPct": {
+            "x": 7.17,
+            "y": 38.9,
+            "w": 9.09,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Auge",
+          "art": "das",
+          "en": "eye",
+          "pos": "noun",
+          "page": 16,
+          "bboxPct": {
+            "x": 82.49,
+            "y": 46.03,
+            "w": 7.53,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Ohr",
+          "art": "das",
+          "en": "ear",
+          "pos": "noun",
+          "page": 16,
+          "bboxPct": {
+            "x": 11.18,
+            "y": 49.13,
+            "w": 6.32,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Nase",
+          "art": "die",
+          "en": "nose",
+          "pos": "noun",
+          "page": 16,
+          "bboxPct": {
+            "x": 12.35,
+            "y": 55.76,
+            "w": 6.99,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Backe",
+          "art": "die",
+          "en": "cheek",
+          "pos": "noun",
+          "page": 16,
+          "bboxPct": {
+            "x": 78.64,
+            "y": 56.5,
+            "w": 7.94,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Nasenloch",
+          "art": "das",
+          "en": "nostril",
+          "pos": "noun",
+          "page": 16,
+          "bboxPct": {
+            "x": 74.87,
+            "y": 62.0,
+            "w": 11.83,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Muttermal",
+          "art": "das",
+          "en": "mole",
+          "pos": "noun",
+          "page": 16,
+          "bboxPct": {
+            "x": 12.51,
+            "y": 64.78,
+            "w": 11.51,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Mund",
+          "art": "der",
+          "en": "mouth",
+          "pos": "noun",
+          "page": 16,
+          "bboxPct": {
+            "x": 75.15,
+            "y": 70.33,
+            "w": 7.69,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Lippe",
+          "art": "die",
+          "en": "lip",
+          "pos": "noun",
+          "page": 16,
+          "bboxPct": {
+            "x": 16.77,
+            "y": 72.89,
+            "w": 7.4,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Kinn",
+          "art": "das",
+          "en": "chin",
+          "pos": "noun",
+          "page": 16,
+          "bboxPct": {
+            "x": 9.95,
+            "y": 82.12,
+            "w": 6.99,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Unterkiefer",
+          "art": "der",
+          "en": "jaw",
+          "pos": "noun",
+          "page": 16,
+          "bboxPct": {
+            "x": 76.47,
+            "y": 81.36,
+            "w": 11.89,
+            "h": 3.3
+          }
+        }
+      ]
+    },
+    {
+      "slug": "hand",
+      "deTitle": "die Hand",
+      "enTitle": "hand",
+      "pages": [
+        {
+          "pdfPage": 17,
+          "bookPage": 15,
+          "image": "research/visual-dict/pages/p017.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "die Falte",
+          "art": "die",
+          "en": "wrinkle",
+          "pos": "noun",
+          "page": 17,
+          "bboxPct": {
+            "x": 13.51,
+            "y": 25.63,
+            "w": 7.59,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Sommersprosse",
+          "art": "die",
+          "en": "freckle",
+          "pos": "noun",
+          "page": 17,
+          "bboxPct": {
+            "x": 30.83,
+            "y": 25.63,
+            "w": 17.58,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Pore",
+          "art": "die",
+          "en": "pore",
+          "pos": "noun",
+          "page": 17,
+          "bboxPct": {
+            "x": 58.25,
+            "y": 25.63,
+            "w": 7.34,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Grübchen",
+          "art": "das",
+          "en": "dimple",
+          "pos": "noun",
+          "page": 17,
+          "bboxPct": {
+            "x": 78.01,
+            "y": 25.63,
+            "w": 12.44,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Fingernagel",
+          "art": "der",
+          "en": "nail",
+          "pos": "noun",
+          "page": 17,
+          "bboxPct": {
+            "x": 63.33,
+            "y": 34.2,
+            "w": 12.5,
+            "h": 3.3
+          },
+          "subtopic": "die Hand"
+        },
+        {
+          "de": "der Mittelfinger",
+          "art": "der",
+          "en": "middle finger",
+          "pos": "noun",
+          "page": 17,
+          "bboxPct": {
+            "x": 31.96,
+            "y": 34.67,
+            "w": 12.11,
+            "h": 3.3
+          },
+          "subtopic": "die Hand"
+        },
+        {
+          "de": "der Ringfinger",
+          "art": "der",
+          "en": "ring finger",
+          "pos": "noun",
+          "page": 17,
+          "bboxPct": {
+            "x": 7.76,
+            "y": 35.54,
+            "w": 8.15,
+            "h": 5.18
+          },
+          "subtopic": "die Hand"
+        },
+        {
+          "de": "die Nagelhaut",
+          "art": "die",
+          "en": "cuticle",
+          "pos": "noun",
+          "page": 17,
+          "bboxPct": {
+            "x": 70.0,
+            "y": 40.14,
+            "w": 8.56,
+            "h": 5.18
+          },
+          "subtopic": "die Hand"
+        },
+        {
+          "de": "der Zeigefinger",
+          "art": "der",
+          "en": "index finger",
+          "pos": "noun",
+          "page": 17,
+          "bboxPct": {
+            "x": 33.43,
+            "y": 40.59,
+            "w": 12.08,
+            "h": 3.3
+          },
+          "subtopic": "die Hand"
+        },
+        {
+          "de": "der kleine Finger",
+          "art": "der",
+          "en": "little finger",
+          "pos": "noun",
+          "page": 17,
+          "bboxPct": {
+            "x": 7.81,
+            "y": 44.08,
+            "w": 8.26,
+            "h": 5.18
+          },
+          "subtopic": "die Hand"
+        },
+        {
+          "de": "der Daumen",
+          "art": "der",
+          "en": "thumb",
+          "pos": "noun",
+          "page": 17,
+          "bboxPct": {
+            "x": 39.61,
+            "y": 49.78,
+            "w": 6.62,
+            "h": 5.18
+          },
+          "subtopic": "die Hand"
+        },
+        {
+          "de": "der Handknöchel",
+          "art": "der",
+          "en": "knuckle",
+          "pos": "noun",
+          "page": 17,
+          "bboxPct": {
+            "x": 67.75,
+            "y": 49.33,
+            "w": 10.95,
+            "h": 5.18
+          },
+          "subtopic": "die Hand"
+        },
+        {
+          "de": "das Handgelenk",
+          "art": "das",
+          "en": "wrist",
+          "pos": "noun",
+          "page": 17,
+          "bboxPct": {
+            "x": 7.74,
+            "y": 52.67,
+            "w": 9.49,
+            "h": 5.18
+          },
+          "subtopic": "die Hand"
+        },
+        {
+          "de": "die Handfläche",
+          "art": "die",
+          "en": "palm",
+          "pos": "noun",
+          "page": 17,
+          "bboxPct": {
+            "x": 33.45,
+            "y": 57.56,
+            "w": 11.99,
+            "h": 3.3
+          },
+          "subtopic": "die Hand"
+        },
+        {
+          "de": "die Faust",
+          "art": "die",
+          "en": "fist",
+          "pos": "noun",
+          "page": 17,
+          "bboxPct": {
+            "x": 80.75,
+            "y": 57.05,
+            "w": 8.15,
+            "h": 3.45
+          },
+          "subtopic": "die Hand"
+        }
+      ]
+    },
+    {
+      "slug": "foot",
+      "deTitle": "der Fuß",
+      "enTitle": "foot",
+      "pages": [
+        {
+          "pdfPage": 17,
+          "bookPage": 15,
+          "image": "research/visual-dict/pages/p017.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "der große Zeh",
+          "art": "der",
+          "en": "big toe",
+          "pos": "noun",
+          "page": 17,
+          "bboxPct": {
+            "x": 54.38,
+            "y": 64.85,
+            "w": 11.24,
+            "h": 3.3
+          },
+          "subtopic": "der Fuß"
+        },
+        {
+          "de": "der Zehennagel",
+          "art": "der",
+          "en": "toenail",
+          "pos": "noun",
+          "page": 17,
+          "bboxPct": {
+            "x": 81.38,
+            "y": 66.28,
+            "w": 12.43,
+            "h": 3.3
+          },
+          "subtopic": "der Fuß"
+        },
+        {
+          "de": "der Ballen",
+          "art": "der",
+          "en": "ball",
+          "pos": "noun",
+          "page": 17,
+          "bboxPct": {
+            "x": 24.76,
+            "y": 69.03,
+            "w": 8.07,
+            "h": 3.3
+          },
+          "subtopic": "der Fuß"
+        },
+        {
+          "de": "der Zeh",
+          "art": "der",
+          "en": "toe",
+          "pos": "noun",
+          "page": 17,
+          "bboxPct": {
+            "x": 7.77,
+            "y": 72.04,
+            "w": 6.16,
+            "h": 3.3
+          },
+          "subtopic": "der Fuß"
+        },
+        {
+          "de": "die Ferse",
+          "art": "die",
+          "en": "heel",
+          "pos": "noun",
+          "page": 17,
+          "bboxPct": {
+            "x": 50.67,
+            "y": 76.87,
+            "w": 7.37,
+            "h": 3.3
+          },
+          "subtopic": "der Fuß"
+        },
+        {
+          "de": "der kleine Zeh",
+          "art": "der",
+          "en": "little toe",
+          "pos": "noun",
+          "page": 17,
+          "bboxPct": {
+            "x": 82.48,
+            "y": 77.38,
+            "w": 11.34,
+            "h": 3.3
+          },
+          "subtopic": "der Fuß"
+        },
+        {
+          "de": "der Fußrücken",
+          "art": "der",
+          "en": "bridge",
+          "pos": "noun",
+          "page": 17,
+          "bboxPct": {
+            "x": 54.06,
+            "y": 81.4,
+            "w": 11.54,
+            "h": 3.3
+          },
+          "subtopic": "der Fuß"
+        },
+        {
+          "de": "der Knöchel",
+          "art": "der",
+          "en": "ankle",
+          "pos": "noun",
+          "page": 17,
+          "bboxPct": {
+            "x": 82.69,
+            "y": 86.26,
+            "w": 9.63,
+            "h": 3.3
+          },
+          "subtopic": "der Fuß"
+        },
+        {
+          "de": "die Fußsohle",
+          "art": "die",
+          "en": "sole",
+          "pos": "noun",
+          "page": 17,
+          "bboxPct": {
+            "x": 8.2,
+            "y": 87.77,
+            "w": 10.2,
+            "h": 3.3
+          },
+          "subtopic": "der Fuß"
+        },
+        {
+          "de": "das Gewölbe",
+          "art": "das",
+          "en": "arch",
+          "pos": "noun",
+          "page": 17,
+          "bboxPct": {
+            "x": 41.94,
+            "y": 88.2,
+            "w": 10.46,
+            "h": 3.3
+          },
+          "subtopic": "der Fuß"
+        },
+        {
+          "de": "der Spann",
+          "art": "der",
+          "en": "instep",
+          "pos": "noun",
+          "page": 17,
+          "bboxPct": {
+            "x": 21.23,
+            "y": 90.66,
+            "w": 8.23,
+            "h": 3.3
+          },
+          "subtopic": "der Fuß"
+        }
+      ]
+    },
+    {
+      "slug": "muscles",
+      "deTitle": "die Muskeln",
+      "enTitle": "muscles",
+      "pages": [
+        {
+          "pdfPage": 18,
+          "bookPage": 16,
+          "image": "research/visual-dict/pages/p018.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "der Stirnmuskel",
+          "art": "der",
+          "en": "frontal",
+          "pos": "noun",
+          "page": 18,
+          "bboxPct": {
+            "x": 10.49,
+            "y": 12.07,
+            "w": 12.52,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Deltamuskel",
+          "art": "der",
+          "en": "deltoid",
+          "pos": "noun",
+          "page": 18,
+          "bboxPct": {
+            "x": 44.71,
+            "y": 12.82,
+            "w": 12.94,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Kapuzenmuskel",
+          "art": "der",
+          "en": "trapezius",
+          "pos": "noun",
+          "page": 18,
+          "bboxPct": {
+            "x": 76.48,
+            "y": 12.72,
+            "w": 15.77,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Zwischenrippenmuskel",
+          "art": "der",
+          "en": "intercostal",
+          "pos": "noun",
+          "page": 18,
+          "bboxPct": {
+            "x": 6.19,
+            "y": 18.48,
+            "w": 13.29,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Brustmuskel",
+          "art": "der",
+          "en": "pectoral",
+          "pos": "noun",
+          "page": 18,
+          "bboxPct": {
+            "x": 38.51,
+            "y": 18.44,
+            "w": 13.07,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Rückenmuskel",
+          "art": "der",
+          "en": "latissimus dorsi",
+          "pos": "noun",
+          "page": 18,
+          "bboxPct": {
+            "x": 77.43,
+            "y": 20.73,
+            "w": 14.82,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Bizeps",
+          "art": "der",
+          "en": "biceps",
+          "pos": "noun",
+          "page": 18,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 30.47,
+            "w": 8.52,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Trizeps",
+          "art": "der",
+          "en": "triceps",
+          "pos": "noun",
+          "page": 18,
+          "bboxPct": {
+            "x": 83.83,
+            "y": 32.0,
+            "w": 8.77,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Bauchmuskeln",
+          "art": "die",
+          "en": "abdominals",
+          "pos": "noun",
+          "page": 18,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 58.36,
+            "w": 11.74,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Gesäßmuskel",
+          "art": "der",
+          "en": "buttock",
+          "pos": "noun",
+          "page": 18,
+          "bboxPct": {
+            "x": 81.56,
+            "y": 60.65,
+            "w": 11.24,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Kniesehnenstrang",
+          "art": "der",
+          "en": "hamstring",
+          "pos": "noun",
+          "page": 18,
+          "bboxPct": {
+            "x": 44.82,
+            "y": 62.26,
+            "w": 9.77,
+            "h": 7.06
+          }
+        },
+        {
+          "de": "die Oberschenkelmuskeln",
+          "art": "die",
+          "en": "quadriceps",
+          "pos": "noun",
+          "page": 18,
+          "bboxPct": {
+            "x": 8.81,
+            "y": 71.22,
+            "w": 11.46,
+            "h": 7.06
+          }
+        },
+        {
+          "de": "die Achillessehne",
+          "art": "die",
+          "en": "Achilles tendon",
+          "pos": "noun",
+          "page": 18,
+          "bboxPct": {
+            "x": 47.57,
+            "y": 78.65,
+            "w": 11.28,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Wadenmuskel",
+          "art": "der",
+          "en": "calf",
+          "pos": "noun",
+          "page": 18,
+          "bboxPct": {
+            "x": 81.14,
+            "y": 81.47,
+            "w": 11.65,
+            "h": 5.18
+          }
+        }
+      ]
+    },
+    {
+      "slug": "skeleton",
+      "deTitle": "das Skelett",
+      "enTitle": "skeleton",
+      "pages": [
+        {
+          "pdfPage": 19,
+          "bookPage": 17,
+          "image": "research/visual-dict/pages/p019.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "das Schlüsselbein",
+          "art": "das",
+          "en": "collar bone",
+          "pos": "noun",
+          "page": 19,
+          "bboxPct": {
+            "x": 11.31,
+            "y": 9.82,
+            "w": 14.44,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Schädel",
+          "art": "der",
+          "en": "skull",
+          "pos": "noun",
+          "page": 19,
+          "bboxPct": {
+            "x": 44.97,
+            "y": 9.85,
+            "w": 9.57,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Schulterblatt",
+          "art": "das",
+          "en": "shoulder blade",
+          "pos": "noun",
+          "page": 19,
+          "bboxPct": {
+            "x": 10.6,
+            "y": 18.4,
+            "w": 13.57,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Kieferknochen",
+          "art": "der",
+          "en": "jaw",
+          "pos": "noun",
+          "page": 19,
+          "bboxPct": {
+            "x": 45.06,
+            "y": 17.77,
+            "w": 14.6,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Halswirbel",
+          "art": "die",
+          "en": "cervical vertebrae",
+          "pos": "noun",
+          "page": 19,
+          "bboxPct": {
+            "x": 80.83,
+            "y": 17.99,
+            "w": 13.01,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Brustbein",
+          "art": "das",
+          "en": "breastbone",
+          "pos": "noun",
+          "page": 19,
+          "bboxPct": {
+            "x": 9.32,
+            "y": 26.37,
+            "w": 11.09,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Oberarmknochen",
+          "art": "der",
+          "en": "humerus",
+          "pos": "noun",
+          "page": 19,
+          "bboxPct": {
+            "x": 51.53,
+            "y": 27.02,
+            "w": 14.26,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "die Brustwirbel",
+          "art": "die",
+          "en": "thoracic vertebrae",
+          "pos": "noun",
+          "page": 19,
+          "bboxPct": {
+            "x": 80.45,
+            "y": 26.57,
+            "w": 13.39,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Rippe",
+          "art": "die",
+          "en": "rib",
+          "pos": "noun",
+          "page": 19,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 34.91,
+            "w": 7.62,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Brustkorb",
+          "art": "der",
+          "en": "rib cage",
+          "pos": "noun",
+          "page": 19,
+          "bboxPct": {
+            "x": 52.3,
+            "y": 36.91,
+            "w": 11.0,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Lendenwirbel",
+          "art": "die",
+          "en": "lumbar vertebrae",
+          "pos": "noun",
+          "page": 19,
+          "bboxPct": {
+            "x": 80.2,
+            "y": 39.58,
+            "w": 13.64,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Elle",
+          "art": "die",
+          "en": "ulna",
+          "pos": "noun",
+          "page": 19,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 43.5,
+            "w": 5.81,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Mittelhandknochen",
+          "art": "der",
+          "en": "metacarpal",
+          "pos": "noun",
+          "page": 19,
+          "bboxPct": {
+            "x": 54.4,
+            "y": 46.44,
+            "w": 12.05,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "das Steißbein",
+          "art": "das",
+          "en": "tailbone",
+          "pos": "noun",
+          "page": 19,
+          "bboxPct": {
+            "x": 82.96,
+            "y": 50.57,
+            "w": 10.87,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Wirbelsäule",
+          "art": "die",
+          "en": "spine",
+          "pos": "noun",
+          "page": 19,
+          "bboxPct": {
+            "x": 66.25,
+            "y": 55.61,
+            "w": 13.5,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Speiche",
+          "art": "die",
+          "en": "radius",
+          "pos": "noun",
+          "page": 19,
+          "bboxPct": {
+            "x": 7.67,
+            "y": 58.71,
+            "w": 9.38,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Becken",
+          "art": "das",
+          "en": "pelvis",
+          "pos": "noun",
+          "page": 19,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 63.44,
+            "w": 9.41,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Oberschenkelknochen",
+          "art": "der",
+          "en": "femur",
+          "pos": "noun",
+          "page": 19,
+          "bboxPct": {
+            "x": 43.27,
+            "y": 64.64,
+            "w": 17.78,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "die Kniescheibe",
+          "art": "die",
+          "en": "kneecap",
+          "pos": "noun",
+          "page": 19,
+          "bboxPct": {
+            "x": 7.67,
+            "y": 68.47,
+            "w": 12.69,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Knorpel",
+          "art": "der",
+          "en": "cartilage",
+          "pos": "noun",
+          "page": 19,
+          "bboxPct": {
+            "x": 63.28,
+            "y": 71.16,
+            "w": 9.34,
+            "h": 3.3
+          },
+          "subtopic": "das Gelenk"
+        },
+        {
+          "de": "das Wadenbein",
+          "art": "das",
+          "en": "fibula",
+          "pos": "noun",
+          "page": 19,
+          "bboxPct": {
+            "x": 7.71,
+            "y": 74.84,
+            "w": 12.34,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Sehnenband",
+          "art": "das",
+          "en": "ligament",
+          "pos": "noun",
+          "page": 19,
+          "bboxPct": {
+            "x": 63.29,
+            "y": 76.93,
+            "w": 10.02,
+            "h": 5.18
+          },
+          "subtopic": "das Gelenk"
+        },
+        {
+          "de": "das Schienbein",
+          "art": "das",
+          "en": "tibia",
+          "pos": "noun",
+          "page": 19,
+          "bboxPct": {
+            "x": 47.1,
+            "y": 78.89,
+            "w": 12.24,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Mittelfußknochen",
+          "art": "der",
+          "en": "metatarsal",
+          "pos": "noun",
+          "page": 19,
+          "bboxPct": {
+            "x": 7.73,
+            "y": 82.94,
+            "w": 13.78,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "die Sehne",
+          "art": "die",
+          "en": "tendon",
+          "pos": "noun",
+          "page": 19,
+          "bboxPct": {
+            "x": 85.9,
+            "y": 88.21,
+            "w": 7.94,
+            "h": 3.3
+          },
+          "subtopic": "das Gelenk"
+        },
+        {
+          "de": "der Knochen",
+          "art": "der",
+          "en": "bone",
+          "pos": "noun",
+          "page": 19,
+          "bboxPct": {
+            "x": 66.73,
+            "y": 88.69,
+            "w": 10.2,
+            "h": 3.3
+          },
+          "subtopic": "das Gelenk"
+        }
+      ]
+    },
+    {
+      "slug": "internal-organs",
+      "deTitle": "die inneren Organe",
+      "enTitle": "internal organs",
+      "pages": [
+        {
+          "pdfPage": 20,
+          "bookPage": 18,
+          "image": "research/visual-dict/pages/p020.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 21,
+          "bookPage": 19,
+          "image": "research/visual-dict/pages/p021.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "die Schilddrüse",
+          "art": "die",
+          "en": "thyroid gland",
+          "pos": "noun",
+          "page": 20,
+          "bboxPct": {
+            "x": 78.48,
+            "y": 9.9,
+            "w": 12.37,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Leber",
+          "art": "die",
+          "en": "liver",
+          "pos": "noun",
+          "page": 20,
+          "bboxPct": {
+            "x": 14.01,
+            "y": 14.44,
+            "w": 7.5,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Luftröhre",
+          "art": "die",
+          "en": "windpipe",
+          "pos": "noun",
+          "page": 20,
+          "bboxPct": {
+            "x": 78.34,
+            "y": 18.11,
+            "w": 10.14,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Zwölffingerdarm",
+          "art": "der",
+          "en": "duodenum",
+          "pos": "noun",
+          "page": 20,
+          "bboxPct": {
+            "x": 6.21,
+            "y": 23.15,
+            "w": 12.96,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "die Lunge",
+          "art": "die",
+          "en": "lung",
+          "pos": "noun",
+          "page": 20,
+          "bboxPct": {
+            "x": 83.31,
+            "y": 26.99,
+            "w": 7.88,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Niere",
+          "art": "die",
+          "en": "kidney",
+          "pos": "noun",
+          "page": 20,
+          "bboxPct": {
+            "x": 11.33,
+            "y": 34.21,
+            "w": 7.08,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Herz",
+          "art": "das",
+          "en": "heart",
+          "pos": "noun",
+          "page": 20,
+          "bboxPct": {
+            "x": 85.23,
+            "y": 34.9,
+            "w": 7.08,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Magen",
+          "art": "der",
+          "en": "stomach",
+          "pos": "noun",
+          "page": 20,
+          "bboxPct": {
+            "x": 83.72,
+            "y": 40.92,
+            "w": 8.58,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Bauchspeicheldrüse",
+          "art": "die",
+          "en": "pancreas",
+          "pos": "noun",
+          "page": 20,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 45.01,
+            "w": 12.38,
+            "h": 7.06
+          }
+        },
+        {
+          "de": "die Milz",
+          "art": "die",
+          "en": "spleen",
+          "pos": "noun",
+          "page": 20,
+          "bboxPct": {
+            "x": 86.16,
+            "y": 54.35,
+            "w": 6.16,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Dünndarm",
+          "art": "der",
+          "en": "small intestine",
+          "pos": "noun",
+          "page": 20,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 58.24,
+            "w": 11.44,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Dickdarm",
+          "art": "der",
+          "en": "large intestine",
+          "pos": "noun",
+          "page": 20,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 67.46,
+            "w": 10.23,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Blinddarm",
+          "art": "der",
+          "en": "appendix",
+          "pos": "noun",
+          "page": 20,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 90.6,
+            "w": 11.32,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Gehirn",
+          "art": "das",
+          "en": "brain",
+          "pos": "noun",
+          "page": 21,
+          "bboxPct": {
+            "x": 80.14,
+            "y": 8.31,
+            "w": 8.71,
+            "h": 3.3
+          },
+          "subtopic": "der Kopf"
+        },
+        {
+          "de": "der Sinus",
+          "art": "der",
+          "en": "sinus",
+          "pos": "noun",
+          "page": 21,
+          "bboxPct": {
+            "x": 20.82,
+            "y": 13.54,
+            "w": 7.53,
+            "h": 3.3
+          },
+          "subtopic": "der Kopf"
+        },
+        {
+          "de": "der Gaumen",
+          "art": "der",
+          "en": "palate",
+          "pos": "noun",
+          "page": 21,
+          "bboxPct": {
+            "x": 19.51,
+            "y": 18.55,
+            "w": 9.82,
+            "h": 3.3
+          },
+          "subtopic": "der Kopf"
+        },
+        {
+          "de": "der Rachen",
+          "art": "der",
+          "en": "pharynx",
+          "pos": "noun",
+          "page": 21,
+          "bboxPct": {
+            "x": 80.36,
+            "y": 18.29,
+            "w": 9.18,
+            "h": 3.3
+          },
+          "subtopic": "der Kopf"
+        },
+        {
+          "de": "die Zunge",
+          "art": "die",
+          "en": "tongue",
+          "pos": "noun",
+          "page": 21,
+          "bboxPct": {
+            "x": 16.05,
+            "y": 23.99,
+            "w": 7.98,
+            "h": 3.3
+          },
+          "subtopic": "der Kopf"
+        },
+        {
+          "de": "der Kehldeckel",
+          "art": "der",
+          "en": "epiglottis",
+          "pos": "noun",
+          "page": 21,
+          "bboxPct": {
+            "x": 81.92,
+            "y": 28.33,
+            "w": 11.92,
+            "h": 3.3
+          },
+          "subtopic": "der Kopf"
+        },
+        {
+          "de": "der Kehlkopf",
+          "art": "der",
+          "en": "larynx",
+          "pos": "noun",
+          "page": 21,
+          "bboxPct": {
+            "x": 13.86,
+            "y": 34.02,
+            "w": 10.2,
+            "h": 3.3
+          },
+          "subtopic": "der Kopf"
+        },
+        {
+          "de": "die Speiseröhre",
+          "art": "die",
+          "en": "esophagus",
+          "pos": "noun",
+          "page": 21,
+          "bboxPct": {
+            "x": 81.28,
+            "y": 36.82,
+            "w": 12.43,
+            "h": 3.3
+          },
+          "subtopic": "der Kopf"
+        },
+        {
+          "de": "der Adamsapfel",
+          "art": "der",
+          "en": "Adam’s apple",
+          "pos": "noun",
+          "page": 21,
+          "bboxPct": {
+            "x": 15.28,
+            "y": 39.12,
+            "w": 12.59,
+            "h": 3.3
+          },
+          "subtopic": "der Kopf"
+        },
+        {
+          "de": "die Stimmbänder",
+          "art": "die",
+          "en": "vocal cords",
+          "pos": "noun",
+          "page": 21,
+          "bboxPct": {
+            "x": 15.28,
+            "y": 44.95,
+            "w": 13.64,
+            "h": 3.3
+          },
+          "subtopic": "der Kopf"
+        },
+        {
+          "de": "die Kehle",
+          "art": "die",
+          "en": "throat",
+          "pos": "noun",
+          "page": 21,
+          "bboxPct": {
+            "x": 84.05,
+            "y": 44.95,
+            "w": 7.43,
+            "h": 3.3
+          },
+          "subtopic": "der Kopf"
+        },
+        {
+          "de": "das Zwerchfell",
+          "art": "das",
+          "en": "diaphragm",
+          "pos": "noun",
+          "page": 21,
+          "bboxPct": {
+            "x": 21.39,
+            "y": 55.02,
+            "w": 11.64,
+            "h": 3.3
+          },
+          "subtopic": "die Körpersysteme"
+        },
+        {
+          "de": "die Vene",
+          "art": "die",
+          "en": "vein",
+          "pos": "noun",
+          "page": 21,
+          "bboxPct": {
+            "x": 47.55,
+            "y": 56.51,
+            "w": 6.8,
+            "h": 3.3
+          },
+          "subtopic": "die Körpersysteme"
+        },
+        {
+          "de": "die Arterie",
+          "art": "die",
+          "en": "artery",
+          "pos": "noun",
+          "page": 21,
+          "bboxPct": {
+            "x": 66.38,
+            "y": 56.61,
+            "w": 8.2,
+            "h": 3.3
+          },
+          "subtopic": "die Körpersysteme"
+        },
+        {
+          "de": "das Atmungssystem",
+          "art": "das",
+          "en": "respiratory",
+          "pos": "noun",
+          "page": 21,
+          "bboxPct": {
+            "x": 7.82,
+            "y": 68.43,
+            "w": 17.93,
+            "h": 3.45
+          },
+          "subtopic": "die Körpersysteme"
+        },
+        {
+          "de": "das Verdauungssystem",
+          "art": "das",
+          "en": "digestive",
+          "pos": "noun",
+          "page": 21,
+          "bboxPct": {
+            "x": 28.54,
+            "y": 68.43,
+            "w": 20.43,
+            "h": 3.45
+          },
+          "subtopic": "die Körpersysteme"
+        },
+        {
+          "de": "das Herz- und Gefäßsystem",
+          "art": "das",
+          "en": "cardiovascular",
+          "pos": "noun",
+          "page": 21,
+          "bboxPct": {
+            "x": 55.09,
+            "y": 68.45,
+            "w": 13.02,
+            "h": 5.33
+          },
+          "subtopic": "die Körpersysteme"
+        },
+        {
+          "de": "das lymphatische System",
+          "art": "das",
+          "en": "lymphatic",
+          "pos": "noun",
+          "page": 21,
+          "bboxPct": {
+            "x": 76.76,
+            "y": 68.43,
+            "w": 16.0,
+            "h": 5.33
+          },
+          "subtopic": "die Körpersysteme"
+        },
+        {
+          "de": "die Drüse",
+          "art": "die",
+          "en": "gland",
+          "pos": "noun",
+          "page": 21,
+          "bboxPct": {
+            "x": 44.5,
+            "y": 78.44,
+            "w": 7.62,
+            "h": 3.3
+          },
+          "subtopic": "die Körpersysteme"
+        },
+        {
+          "de": "der Nerv",
+          "art": "der",
+          "en": "nerve",
+          "pos": "noun",
+          "page": 21,
+          "bboxPct": {
+            "x": 68.73,
+            "y": 78.74,
+            "w": 6.83,
+            "h": 3.3
+          },
+          "subtopic": "die Körpersysteme"
+        },
+        {
+          "de": "das Harnsystem",
+          "art": "das",
+          "en": "urinary",
+          "pos": "noun",
+          "page": 21,
+          "bboxPct": {
+            "x": 9.49,
+            "y": 89.82,
+            "w": 14.31,
+            "h": 3.45
+          },
+          "subtopic": "die Körpersysteme"
+        },
+        {
+          "de": "das endokrine System",
+          "art": "das",
+          "en": "endocrine",
+          "pos": "noun",
+          "page": 21,
+          "bboxPct": {
+            "x": 29.23,
+            "y": 89.82,
+            "w": 19.64,
+            "h": 3.45
+          },
+          "subtopic": "die Körpersysteme"
+        },
+        {
+          "de": "das Nervensystem",
+          "art": "das",
+          "en": "nervous",
+          "pos": "noun",
+          "page": 21,
+          "bboxPct": {
+            "x": 52.41,
+            "y": 89.82,
+            "w": 16.32,
+            "h": 3.45
+          },
+          "subtopic": "die Körpersysteme"
+        },
+        {
+          "de": "das Fortpflanzungssystem",
+          "art": "das",
+          "en": "reproductive",
+          "pos": "noun",
+          "page": 21,
+          "bboxPct": {
+            "x": 71.78,
+            "y": 89.82,
+            "w": 22.46,
+            "h": 3.45
+          },
+          "subtopic": "die Körpersysteme"
+        }
+      ]
+    },
+    {
+      "slug": "reproductive-organs",
+      "deTitle": "die Fortpflanzungsorgane",
+      "enTitle": "reproductive organs",
+      "pages": [
+        {
+          "pdfPage": 22,
+          "bookPage": 20,
+          "image": "research/visual-dict/pages/p022.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 23,
+          "bookPage": 21,
+          "image": "research/visual-dict/pages/p023.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "der Eileiter",
+          "art": "der",
+          "en": "fallopian tube",
+          "pos": "noun",
+          "page": 22,
+          "bboxPct": {
+            "x": 10.31,
+            "y": 18.41,
+            "w": 9.88,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Follikel",
+          "art": "der",
+          "en": "follicle",
+          "pos": "noun",
+          "page": 22,
+          "bboxPct": {
+            "x": 83.83,
+            "y": 18.35,
+            "w": 8.71,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Eierstock",
+          "art": "der",
+          "en": "ovary",
+          "pos": "noun",
+          "page": 22,
+          "bboxPct": {
+            "x": 7.28,
+            "y": 27.46,
+            "w": 10.55,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Blase",
+          "art": "die",
+          "en": "bladder",
+          "pos": "noun",
+          "page": 22,
+          "bboxPct": {
+            "x": 82.18,
+            "y": 28.4,
+            "w": 7.37,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Gebärmutter",
+          "art": "die",
+          "en": "uterus",
+          "pos": "noun",
+          "page": 22,
+          "bboxPct": {
+            "x": 6.22,
+            "y": 36.33,
+            "w": 13.0,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Klitoris",
+          "art": "die",
+          "en": "clitoris",
+          "pos": "noun",
+          "page": 22,
+          "bboxPct": {
+            "x": 82.44,
+            "y": 39.08,
+            "w": 8.45,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Harnröhre",
+          "art": "die",
+          "en": "urethra",
+          "pos": "noun",
+          "page": 22,
+          "bboxPct": {
+            "x": 79.66,
+            "y": 46.26,
+            "w": 10.87,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Gebärmutterhals",
+          "art": "der",
+          "en": "cervix",
+          "pos": "noun",
+          "page": 22,
+          "bboxPct": {
+            "x": 6.18,
+            "y": 49.09,
+            "w": 13.3,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "die Scheide",
+          "art": "die",
+          "en": "vagina",
+          "pos": "noun",
+          "page": 22,
+          "bboxPct": {
+            "x": 15.04,
+            "y": 56.98,
+            "w": 9.38,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Schamlippen",
+          "art": "die",
+          "en": "labia",
+          "pos": "noun",
+          "page": 22,
+          "bboxPct": {
+            "x": 78.45,
+            "y": 56.21,
+            "w": 13.32,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "weiblich",
+          "art": null,
+          "en": "female",
+          "pos": "other",
+          "page": 22,
+          "bboxPct": {
+            "x": 45.7,
+            "y": 64.22,
+            "w": 14.18,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "steril",
+          "art": null,
+          "en": "infertile",
+          "pos": "other",
+          "page": 22,
+          "bboxPct": {
+            "x": 43.38,
+            "y": 71.11,
+            "w": 5.7,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "impotent",
+          "art": null,
+          "en": "impotent",
+          "pos": "other",
+          "page": 22,
+          "bboxPct": {
+            "x": 54.6,
+            "y": 71.11,
+            "w": 7.81,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Menstruation",
+          "art": "die",
+          "en": "menstruation",
+          "pos": "noun",
+          "page": 22,
+          "bboxPct": {
+            "x": 67.68,
+            "y": 71.11,
+            "w": 14.84,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Spermium",
+          "art": "das",
+          "en": "sperm",
+          "pos": "noun",
+          "page": 22,
+          "bboxPct": {
+            "x": 26.65,
+            "y": 74.39,
+            "w": 11.54,
+            "h": 3.3
+          },
+          "subtopic": "die Fortpflanzung"
+        },
+        {
+          "de": "fruchtbar",
+          "art": null,
+          "en": "fertile",
+          "pos": "other",
+          "page": 22,
+          "bboxPct": {
+            "x": 43.38,
+            "y": 76.74,
+            "w": 8.03,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "empfangen",
+          "art": null,
+          "en": "conceive",
+          "pos": "other",
+          "page": 22,
+          "bboxPct": {
+            "x": 54.6,
+            "y": 76.74,
+            "w": 9.89,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Geschlechtsverkehr",
+          "art": "der",
+          "en": "intercourse",
+          "pos": "noun",
+          "page": 22,
+          "bboxPct": {
+            "x": 67.68,
+            "y": 76.74,
+            "w": 20.92,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Ei",
+          "art": "das",
+          "en": "egg",
+          "pos": "noun",
+          "page": 22,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 78.84,
+            "w": 4.92,
+            "h": 3.3
+          },
+          "subtopic": "die Fortpflanzung"
+        },
+        {
+          "de": "das Hormon",
+          "art": "das",
+          "en": "hormone",
+          "pos": "noun",
+          "page": 22,
+          "bboxPct": {
+            "x": 43.38,
+            "y": 82.37,
+            "w": 7.32,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Eisprung",
+          "art": "der",
+          "en": "ovulation",
+          "pos": "noun",
+          "page": 22,
+          "bboxPct": {
+            "x": 54.6,
+            "y": 82.37,
+            "w": 7.78,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Geschlechtskrankheit",
+          "art": "die",
+          "en": "sexually transmitted disease",
+          "pos": "noun",
+          "page": 22,
+          "bboxPct": {
+            "x": 67.68,
+            "y": 82.37,
+            "w": 22.91,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Befruchtung",
+          "art": "die",
+          "en": "fertilization",
+          "pos": "noun",
+          "page": 22,
+          "bboxPct": {
+            "x": 9.77,
+            "y": 91.37,
+            "w": 24.22,
+            "h": 1.58
+          },
+          "subtopic": "die Fortpflanzung"
+        },
+        {
+          "de": "der Samenausführungsgang",
+          "art": "der",
+          "en": "ejaculatory duct",
+          "pos": "noun",
+          "page": 23,
+          "bboxPct": {
+            "x": 14.73,
+            "y": 8.45,
+            "w": 22.46,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Samenleiter",
+          "art": "der",
+          "en": "vas deferens",
+          "pos": "noun",
+          "page": 23,
+          "bboxPct": {
+            "x": 47.44,
+            "y": 8.28,
+            "w": 9.9,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Harnleiter",
+          "art": "der",
+          "en": "ureter",
+          "pos": "noun",
+          "page": 23,
+          "bboxPct": {
+            "x": 65.98,
+            "y": 8.47,
+            "w": 10.87,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Samenbläschen",
+          "art": "das",
+          "en": "seminal vesicle",
+          "pos": "noun",
+          "page": 23,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 17.79,
+            "w": 12.7,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "die Prostata",
+          "art": "die",
+          "en": "prostate",
+          "pos": "noun",
+          "page": 23,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 34.84,
+            "w": 9.63,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Penis",
+          "art": "der",
+          "en": "penis",
+          "pos": "noun",
+          "page": 23,
+          "bboxPct": {
+            "x": 83.42,
+            "y": 35.87,
+            "w": 7.53,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Mastdarm",
+          "art": "der",
+          "en": "rectum",
+          "pos": "noun",
+          "page": 23,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 44.84,
+            "w": 11.19,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Vorhaut",
+          "art": "die",
+          "en": "foreskin",
+          "pos": "noun",
+          "page": 23,
+          "bboxPct": {
+            "x": 84.82,
+            "y": 45.52,
+            "w": 9.03,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Hodensack",
+          "art": "der",
+          "en": "scrotum",
+          "pos": "noun",
+          "page": 23,
+          "bboxPct": {
+            "x": 84.86,
+            "y": 52.21,
+            "w": 9.46,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Hoden",
+          "art": "der",
+          "en": "testicle",
+          "pos": "noun",
+          "page": 23,
+          "bboxPct": {
+            "x": 13.84,
+            "y": 56.14,
+            "w": 8.39,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "männlich",
+          "art": null,
+          "en": "male",
+          "pos": "other",
+          "page": 23,
+          "bboxPct": {
+            "x": 47.88,
+            "y": 64.27,
+            "w": 13.44,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "das Pessar",
+          "art": "das",
+          "en": "cervical cap",
+          "pos": "noun",
+          "page": 23,
+          "bboxPct": {
+            "x": 7.55,
+            "y": 86.97,
+            "w": 9.81,
+            "h": 3.45
+          },
+          "subtopic": "die Empfängnisverhütung"
+        },
+        {
+          "de": "das Diaphragma",
+          "art": "das",
+          "en": "diaphragm",
+          "pos": "noun",
+          "page": 23,
+          "bboxPct": {
+            "x": 19.62,
+            "y": 86.97,
+            "w": 14.49,
+            "h": 3.45
+          },
+          "subtopic": "die Empfängnisverhütung"
+        },
+        {
+          "de": "das Kondom",
+          "art": "das",
+          "en": "condom",
+          "pos": "noun",
+          "page": 23,
+          "bboxPct": {
+            "x": 40.63,
+            "y": 86.97,
+            "w": 11.24,
+            "h": 3.45
+          },
+          "subtopic": "die Empfängnisverhütung"
+        },
+        {
+          "de": "die Spirale",
+          "art": "die",
+          "en": "IUD",
+          "pos": "noun",
+          "page": 23,
+          "bboxPct": {
+            "x": 62.8,
+            "y": 86.97,
+            "w": 9.35,
+            "h": 3.45
+          },
+          "subtopic": "die Empfängnisverhütung"
+        },
+        {
+          "de": "die Pille",
+          "art": "die",
+          "en": "pill",
+          "pos": "noun",
+          "page": 23,
+          "bboxPct": {
+            "x": 82.98,
+            "y": 86.97,
+            "w": 6.95,
+            "h": 3.45
+          },
+          "subtopic": "die Empfängnisverhütung"
+        }
+      ]
+    },
+    {
+      "slug": "family",
+      "deTitle": "die Familie",
+      "enTitle": "family",
+      "pages": [
+        {
+          "pdfPage": 24,
+          "bookPage": 22,
+          "image": "research/visual-dict/pages/p024.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 25,
+          "bookPage": 23,
+          "image": "research/visual-dict/pages/p025.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "die Großmutter",
+          "art": "die",
+          "en": "grandmother",
+          "pos": "noun",
+          "page": 24,
+          "bboxPct": {
+            "x": 23.01,
+            "y": 19.94,
+            "w": 13.28,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Großvater",
+          "art": "der",
+          "en": "grandfather",
+          "pos": "noun",
+          "page": 24,
+          "bboxPct": {
+            "x": 42.74,
+            "y": 19.94,
+            "w": 12.16,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Onkel",
+          "art": "der",
+          "en": "uncle",
+          "pos": "noun",
+          "page": 24,
+          "bboxPct": {
+            "x": 9.27,
+            "y": 35.63,
+            "w": 8.54,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Tante",
+          "art": "die",
+          "en": "aunt",
+          "pos": "noun",
+          "page": 24,
+          "bboxPct": {
+            "x": 27.38,
+            "y": 35.63,
+            "w": 8.03,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Vater",
+          "art": "der",
+          "en": "father",
+          "pos": "noun",
+          "page": 24,
+          "bboxPct": {
+            "x": 45.27,
+            "y": 35.63,
+            "w": 7.94,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Mutter",
+          "art": "die",
+          "en": "mother",
+          "pos": "noun",
+          "page": 24,
+          "bboxPct": {
+            "x": 62.56,
+            "y": 35.63,
+            "w": 9.03,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Cousin",
+          "art": "der",
+          "en": "cousin",
+          "pos": "noun",
+          "page": 24,
+          "bboxPct": {
+            "x": 8.74,
+            "y": 54.17,
+            "w": 9.59,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Bruder",
+          "art": "der",
+          "en": "brother",
+          "pos": "noun",
+          "page": 24,
+          "bboxPct": {
+            "x": 26.67,
+            "y": 54.17,
+            "w": 9.45,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Schwester",
+          "art": "die",
+          "en": "sister",
+          "pos": "noun",
+          "page": 24,
+          "bboxPct": {
+            "x": 41.19,
+            "y": 54.17,
+            "w": 12.51,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Ehefrau",
+          "art": "die",
+          "en": "wife",
+          "pos": "noun",
+          "page": 24,
+          "bboxPct": {
+            "x": 79.93,
+            "y": 57.02,
+            "w": 10.01,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Schwiegertochter",
+          "art": "die",
+          "en": "daughter-in-law",
+          "pos": "noun",
+          "page": 24,
+          "bboxPct": {
+            "x": 6.14,
+            "y": 72.71,
+            "w": 15.49,
+            "h": 5.33
+          }
+        },
+        {
+          "de": "der Sohn",
+          "art": "der",
+          "en": "son",
+          "pos": "noun",
+          "page": 24,
+          "bboxPct": {
+            "x": 27.38,
+            "y": 72.71,
+            "w": 8.01,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Tochter",
+          "art": "die",
+          "en": "daughter",
+          "pos": "noun",
+          "page": 24,
+          "bboxPct": {
+            "x": 44.32,
+            "y": 72.71,
+            "w": 9.8,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Schwiegersohn",
+          "art": "der",
+          "en": "son-in-law",
+          "pos": "noun",
+          "page": 24,
+          "bboxPct": {
+            "x": 78.4,
+            "y": 72.71,
+            "w": 13.52,
+            "h": 5.33
+          }
+        },
+        {
+          "de": "der Enkel",
+          "art": "der",
+          "en": "grandson",
+          "pos": "noun",
+          "page": 24,
+          "bboxPct": {
+            "x": 9.4,
+            "y": 89.83,
+            "w": 8.29,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Enkelin",
+          "art": "die",
+          "en": "granddaughter",
+          "pos": "noun",
+          "page": 24,
+          "bboxPct": {
+            "x": 25.35,
+            "y": 89.83,
+            "w": 12.08,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Ehemann",
+          "art": "der",
+          "en": "husband",
+          "pos": "noun",
+          "page": 24,
+          "bboxPct": {
+            "x": 65.94,
+            "y": 89.83,
+            "w": 11.7,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Großeltern",
+          "art": "die",
+          "en": "grandparents",
+          "pos": "noun",
+          "page": 25,
+          "bboxPct": {
+            "x": 9.23,
+            "y": 11.22,
+            "w": 10.88,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Verwandten",
+          "art": "die",
+          "en": "relatives",
+          "pos": "noun",
+          "page": 25,
+          "bboxPct": {
+            "x": 22.95,
+            "y": 11.22,
+            "w": 10.34,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Enkelkinder",
+          "art": "die",
+          "en": "grandchildren",
+          "pos": "noun",
+          "page": 25,
+          "bboxPct": {
+            "x": 36.11,
+            "y": 11.22,
+            "w": 11.12,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Stiefmutter",
+          "art": "die",
+          "en": "stepmother",
+          "pos": "noun",
+          "page": 25,
+          "bboxPct": {
+            "x": 50.76,
+            "y": 11.22,
+            "w": 9.71,
+            "h": 5.33
+          }
+        },
+        {
+          "de": "die Stieftochter",
+          "art": "die",
+          "en": "stepdaughter",
+          "pos": "noun",
+          "page": 25,
+          "bboxPct": {
+            "x": 65.35,
+            "y": 11.22,
+            "w": 10.88,
+            "h": 5.33
+          }
+        },
+        {
+          "de": "die Generation",
+          "art": "die",
+          "en": "generation",
+          "pos": "noun",
+          "page": 25,
+          "bboxPct": {
+            "x": 81.28,
+            "y": 11.22,
+            "w": 9.68,
+            "h": 5.33
+          }
+        },
+        {
+          "de": "die Eltern",
+          "art": "die",
+          "en": "parents",
+          "pos": "noun",
+          "page": 25,
+          "bboxPct": {
+            "x": 9.23,
+            "y": 18.72,
+            "w": 8.39,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Kinder",
+          "art": "die",
+          "en": "children",
+          "pos": "noun",
+          "page": 25,
+          "bboxPct": {
+            "x": 22.95,
+            "y": 18.73,
+            "w": 8.99,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Stiefvater",
+          "art": "der",
+          "en": "stepfather",
+          "pos": "noun",
+          "page": 25,
+          "bboxPct": {
+            "x": 36.11,
+            "y": 18.72,
+            "w": 11.85,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Stiefsohn",
+          "art": "der",
+          "en": "stepson",
+          "pos": "noun",
+          "page": 25,
+          "bboxPct": {
+            "x": 50.76,
+            "y": 18.73,
+            "w": 11.74,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Partner/die Partnerin",
+          "art": "der",
+          "en": "partner",
+          "pos": "noun",
+          "page": 25,
+          "bboxPct": {
+            "x": 65.35,
+            "y": 18.73,
+            "w": 13.78,
+            "h": 5.33
+          }
+        },
+        {
+          "de": "die Zwillinge",
+          "art": "die",
+          "en": "twins",
+          "pos": "noun",
+          "page": 25,
+          "bboxPct": {
+            "x": 81.28,
+            "y": 18.73,
+            "w": 11.03,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Schwiegermutter",
+          "art": "die",
+          "en": "mother-in-law",
+          "pos": "noun",
+          "page": 25,
+          "bboxPct": {
+            "x": 15.84,
+            "y": 35.63,
+            "w": 14.96,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Schwiegervater",
+          "art": "der",
+          "en": "father-in-law",
+          "pos": "noun",
+          "page": 25,
+          "bboxPct": {
+            "x": 35.11,
+            "y": 35.63,
+            "w": 13.63,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Baby",
+          "art": "das",
+          "en": "baby",
+          "pos": "noun",
+          "page": 25,
+          "bboxPct": {
+            "x": 64.47,
+            "y": 41.34,
+            "w": 8.33,
+            "h": 3.45
+          },
+          "subtopic": "die Stadien"
+        },
+        {
+          "de": "das Kind",
+          "art": "das",
+          "en": "child",
+          "pos": "noun",
+          "page": 25,
+          "bboxPct": {
+            "x": 82.57,
+            "y": 41.34,
+            "w": 7.8,
+            "h": 3.45
+          },
+          "subtopic": "die Stadien"
+        },
+        {
+          "de": "der Schwager",
+          "art": "der",
+          "en": "brother-in-law",
+          "pos": "noun",
+          "page": 25,
+          "bboxPct": {
+            "x": 8.97,
+            "y": 52.74,
+            "w": 12.23,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Schwägerin",
+          "art": "die",
+          "en": "sister-in-law",
+          "pos": "noun",
+          "page": 25,
+          "bboxPct": {
+            "x": 26.13,
+            "y": 52.74,
+            "w": 13.57,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Junge",
+          "art": "der",
+          "en": "boy",
+          "pos": "noun",
+          "page": 25,
+          "bboxPct": {
+            "x": 64.2,
+            "y": 57.02,
+            "w": 8.85,
+            "h": 3.45
+          },
+          "subtopic": "die Stadien"
+        },
+        {
+          "de": "das Mädchen",
+          "art": "das",
+          "en": "girl",
+          "pos": "noun",
+          "page": 25,
+          "bboxPct": {
+            "x": 80.47,
+            "y": 57.02,
+            "w": 11.98,
+            "h": 3.45
+          },
+          "subtopic": "die Stadien"
+        },
+        {
+          "de": "Fräulein",
+          "art": null,
+          "en": "Miss",
+          "pos": "noun",
+          "page": 25,
+          "bboxPct": {
+            "x": 47.96,
+            "y": 69.7,
+            "w": 6.34,
+            "h": 3.3
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Nichte",
+          "art": "die",
+          "en": "niece",
+          "pos": "noun",
+          "page": 25,
+          "bboxPct": {
+            "x": 10.62,
+            "y": 72.7,
+            "w": 8.92,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Neffe",
+          "art": "der",
+          "en": "nephew",
+          "pos": "noun",
+          "page": 25,
+          "bboxPct": {
+            "x": 28.86,
+            "y": 72.71,
+            "w": 8.11,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Jugendliche",
+          "art": "die",
+          "en": "teenager",
+          "pos": "noun",
+          "page": 25,
+          "bboxPct": {
+            "x": 61.69,
+            "y": 72.71,
+            "w": 13.92,
+            "h": 3.45
+          },
+          "subtopic": "die Stadien"
+        },
+        {
+          "de": "der Erwachsene",
+          "art": "der",
+          "en": "adult",
+          "pos": "noun",
+          "page": 25,
+          "bboxPct": {
+            "x": 79.35,
+            "y": 72.71,
+            "w": 14.2,
+            "h": 3.45
+          },
+          "subtopic": "die Stadien"
+        },
+        {
+          "de": "Frau",
+          "art": null,
+          "en": "Mrs.",
+          "pos": "noun",
+          "page": 25,
+          "bboxPct": {
+            "x": 16.15,
+            "y": 85.87,
+            "w": 3.57,
+            "h": 3.3
+          },
+          "subtopic": "die Anreden"
+        },
+        {
+          "de": "Herr",
+          "art": null,
+          "en": "Mr.",
+          "pos": "noun",
+          "page": 25,
+          "bboxPct": {
+            "x": 11.8,
+            "y": 89.83,
+            "w": 3.41,
+            "h": 3.3
+          },
+          "subtopic": "die Anreden"
+        },
+        {
+          "de": "der Mann",
+          "art": "der",
+          "en": "man",
+          "pos": "noun",
+          "page": 25,
+          "bboxPct": {
+            "x": 64.44,
+            "y": 89.82,
+            "w": 8.39,
+            "h": 3.45
+          },
+          "subtopic": "die Anreden"
+        },
+        {
+          "de": "die Frau",
+          "art": "die",
+          "en": "woman",
+          "pos": "noun",
+          "page": 25,
+          "bboxPct": {
+            "x": 82.86,
+            "y": 89.82,
+            "w": 7.2,
+            "h": 3.45
+          },
+          "subtopic": "die Anreden"
+        }
+      ]
+    },
+    {
+      "slug": "relationships",
+      "deTitle": "die Beziehungen",
+      "enTitle": "relationships",
+      "pages": [
+        {
+          "pdfPage": 26,
+          "bookPage": 24,
+          "image": "research/visual-dict/pages/p026.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "die Assistentin",
+          "art": "die",
+          "en": "assistant",
+          "pos": "noun",
+          "page": 26,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 11.37,
+            "w": 8.72,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "die Geschäftspartnerin",
+          "art": "die",
+          "en": "business partner",
+          "pos": "noun",
+          "page": 26,
+          "bboxPct": {
+            "x": 28.46,
+            "y": 11.4,
+            "w": 15.18,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Arbeitnehmer",
+          "art": "der",
+          "en": "employee",
+          "pos": "noun",
+          "page": 26,
+          "bboxPct": {
+            "x": 50.01,
+            "y": 11.4,
+            "w": 11.2,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "die Arbeitgeberin",
+          "art": "die",
+          "en": "employer",
+          "pos": "noun",
+          "page": 26,
+          "bboxPct": {
+            "x": 67.67,
+            "y": 11.38,
+            "w": 11.21,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Kollege",
+          "art": "der",
+          "en": "colleague",
+          "pos": "noun",
+          "page": 26,
+          "bboxPct": {
+            "x": 83.83,
+            "y": 11.4,
+            "w": 7.51,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Chef",
+          "art": "der",
+          "en": "manager",
+          "pos": "noun",
+          "page": 26,
+          "bboxPct": {
+            "x": 17.11,
+            "y": 13.25,
+            "w": 6.86,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Büro",
+          "art": "das",
+          "en": "office",
+          "pos": "noun",
+          "page": 26,
+          "bboxPct": {
+            "x": 54.76,
+            "y": 53.13,
+            "w": 13.88,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "der Nachbar",
+          "art": "der",
+          "en": "neighbor",
+          "pos": "noun",
+          "page": 26,
+          "bboxPct": {
+            "x": 10.31,
+            "y": 73.42,
+            "w": 10.93,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Freund",
+          "art": "der",
+          "en": "friend",
+          "pos": "noun",
+          "page": 26,
+          "bboxPct": {
+            "x": 33.26,
+            "y": 73.42,
+            "w": 9.62,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Bekannte",
+          "art": "der",
+          "en": "acquaintance",
+          "pos": "noun",
+          "page": 26,
+          "bboxPct": {
+            "x": 53.87,
+            "y": 73.42,
+            "w": 11.81,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Brieffreund",
+          "art": "der",
+          "en": "pen pal",
+          "pos": "noun",
+          "page": 26,
+          "bboxPct": {
+            "x": 77.54,
+            "y": 73.42,
+            "w": 13.18,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Freund",
+          "art": "der",
+          "en": "boyfriend",
+          "pos": "noun",
+          "page": 26,
+          "bboxPct": {
+            "x": 6.29,
+            "y": 79.75,
+            "w": 8.71,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Freundin",
+          "art": "die",
+          "en": "girlfriend",
+          "pos": "noun",
+          "page": 26,
+          "bboxPct": {
+            "x": 37.46,
+            "y": 79.74,
+            "w": 9.92,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Verlobte",
+          "art": "der",
+          "en": "fiancé",
+          "pos": "noun",
+          "page": 26,
+          "bboxPct": {
+            "x": 49.37,
+            "y": 79.75,
+            "w": 9.66,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Verlobte",
+          "art": "die",
+          "en": "fiancée",
+          "pos": "noun",
+          "page": 26,
+          "bboxPct": {
+            "x": 82.83,
+            "y": 79.7,
+            "w": 9.47,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Paar",
+          "art": "das",
+          "en": "couple",
+          "pos": "noun",
+          "page": 26,
+          "bboxPct": {
+            "x": 16.69,
+            "y": 92.38,
+            "w": 14.9,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "die Verlobten",
+          "art": "die",
+          "en": "engaged couple",
+          "pos": "noun",
+          "page": 26,
+          "bboxPct": {
+            "x": 58.3,
+            "y": 92.4,
+            "w": 26.39,
+            "h": 1.58
+          }
+        }
+      ]
+    },
+    {
+      "slug": "emotions",
+      "deTitle": "die Gefühle",
+      "enTitle": "emotions",
+      "pages": [
+        {
+          "pdfPage": 27,
+          "bookPage": 25,
+          "image": "research/visual-dict/pages/p027.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "das Lächeln",
+          "art": "das",
+          "en": "smile",
+          "pos": "noun",
+          "page": 27,
+          "bboxPct": {
+            "x": 22.67,
+            "y": 13.25,
+            "w": 9.66,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "glücklich",
+          "art": null,
+          "en": "happy",
+          "pos": "other",
+          "page": 27,
+          "bboxPct": {
+            "x": 13.4,
+            "y": 25.65,
+            "w": 7.82,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "traurig",
+          "art": null,
+          "en": "sad",
+          "pos": "other",
+          "page": 27,
+          "bboxPct": {
+            "x": 36.78,
+            "y": 25.65,
+            "w": 5.7,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "aufgeregt",
+          "art": null,
+          "en": "excited",
+          "pos": "other",
+          "page": 27,
+          "bboxPct": {
+            "x": 57.73,
+            "y": 25.64,
+            "w": 8.38,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "gelangweilt",
+          "art": null,
+          "en": "bored",
+          "pos": "other",
+          "page": 27,
+          "bboxPct": {
+            "x": 79.24,
+            "y": 25.64,
+            "w": 10.0,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Stirnrunzeln",
+          "art": "das",
+          "en": "frown",
+          "pos": "noun",
+          "page": 27,
+          "bboxPct": {
+            "x": 67.72,
+            "y": 31.82,
+            "w": 9.99,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "überrascht",
+          "art": null,
+          "en": "surprised",
+          "pos": "other",
+          "page": 27,
+          "bboxPct": {
+            "x": 12.6,
+            "y": 44.89,
+            "w": 9.47,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "erschrocken",
+          "art": null,
+          "en": "scared",
+          "pos": "other",
+          "page": 27,
+          "bboxPct": {
+            "x": 34.17,
+            "y": 44.9,
+            "w": 10.84,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "verärgert",
+          "art": null,
+          "en": "angry",
+          "pos": "other",
+          "page": 27,
+          "bboxPct": {
+            "x": 57.95,
+            "y": 44.89,
+            "w": 7.92,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "verwirrt",
+          "art": null,
+          "en": "confused",
+          "pos": "other",
+          "page": 27,
+          "bboxPct": {
+            "x": 80.45,
+            "y": 44.9,
+            "w": 7.57,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "besorgt",
+          "art": null,
+          "en": "worried",
+          "pos": "other",
+          "page": 27,
+          "bboxPct": {
+            "x": 13.93,
+            "y": 69.86,
+            "w": 6.76,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "nervös",
+          "art": null,
+          "en": "nervous",
+          "pos": "other",
+          "page": 27,
+          "bboxPct": {
+            "x": 36.38,
+            "y": 69.86,
+            "w": 6.48,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "stolz",
+          "art": null,
+          "en": "proud",
+          "pos": "other",
+          "page": 27,
+          "bboxPct": {
+            "x": 59.52,
+            "y": 69.86,
+            "w": 4.82,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "selbstsicher",
+          "art": null,
+          "en": "confident",
+          "pos": "other",
+          "page": 27,
+          "bboxPct": {
+            "x": 78.93,
+            "y": 69.86,
+            "w": 10.6,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "bestürzt",
+          "art": null,
+          "en": "upset",
+          "pos": "other",
+          "page": 27,
+          "bboxPct": {
+            "x": 53.85,
+            "y": 79.67,
+            "w": 7.18,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "schreien",
+          "art": null,
+          "en": "shout (v)",
+          "pos": "verb",
+          "page": 27,
+          "bboxPct": {
+            "x": 65.01,
+            "y": 79.67,
+            "w": 7.43,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "lachen",
+          "art": null,
+          "en": "laugh (v)",
+          "pos": "verb",
+          "page": 27,
+          "bboxPct": {
+            "x": 74.25,
+            "y": 79.68,
+            "w": 6.76,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "seufzen",
+          "art": null,
+          "en": "sigh (v)",
+          "pos": "verb",
+          "page": 27,
+          "bboxPct": {
+            "x": 83.17,
+            "y": 79.68,
+            "w": 6.83,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "schockiert",
+          "art": null,
+          "en": "shocked",
+          "pos": "other",
+          "page": 27,
+          "bboxPct": {
+            "x": 53.85,
+            "y": 85.3,
+            "w": 9.16,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "gähnen",
+          "art": null,
+          "en": "yawn (v)",
+          "pos": "verb",
+          "page": 27,
+          "bboxPct": {
+            "x": 65.01,
+            "y": 85.3,
+            "w": 6.62,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "weinen",
+          "art": null,
+          "en": "cry (v)",
+          "pos": "verb",
+          "page": 27,
+          "bboxPct": {
+            "x": 74.25,
+            "y": 85.3,
+            "w": 6.23,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "in Ohnmachtfallen",
+          "art": null,
+          "en": "faint (v)",
+          "pos": "verb",
+          "page": 27,
+          "bboxPct": {
+            "x": 83.17,
+            "y": 85.3,
+            "w": 9.64,
+            "h": 7.2
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "verlegen",
+          "art": null,
+          "en": "embarrassed",
+          "pos": "other",
+          "page": 27,
+          "bboxPct": {
+            "x": 11.95,
+            "y": 89.82,
+            "w": 10.74,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "schüchtern",
+          "art": null,
+          "en": "shy",
+          "pos": "other",
+          "page": 27,
+          "bboxPct": {
+            "x": 34.71,
+            "y": 89.82,
+            "w": 9.85,
+            "h": 3.45
+          }
+        }
+      ]
+    },
+    {
+      "slug": "life-events",
+      "deTitle": "die Ereignisse des Lebens",
+      "enTitle": "life events",
+      "pages": [
+        {
+          "pdfPage": 28,
+          "bookPage": 26,
+          "image": "research/visual-dict/pages/p028.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 29,
+          "bookPage": 27,
+          "image": "research/visual-dict/pages/p029.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "geboren werden",
+          "art": null,
+          "en": "be born (v)",
+          "pos": "verb",
+          "page": 28,
+          "bboxPct": {
+            "x": 8.62,
+            "y": 25.64,
+            "w": 14.31,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "zur Schule kommen",
+          "art": null,
+          "en": "start school (v)",
+          "pos": "verb",
+          "page": 28,
+          "bboxPct": {
+            "x": 29.89,
+            "y": 25.64,
+            "w": 17.45,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "sich befreunden",
+          "art": null,
+          "en": "make friends (v)",
+          "pos": "verb",
+          "page": 28,
+          "bboxPct": {
+            "x": 53.3,
+            "y": 25.65,
+            "w": 14.17,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "graduieren",
+          "art": null,
+          "en": "graduate (v)",
+          "pos": "verb",
+          "page": 28,
+          "bboxPct": {
+            "x": 77.86,
+            "y": 25.65,
+            "w": 9.66,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "eine Stelle bekommen",
+          "art": null,
+          "en": "get a job (v)",
+          "pos": "verb",
+          "page": 28,
+          "bboxPct": {
+            "x": 6.03,
+            "y": 44.19,
+            "w": 19.49,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "sich verlieben",
+          "art": null,
+          "en": "fall in love (v)",
+          "pos": "verb",
+          "page": 28,
+          "bboxPct": {
+            "x": 32.0,
+            "y": 44.19,
+            "w": 12.17,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "heiraten",
+          "art": null,
+          "en": "get married (v)",
+          "pos": "verb",
+          "page": 28,
+          "bboxPct": {
+            "x": 54.51,
+            "y": 44.18,
+            "w": 11.76,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "ein Baby bekommen",
+          "art": null,
+          "en": "have a baby (v)",
+          "pos": "verb",
+          "page": 28,
+          "bboxPct": {
+            "x": 73.63,
+            "y": 44.19,
+            "w": 18.13,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Taufe",
+          "art": "die",
+          "en": "christening",
+          "pos": "noun",
+          "page": 28,
+          "bboxPct": {
+            "x": 52.31,
+            "y": 53.99,
+            "w": 8.87,
+            "h": 3.45
+          },
+          "subtopic": "vokabular"
+        },
+        {
+          "de": "emigrieren",
+          "art": null,
+          "en": "emigrate (v)",
+          "pos": "verb",
+          "page": 28,
+          "bboxPct": {
+            "x": 74.79,
+            "y": 53.99,
+            "w": 9.43,
+            "h": 3.45
+          },
+          "subtopic": "vokabular"
+        },
+        {
+          "de": "die Bar Mizwa",
+          "art": "die",
+          "en": "bar mitzvah",
+          "pos": "noun",
+          "page": 28,
+          "bboxPct": {
+            "x": 52.31,
+            "y": 59.61,
+            "w": 12.53,
+            "h": 3.45
+          },
+          "subtopic": "vokabular"
+        },
+        {
+          "de": "sterben",
+          "art": null,
+          "en": "die (v)",
+          "pos": "verb",
+          "page": 28,
+          "bboxPct": {
+            "x": 74.79,
+            "y": 59.62,
+            "w": 6.65,
+            "h": 3.45
+          },
+          "subtopic": "vokabular"
+        },
+        {
+          "de": "der Hochzeitstag",
+          "art": "der",
+          "en": "anniversary",
+          "pos": "noun",
+          "page": 28,
+          "bboxPct": {
+            "x": 52.31,
+            "y": 65.24,
+            "w": 15.01,
+            "h": 3.45
+          },
+          "subtopic": "vokabular"
+        },
+        {
+          "de": "die Hochzeitsfeier",
+          "art": "die",
+          "en": "wedding reception",
+          "pos": "noun",
+          "page": 28,
+          "bboxPct": {
+            "x": 74.79,
+            "y": 65.24,
+            "w": 15.83,
+            "h": 3.45
+          },
+          "subtopic": "vokabular"
+        },
+        {
+          "de": "in den Ruhestandtreten",
+          "art": null,
+          "en": "retire (v)",
+          "pos": "verb",
+          "page": 28,
+          "bboxPct": {
+            "x": 52.31,
+            "y": 70.87,
+            "w": 16.05,
+            "h": 5.33
+          },
+          "subtopic": "vokabular"
+        },
+        {
+          "de": "die Hochzeitsreise",
+          "art": "die",
+          "en": "honeymoon",
+          "pos": "noun",
+          "page": 28,
+          "bboxPct": {
+            "x": 74.79,
+            "y": 70.87,
+            "w": 12.92,
+            "h": 5.33
+          },
+          "subtopic": "vokabular"
+        },
+        {
+          "de": "die Hochzeit",
+          "art": "die",
+          "en": "wedding",
+          "pos": "noun",
+          "page": 28,
+          "bboxPct": {
+            "x": 17.18,
+            "y": 71.85,
+            "w": 19.58,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "sein Testament machen",
+          "art": null,
+          "en": "make a will (v)",
+          "pos": "verb",
+          "page": 28,
+          "bboxPct": {
+            "x": 52.31,
+            "y": 78.38,
+            "w": 13.78,
+            "h": 5.33
+          },
+          "subtopic": "vokabular"
+        },
+        {
+          "de": "die Geburtsurkunde",
+          "art": "die",
+          "en": "birth certiﬁcate",
+          "pos": "noun",
+          "page": 28,
+          "bboxPct": {
+            "x": 74.79,
+            "y": 78.38,
+            "w": 14.22,
+            "h": 5.33
+          },
+          "subtopic": "vokabular"
+        },
+        {
+          "de": "die Scheidung",
+          "art": "die",
+          "en": "divorce",
+          "pos": "noun",
+          "page": 28,
+          "bboxPct": {
+            "x": 9.46,
+            "y": 89.82,
+            "w": 12.62,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Begräbnis",
+          "art": "das",
+          "en": "funeral",
+          "pos": "noun",
+          "page": 28,
+          "bboxPct": {
+            "x": 31.72,
+            "y": 89.82,
+            "w": 12.73,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Geburtstagsfeier",
+          "art": "die",
+          "en": "birthday party",
+          "pos": "noun",
+          "page": 29,
+          "bboxPct": {
+            "x": 7.75,
+            "y": 10.27,
+            "w": 13.27,
+            "h": 5.18
+          },
+          "subtopic": "die Feste"
+        },
+        {
+          "de": "die Karte",
+          "art": "die",
+          "en": "card",
+          "pos": "noun",
+          "page": 29,
+          "bboxPct": {
+            "x": 26.92,
+            "y": 10.79,
+            "w": 7.21,
+            "h": 3.3
+          },
+          "subtopic": "die Feste"
+        },
+        {
+          "de": "der Geburtstag",
+          "art": "der",
+          "en": "birthday",
+          "pos": "noun",
+          "page": 29,
+          "bboxPct": {
+            "x": 14.75,
+            "y": 32.78,
+            "w": 13.32,
+            "h": 3.45
+          },
+          "subtopic": "die Feste"
+        },
+        {
+          "de": "das Geschenk",
+          "art": "das",
+          "en": "present",
+          "pos": "noun",
+          "page": 29,
+          "bboxPct": {
+            "x": 36.18,
+            "y": 32.85,
+            "w": 11.38,
+            "h": 3.3
+          },
+          "subtopic": "die Feste"
+        },
+        {
+          "de": "das Weihnachten",
+          "art": "das",
+          "en": "Christmas",
+          "pos": "noun",
+          "page": 29,
+          "bboxPct": {
+            "x": 53.77,
+            "y": 32.78,
+            "w": 15.22,
+            "h": 3.45
+          },
+          "subtopic": "die Feste"
+        },
+        {
+          "de": "das Passah",
+          "art": "das",
+          "en": "Passover",
+          "pos": "noun",
+          "page": 29,
+          "bboxPct": {
+            "x": 79.12,
+            "y": 32.78,
+            "w": 10.23,
+            "h": 3.45
+          },
+          "subtopic": "die Feste"
+        },
+        {
+          "de": "das Neujahr",
+          "art": "das",
+          "en": "New Year",
+          "pos": "noun",
+          "page": 29,
+          "bboxPct": {
+            "x": 12.02,
+            "y": 61.3,
+            "w": 10.58,
+            "h": 3.45
+          },
+          "subtopic": "die Feste"
+        },
+        {
+          "de": "der Karneval",
+          "art": "der",
+          "en": "carnival",
+          "pos": "noun",
+          "page": 29,
+          "bboxPct": {
+            "x": 39.13,
+            "y": 61.3,
+            "w": 11.18,
+            "h": 3.45
+          },
+          "subtopic": "die Feste"
+        },
+        {
+          "de": "der Umzug",
+          "art": "der",
+          "en": "procession",
+          "pos": "noun",
+          "page": 29,
+          "bboxPct": {
+            "x": 62.8,
+            "y": 61.31,
+            "w": 8.74,
+            "h": 3.3
+          },
+          "subtopic": "die Feste"
+        },
+        {
+          "de": "der Ramadan",
+          "art": "der",
+          "en": "Ramadan",
+          "pos": "noun",
+          "page": 29,
+          "bboxPct": {
+            "x": 78.29,
+            "y": 61.3,
+            "w": 11.88,
+            "h": 3.45
+          },
+          "subtopic": "die Feste"
+        },
+        {
+          "de": "das Band",
+          "art": "das",
+          "en": "ribbon",
+          "pos": "noun",
+          "page": 29,
+          "bboxPct": {
+            "x": 21.41,
+            "y": 66.3,
+            "w": 7.62,
+            "h": 3.3
+          },
+          "subtopic": "die Feste"
+        },
+        {
+          "de": "der Thanksgiving Day",
+          "art": "der",
+          "en": "Thanksgiving",
+          "pos": "noun",
+          "page": 29,
+          "bboxPct": {
+            "x": 9.62,
+            "y": 89.83,
+            "w": 18.46,
+            "h": 3.45
+          },
+          "subtopic": "die Feste"
+        },
+        {
+          "de": "das Ostern",
+          "art": "das",
+          "en": "Easter",
+          "pos": "noun",
+          "page": 29,
+          "bboxPct": {
+            "x": 35.27,
+            "y": 89.83,
+            "w": 9.69,
+            "h": 3.45
+          },
+          "subtopic": "die Feste"
+        },
+        {
+          "de": "das Halloween",
+          "art": "das",
+          "en": "Halloween",
+          "pos": "noun",
+          "page": 29,
+          "bboxPct": {
+            "x": 51.88,
+            "y": 89.83,
+            "w": 12.94,
+            "h": 3.45
+          },
+          "subtopic": "die Feste"
+        },
+        {
+          "de": "das Diwali",
+          "art": "das",
+          "en": "Diwali",
+          "pos": "noun",
+          "page": 29,
+          "bboxPct": {
+            "x": 79.7,
+            "y": 89.83,
+            "w": 9.07,
+            "h": 3.45
+          },
+          "subtopic": "die Feste"
+        }
+      ]
+    }
+  ]
+}

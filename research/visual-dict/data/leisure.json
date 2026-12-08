@@ -1,0 +1,7241 @@
+{
+  "slug": "leisure",
+  "enTitle": "Leisure",
+  "deTitle": "die Freizeit",
+  "icon": "🎭",
+  "a1Priority": "core",
+  "topics": [
+    {
+      "slug": "theater",
+      "deTitle": "das Theater",
+      "enTitle": "theater",
+      "pages": [
+        {
+          "pdfPage": 256,
+          "bookPage": 254,
+          "image": "research/visual-dict/pages/p256.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 257,
+          "bookPage": 255,
+          "image": "research/visual-dict/pages/p257.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "der Vorhang",
+          "art": "der",
+          "en": "curtain",
+          "pos": "noun",
+          "page": 256,
+          "bboxPct": {
+            "x": 77.26,
+            "y": 10.77,
+            "w": 9.66,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Kulisse",
+          "art": "die",
+          "en": "wings",
+          "pos": "noun",
+          "page": 256,
+          "bboxPct": {
+            "x": 78.21,
+            "y": 15.58,
+            "w": 8.68,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Bühnenbild",
+          "art": "das",
+          "en": "set",
+          "pos": "noun",
+          "page": 256,
+          "bboxPct": {
+            "x": 77.89,
+            "y": 24.09,
+            "w": 9.52,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "das Publikum",
+          "art": "das",
+          "en": "audience",
+          "pos": "noun",
+          "page": 256,
+          "bboxPct": {
+            "x": 76.09,
+            "y": 36.96,
+            "w": 10.84,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Orchester",
+          "art": "das",
+          "en": "orchestra",
+          "pos": "noun",
+          "page": 256,
+          "bboxPct": {
+            "x": 75.7,
+            "y": 46.61,
+            "w": 11.23,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Bühne",
+          "art": "die",
+          "en": "stage",
+          "pos": "noun",
+          "page": 256,
+          "bboxPct": {
+            "x": 31.73,
+            "y": 55.71,
+            "w": 15.01,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "der Sitzplatz",
+          "art": "der",
+          "en": "seat",
+          "pos": "noun",
+          "page": 256,
+          "bboxPct": {
+            "x": 10.34,
+            "y": 59.65,
+            "w": 9.95,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der zweite Rang",
+          "art": "der",
+          "en": "balcony",
+          "pos": "noun",
+          "page": 256,
+          "bboxPct": {
+            "x": 25.9,
+            "y": 60.35,
+            "w": 12.93,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Theaterstück",
+          "art": "das",
+          "en": "play",
+          "pos": "noun",
+          "page": 256,
+          "bboxPct": {
+            "x": 49.23,
+            "y": 62.54,
+            "w": 11.48,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Regisseur",
+          "art": "der",
+          "en": "director",
+          "pos": "noun",
+          "page": 256,
+          "bboxPct": {
+            "x": 64.97,
+            "y": 62.54,
+            "w": 8.77,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Premiere",
+          "art": "die",
+          "en": "ﬁrst night",
+          "pos": "noun",
+          "page": 256,
+          "bboxPct": {
+            "x": 80.48,
+            "y": 62.54,
+            "w": 7.81,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Reihe",
+          "art": "die",
+          "en": "row",
+          "pos": "noun",
+          "page": 256,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 64.03,
+            "w": 7.47,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Loge",
+          "art": "die",
+          "en": "box",
+          "pos": "noun",
+          "page": 256,
+          "bboxPct": {
+            "x": 39.21,
+            "y": 66.46,
+            "w": 6.93,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Besetzung",
+          "art": "die",
+          "en": "cast",
+          "pos": "noun",
+          "page": 256,
+          "bboxPct": {
+            "x": 49.23,
+            "y": 70.05,
+            "w": 12.59,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Prospekt",
+          "art": "der",
+          "en": "backdrop",
+          "pos": "noun",
+          "page": 256,
+          "bboxPct": {
+            "x": 64.97,
+            "y": 70.05,
+            "w": 11.35,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Pause",
+          "art": "die",
+          "en": "intermission",
+          "pos": "noun",
+          "page": 256,
+          "bboxPct": {
+            "x": 80.48,
+            "y": 70.05,
+            "w": 9.71,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der erste Rang",
+          "art": "der",
+          "en": "balcony",
+          "pos": "noun",
+          "page": 256,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 71.72,
+            "w": 7.59,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Balkon",
+          "art": "der",
+          "en": "balcony",
+          "pos": "noun",
+          "page": 256,
+          "bboxPct": {
+            "x": 40.39,
+            "y": 71.76,
+            "w": 6.24,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Schauspieler",
+          "art": "der",
+          "en": "actor",
+          "pos": "noun",
+          "page": 256,
+          "bboxPct": {
+            "x": 49.23,
+            "y": 75.68,
+            "w": 11.37,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Rollenheft",
+          "art": "das",
+          "en": "script",
+          "pos": "noun",
+          "page": 256,
+          "bboxPct": {
+            "x": 64.97,
+            "y": 75.68,
+            "w": 8.91,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Programm",
+          "art": "das",
+          "en": "program",
+          "pos": "noun",
+          "page": 256,
+          "bboxPct": {
+            "x": 80.48,
+            "y": 75.68,
+            "w": 9.18,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Schauspielerin",
+          "art": "die",
+          "en": "actress",
+          "pos": "noun",
+          "page": 256,
+          "bboxPct": {
+            "x": 49.23,
+            "y": 83.18,
+            "w": 12.92,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Regisseur",
+          "art": "der",
+          "en": "producer",
+          "pos": "noun",
+          "page": 256,
+          "bboxPct": {
+            "x": 64.97,
+            "y": 83.18,
+            "w": 8.77,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Orchestergraben",
+          "art": "der",
+          "en": "orchestra pit",
+          "pos": "noun",
+          "page": 256,
+          "bboxPct": {
+            "x": 80.48,
+            "y": 83.18,
+            "w": 10.2,
+            "h": 7.2
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Gang",
+          "art": "der",
+          "en": "aisle",
+          "pos": "noun",
+          "page": 256,
+          "bboxPct": {
+            "x": 6.16,
+            "y": 83.81,
+            "w": 7.4,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Parkett",
+          "art": "das",
+          "en": "orchestra",
+          "pos": "noun",
+          "page": 256,
+          "bboxPct": {
+            "x": 39.21,
+            "y": 84.57,
+            "w": 7.42,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "die Bestuhlung",
+          "art": "die",
+          "en": "seating",
+          "pos": "noun",
+          "page": 256,
+          "bboxPct": {
+            "x": 16.21,
+            "y": 91.36,
+            "w": 20.67,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "das Theaterkostüm",
+          "art": "das",
+          "en": "costume",
+          "pos": "noun",
+          "page": 257,
+          "bboxPct": {
+            "x": 60.69,
+            "y": 7.65,
+            "w": 11.94,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "das Konzert",
+          "art": "das",
+          "en": "concert",
+          "pos": "noun",
+          "page": 257,
+          "bboxPct": {
+            "x": 14.18,
+            "y": 24.22,
+            "w": 10.61,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Musical",
+          "art": "das",
+          "en": "musical",
+          "pos": "noun",
+          "page": 257,
+          "bboxPct": {
+            "x": 40.9,
+            "y": 24.22,
+            "w": 10.58,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Ballett",
+          "art": "das",
+          "en": "ballet",
+          "pos": "noun",
+          "page": 257,
+          "bboxPct": {
+            "x": 81.86,
+            "y": 28.51,
+            "w": 9.42,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Platzanweiser",
+          "art": "der",
+          "en": "usher",
+          "pos": "noun",
+          "page": 257,
+          "bboxPct": {
+            "x": 9.23,
+            "y": 32.58,
+            "w": 15.69,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Tonspur",
+          "art": "die",
+          "en": "soundtrack",
+          "pos": "noun",
+          "page": 257,
+          "bboxPct": {
+            "x": 33.1,
+            "y": 32.58,
+            "w": 10.29,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "Ich möchte zwei Karten für die Aufführung heute Abend.",
+          "art": null,
+          "en": "I’d like two tickets for tonight’s performance.",
+          "pos": "phrase",
+          "page": 257,
+          "bboxPct": {
+            "x": 47.55,
+            "y": 32.6,
+            "w": 27.5,
+            "h": 7.2
+          }
+        },
+        {
+          "de": "die klassische Musik",
+          "art": "die",
+          "en": "classical music",
+          "pos": "noun",
+          "page": 257,
+          "bboxPct": {
+            "x": 9.23,
+            "y": 38.21,
+            "w": 18.23,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "applaudieren",
+          "art": null,
+          "en": "applaud (v)",
+          "pos": "verb",
+          "page": 257,
+          "bboxPct": {
+            "x": 33.1,
+            "y": 38.21,
+            "w": 11.44,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "Um wieviel Uhr beginnt die Aufführung?",
+          "art": null,
+          "en": "What time does it start?",
+          "pos": "phrase",
+          "page": 257,
+          "bboxPct": {
+            "x": 47.55,
+            "y": 41.98,
+            "w": 24.25,
+            "h": 5.33
+          }
+        },
+        {
+          "de": "die Noten",
+          "art": "die",
+          "en": "musical score",
+          "pos": "noun",
+          "page": 257,
+          "bboxPct": {
+            "x": 9.23,
+            "y": 43.84,
+            "w": 11.23,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Zugabe",
+          "art": "die",
+          "en": "encore",
+          "pos": "noun",
+          "page": 257,
+          "bboxPct": {
+            "x": 33.1,
+            "y": 43.84,
+            "w": 9.94,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Oper",
+          "art": "die",
+          "en": "opera",
+          "pos": "noun",
+          "page": 257,
+          "bboxPct": {
+            "x": 82.73,
+            "y": 51.32,
+            "w": 7.59,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Foyer",
+          "art": "das",
+          "en": "lobby",
+          "pos": "noun",
+          "page": 257,
+          "bboxPct": {
+            "x": 35.31,
+            "y": 59.71,
+            "w": 7.91,
+            "h": 3.3
+          },
+          "subtopic": "das Kino"
+        },
+        {
+          "de": "das Popcorn",
+          "art": "das",
+          "en": "popcorn",
+          "pos": "noun",
+          "page": 257,
+          "bboxPct": {
+            "x": 7.73,
+            "y": 60.67,
+            "w": 6.81,
+            "h": 5.18
+          },
+          "subtopic": "das Kino"
+        },
+        {
+          "de": "die Komödie",
+          "art": "die",
+          "en": "comedy",
+          "pos": "noun",
+          "page": 257,
+          "bboxPct": {
+            "x": 53.84,
+            "y": 62.54,
+            "w": 11.14,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Liebesfilm",
+          "art": "der",
+          "en": "romance",
+          "pos": "noun",
+          "page": 257,
+          "bboxPct": {
+            "x": 70.94,
+            "y": 62.55,
+            "w": 12.44,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Kasse",
+          "art": "die",
+          "en": "box office",
+          "pos": "noun",
+          "page": 257,
+          "bboxPct": {
+            "x": 25.76,
+            "y": 63.97,
+            "w": 7.82,
+            "h": 3.3
+          },
+          "subtopic": "das Kino"
+        },
+        {
+          "de": "das Plakat",
+          "art": "das",
+          "en": "poster",
+          "pos": "noun",
+          "page": 257,
+          "bboxPct": {
+            "x": 23.33,
+            "y": 68.8,
+            "w": 4.97,
+            "h": 5.18
+          },
+          "subtopic": "das Kino"
+        },
+        {
+          "de": "der Thriller",
+          "art": "der",
+          "en": "thriller",
+          "pos": "noun",
+          "page": 257,
+          "bboxPct": {
+            "x": 53.84,
+            "y": 68.17,
+            "w": 9.45,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Science-Fiction-Film",
+          "art": "der",
+          "en": "science ﬁction movie",
+          "pos": "noun",
+          "page": 257,
+          "bboxPct": {
+            "x": 70.94,
+            "y": 68.18,
+            "w": 21.6,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Horrorfilm",
+          "art": "der",
+          "en": "horror movie",
+          "pos": "noun",
+          "page": 257,
+          "bboxPct": {
+            "x": 53.84,
+            "y": 73.8,
+            "w": 12.23,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Abenteuerfilm",
+          "art": "der",
+          "en": "adventure",
+          "pos": "noun",
+          "page": 257,
+          "bboxPct": {
+            "x": 70.94,
+            "y": 73.8,
+            "w": 15.71,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Western",
+          "art": "der",
+          "en": "western",
+          "pos": "noun",
+          "page": 257,
+          "bboxPct": {
+            "x": 53.84,
+            "y": 79.43,
+            "w": 10.75,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Zeichentrickfilm",
+          "art": "der",
+          "en": "animated ﬁlm",
+          "pos": "noun",
+          "page": 257,
+          "bboxPct": {
+            "x": 70.94,
+            "y": 79.43,
+            "w": 17.48,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Kinosaal",
+          "art": "der",
+          "en": "movie theater",
+          "pos": "noun",
+          "page": 257,
+          "bboxPct": {
+            "x": 12.03,
+            "y": 89.83,
+            "w": 11.14,
+            "h": 3.45
+          },
+          "subtopic": "das Kino"
+        },
+        {
+          "de": "die Leinwand",
+          "art": "die",
+          "en": "screen",
+          "pos": "noun",
+          "page": 257,
+          "bboxPct": {
+            "x": 34.0,
+            "y": 89.82,
+            "w": 11.74,
+            "h": 3.45
+          },
+          "subtopic": "das Kino"
+        }
+      ]
+    },
+    {
+      "slug": "orchestra",
+      "deTitle": "das Orchester",
+      "enTitle": "orchestra",
+      "pages": [
+        {
+          "pdfPage": 258,
+          "bookPage": 256,
+          "image": "research/visual-dict/pages/p258.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 259,
+          "bookPage": 257,
+          "image": "research/visual-dict/pages/p259.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "der Dirigent",
+          "art": "der",
+          "en": "conductor",
+          "pos": "noun",
+          "page": 258,
+          "bboxPct": {
+            "x": 56.79,
+            "y": 13.62,
+            "w": 9.34,
+            "h": 3.3
+          },
+          "subtopic": "die Saiteninstrumente"
+        },
+        {
+          "de": "der Kontrabass",
+          "art": "der",
+          "en": "double bass",
+          "pos": "noun",
+          "page": 258,
+          "bboxPct": {
+            "x": 80.05,
+            "y": 13.61,
+            "w": 12.24,
+            "h": 3.3
+          },
+          "subtopic": "die Saiteninstrumente"
+        },
+        {
+          "de": "die Harfe",
+          "art": "die",
+          "en": "harp",
+          "pos": "noun",
+          "page": 258,
+          "bboxPct": {
+            "x": 32.04,
+            "y": 14.99,
+            "w": 7.24,
+            "h": 3.3
+          },
+          "subtopic": "die Saiteninstrumente"
+        },
+        {
+          "de": "die Geige",
+          "art": "die",
+          "en": "violin",
+          "pos": "noun",
+          "page": 258,
+          "bboxPct": {
+            "x": 20.34,
+            "y": 42.31,
+            "w": 7.59,
+            "h": 3.3
+          },
+          "subtopic": "die Saiteninstrumente"
+        },
+        {
+          "de": "das Podium",
+          "art": "das",
+          "en": "podium",
+          "pos": "noun",
+          "page": 258,
+          "bboxPct": {
+            "x": 33.52,
+            "y": 42.29,
+            "w": 9.53,
+            "h": 3.3
+          },
+          "subtopic": "die Saiteninstrumente"
+        },
+        {
+          "de": "die Bratsche",
+          "art": "die",
+          "en": "viola",
+          "pos": "noun",
+          "page": 258,
+          "bboxPct": {
+            "x": 58.86,
+            "y": 42.3,
+            "w": 10.08,
+            "h": 3.3
+          },
+          "subtopic": "die Saiteninstrumente"
+        },
+        {
+          "de": "das Cello",
+          "art": "das",
+          "en": "cello",
+          "pos": "noun",
+          "page": 258,
+          "bboxPct": {
+            "x": 73.11,
+            "y": 42.3,
+            "w": 7.47,
+            "h": 3.3
+          },
+          "subtopic": "die Saiteninstrumente"
+        },
+        {
+          "de": "die Noten",
+          "art": "die",
+          "en": "score",
+          "pos": "noun",
+          "page": 258,
+          "bboxPct": {
+            "x": 33.04,
+            "y": 50.94,
+            "w": 7.72,
+            "h": 3.3
+          },
+          "subtopic": "die Saiteninstrumente"
+        },
+        {
+          "de": "der Violinschlüssel",
+          "art": "der",
+          "en": "treble clef",
+          "pos": "noun",
+          "page": 258,
+          "bboxPct": {
+            "x": 50.97,
+            "y": 49.94,
+            "w": 12.18,
+            "h": 5.18
+          },
+          "subtopic": "die Saiteninstrumente"
+        },
+        {
+          "de": "die Note",
+          "art": "die",
+          "en": "note",
+          "pos": "noun",
+          "page": 258,
+          "bboxPct": {
+            "x": 64.27,
+            "y": 51.25,
+            "w": 6.73,
+            "h": 3.3
+          },
+          "subtopic": "die Saiteninstrumente"
+        },
+        {
+          "de": "das Liniensystem",
+          "art": "das",
+          "en": "staff",
+          "pos": "noun",
+          "page": 258,
+          "bboxPct": {
+            "x": 77.93,
+            "y": 51.23,
+            "w": 10.92,
+            "h": 5.18
+          },
+          "subtopic": "die Saiteninstrumente"
+        },
+        {
+          "de": "der Bassschlüssel",
+          "art": "der",
+          "en": "bass clef",
+          "pos": "noun",
+          "page": 258,
+          "bboxPct": {
+            "x": 33.2,
+            "y": 60.88,
+            "w": 11.34,
+            "h": 5.18
+          },
+          "subtopic": "die Saiteninstrumente"
+        },
+        {
+          "de": "die Notation",
+          "art": "die",
+          "en": "notation",
+          "pos": "noun",
+          "page": 258,
+          "bboxPct": {
+            "x": 57.32,
+            "y": 71.39,
+            "w": 18.95,
+            "h": 1.58
+          },
+          "subtopic": "die Saiteninstrumente"
+        },
+        {
+          "de": "das Klavier",
+          "art": "das",
+          "en": "piano",
+          "pos": "noun",
+          "page": 258,
+          "bboxPct": {
+            "x": 11.53,
+            "y": 72.83,
+            "w": 15.85,
+            "h": 1.58
+          },
+          "subtopic": "die Saiteninstrumente"
+        },
+        {
+          "de": "die Ouvertüre",
+          "art": "die",
+          "en": "overture",
+          "pos": "noun",
+          "page": 258,
+          "bboxPct": {
+            "x": 7.72,
+            "y": 79.71,
+            "w": 11.91,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Sonate",
+          "art": "die",
+          "en": "sonata",
+          "pos": "noun",
+          "page": 258,
+          "bboxPct": {
+            "x": 22.45,
+            "y": 79.71,
+            "w": 9.45,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Tonhöhe",
+          "art": "die",
+          "en": "pitch",
+          "pos": "noun",
+          "page": 258,
+          "bboxPct": {
+            "x": 37.66,
+            "y": 79.71,
+            "w": 10.75,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Kreuz",
+          "art": "das",
+          "en": "sharp",
+          "pos": "noun",
+          "page": 258,
+          "bboxPct": {
+            "x": 51.55,
+            "y": 79.71,
+            "w": 8.82,
+            "h": 3.45
+          },
+          "subtopic": "die Saiteninstrumente"
+        },
+        {
+          "de": "der Taktstrich",
+          "art": "der",
+          "en": "bar",
+          "pos": "noun",
+          "page": 258,
+          "bboxPct": {
+            "x": 62.25,
+            "y": 79.71,
+            "w": 12.0,
+            "h": 3.45
+          },
+          "subtopic": "die Saiteninstrumente"
+        },
+        {
+          "de": "die Tonleiter",
+          "art": "die",
+          "en": "scale",
+          "pos": "noun",
+          "page": 258,
+          "bboxPct": {
+            "x": 80.03,
+            "y": 79.71,
+            "w": 10.72,
+            "h": 3.45
+          },
+          "subtopic": "die Saiteninstrumente"
+        },
+        {
+          "de": "die Symphonie",
+          "art": "die",
+          "en": "symphony",
+          "pos": "noun",
+          "page": 258,
+          "bboxPct": {
+            "x": 7.72,
+            "y": 85.34,
+            "w": 9.86,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Musikinstrumente",
+          "art": "die",
+          "en": "instruments",
+          "pos": "noun",
+          "page": 258,
+          "bboxPct": {
+            "x": 22.45,
+            "y": 85.34,
+            "w": 11.57,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Pausenzeichen",
+          "art": "das",
+          "en": "rest",
+          "pos": "noun",
+          "page": 258,
+          "bboxPct": {
+            "x": 37.66,
+            "y": 85.34,
+            "w": 11.07,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das B",
+          "art": "das",
+          "en": "ﬂat",
+          "pos": "noun",
+          "page": 258,
+          "bboxPct": {
+            "x": 51.55,
+            "y": 85.34,
+            "w": 5.12,
+            "h": 3.45
+          },
+          "subtopic": "die Saiteninstrumente"
+        },
+        {
+          "de": "das Auflösungszeichen",
+          "art": "das",
+          "en": "natural",
+          "pos": "noun",
+          "page": 258,
+          "bboxPct": {
+            "x": 62.25,
+            "y": 84.89,
+            "w": 14.14,
+            "h": 5.33
+          },
+          "subtopic": "die Saiteninstrumente"
+        },
+        {
+          "de": "der Taktstock",
+          "art": "der",
+          "en": "baton",
+          "pos": "noun",
+          "page": 258,
+          "bboxPct": {
+            "x": 80.03,
+            "y": 85.34,
+            "w": 8.47,
+            "h": 5.33
+          },
+          "subtopic": "die Saiteninstrumente"
+        },
+        {
+          "de": "die Pikkoloflöte",
+          "art": "die",
+          "en": "piccolo",
+          "pos": "noun",
+          "page": 259,
+          "bboxPct": {
+            "x": 8.28,
+            "y": 17.88,
+            "w": 13.61,
+            "h": 3.45
+          },
+          "subtopic": "die Holzblasinstrumente"
+        },
+        {
+          "de": "die Querflöte",
+          "art": "die",
+          "en": "flute",
+          "pos": "noun",
+          "page": 259,
+          "bboxPct": {
+            "x": 26.19,
+            "y": 17.88,
+            "w": 11.39,
+            "h": 3.45
+          },
+          "subtopic": "die Holzblasinstrumente"
+        },
+        {
+          "de": "die Oboe",
+          "art": "die",
+          "en": "oboe",
+          "pos": "noun",
+          "page": 259,
+          "bboxPct": {
+            "x": 44.84,
+            "y": 17.88,
+            "w": 8.04,
+            "h": 3.45
+          },
+          "subtopic": "die Holzblasinstrumente"
+        },
+        {
+          "de": "das Englischhorn",
+          "art": "das",
+          "en": "cor anglais",
+          "pos": "noun",
+          "page": 259,
+          "bboxPct": {
+            "x": 61.03,
+            "y": 17.88,
+            "w": 15.26,
+            "h": 3.45
+          },
+          "subtopic": "die Holzblasinstrumente"
+        },
+        {
+          "de": "die Klarinette",
+          "art": "die",
+          "en": "clarinet",
+          "pos": "noun",
+          "page": 259,
+          "bboxPct": {
+            "x": 9.27,
+            "y": 30.58,
+            "w": 11.67,
+            "h": 3.45
+          },
+          "subtopic": "die Holzblasinstrumente"
+        },
+        {
+          "de": "die Bassklarinette",
+          "art": "die",
+          "en": "bass clarinet",
+          "pos": "noun",
+          "page": 259,
+          "bboxPct": {
+            "x": 25.16,
+            "y": 30.58,
+            "w": 15.76,
+            "h": 3.45
+          },
+          "subtopic": "die Holzblasinstrumente"
+        },
+        {
+          "de": "das Fagott",
+          "art": "das",
+          "en": "bassoon",
+          "pos": "noun",
+          "page": 259,
+          "bboxPct": {
+            "x": 45.36,
+            "y": 30.56,
+            "w": 9.49,
+            "h": 3.45
+          },
+          "subtopic": "die Holzblasinstrumente"
+        },
+        {
+          "de": "das Kontrafagott",
+          "art": "das",
+          "en": "double bassoon",
+          "pos": "noun",
+          "page": 259,
+          "bboxPct": {
+            "x": 61.34,
+            "y": 30.57,
+            "w": 14.83,
+            "h": 3.45
+          },
+          "subtopic": "die Holzblasinstrumente"
+        },
+        {
+          "de": "das Saxophon",
+          "art": "das",
+          "en": "saxophone",
+          "pos": "noun",
+          "page": 259,
+          "bboxPct": {
+            "x": 79.78,
+            "y": 30.57,
+            "w": 12.69,
+            "h": 3.45
+          },
+          "subtopic": "die Holzblasinstrumente"
+        },
+        {
+          "de": "das Vibraphon",
+          "art": "das",
+          "en": "vibraphone",
+          "pos": "noun",
+          "page": 259,
+          "bboxPct": {
+            "x": 45.52,
+            "y": 40.98,
+            "w": 12.77,
+            "h": 3.45
+          },
+          "subtopic": "die Schlaginstrumente"
+        },
+        {
+          "de": "die Bongos",
+          "art": "die",
+          "en": "bongos",
+          "pos": "noun",
+          "page": 259,
+          "bboxPct": {
+            "x": 63.71,
+            "y": 50.53,
+            "w": 10.05,
+            "h": 3.45
+          },
+          "subtopic": "die Schlaginstrumente"
+        },
+        {
+          "de": "die kleine Trommel",
+          "art": "die",
+          "en": "snare drum",
+          "pos": "noun",
+          "page": 259,
+          "bboxPct": {
+            "x": 82.71,
+            "y": 50.54,
+            "w": 9.4,
+            "h": 5.33
+          },
+          "subtopic": "die Schlaginstrumente"
+        },
+        {
+          "de": "der Gong",
+          "art": "der",
+          "en": "gong",
+          "pos": "noun",
+          "page": 259,
+          "bboxPct": {
+            "x": 29.96,
+            "y": 54.63,
+            "w": 8.25,
+            "h": 3.45
+          },
+          "subtopic": "die Schlaginstrumente"
+        },
+        {
+          "de": "die Kesselpauke",
+          "art": "die",
+          "en": "kettledrum",
+          "pos": "noun",
+          "page": 259,
+          "bboxPct": {
+            "x": 6.91,
+            "y": 54.65,
+            "w": 14.49,
+            "h": 3.45
+          },
+          "subtopic": "die Schlaginstrumente"
+        },
+        {
+          "de": "der Triangel",
+          "art": "der",
+          "en": "triangle",
+          "pos": "noun",
+          "page": 259,
+          "bboxPct": {
+            "x": 67.85,
+            "y": 66.24,
+            "w": 10.33,
+            "h": 3.45
+          },
+          "subtopic": "die Schlaginstrumente"
+        },
+        {
+          "de": "die Maracas",
+          "art": "die",
+          "en": "maracas",
+          "pos": "noun",
+          "page": 259,
+          "bboxPct": {
+            "x": 83.15,
+            "y": 66.24,
+            "w": 10.83,
+            "h": 3.45
+          },
+          "subtopic": "die Schlaginstrumente"
+        },
+        {
+          "de": "das Becken",
+          "art": "das",
+          "en": "cymbals",
+          "pos": "noun",
+          "page": 259,
+          "bboxPct": {
+            "x": 10.59,
+            "y": 67.66,
+            "w": 10.4,
+            "h": 3.45
+          },
+          "subtopic": "die Schlaginstrumente"
+        },
+        {
+          "de": "das Tamburin",
+          "art": "das",
+          "en": "tambourine",
+          "pos": "noun",
+          "page": 259,
+          "bboxPct": {
+            "x": 26.85,
+            "y": 67.65,
+            "w": 9.26,
+            "h": 5.33
+          },
+          "subtopic": "die Schlaginstrumente"
+        },
+        {
+          "de": "das Fußpedal",
+          "art": "das",
+          "en": "foot pedal",
+          "pos": "noun",
+          "page": 259,
+          "bboxPct": {
+            "x": 54.46,
+            "y": 70.46,
+            "w": 10.84,
+            "h": 3.3
+          },
+          "subtopic": "die Schlaginstrumente"
+        },
+        {
+          "de": "die Trompete",
+          "art": "die",
+          "en": "trumpet",
+          "pos": "noun",
+          "page": 259,
+          "bboxPct": {
+            "x": 11.57,
+            "y": 90.05,
+            "w": 11.53,
+            "h": 3.45
+          },
+          "subtopic": "die Blechblasinstrumente"
+        },
+        {
+          "de": "die Posaune",
+          "art": "die",
+          "en": "trombone",
+          "pos": "noun",
+          "page": 259,
+          "bboxPct": {
+            "x": 37.3,
+            "y": 90.03,
+            "w": 10.93,
+            "h": 3.45
+          },
+          "subtopic": "die Blechblasinstrumente"
+        },
+        {
+          "de": "das Horn",
+          "art": "das",
+          "en": "French horn",
+          "pos": "noun",
+          "page": 259,
+          "bboxPct": {
+            "x": 62.5,
+            "y": 90.04,
+            "w": 9.91,
+            "h": 3.45
+          },
+          "subtopic": "die Blechblasinstrumente"
+        },
+        {
+          "de": "die Tuba",
+          "art": "die",
+          "en": "tuba",
+          "pos": "noun",
+          "page": 259,
+          "bboxPct": {
+            "x": 81.56,
+            "y": 90.03,
+            "w": 7.51,
+            "h": 3.45
+          },
+          "subtopic": "die Blechblasinstrumente"
+        }
+      ]
+    },
+    {
+      "slug": "concert",
+      "deTitle": "das Konzert",
+      "enTitle": "concert",
+      "pages": [
+        {
+          "pdfPage": 260,
+          "bookPage": 258,
+          "image": "research/visual-dict/pages/p260.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 261,
+          "bookPage": 259,
+          "image": "research/visual-dict/pages/p261.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "der Gitarrist",
+          "art": "der",
+          "en": "guitarist",
+          "pos": "noun",
+          "page": 260,
+          "bboxPct": {
+            "x": 48.52,
+            "y": 9.61,
+            "w": 9.47,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Schlag-zeuger",
+          "art": "der",
+          "en": "drummer",
+          "pos": "noun",
+          "page": 260,
+          "bboxPct": {
+            "x": 80.81,
+            "y": 9.61,
+            "w": 11.97,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Leadsänger",
+          "art": "der",
+          "en": "lead singer",
+          "pos": "noun",
+          "page": 260,
+          "bboxPct": {
+            "x": 37.2,
+            "y": 12.5,
+            "w": 9.36,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "das Mikrophon",
+          "art": "das",
+          "en": "microphone",
+          "pos": "noun",
+          "page": 260,
+          "bboxPct": {
+            "x": 61.79,
+            "y": 12.51,
+            "w": 8.79,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Lautsprecher",
+          "art": "der",
+          "en": "speaker",
+          "pos": "noun",
+          "page": 260,
+          "bboxPct": {
+            "x": 10.67,
+            "y": 14.13,
+            "w": 13.61,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Fans",
+          "art": "die",
+          "en": "fans",
+          "pos": "noun",
+          "page": 260,
+          "bboxPct": {
+            "x": 28.46,
+            "y": 18.44,
+            "w": 6.8,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Rockkonzert",
+          "art": "das",
+          "en": "rock concert",
+          "pos": "noun",
+          "page": 260,
+          "bboxPct": {
+            "x": 35.82,
+            "y": 51.33,
+            "w": 26.78,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "der Wirbel",
+          "art": "der",
+          "en": "tuning peg",
+          "pos": "noun",
+          "page": 260,
+          "bboxPct": {
+            "x": 66.62,
+            "y": 57.74,
+            "w": 8.2,
+            "h": 3.3
+          },
+          "subtopic": "die Instrumente"
+        },
+        {
+          "de": "der Tonabnehmer",
+          "art": "der",
+          "en": "pickup",
+          "pos": "noun",
+          "page": 260,
+          "bboxPct": {
+            "x": 13.53,
+            "y": 58.37,
+            "w": 11.3,
+            "h": 5.18
+          },
+          "subtopic": "die Instrumente"
+        },
+        {
+          "de": "der Hals",
+          "art": "der",
+          "en": "neck",
+          "pos": "noun",
+          "page": 260,
+          "bboxPct": {
+            "x": 33.83,
+            "y": 60.45,
+            "w": 6.64,
+            "h": 3.3
+          },
+          "subtopic": "die Instrumente"
+        },
+        {
+          "de": "der Bund",
+          "art": "der",
+          "en": "fret",
+          "pos": "noun",
+          "page": 260,
+          "bboxPct": {
+            "x": 52.82,
+            "y": 59.81,
+            "w": 7.37,
+            "h": 3.3
+          },
+          "subtopic": "die Instrumente"
+        },
+        {
+          "de": "die Saite",
+          "art": "die",
+          "en": "string",
+          "pos": "noun",
+          "page": 260,
+          "bboxPct": {
+            "x": 85.35,
+            "y": 63.97,
+            "w": 6.96,
+            "h": 3.3
+          },
+          "subtopic": "die Instrumente"
+        },
+        {
+          "de": "der Steg",
+          "art": "der",
+          "en": "bridge",
+          "pos": "noun",
+          "page": 260,
+          "bboxPct": {
+            "x": 44.41,
+            "y": 66.77,
+            "w": 6.8,
+            "h": 3.3
+          },
+          "subtopic": "die Instrumente"
+        },
+        {
+          "de": "die Trommel",
+          "art": "die",
+          "en": "drum",
+          "pos": "noun",
+          "page": 260,
+          "bboxPct": {
+            "x": 76.66,
+            "y": 69.49,
+            "w": 6.81,
+            "h": 5.18
+          },
+          "subtopic": "die Instrumente"
+        },
+        {
+          "de": "die Bassgitarre",
+          "art": "die",
+          "en": "bass guitar",
+          "pos": "noun",
+          "page": 260,
+          "bboxPct": {
+            "x": 16.57,
+            "y": 74.93,
+            "w": 13.25,
+            "h": 3.45
+          },
+          "subtopic": "die Instrumente"
+        },
+        {
+          "de": "das Keyboard",
+          "art": "das",
+          "en": "keyboard",
+          "pos": "noun",
+          "page": 260,
+          "bboxPct": {
+            "x": 16.32,
+            "y": 89.61,
+            "w": 12.27,
+            "h": 3.45
+          },
+          "subtopic": "die Instrumente"
+        },
+        {
+          "de": "die elektrische Gitarre",
+          "art": "die",
+          "en": "electric guitar",
+          "pos": "noun",
+          "page": 260,
+          "bboxPct": {
+            "x": 44.38,
+            "y": 89.61,
+            "w": 19.32,
+            "h": 3.45
+          },
+          "subtopic": "die Instrumente"
+        },
+        {
+          "de": "das Schlagzeug",
+          "art": "das",
+          "en": "drum kit",
+          "pos": "noun",
+          "page": 260,
+          "bboxPct": {
+            "x": 73.72,
+            "y": 89.61,
+            "w": 14.03,
+            "h": 3.45
+          },
+          "subtopic": "die Instrumente"
+        },
+        {
+          "de": "der Jazz",
+          "art": "der",
+          "en": "jazz",
+          "pos": "noun",
+          "page": 261,
+          "bboxPct": {
+            "x": 17.24,
+            "y": 29.72,
+            "w": 7.44,
+            "h": 3.45
+          },
+          "subtopic": "die Musikstile"
+        },
+        {
+          "de": "der Blues",
+          "art": "der",
+          "en": "blues",
+          "pos": "noun",
+          "page": 261,
+          "bboxPct": {
+            "x": 46.44,
+            "y": 29.72,
+            "w": 8.4,
+            "h": 3.45
+          },
+          "subtopic": "die Musikstile"
+        },
+        {
+          "de": "die Punkmusik",
+          "art": "die",
+          "en": "punk",
+          "pos": "noun",
+          "page": 261,
+          "bboxPct": {
+            "x": 73.95,
+            "y": 29.71,
+            "w": 12.93,
+            "h": 3.45
+          },
+          "subtopic": "die Musikstile"
+        },
+        {
+          "de": "der Folk",
+          "art": "der",
+          "en": "folk music",
+          "pos": "noun",
+          "page": 261,
+          "bboxPct": {
+            "x": 16.69,
+            "y": 53.96,
+            "w": 8.29,
+            "h": 3.45
+          },
+          "subtopic": "die Musikstile"
+        },
+        {
+          "de": "der Pop",
+          "art": "der",
+          "en": "pop",
+          "pos": "noun",
+          "page": 261,
+          "bboxPct": {
+            "x": 47.13,
+            "y": 53.95,
+            "w": 7.02,
+            "h": 3.45
+          },
+          "subtopic": "die Musikstile"
+        },
+        {
+          "de": "die Tanzmusik",
+          "art": "die",
+          "en": "dance",
+          "pos": "noun",
+          "page": 261,
+          "bboxPct": {
+            "x": 74.16,
+            "y": 53.96,
+            "w": 12.5,
+            "h": 3.45
+          },
+          "subtopic": "die Musikstile"
+        },
+        {
+          "de": "der Rap",
+          "art": "der",
+          "en": "rap",
+          "pos": "noun",
+          "page": 261,
+          "bboxPct": {
+            "x": 17.34,
+            "y": 78.22,
+            "w": 7.02,
+            "h": 3.45
+          },
+          "subtopic": "die Musikstile"
+        },
+        {
+          "de": "das Heavymetal",
+          "art": "das",
+          "en": "heavy metal",
+          "pos": "noun",
+          "page": 261,
+          "bboxPct": {
+            "x": 43.44,
+            "y": 78.28,
+            "w": 14.1,
+            "h": 3.45
+          },
+          "subtopic": "die Musikstile"
+        },
+        {
+          "de": "die klassische Musik",
+          "art": "die",
+          "en": "classical music",
+          "pos": "noun",
+          "page": 261,
+          "bboxPct": {
+            "x": 71.18,
+            "y": 78.25,
+            "w": 18.23,
+            "h": 3.45
+          },
+          "subtopic": "die Musikstile"
+        },
+        {
+          "de": "das Lied",
+          "art": "das",
+          "en": "song",
+          "pos": "noun",
+          "page": 261,
+          "bboxPct": {
+            "x": 9.26,
+            "y": 88.21,
+            "w": 7.55,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Text",
+          "art": "der",
+          "en": "lyrics",
+          "pos": "noun",
+          "page": 261,
+          "bboxPct": {
+            "x": 20.97,
+            "y": 88.2,
+            "w": 7.09,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Melodie",
+          "art": "die",
+          "en": "melody",
+          "pos": "noun",
+          "page": 261,
+          "bboxPct": {
+            "x": 32.19,
+            "y": 88.21,
+            "w": 10.26,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Beat",
+          "art": "der",
+          "en": "beat",
+          "pos": "noun",
+          "page": 261,
+          "bboxPct": {
+            "x": 47.33,
+            "y": 88.21,
+            "w": 7.55,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Reggae",
+          "art": "der",
+          "en": "reggae",
+          "pos": "noun",
+          "page": 261,
+          "bboxPct": {
+            "x": 61.2,
+            "y": 88.21,
+            "w": 10.23,
+            "h": 3.45
+          },
+          "subtopic": "die Musikstile"
+        },
+        {
+          "de": "die Countrymusic",
+          "art": "die",
+          "en": "country",
+          "pos": "noun",
+          "page": 261,
+          "bboxPct": {
+            "x": 76.93,
+            "y": 88.2,
+            "w": 15.47,
+            "h": 3.45
+          },
+          "subtopic": "die Musikstile"
+        }
+      ]
+    },
+    {
+      "slug": "sightseeing",
+      "deTitle": "die Besichtigungstour",
+      "enTitle": "sightseeing",
+      "pages": [
+        {
+          "pdfPage": 262,
+          "bookPage": 260,
+          "image": "research/visual-dict/pages/p262.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 263,
+          "bookPage": 261,
+          "image": "research/visual-dict/pages/p263.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "mit offenem Oberdeck",
+          "art": null,
+          "en": "open-top",
+          "pos": "phrase",
+          "page": 262,
+          "bboxPct": {
+            "x": 80.27,
+            "y": 8.97,
+            "w": 9.95,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "die Route",
+          "art": "die",
+          "en": "itinerary",
+          "pos": "noun",
+          "page": 262,
+          "bboxPct": {
+            "x": 50.77,
+            "y": 11.37,
+            "w": 7.69,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Tourist",
+          "art": "der",
+          "en": "tourist",
+          "pos": "noun",
+          "page": 262,
+          "bboxPct": {
+            "x": 6.14,
+            "y": 15.62,
+            "w": 8.45,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Stadtrundfahrtbus",
+          "art": "der",
+          "en": "tour bus",
+          "pos": "noun",
+          "page": 262,
+          "bboxPct": {
+            "x": 57.59,
+            "y": 31.47,
+            "w": 27.9,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "die Fremdenführerin",
+          "art": "die",
+          "en": "tour guide",
+          "pos": "noun",
+          "page": 262,
+          "bboxPct": {
+            "x": 58.95,
+            "y": 34.91,
+            "w": 13.56,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "die Figur",
+          "art": "die",
+          "en": "statuette",
+          "pos": "noun",
+          "page": 262,
+          "bboxPct": {
+            "x": 75.54,
+            "y": 34.91,
+            "w": 6.99,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Führung",
+          "art": "die",
+          "en": "guided tour",
+          "pos": "noun",
+          "page": 262,
+          "bboxPct": {
+            "x": 55.11,
+            "y": 59.87,
+            "w": 10.54,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Andenken",
+          "art": "die",
+          "en": "souvenirs",
+          "pos": "noun",
+          "page": 262,
+          "bboxPct": {
+            "x": 76.65,
+            "y": 59.9,
+            "w": 12.09,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Touristenattraktion",
+          "art": "die",
+          "en": "tourist attraction",
+          "pos": "noun",
+          "page": 262,
+          "bboxPct": {
+            "x": 9.68,
+            "y": 62.84,
+            "w": 34.55,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "geöffnet",
+          "art": null,
+          "en": "open",
+          "pos": "other",
+          "page": 262,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 71.1,
+            "w": 7.25,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Film",
+          "art": "der",
+          "en": "ﬁlm",
+          "pos": "noun",
+          "page": 262,
+          "bboxPct": {
+            "x": 21.89,
+            "y": 71.1,
+            "w": 7.16,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Camcorder",
+          "art": "der",
+          "en": "camcorder",
+          "pos": "noun",
+          "page": 262,
+          "bboxPct": {
+            "x": 36.31,
+            "y": 71.1,
+            "w": 13.25,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "links",
+          "art": null,
+          "en": "left",
+          "pos": "other",
+          "page": 262,
+          "bboxPct": {
+            "x": 52.77,
+            "y": 71.1,
+            "w": 4.01,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "Wo ist…?",
+          "art": null,
+          "en": "Where is…?",
+          "pos": "phrase",
+          "page": 262,
+          "bboxPct": {
+            "x": 65.22,
+            "y": 71.1,
+            "w": 9.99,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "geschlossen",
+          "art": null,
+          "en": "closed",
+          "pos": "other",
+          "page": 262,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 76.73,
+            "w": 11.02,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Batterien",
+          "art": "die",
+          "en": "batteries",
+          "pos": "noun",
+          "page": 262,
+          "bboxPct": {
+            "x": 21.89,
+            "y": 76.73,
+            "w": 11.25,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Kamera",
+          "art": "die",
+          "en": "camera",
+          "pos": "noun",
+          "page": 262,
+          "bboxPct": {
+            "x": 36.31,
+            "y": 76.73,
+            "w": 10.05,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "rechts",
+          "art": null,
+          "en": "right",
+          "pos": "other",
+          "page": 262,
+          "bboxPct": {
+            "x": 52.77,
+            "y": 76.73,
+            "w": 5.46,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "Ich habe mich verlaufen.",
+          "art": null,
+          "en": "I’m lost.",
+          "pos": "phrase",
+          "page": 262,
+          "bboxPct": {
+            "x": 65.22,
+            "y": 76.73,
+            "w": 21.63,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Reiseführer",
+          "art": "der",
+          "en": "guidebook",
+          "pos": "noun",
+          "page": 262,
+          "bboxPct": {
+            "x": 21.89,
+            "y": 81.9,
+            "w": 10.03,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Eintrittsgeld",
+          "art": "das",
+          "en": "admission charge",
+          "pos": "noun",
+          "page": 262,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 82.36,
+            "w": 10.56,
+            "h": 7.2
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Richtungsangaben",
+          "art": "die",
+          "en": "directions",
+          "pos": "noun",
+          "page": 262,
+          "bboxPct": {
+            "x": 36.31,
+            "y": 82.36,
+            "w": 12.87,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "geradeaus",
+          "art": null,
+          "en": "straight ahead",
+          "pos": "other",
+          "page": 262,
+          "bboxPct": {
+            "x": 52.77,
+            "y": 82.36,
+            "w": 9.26,
+            "h": 5.33
+          }
+        },
+        {
+          "de": "Können Sie mir sagen, wie ich nach… komme?",
+          "art": null,
+          "en": "Can you tell me the way to….?",
+          "pos": "phrase",
+          "page": 262,
+          "bboxPct": {
+            "x": 65.22,
+            "y": 82.36,
+            "w": 25.21,
+            "h": 5.33
+          }
+        },
+        {
+          "de": "die berühmte Ruine",
+          "art": "die",
+          "en": "famous ruin",
+          "pos": "noun",
+          "page": 263,
+          "bboxPct": {
+            "x": 74.87,
+            "y": 8.99,
+            "w": 11.03,
+            "h": 5.18
+          },
+          "subtopic": "die Sehenswürdigkeiten"
+        },
+        {
+          "de": "das Gemälde",
+          "art": "das",
+          "en": "painting",
+          "pos": "noun",
+          "page": 263,
+          "bboxPct": {
+            "x": 7.68,
+            "y": 9.38,
+            "w": 7.13,
+            "h": 5.18
+          },
+          "subtopic": "die Sehenswürdigkeiten"
+        },
+        {
+          "de": "das Aussellungsstück",
+          "art": "das",
+          "en": "exhibit",
+          "pos": "noun",
+          "page": 263,
+          "bboxPct": {
+            "x": 24.01,
+            "y": 9.65,
+            "w": 10.06,
+            "h": 7.06
+          },
+          "subtopic": "die Sehenswürdigkeiten"
+        },
+        {
+          "de": "die Ausstellung",
+          "art": "die",
+          "en": "exhibition",
+          "pos": "noun",
+          "page": 263,
+          "bboxPct": {
+            "x": 52.32,
+            "y": 9.13,
+            "w": 9.26,
+            "h": 5.18
+          },
+          "subtopic": "die Sehenswürdigkeiten"
+        },
+        {
+          "de": "die Kunstgalerie",
+          "art": "die",
+          "en": "art gallery",
+          "pos": "noun",
+          "page": 263,
+          "bboxPct": {
+            "x": 10.23,
+            "y": 34.21,
+            "w": 14.24,
+            "h": 3.45
+          },
+          "subtopic": "die Sehenswürdigkeiten"
+        },
+        {
+          "de": "das Monument",
+          "art": "das",
+          "en": "monument",
+          "pos": "noun",
+          "page": 263,
+          "bboxPct": {
+            "x": 33.13,
+            "y": 34.21,
+            "w": 13.22,
+            "h": 3.45
+          },
+          "subtopic": "die Sehenswürdigkeiten"
+        },
+        {
+          "de": "das Museum",
+          "art": "das",
+          "en": "museum",
+          "pos": "noun",
+          "page": 263,
+          "bboxPct": {
+            "x": 56.29,
+            "y": 34.21,
+            "w": 11.35,
+            "h": 3.45
+          },
+          "subtopic": "die Sehenswürdigkeiten"
+        },
+        {
+          "de": "das historische Gebäude",
+          "art": "das",
+          "en": "historic building",
+          "pos": "noun",
+          "page": 263,
+          "bboxPct": {
+            "x": 77.64,
+            "y": 34.21,
+            "w": 13.92,
+            "h": 5.33
+          },
+          "subtopic": "die Sehenswürdigkeiten"
+        },
+        {
+          "de": "das Kasino",
+          "art": "das",
+          "en": "casino",
+          "pos": "noun",
+          "page": 263,
+          "bboxPct": {
+            "x": 12.41,
+            "y": 59.88,
+            "w": 9.8,
+            "h": 3.45
+          },
+          "subtopic": "die Sehenswürdigkeiten"
+        },
+        {
+          "de": "der Park",
+          "art": "der",
+          "en": "gardens",
+          "pos": "noun",
+          "page": 263,
+          "bboxPct": {
+            "x": 35.87,
+            "y": 59.88,
+            "w": 7.48,
+            "h": 3.45
+          },
+          "subtopic": "die Sehenswürdigkeiten"
+        },
+        {
+          "de": "der Nationalpark",
+          "art": "der",
+          "en": "national park",
+          "pos": "noun",
+          "page": 263,
+          "bboxPct": {
+            "x": 65.77,
+            "y": 59.88,
+            "w": 14.63,
+            "h": 3.45
+          },
+          "subtopic": "die Sehenswürdigkeiten"
+        },
+        {
+          "de": "die Zeiten",
+          "art": "die",
+          "en": "times",
+          "pos": "noun",
+          "page": 263,
+          "bboxPct": {
+            "x": 43.93,
+            "y": 69.22,
+            "w": 7.91,
+            "h": 3.3
+          },
+          "subtopic": "die Information"
+        },
+        {
+          "de": "der Grundriss",
+          "art": "der",
+          "en": "floor plan",
+          "pos": "noun",
+          "page": 263,
+          "bboxPct": {
+            "x": 11.3,
+            "y": 86.97,
+            "w": 12.02,
+            "h": 3.45
+          },
+          "subtopic": "die Information"
+        },
+        {
+          "de": "der Stadtplan",
+          "art": "der",
+          "en": "map",
+          "pos": "noun",
+          "page": 263,
+          "bboxPct": {
+            "x": 34.97,
+            "y": 86.97,
+            "w": 11.95,
+            "h": 3.45
+          },
+          "subtopic": "die Information"
+        },
+        {
+          "de": "der Fahrplan",
+          "art": "der",
+          "en": "schedule",
+          "pos": "noun",
+          "page": 263,
+          "bboxPct": {
+            "x": 56.51,
+            "y": 86.97,
+            "w": 11.18,
+            "h": 3.45
+          },
+          "subtopic": "die Information"
+        },
+        {
+          "de": "die Touristeninformation",
+          "art": "die",
+          "en": "tourist information",
+          "pos": "noun",
+          "page": 263,
+          "bboxPct": {
+            "x": 75.42,
+            "y": 86.97,
+            "w": 17.98,
+            "h": 5.33
+          },
+          "subtopic": "die Information"
+        }
+      ]
+    },
+    {
+      "slug": "outdoor-activities",
+      "deTitle": "die Aktivitäten im Freien",
+      "enTitle": "outdoor activities",
+      "pages": [
+        {
+          "pdfPage": 264,
+          "bookPage": 262,
+          "image": "research/visual-dict/pages/p264.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 265,
+          "bookPage": 263,
+          "image": "research/visual-dict/pages/p265.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "der Fußweg",
+          "art": "der",
+          "en": "footpath",
+          "pos": "noun",
+          "page": 264,
+          "bboxPct": {
+            "x": 6.28,
+            "y": 14.21,
+            "w": 9.44,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Sonnenuhr",
+          "art": "die",
+          "en": "sundial",
+          "pos": "noun",
+          "page": 264,
+          "bboxPct": {
+            "x": 21.52,
+            "y": 14.2,
+            "w": 11.57,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Café",
+          "art": "das",
+          "en": "café",
+          "pos": "noun",
+          "page": 264,
+          "bboxPct": {
+            "x": 67.04,
+            "y": 14.22,
+            "w": 7.12,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Park",
+          "art": "der",
+          "en": "park",
+          "pos": "noun",
+          "page": 264,
+          "bboxPct": {
+            "x": 6.16,
+            "y": 61.41,
+            "w": 12.69,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "das Gras",
+          "art": "das",
+          "en": "grass",
+          "pos": "noun",
+          "page": 264,
+          "bboxPct": {
+            "x": 51.37,
+            "y": 62.45,
+            "w": 7.18,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Bank",
+          "art": "die",
+          "en": "bench",
+          "pos": "noun",
+          "page": 264,
+          "bboxPct": {
+            "x": 62.2,
+            "y": 62.52,
+            "w": 7.02,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Gartenanlagen",
+          "art": "die",
+          "en": "formal gardens",
+          "pos": "noun",
+          "page": 264,
+          "bboxPct": {
+            "x": 77.39,
+            "y": 63.28,
+            "w": 14.6,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Berg-und-Talbahn",
+          "art": "die",
+          "en": "roller coaster",
+          "pos": "noun",
+          "page": 264,
+          "bboxPct": {
+            "x": 6.36,
+            "y": 65.46,
+            "w": 11.09,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Jahrmarkt",
+          "art": "der",
+          "en": "fairground",
+          "pos": "noun",
+          "page": 264,
+          "bboxPct": {
+            "x": 9.6,
+            "y": 88.4,
+            "w": 12.34,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Vergnügungspark",
+          "art": "der",
+          "en": "theme park",
+          "pos": "noun",
+          "page": 264,
+          "bboxPct": {
+            "x": 28.65,
+            "y": 88.4,
+            "w": 18.88,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Safaripark",
+          "art": "der",
+          "en": "safari park",
+          "pos": "noun",
+          "page": 264,
+          "bboxPct": {
+            "x": 54.16,
+            "y": 88.4,
+            "w": 12.45,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Zoo",
+          "art": "der",
+          "en": "zoo",
+          "pos": "noun",
+          "page": 264,
+          "bboxPct": {
+            "x": 79.24,
+            "y": 88.4,
+            "w": 6.92,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Radfahren",
+          "art": "das",
+          "en": "cycling",
+          "pos": "noun",
+          "page": 265,
+          "bboxPct": {
+            "x": 10.94,
+            "y": 25.65,
+            "w": 12.86,
+            "h": 3.45
+          },
+          "subtopic": "die Aktivitäten"
+        },
+        {
+          "de": "das Jogging",
+          "art": "das",
+          "en": "jogging",
+          "pos": "noun",
+          "page": 265,
+          "bboxPct": {
+            "x": 34.6,
+            "y": 25.65,
+            "w": 10.86,
+            "h": 3.45
+          },
+          "subtopic": "die Aktivitäten"
+        },
+        {
+          "de": "das Skateboardfahren",
+          "art": "das",
+          "en": "skateboarding",
+          "pos": "noun",
+          "page": 265,
+          "bboxPct": {
+            "x": 51.64,
+            "y": 25.65,
+            "w": 19.44,
+            "h": 3.45
+          },
+          "subtopic": "die Aktivitäten"
+        },
+        {
+          "de": "das Inlinerfahren",
+          "art": "das",
+          "en": "rollerblading",
+          "pos": "noun",
+          "page": 265,
+          "bboxPct": {
+            "x": 76.9,
+            "y": 25.65,
+            "w": 14.66,
+            "h": 3.45
+          },
+          "subtopic": "die Aktivitäten"
+        },
+        {
+          "de": "der Reitweg",
+          "art": "der",
+          "en": "bridle path",
+          "pos": "noun",
+          "page": 265,
+          "bboxPct": {
+            "x": 16.51,
+            "y": 31.18,
+            "w": 9.6,
+            "h": 3.3
+          },
+          "subtopic": "die Aktivitäten"
+        },
+        {
+          "de": "der Picknickkorb",
+          "art": "der",
+          "en": "hamper",
+          "pos": "noun",
+          "page": 265,
+          "bboxPct": {
+            "x": 86.6,
+            "y": 31.17,
+            "w": 7.24,
+            "h": 5.18
+          },
+          "subtopic": "die Aktivitäten"
+        },
+        {
+          "de": "das Vogelbeobachten",
+          "art": "das",
+          "en": "bird-watching",
+          "pos": "noun",
+          "page": 265,
+          "bboxPct": {
+            "x": 7.76,
+            "y": 47.04,
+            "w": 19.09,
+            "h": 3.45
+          },
+          "subtopic": "die Aktivitäten"
+        },
+        {
+          "de": "das Reiten",
+          "art": "das",
+          "en": "horseback riding",
+          "pos": "noun",
+          "page": 265,
+          "bboxPct": {
+            "x": 32.82,
+            "y": 47.04,
+            "w": 13.64,
+            "h": 3.45
+          },
+          "subtopic": "die Aktivitäten"
+        },
+        {
+          "de": "das Wandern",
+          "art": "das",
+          "en": "hiking",
+          "pos": "noun",
+          "page": 265,
+          "bboxPct": {
+            "x": 56.02,
+            "y": 47.04,
+            "w": 11.66,
+            "h": 3.45
+          },
+          "subtopic": "die Aktivitäten"
+        },
+        {
+          "de": "das Picknick",
+          "art": "das",
+          "en": "picnic",
+          "pos": "noun",
+          "page": 265,
+          "bboxPct": {
+            "x": 79.33,
+            "y": 47.04,
+            "w": 11.21,
+            "h": 3.45
+          },
+          "subtopic": "die Aktivitäten"
+        },
+        {
+          "de": "der Sandkasten",
+          "art": "der",
+          "en": "sandbox",
+          "pos": "noun",
+          "page": 265,
+          "bboxPct": {
+            "x": 10.66,
+            "y": 69.66,
+            "w": 13.85,
+            "h": 3.45
+          },
+          "subtopic": "der Spielplatz"
+        },
+        {
+          "de": "das Planschbecken",
+          "art": "das",
+          "en": "wading pool",
+          "pos": "noun",
+          "page": 265,
+          "bboxPct": {
+            "x": 31.06,
+            "y": 69.65,
+            "w": 17.23,
+            "h": 3.45
+          },
+          "subtopic": "der Spielplatz"
+        },
+        {
+          "de": "die Schaukel",
+          "art": "die",
+          "en": "swings",
+          "pos": "noun",
+          "page": 265,
+          "bboxPct": {
+            "x": 55.66,
+            "y": 69.65,
+            "w": 11.32,
+            "h": 3.45
+          },
+          "subtopic": "der Spielplatz"
+        },
+        {
+          "de": "die Rutsche",
+          "art": "die",
+          "en": "slide",
+          "pos": "noun",
+          "page": 265,
+          "bboxPct": {
+            "x": 46.98,
+            "y": 90.61,
+            "w": 10.51,
+            "h": 3.45
+          },
+          "subtopic": "der Spielplatz"
+        },
+        {
+          "de": "das Klettergerüst",
+          "art": "das",
+          "en": "climbing frame",
+          "pos": "noun",
+          "page": 265,
+          "bboxPct": {
+            "x": 75.04,
+            "y": 90.61,
+            "w": 15.15,
+            "h": 3.45
+          },
+          "subtopic": "der Spielplatz"
+        },
+        {
+          "de": "die Wippe",
+          "art": "die",
+          "en": "seesaw",
+          "pos": "noun",
+          "page": 265,
+          "bboxPct": {
+            "x": 10.51,
+            "y": 91.37,
+            "w": 16.66,
+            "h": 1.58
+          },
+          "subtopic": "der Spielplatz"
+        }
+      ]
+    },
+    {
+      "slug": "beach",
+      "deTitle": "der Strand",
+      "enTitle": "beach",
+      "pages": [
+        {
+          "pdfPage": 266,
+          "bookPage": 264,
+          "image": "research/visual-dict/pages/p266.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 267,
+          "bookPage": 265,
+          "image": "research/visual-dict/pages/p267.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "das Hotel",
+          "art": "das",
+          "en": "hotel",
+          "pos": "noun",
+          "page": 266,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 10.39,
+            "w": 4.2,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Sonnenschirm",
+          "art": "der",
+          "en": "beach umbrella",
+          "pos": "noun",
+          "page": 266,
+          "bboxPct": {
+            "x": 14.24,
+            "y": 11.22,
+            "w": 11.39,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "das Strandhäuschen",
+          "art": "das",
+          "en": "beach hut",
+          "pos": "noun",
+          "page": 266,
+          "bboxPct": {
+            "x": 29.33,
+            "y": 11.18,
+            "w": 12.99,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Sand",
+          "art": "der",
+          "en": "sand",
+          "pos": "noun",
+          "page": 266,
+          "bboxPct": {
+            "x": 47.77,
+            "y": 11.36,
+            "w": 7.24,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Welle",
+          "art": "die",
+          "en": "wave",
+          "pos": "noun",
+          "page": 266,
+          "bboxPct": {
+            "x": 61.22,
+            "y": 11.36,
+            "w": 7.28,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Meer",
+          "art": "das",
+          "en": "sea",
+          "pos": "noun",
+          "page": 266,
+          "bboxPct": {
+            "x": 84.84,
+            "y": 11.35,
+            "w": 7.47,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Strandtasche",
+          "art": "die",
+          "en": "beach bag",
+          "pos": "noun",
+          "page": 266,
+          "bboxPct": {
+            "x": 6.16,
+            "y": 78.27,
+            "w": 13.54,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Bikini",
+          "art": "der",
+          "en": "bikini",
+          "pos": "noun",
+          "page": 266,
+          "bboxPct": {
+            "x": 46.23,
+            "y": 78.21,
+            "w": 7.5,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "sonnenbaden",
+          "art": null,
+          "en": "sunbathe (v)",
+          "pos": "verb",
+          "page": 266,
+          "bboxPct": {
+            "x": 35.92,
+            "y": 92.58,
+            "w": 23.52,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "der Rettungsschwimmer",
+          "art": "der",
+          "en": "lifeguard",
+          "pos": "noun",
+          "page": 267,
+          "bboxPct": {
+            "x": 21.62,
+            "y": 6.14,
+            "w": 16.81,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Rettungsturm",
+          "art": "der",
+          "en": "lifeguard tower",
+          "pos": "noun",
+          "page": 267,
+          "bboxPct": {
+            "x": 9.3,
+            "y": 24.23,
+            "w": 15.47,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Windschutz",
+          "art": "der",
+          "en": "windbreak",
+          "pos": "noun",
+          "page": 267,
+          "bboxPct": {
+            "x": 32.75,
+            "y": 24.23,
+            "w": 13.78,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Promenade",
+          "art": "die",
+          "en": "boardwalk",
+          "pos": "noun",
+          "page": 267,
+          "bboxPct": {
+            "x": 55.28,
+            "y": 24.23,
+            "w": 13.36,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Liegestuhl",
+          "art": "der",
+          "en": "deck chair",
+          "pos": "noun",
+          "page": 267,
+          "bboxPct": {
+            "x": 77.97,
+            "y": 24.22,
+            "w": 12.52,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Sonnenbrille",
+          "art": "die",
+          "en": "sunglasses",
+          "pos": "noun",
+          "page": 267,
+          "bboxPct": {
+            "x": 10.24,
+            "y": 45.62,
+            "w": 14.2,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Sonnenhut",
+          "art": "der",
+          "en": "sun hat",
+          "pos": "noun",
+          "page": 267,
+          "bboxPct": {
+            "x": 33.09,
+            "y": 45.62,
+            "w": 12.97,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Sonnenmilch",
+          "art": "die",
+          "en": "suntan lotion",
+          "pos": "noun",
+          "page": 267,
+          "bboxPct": {
+            "x": 54.68,
+            "y": 45.62,
+            "w": 14.66,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Sonnenblock",
+          "art": "der",
+          "en": "sunblock",
+          "pos": "noun",
+          "page": 267,
+          "bboxPct": {
+            "x": 76.74,
+            "y": 45.62,
+            "w": 14.97,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Badeanzug",
+          "art": "der",
+          "en": "swimsuit",
+          "pos": "noun",
+          "page": 267,
+          "bboxPct": {
+            "x": 56.98,
+            "y": 55.24,
+            "w": 12.11,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Eimer",
+          "art": "der",
+          "en": "pail",
+          "pos": "noun",
+          "page": 267,
+          "bboxPct": {
+            "x": 86.08,
+            "y": 61.18,
+            "w": 7.69,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Schaufel",
+          "art": "die",
+          "en": "shovel",
+          "pos": "noun",
+          "page": 267,
+          "bboxPct": {
+            "x": 49.56,
+            "y": 62.63,
+            "w": 9.85,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Wasserball",
+          "art": "der",
+          "en": "beach ball",
+          "pos": "noun",
+          "page": 267,
+          "bboxPct": {
+            "x": 10.82,
+            "y": 67.01,
+            "w": 13.08,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Schwimmreifen",
+          "art": "der",
+          "en": "inflatable ring",
+          "pos": "noun",
+          "page": 267,
+          "bboxPct": {
+            "x": 31.13,
+            "y": 67.01,
+            "w": 16.98,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Sandburg",
+          "art": "die",
+          "en": "sandcastle",
+          "pos": "noun",
+          "page": 267,
+          "bboxPct": {
+            "x": 39.03,
+            "y": 74.96,
+            "w": 10.71,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Muschel",
+          "art": "die",
+          "en": "shell",
+          "pos": "noun",
+          "page": 267,
+          "bboxPct": {
+            "x": 33.25,
+            "y": 85.47,
+            "w": 9.66,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Strandtuch",
+          "art": "das",
+          "en": "beach towel",
+          "pos": "noun",
+          "page": 267,
+          "bboxPct": {
+            "x": 10.0,
+            "y": 88.4,
+            "w": 13.5,
+            "h": 3.45
+          }
+        }
+      ]
+    },
+    {
+      "slug": "camping",
+      "deTitle": "das Camping",
+      "enTitle": "camping",
+      "pages": [
+        {
+          "pdfPage": 268,
+          "bookPage": 266,
+          "image": "research/visual-dict/pages/p268.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 269,
+          "bookPage": 267,
+          "image": "research/visual-dict/pages/p269.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "die Toiletten",
+          "art": "die",
+          "en": "restrooms",
+          "pos": "noun",
+          "page": 268,
+          "bboxPct": {
+            "x": 20.61,
+            "y": 9.34,
+            "w": 9.66,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Mülleimer",
+          "art": "die",
+          "en": "waste disposal",
+          "pos": "noun",
+          "page": 268,
+          "bboxPct": {
+            "x": 40.96,
+            "y": 9.4,
+            "w": 11.03,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Duschen",
+          "art": "die",
+          "en": "shower block",
+          "pos": "noun",
+          "page": 268,
+          "bboxPct": {
+            "x": 56.8,
+            "y": 9.59,
+            "w": 9.95,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Stromanschluss",
+          "art": "der",
+          "en": "electric hookup",
+          "pos": "noun",
+          "page": 268,
+          "bboxPct": {
+            "x": 72.55,
+            "y": 9.7,
+            "w": 15.87,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Überdach",
+          "art": "das",
+          "en": "flysheet",
+          "pos": "noun",
+          "page": 268,
+          "bboxPct": {
+            "x": 10.81,
+            "y": 49.7,
+            "w": 11.19,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Hering",
+          "art": "der",
+          "en": "tent peg",
+          "pos": "noun",
+          "page": 268,
+          "bboxPct": {
+            "x": 30.1,
+            "y": 49.69,
+            "w": 8.36,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Zeltspannleine",
+          "art": "die",
+          "en": "guy rope",
+          "pos": "noun",
+          "page": 268,
+          "bboxPct": {
+            "x": 60.83,
+            "y": 49.67,
+            "w": 12.1,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Wohnwagen",
+          "art": "der",
+          "en": "camper",
+          "pos": "noun",
+          "page": 268,
+          "bboxPct": {
+            "x": 80.93,
+            "y": 49.68,
+            "w": 10.31,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Campingplatz",
+          "art": "der",
+          "en": "campground",
+          "pos": "noun",
+          "page": 268,
+          "bboxPct": {
+            "x": 40.55,
+            "y": 53.53,
+            "w": 15.65,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "zelten",
+          "art": null,
+          "en": "camp (v)",
+          "pos": "verb",
+          "page": 268,
+          "bboxPct": {
+            "x": 7.73,
+            "y": 62.53,
+            "w": 6.97,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Zeltplatz",
+          "art": "der",
+          "en": "site",
+          "pos": "noun",
+          "page": 268,
+          "bboxPct": {
+            "x": 35.33,
+            "y": 62.52,
+            "w": 11.07,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Picknickbank",
+          "art": "die",
+          "en": "picnic bench",
+          "pos": "noun",
+          "page": 268,
+          "bboxPct": {
+            "x": 53.61,
+            "y": 62.52,
+            "w": 15.01,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Holzkohle",
+          "art": "die",
+          "en": "charcoal",
+          "pos": "noun",
+          "page": 268,
+          "bboxPct": {
+            "x": 74.33,
+            "y": 62.52,
+            "w": 11.92,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "Zeltplätze frei",
+          "art": null,
+          "en": "sites available",
+          "pos": "other",
+          "page": 268,
+          "bboxPct": {
+            "x": 7.73,
+            "y": 68.15,
+            "w": 11.98,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Zeltstange",
+          "art": "die",
+          "en": "tent pole",
+          "pos": "noun",
+          "page": 268,
+          "bboxPct": {
+            "x": 35.33,
+            "y": 68.15,
+            "w": 12.55,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Hängematte",
+          "art": "die",
+          "en": "hammock",
+          "pos": "noun",
+          "page": 268,
+          "bboxPct": {
+            "x": 53.61,
+            "y": 68.15,
+            "w": 13.99,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Feueranzünder",
+          "art": "der",
+          "en": "ﬁrelighter",
+          "pos": "noun",
+          "page": 268,
+          "bboxPct": {
+            "x": 74.33,
+            "y": 68.14,
+            "w": 16.63,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "voll",
+          "art": null,
+          "en": "full",
+          "pos": "other",
+          "page": 268,
+          "bboxPct": {
+            "x": 7.73,
+            "y": 73.78,
+            "w": 3.03,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Faltbett",
+          "art": "das",
+          "en": "camp bed",
+          "pos": "noun",
+          "page": 268,
+          "bboxPct": {
+            "x": 35.33,
+            "y": 73.78,
+            "w": 10.54,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Wohnmobil",
+          "art": "das",
+          "en": "camper van",
+          "pos": "noun",
+          "page": 268,
+          "bboxPct": {
+            "x": 53.61,
+            "y": 73.78,
+            "w": 13.71,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "ein Feuer machen",
+          "art": null,
+          "en": "light a ﬁre (v)",
+          "pos": "verb",
+          "page": 268,
+          "bboxPct": {
+            "x": 74.33,
+            "y": 73.77,
+            "w": 15.54,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Campingplatzverwaltung",
+          "art": "die",
+          "en": "site manager’s ofﬁce",
+          "pos": "noun",
+          "page": 268,
+          "bboxPct": {
+            "x": 7.73,
+            "y": 79.41,
+            "w": 21.83,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "ein Zeltaufschlagen",
+          "art": null,
+          "en": "pitch a tent (v)",
+          "pos": "verb",
+          "page": 268,
+          "bboxPct": {
+            "x": 35.33,
+            "y": 79.41,
+            "w": 11.51,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Anhänger",
+          "art": "der",
+          "en": "trailer",
+          "pos": "noun",
+          "page": 268,
+          "bboxPct": {
+            "x": 53.61,
+            "y": 79.4,
+            "w": 11.92,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Lagerfeuer",
+          "art": "das",
+          "en": "campﬁre",
+          "pos": "noun",
+          "page": 268,
+          "bboxPct": {
+            "x": 74.33,
+            "y": 79.4,
+            "w": 13.26,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Zeltboden",
+          "art": "der",
+          "en": "groundsheet",
+          "pos": "noun",
+          "page": 269,
+          "bboxPct": {
+            "x": 69.94,
+            "y": 6.95,
+            "w": 11.22,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Gestänge",
+          "art": "das",
+          "en": "frame",
+          "pos": "noun",
+          "page": 269,
+          "bboxPct": {
+            "x": 15.53,
+            "y": 8.12,
+            "w": 7.64,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Rucksack",
+          "art": "der",
+          "en": "backpack",
+          "pos": "noun",
+          "page": 269,
+          "bboxPct": {
+            "x": 11.82,
+            "y": 18.34,
+            "w": 10.94,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Thermosflasche",
+          "art": "die",
+          "en": "vacuum flask",
+          "pos": "noun",
+          "page": 269,
+          "bboxPct": {
+            "x": 83.93,
+            "y": 17.98,
+            "w": 10.39,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "die Wasserflasche",
+          "art": "die",
+          "en": "water bottle",
+          "pos": "noun",
+          "page": 269,
+          "bboxPct": {
+            "x": 9.95,
+            "y": 28.35,
+            "w": 14.51,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Zelt",
+          "art": "das",
+          "en": "tent",
+          "pos": "noun",
+          "page": 269,
+          "bboxPct": {
+            "x": 50.9,
+            "y": 36.84,
+            "w": 7.13,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Moskitonetz",
+          "art": "das",
+          "en": "mosquito net",
+          "pos": "noun",
+          "page": 269,
+          "bboxPct": {
+            "x": 62.89,
+            "y": 42.56,
+            "w": 13.16,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Thermowäsche",
+          "art": "die",
+          "en": "thermals",
+          "pos": "noun",
+          "page": 269,
+          "bboxPct": {
+            "x": 56.79,
+            "y": 49.0,
+            "w": 15.11,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Insektenspray",
+          "art": "der",
+          "en": "insect repellent",
+          "pos": "noun",
+          "page": 269,
+          "bboxPct": {
+            "x": 8.22,
+            "y": 49.9,
+            "w": 15.79,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Taschenlampe",
+          "art": "die",
+          "en": "flashlight",
+          "pos": "noun",
+          "page": 269,
+          "bboxPct": {
+            "x": 36.21,
+            "y": 49.9,
+            "w": 15.91,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Wanderschuhe",
+          "art": "die",
+          "en": "walking boots",
+          "pos": "noun",
+          "page": 269,
+          "bboxPct": {
+            "x": 9.13,
+            "y": 68.43,
+            "w": 16.38,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Regenhaut",
+          "art": "die",
+          "en": "rain gear",
+          "pos": "noun",
+          "page": 269,
+          "bboxPct": {
+            "x": 33.98,
+            "y": 68.43,
+            "w": 12.8,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Schlafsack",
+          "art": "der",
+          "en": "sleeping bag",
+          "pos": "noun",
+          "page": 269,
+          "bboxPct": {
+            "x": 66.72,
+            "y": 68.43,
+            "w": 13.08,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Schlafmatte",
+          "art": "die",
+          "en": "sleeping mat",
+          "pos": "noun",
+          "page": 269,
+          "bboxPct": {
+            "x": 70.58,
+            "y": 75.62,
+            "w": 12.46,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Gasbrenner",
+          "art": "der",
+          "en": "camping stove",
+          "pos": "noun",
+          "page": 269,
+          "bboxPct": {
+            "x": 10.49,
+            "y": 89.83,
+            "w": 13.71,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Grill",
+          "art": "der",
+          "en": "barbecue grill",
+          "pos": "noun",
+          "page": 269,
+          "bboxPct": {
+            "x": 34.11,
+            "y": 89.83,
+            "w": 11.03,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Luftmatratze",
+          "art": "die",
+          "en": "air mattress",
+          "pos": "noun",
+          "page": 269,
+          "bboxPct": {
+            "x": 60.3,
+            "y": 91.34,
+            "w": 25.54,
+            "h": 1.58
+          }
+        }
+      ]
+    },
+    {
+      "slug": "home-entertainment",
+      "deTitle": "die Privatunterhaltung",
+      "enTitle": "home entertainment",
+      "pages": [
+        {
+          "pdfPage": 270,
+          "bookPage": 268,
+          "image": "research/visual-dict/pages/p270.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 271,
+          "bookPage": 269,
+          "image": "research/visual-dict/pages/p271.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "die DVD-Platte",
+          "art": "die",
+          "en": "DVD",
+          "pos": "noun",
+          "page": 270,
+          "bboxPct": {
+            "x": 68.2,
+            "y": 12.84,
+            "w": 11.76,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der DVD-Spieler",
+          "art": "der",
+          "en": "DVD player",
+          "pos": "noun",
+          "page": 270,
+          "bboxPct": {
+            "x": 71.04,
+            "y": 27.51,
+            "w": 14.2,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Digitalradio",
+          "art": "das",
+          "en": "digital radio",
+          "pos": "noun",
+          "page": 270,
+          "bboxPct": {
+            "x": 21.34,
+            "y": 33.07,
+            "w": 13.82,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der iPod®",
+          "art": "der",
+          "en": "iPod",
+          "pos": "noun",
+          "page": 270,
+          "bboxPct": {
+            "x": 45.71,
+            "y": 33.06,
+            "w": 8.36,
+            "h": 3.47
+          }
+        },
+        {
+          "de": "der Plattenspieler",
+          "art": "der",
+          "en": "record player",
+          "pos": "noun",
+          "page": 270,
+          "bboxPct": {
+            "x": 61.6,
+            "y": 34.83,
+            "w": 14.03,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der CD-Spieler",
+          "art": "der",
+          "en": "CD player",
+          "pos": "noun",
+          "page": 270,
+          "bboxPct": {
+            "x": 6.24,
+            "y": 44.02,
+            "w": 11.79,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Box",
+          "art": "die",
+          "en": "speaker",
+          "pos": "noun",
+          "page": 270,
+          "bboxPct": {
+            "x": 86.21,
+            "y": 49.13,
+            "w": 6.1,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Radio",
+          "art": "das",
+          "en": "radio",
+          "pos": "noun",
+          "page": 270,
+          "bboxPct": {
+            "x": 6.16,
+            "y": 54.06,
+            "w": 8.07,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Verstärker",
+          "art": "der",
+          "en": "amplifier",
+          "pos": "noun",
+          "page": 270,
+          "bboxPct": {
+            "x": 6.11,
+            "y": 64.02,
+            "w": 11.16,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Ständer",
+          "art": "der",
+          "en": "speaker stand",
+          "pos": "noun",
+          "page": 270,
+          "bboxPct": {
+            "x": 81.75,
+            "y": 75.02,
+            "w": 10.55,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Kopfhörer",
+          "art": "die",
+          "en": "headphones",
+          "pos": "noun",
+          "page": 270,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 75.44,
+            "w": 10.87,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Rack",
+          "art": "das",
+          "en": "stand",
+          "pos": "noun",
+          "page": 270,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 83.36,
+            "w": 7.47,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Hi-Fi-Anlage",
+          "art": "die",
+          "en": "stereo system",
+          "pos": "noun",
+          "page": 270,
+          "bboxPct": {
+            "x": 37.31,
+            "y": 90.46,
+            "w": 14.21,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Bildschirm",
+          "art": "der",
+          "en": "screen",
+          "pos": "noun",
+          "page": 271,
+          "bboxPct": {
+            "x": 41.94,
+            "y": 7.79,
+            "w": 8.44,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "die Okularmuschel",
+          "art": "die",
+          "en": "eyecup",
+          "pos": "noun",
+          "page": 271,
+          "bboxPct": {
+            "x": 65.94,
+            "y": 8.69,
+            "w": 12.35,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "die Digitale Box",
+          "art": "die",
+          "en": "DTV converter box",
+          "pos": "noun",
+          "page": 271,
+          "bboxPct": {
+            "x": 15.16,
+            "y": 27.51,
+            "w": 15.38,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Camcorder",
+          "art": "der",
+          "en": "camcorder",
+          "pos": "noun",
+          "page": 271,
+          "bboxPct": {
+            "x": 48.01,
+            "y": 27.86,
+            "w": 13.25,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Satellitenschüssel",
+          "art": "die",
+          "en": "satellite dish",
+          "pos": "noun",
+          "page": 271,
+          "bboxPct": {
+            "x": 72.35,
+            "y": 27.73,
+            "w": 19.09,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Flachbildfernseher",
+          "art": "der",
+          "en": "flatscreen TV",
+          "pos": "noun",
+          "page": 271,
+          "bboxPct": {
+            "x": 8.42,
+            "y": 33.98,
+            "w": 17.91,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Pult",
+          "art": "das",
+          "en": "console",
+          "pos": "noun",
+          "page": 271,
+          "bboxPct": {
+            "x": 37.84,
+            "y": 33.98,
+            "w": 6.54,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Vorlauf",
+          "art": "der",
+          "en": "fast-forward",
+          "pos": "noun",
+          "page": 271,
+          "bboxPct": {
+            "x": 54.76,
+            "y": 33.99,
+            "w": 8.91,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Pause",
+          "art": "die",
+          "en": "pause",
+          "pos": "noun",
+          "page": 271,
+          "bboxPct": {
+            "x": 68.39,
+            "y": 33.98,
+            "w": 7.88,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Aufnahme",
+          "art": "die",
+          "en": "record",
+          "pos": "noun",
+          "page": 271,
+          "bboxPct": {
+            "x": 82.85,
+            "y": 34.01,
+            "w": 11.0,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Lautstärke",
+          "art": "die",
+          "en": "volume",
+          "pos": "noun",
+          "page": 271,
+          "bboxPct": {
+            "x": 51.32,
+            "y": 46.69,
+            "w": 11.35,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Rücklauf",
+          "art": "der",
+          "en": "rewind",
+          "pos": "noun",
+          "page": 271,
+          "bboxPct": {
+            "x": 54.22,
+            "y": 54.06,
+            "w": 10.11,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Stop",
+          "art": "der",
+          "en": "stop",
+          "pos": "noun",
+          "page": 271,
+          "bboxPct": {
+            "x": 86.39,
+            "y": 55.25,
+            "w": 6.89,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Steuerhebel",
+          "art": "der",
+          "en": "controller",
+          "pos": "noun",
+          "page": 271,
+          "bboxPct": {
+            "x": 8.03,
+            "y": 56.43,
+            "w": 12.68,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Abspielen",
+          "art": "das",
+          "en": "play",
+          "pos": "noun",
+          "page": 271,
+          "bboxPct": {
+            "x": 60.95,
+            "y": 57.84,
+            "w": 11.29,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Fernbedienung",
+          "art": "die",
+          "en": "remote control",
+          "pos": "noun",
+          "page": 271,
+          "bboxPct": {
+            "x": 69.29,
+            "y": 61.93,
+            "w": 16.53,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Videospiel",
+          "art": "das",
+          "en": "video game",
+          "pos": "noun",
+          "page": 271,
+          "bboxPct": {
+            "x": 18.31,
+            "y": 64.05,
+            "w": 24.02,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "die CD-Platte",
+          "art": "die",
+          "en": "CD",
+          "pos": "noun",
+          "page": 271,
+          "bboxPct": {
+            "x": 9.23,
+            "y": 70.6,
+            "w": 11.84,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Werbung",
+          "art": "die",
+          "en": "advertisement",
+          "pos": "noun",
+          "page": 271,
+          "bboxPct": {
+            "x": 26.85,
+            "y": 70.58,
+            "w": 11.51,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Kabelfernsehen",
+          "art": "das",
+          "en": "cable television",
+          "pos": "noun",
+          "page": 271,
+          "bboxPct": {
+            "x": 41.26,
+            "y": 70.58,
+            "w": 17.55,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "digital",
+          "art": null,
+          "en": "digital",
+          "pos": "other",
+          "page": 271,
+          "bboxPct": {
+            "x": 60.62,
+            "y": 70.56,
+            "w": 5.35,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "stereo",
+          "art": null,
+          "en": "stereo",
+          "pos": "other",
+          "page": 271,
+          "bboxPct": {
+            "x": 77.84,
+            "y": 70.57,
+            "w": 5.49,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Kassette",
+          "art": "die",
+          "en": "cassette tape",
+          "pos": "noun",
+          "page": 271,
+          "bboxPct": {
+            "x": 9.23,
+            "y": 76.23,
+            "w": 11.05,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Pay-Kanal",
+          "art": "der",
+          "en": "pay-per-view channel",
+          "pos": "noun",
+          "page": 271,
+          "bboxPct": {
+            "x": 26.85,
+            "y": 76.21,
+            "w": 12.48,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Programm",
+          "art": "das",
+          "en": "program",
+          "pos": "noun",
+          "page": 271,
+          "bboxPct": {
+            "x": 41.26,
+            "y": 76.2,
+            "w": 12.97,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "fernsehen",
+          "art": null,
+          "en": "watch television (v)",
+          "pos": "verb",
+          "page": 271,
+          "bboxPct": {
+            "x": 60.62,
+            "y": 76.19,
+            "w": 15.28,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Radioeinstellen",
+          "art": "das",
+          "en": "tune the radio (v)",
+          "pos": "verb",
+          "page": 271,
+          "bboxPct": {
+            "x": 77.84,
+            "y": 76.2,
+            "w": 13.29,
+            "h": 5.33
+          }
+        },
+        {
+          "de": "der Kassettenrekorder",
+          "art": "der",
+          "en": "cassette player",
+          "pos": "noun",
+          "page": 271,
+          "bboxPct": {
+            "x": 9.23,
+            "y": 81.85,
+            "w": 15.7,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "den Kanalwechseln",
+          "art": null,
+          "en": "change channels (v)",
+          "pos": "verb",
+          "page": 271,
+          "bboxPct": {
+            "x": 41.26,
+            "y": 81.83,
+            "w": 16.2,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "den Fernsehereinschalten",
+          "art": null,
+          "en": "turn on the television (v)",
+          "pos": "verb",
+          "page": 271,
+          "bboxPct": {
+            "x": 60.62,
+            "y": 81.81,
+            "w": 13.25,
+            "h": 7.2
+          }
+        },
+        {
+          "de": "das Streaming",
+          "art": "das",
+          "en": "streaming",
+          "pos": "noun",
+          "page": 271,
+          "bboxPct": {
+            "x": 26.85,
+            "y": 83.71,
+            "w": 12.69,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "den Fernseherabschalten",
+          "art": null,
+          "en": "turn off the television (v)",
+          "pos": "verb",
+          "page": 271,
+          "bboxPct": {
+            "x": 77.84,
+            "y": 83.7,
+            "w": 13.25,
+            "h": 7.2
+          }
+        },
+        {
+          "de": "der Spielfilm",
+          "art": "der",
+          "en": "feature ﬁlm",
+          "pos": "noun",
+          "page": 271,
+          "bboxPct": {
+            "x": 9.23,
+            "y": 89.36,
+            "w": 11.0,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "WLAN",
+          "art": null,
+          "en": "wiﬁ",
+          "pos": "noun",
+          "page": 271,
+          "bboxPct": {
+            "x": 26.85,
+            "y": 89.34,
+            "w": 5.52,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "hochauflösend",
+          "art": null,
+          "en": "high-deﬁnition",
+          "pos": "other",
+          "page": 271,
+          "bboxPct": {
+            "x": 41.26,
+            "y": 89.34,
+            "w": 12.99,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        }
+      ]
+    },
+    {
+      "slug": "photography",
+      "deTitle": "die Fotografie",
+      "enTitle": "photography",
+      "pages": [
+        {
+          "pdfPage": 272,
+          "bookPage": 270,
+          "image": "research/visual-dict/pages/p272.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 273,
+          "bookPage": 271,
+          "image": "research/visual-dict/pages/p273.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "der Auslöser",
+          "art": "der",
+          "en": "shutter release",
+          "pos": "noun",
+          "page": 272,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 16.07,
+            "w": 10.87,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Blendenregler",
+          "art": "der",
+          "en": "aperture dial",
+          "pos": "noun",
+          "page": 272,
+          "bboxPct": {
+            "x": 6.22,
+            "y": 21.66,
+            "w": 14.22,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Filter",
+          "art": "der",
+          "en": "filter",
+          "pos": "noun",
+          "page": 272,
+          "bboxPct": {
+            "x": 78.76,
+            "y": 22.04,
+            "w": 7.87,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Schutzkappe",
+          "art": "die",
+          "en": "lens cap",
+          "pos": "noun",
+          "page": 272,
+          "bboxPct": {
+            "x": 75.31,
+            "y": 33.9,
+            "w": 14.77,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Linse",
+          "art": "die",
+          "en": "lens",
+          "pos": "noun",
+          "page": 272,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 40.71,
+            "w": 7.18,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Spiegelreflexkamera",
+          "art": "die",
+          "en": "SLR camera",
+          "pos": "noun",
+          "page": 272,
+          "bboxPct": {
+            "x": 32.79,
+            "y": 47.71,
+            "w": 32.91,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "der Elektronenblitz",
+          "art": "der",
+          "en": "flash gun",
+          "pos": "noun",
+          "page": 272,
+          "bboxPct": {
+            "x": 7.53,
+            "y": 67.01,
+            "w": 16.49,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Belichtungsmesser",
+          "art": "der",
+          "en": "light meter",
+          "pos": "noun",
+          "page": 272,
+          "bboxPct": {
+            "x": 27.19,
+            "y": 67.01,
+            "w": 20.26,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Zoom",
+          "art": "das",
+          "en": "zoom lens",
+          "pos": "noun",
+          "page": 272,
+          "bboxPct": {
+            "x": 55.94,
+            "y": 67.01,
+            "w": 8.89,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Stativ",
+          "art": "das",
+          "en": "tripod",
+          "pos": "noun",
+          "page": 272,
+          "bboxPct": {
+            "x": 75.29,
+            "y": 67.01,
+            "w": 8.78,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Blitz",
+          "art": "der",
+          "en": "flash",
+          "pos": "noun",
+          "page": 272,
+          "bboxPct": {
+            "x": 47.54,
+            "y": 77.16,
+            "w": 6.62,
+            "h": 3.32
+          },
+          "subtopic": "die Fotoapparattypen"
+        },
+        {
+          "de": "die Polaroidkamera",
+          "art": "die",
+          "en": "polaroid camera",
+          "pos": "noun",
+          "page": 272,
+          "bboxPct": {
+            "x": 7.27,
+            "y": 88.4,
+            "w": 17.06,
+            "h": 3.45
+          },
+          "subtopic": "die Fotoapparattypen"
+        },
+        {
+          "de": "die Kamera für APS-Film",
+          "art": "die",
+          "en": "APS camera",
+          "pos": "noun",
+          "page": 272,
+          "bboxPct": {
+            "x": 27.14,
+            "y": 88.4,
+            "w": 21.77,
+            "h": 3.45
+          },
+          "subtopic": "die Fotoapparattypen"
+        },
+        {
+          "de": "das Kamera-Handy",
+          "art": "das",
+          "en": "camera phone",
+          "pos": "noun",
+          "page": 272,
+          "bboxPct": {
+            "x": 52.13,
+            "y": 88.4,
+            "w": 16.98,
+            "h": 3.45
+          },
+          "subtopic": "die Fotoapparattypen"
+        },
+        {
+          "de": "die Einwegkamera",
+          "art": "die",
+          "en": "disposable camera",
+          "pos": "noun",
+          "page": 272,
+          "bboxPct": {
+            "x": 74.74,
+            "y": 88.4,
+            "w": 16.18,
+            "h": 3.45
+          },
+          "subtopic": "die Fotoapparattypen"
+        },
+        {
+          "de": "die Filmspule",
+          "art": "die",
+          "en": "film roll",
+          "pos": "noun",
+          "page": 273,
+          "bboxPct": {
+            "x": 20.8,
+            "y": 11.26,
+            "w": 8.12,
+            "h": 5.18
+          },
+          "subtopic": "fotografieren"
+        },
+        {
+          "de": "der Film",
+          "art": "der",
+          "en": "film",
+          "pos": "noun",
+          "page": 273,
+          "bboxPct": {
+            "x": 11.32,
+            "y": 22.8,
+            "w": 7.16,
+            "h": 3.45
+          },
+          "subtopic": "fotografieren"
+        },
+        {
+          "de": "einstellen",
+          "art": null,
+          "en": "focus (v)",
+          "pos": "verb",
+          "page": 273,
+          "bboxPct": {
+            "x": 35.45,
+            "y": 22.8,
+            "w": 8.34,
+            "h": 3.45
+          },
+          "subtopic": "fotografieren"
+        },
+        {
+          "de": "entwickeln",
+          "art": null,
+          "en": "develop (v)",
+          "pos": "verb",
+          "page": 273,
+          "bboxPct": {
+            "x": 57.25,
+            "y": 22.8,
+            "w": 9.4,
+            "h": 3.45
+          },
+          "subtopic": "fotografieren"
+        },
+        {
+          "de": "das Negativ",
+          "art": "das",
+          "en": "negative",
+          "pos": "noun",
+          "page": 273,
+          "bboxPct": {
+            "x": 78.99,
+            "y": 22.8,
+            "w": 10.47,
+            "h": 3.45
+          },
+          "subtopic": "fotografieren"
+        },
+        {
+          "de": "quer",
+          "art": null,
+          "en": "landscape",
+          "pos": "other",
+          "page": 273,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 28.34,
+            "w": 7.61,
+            "h": 3.3
+          },
+          "subtopic": "fotografieren"
+        },
+        {
+          "de": "hoch",
+          "art": null,
+          "en": "portrait",
+          "pos": "other",
+          "page": 273,
+          "bboxPct": {
+            "x": 30.0,
+            "y": 28.36,
+            "w": 5.25,
+            "h": 3.3
+          },
+          "subtopic": "fotografieren"
+        },
+        {
+          "de": "das Fotoalbum",
+          "art": "das",
+          "en": "photo album",
+          "pos": "noun",
+          "page": 273,
+          "bboxPct": {
+            "x": 58.45,
+            "y": 44.19,
+            "w": 13.22,
+            "h": 3.45
+          },
+          "subtopic": "fotografieren"
+        },
+        {
+          "de": "der Fotorahmen",
+          "art": "der",
+          "en": "picture frame",
+          "pos": "noun",
+          "page": 273,
+          "bboxPct": {
+            "x": 79.57,
+            "y": 44.19,
+            "w": 14.1,
+            "h": 3.45
+          },
+          "subtopic": "fotografieren"
+        },
+        {
+          "de": "das Foto",
+          "art": "das",
+          "en": "photograph",
+          "pos": "noun",
+          "page": 273,
+          "bboxPct": {
+            "x": 19.02,
+            "y": 47.14,
+            "w": 18.92,
+            "h": 1.58
+          },
+          "subtopic": "fotografieren"
+        },
+        {
+          "de": "der Bildsucher",
+          "art": "der",
+          "en": "viewﬁnder",
+          "pos": "noun",
+          "page": 273,
+          "bboxPct": {
+            "x": 53.16,
+            "y": 54.01,
+            "w": 12.83,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Abzug",
+          "art": "der",
+          "en": "print",
+          "pos": "noun",
+          "page": 273,
+          "bboxPct": {
+            "x": 77.26,
+            "y": 54.01,
+            "w": 9.06,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Kameratasche",
+          "art": "die",
+          "en": "camera case",
+          "pos": "noun",
+          "page": 273,
+          "bboxPct": {
+            "x": 53.16,
+            "y": 59.63,
+            "w": 15.93,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "matt",
+          "art": null,
+          "en": "mat",
+          "pos": "other",
+          "page": 273,
+          "bboxPct": {
+            "x": 77.26,
+            "y": 59.64,
+            "w": 3.98,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Belichtung",
+          "art": "die",
+          "en": "exposure",
+          "pos": "noun",
+          "page": 273,
+          "bboxPct": {
+            "x": 53.16,
+            "y": 65.26,
+            "w": 12.66,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "hochglanz",
+          "art": null,
+          "en": "gloss",
+          "pos": "other",
+          "page": 273,
+          "bboxPct": {
+            "x": 77.26,
+            "y": 65.26,
+            "w": 9.05,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "unterbelichtet",
+          "art": null,
+          "en": "underexposed",
+          "pos": "other",
+          "page": 273,
+          "bboxPct": {
+            "x": 11.76,
+            "y": 71.28,
+            "w": 12.15,
+            "h": 3.45
+          },
+          "subtopic": "die Probleme"
+        },
+        {
+          "de": "überbelichtet",
+          "art": null,
+          "en": "overexposed",
+          "pos": "other",
+          "page": 273,
+          "bboxPct": {
+            "x": 34.21,
+            "y": 71.28,
+            "w": 11.58,
+            "h": 3.45
+          },
+          "subtopic": "die Probleme"
+        },
+        {
+          "de": "die Dunkelkammer",
+          "art": "die",
+          "en": "darkroom",
+          "pos": "noun",
+          "page": 273,
+          "bboxPct": {
+            "x": 53.16,
+            "y": 70.89,
+            "w": 16.45,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Vergrößerung",
+          "art": "die",
+          "en": "enlargement",
+          "pos": "noun",
+          "page": 273,
+          "bboxPct": {
+            "x": 77.26,
+            "y": 70.89,
+            "w": 15.05,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "Könnten Sie diesen Film entwickeln lassen?",
+          "art": null,
+          "en": "I’d like this ﬁlm processed",
+          "pos": "phrase",
+          "page": 273,
+          "bboxPct": {
+            "x": 53.18,
+            "y": 76.45,
+            "w": 38.63,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "unscharf",
+          "art": null,
+          "en": "out of focus",
+          "pos": "other",
+          "page": 273,
+          "bboxPct": {
+            "x": 12.42,
+            "y": 89.82,
+            "w": 9.82,
+            "h": 3.45
+          },
+          "subtopic": "die Probleme"
+        },
+        {
+          "de": "die Rotfärbung der Augen",
+          "art": "die",
+          "en": "red eye",
+          "pos": "noun",
+          "page": 273,
+          "bboxPct": {
+            "x": 28.13,
+            "y": 89.82,
+            "w": 22.82,
+            "h": 3.45
+          },
+          "subtopic": "die Probleme"
+        }
+      ]
+    },
+    {
+      "slug": "games",
+      "deTitle": "die Spiele",
+      "enTitle": "games",
+      "pages": [
+        {
+          "pdfPage": 274,
+          "bookPage": 272,
+          "image": "research/visual-dict/pages/p274.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 275,
+          "bookPage": 273,
+          "image": "research/visual-dict/pages/p275.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "die Dame",
+          "art": "die",
+          "en": "queen",
+          "pos": "noun",
+          "page": 274,
+          "bboxPct": {
+            "x": 64.71,
+            "y": 11.33,
+            "w": 7.59,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der König",
+          "art": "der",
+          "en": "king",
+          "pos": "noun",
+          "page": 274,
+          "bboxPct": {
+            "x": 78.58,
+            "y": 11.36,
+            "w": 7.75,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Schachbrett",
+          "art": "das",
+          "en": "chessboard",
+          "pos": "noun",
+          "page": 274,
+          "bboxPct": {
+            "x": 6.28,
+            "y": 12.59,
+            "w": 13.1,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "schwarz",
+          "art": null,
+          "en": "black",
+          "pos": "other",
+          "page": 274,
+          "bboxPct": {
+            "x": 25.88,
+            "y": 12.41,
+            "w": 6.59,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "weiß",
+          "art": null,
+          "en": "white",
+          "pos": "other",
+          "page": 274,
+          "bboxPct": {
+            "x": 40.2,
+            "y": 12.5,
+            "w": 3.91,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Läufer",
+          "art": "der",
+          "en": "bishop",
+          "pos": "noun",
+          "page": 274,
+          "bboxPct": {
+            "x": 80.31,
+            "y": 23.46,
+            "w": 8.17,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Bauer",
+          "art": "der",
+          "en": "pawn",
+          "pos": "noun",
+          "page": 274,
+          "bboxPct": {
+            "x": 11.3,
+            "y": 29.17,
+            "w": 7.85,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Turm",
+          "art": "der",
+          "en": "rook",
+          "pos": "noun",
+          "page": 274,
+          "bboxPct": {
+            "x": 83.57,
+            "y": 35.56,
+            "w": 7.08,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Springer",
+          "art": "der",
+          "en": "knight",
+          "pos": "noun",
+          "page": 274,
+          "bboxPct": {
+            "x": 13.24,
+            "y": 38.15,
+            "w": 9.88,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Schach",
+          "art": "das",
+          "en": "chess",
+          "pos": "noun",
+          "page": 274,
+          "bboxPct": {
+            "x": 54.4,
+            "y": 43.56,
+            "w": 10.37,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Feld",
+          "art": "das",
+          "en": "square",
+          "pos": "noun",
+          "page": 274,
+          "bboxPct": {
+            "x": 6.24,
+            "y": 44.17,
+            "w": 6.86,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Stein",
+          "art": "der",
+          "en": "tile",
+          "pos": "noun",
+          "page": 274,
+          "bboxPct": {
+            "x": 81.52,
+            "y": 47.19,
+            "w": 7.18,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Stein",
+          "art": "der",
+          "en": "piece",
+          "pos": "noun",
+          "page": 274,
+          "bboxPct": {
+            "x": 44.05,
+            "y": 53.34,
+            "w": 7.18,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Damespiel",
+          "art": "das",
+          "en": "checkers",
+          "pos": "noun",
+          "page": 274,
+          "bboxPct": {
+            "x": 20.39,
+            "y": 65.58,
+            "w": 13.04,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Scrabble",
+          "art": "das",
+          "en": "Scrabble",
+          "pos": "noun",
+          "page": 274,
+          "bboxPct": {
+            "x": 65.72,
+            "y": 65.58,
+            "w": 11.63,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Spielmarke",
+          "art": "die",
+          "en": "counter",
+          "pos": "noun",
+          "page": 274,
+          "bboxPct": {
+            "x": 63.49,
+            "y": 70.51,
+            "w": 11.83,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Monopoly",
+          "art": "das",
+          "en": "Monopoly",
+          "pos": "noun",
+          "page": 274,
+          "bboxPct": {
+            "x": 84.42,
+            "y": 70.47,
+            "w": 8.41,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Würfel",
+          "art": "der",
+          "en": "dice",
+          "pos": "noun",
+          "page": 274,
+          "bboxPct": {
+            "x": 42.49,
+            "y": 72.88,
+            "w": 8.24,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Backgammon",
+          "art": "das",
+          "en": "backgammon",
+          "pos": "noun",
+          "page": 274,
+          "bboxPct": {
+            "x": 8.28,
+            "y": 91.25,
+            "w": 28.84,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "die Brettspiele",
+          "art": "die",
+          "en": "board games",
+          "pos": "noun",
+          "page": 274,
+          "bboxPct": {
+            "x": 57.81,
+            "y": 91.26,
+            "w": 25.2,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "die Dartscheibe",
+          "art": "die",
+          "en": "dartboard",
+          "pos": "noun",
+          "page": 275,
+          "bboxPct": {
+            "x": 71.53,
+            "y": 6.42,
+            "w": 9.58,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "das Bull’s Eye",
+          "art": "das",
+          "en": "bullseye",
+          "pos": "noun",
+          "page": 275,
+          "bboxPct": {
+            "x": 66.26,
+            "y": 15.17,
+            "w": 11.15,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Briefmarkensammeln",
+          "art": "das",
+          "en": "stamp collecting",
+          "pos": "noun",
+          "page": 275,
+          "bboxPct": {
+            "x": 7.44,
+            "y": 24.23,
+            "w": 21.6,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Puzzle",
+          "art": "das",
+          "en": "jigsaw puzzle",
+          "pos": "noun",
+          "page": 275,
+          "bboxPct": {
+            "x": 35.23,
+            "y": 24.23,
+            "w": 10.86,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Domino",
+          "art": "das",
+          "en": "dominoes",
+          "pos": "noun",
+          "page": 275,
+          "bboxPct": {
+            "x": 57.67,
+            "y": 24.23,
+            "w": 10.61,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Darts",
+          "art": "das",
+          "en": "darts",
+          "pos": "noun",
+          "page": 275,
+          "bboxPct": {
+            "x": 81.37,
+            "y": 24.23,
+            "w": 8.5,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Karo",
+          "art": "das",
+          "en": "diamond",
+          "pos": "noun",
+          "page": 275,
+          "bboxPct": {
+            "x": 65.4,
+            "y": 29.93,
+            "w": 7.15,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Joker",
+          "art": "der",
+          "en": "joker",
+          "pos": "noun",
+          "page": 275,
+          "bboxPct": {
+            "x": 11.57,
+            "y": 30.72,
+            "w": 7.56,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Bube",
+          "art": "der",
+          "en": "jack",
+          "pos": "noun",
+          "page": 275,
+          "bboxPct": {
+            "x": 8.66,
+            "y": 36.07,
+            "w": 7.34,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Pik",
+          "art": "das",
+          "en": "spade",
+          "pos": "noun",
+          "page": 275,
+          "bboxPct": {
+            "x": 65.6,
+            "y": 37.46,
+            "w": 5.91,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Dame",
+          "art": "die",
+          "en": "queen",
+          "pos": "noun",
+          "page": 275,
+          "bboxPct": {
+            "x": 7.74,
+            "y": 42.84,
+            "w": 7.59,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "mischen",
+          "art": null,
+          "en": "shuffle (v)",
+          "pos": "verb",
+          "page": 275,
+          "bboxPct": {
+            "x": 77.22,
+            "y": 42.93,
+            "w": 16.59,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "das Herz",
+          "art": "das",
+          "en": "heart",
+          "pos": "noun",
+          "page": 275,
+          "bboxPct": {
+            "x": 64.42,
+            "y": 46.64,
+            "w": 7.08,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der König",
+          "art": "der",
+          "en": "king",
+          "pos": "noun",
+          "page": 275,
+          "bboxPct": {
+            "x": 7.71,
+            "y": 51.09,
+            "w": 7.75,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Ass",
+          "art": "das",
+          "en": "ace",
+          "pos": "noun",
+          "page": 275,
+          "bboxPct": {
+            "x": 15.55,
+            "y": 56.97,
+            "w": 6.35,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Kreuz",
+          "art": "das",
+          "en": "club",
+          "pos": "noun",
+          "page": 275,
+          "bboxPct": {
+            "x": 64.48,
+            "y": 56.67,
+            "w": 7.98,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Karten",
+          "art": "die",
+          "en": "cards",
+          "pos": "noun",
+          "page": 275,
+          "bboxPct": {
+            "x": 19.59,
+            "y": 62.09,
+            "w": 9.06,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "geben",
+          "art": null,
+          "en": "deal (v)",
+          "pos": "verb",
+          "page": 275,
+          "bboxPct": {
+            "x": 77.94,
+            "y": 62.85,
+            "w": 12.86,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "der Zug",
+          "art": "der",
+          "en": "move",
+          "pos": "noun",
+          "page": 275,
+          "bboxPct": {
+            "x": 9.23,
+            "y": 71.08,
+            "w": 6.88,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "gewinnen",
+          "art": null,
+          "en": "win (v)",
+          "pos": "verb",
+          "page": 275,
+          "bboxPct": {
+            "x": 21.53,
+            "y": 71.08,
+            "w": 8.45,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Verlierer",
+          "art": "der",
+          "en": "loser",
+          "pos": "noun",
+          "page": 275,
+          "bboxPct": {
+            "x": 36.05,
+            "y": 71.06,
+            "w": 10.58,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Bridge",
+          "art": "das",
+          "en": "bridge",
+          "pos": "noun",
+          "page": 275,
+          "bboxPct": {
+            "x": 49.37,
+            "y": 71.08,
+            "w": 9.59,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Punkt",
+          "art": "der",
+          "en": "point",
+          "pos": "noun",
+          "page": 275,
+          "bboxPct": {
+            "x": 63.36,
+            "y": 71.07,
+            "w": 8.57,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "Wer ist dran?",
+          "art": null,
+          "en": "Whose turn is it?",
+          "pos": "phrase",
+          "page": 275,
+          "bboxPct": {
+            "x": 78.41,
+            "y": 71.07,
+            "w": 13.72,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "spielen",
+          "art": null,
+          "en": "play (v)",
+          "pos": "verb",
+          "page": 275,
+          "bboxPct": {
+            "x": 9.23,
+            "y": 76.71,
+            "w": 6.27,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Gewinner",
+          "art": "der",
+          "en": "winner",
+          "pos": "noun",
+          "page": 275,
+          "bboxPct": {
+            "x": 21.53,
+            "y": 76.71,
+            "w": 11.81,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Spiel",
+          "art": "das",
+          "en": "game",
+          "pos": "noun",
+          "page": 275,
+          "bboxPct": {
+            "x": 36.05,
+            "y": 76.69,
+            "w": 8.15,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Poker",
+          "art": "das",
+          "en": "poker",
+          "pos": "noun",
+          "page": 275,
+          "bboxPct": {
+            "x": 49.37,
+            "y": 76.71,
+            "w": 8.92,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Farbe",
+          "art": "die",
+          "en": "suit",
+          "pos": "noun",
+          "page": 275,
+          "bboxPct": {
+            "x": 63.36,
+            "y": 76.7,
+            "w": 8.33,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "Du bist dran.",
+          "art": null,
+          "en": "It’s your move.",
+          "pos": "phrase",
+          "page": 275,
+          "bboxPct": {
+            "x": 78.41,
+            "y": 76.7,
+            "w": 11.86,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Spieler",
+          "art": "der",
+          "en": "player",
+          "pos": "noun",
+          "page": 275,
+          "bboxPct": {
+            "x": 9.23,
+            "y": 82.34,
+            "w": 9.56,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "verlieren",
+          "art": null,
+          "en": "lose (v)",
+          "pos": "verb",
+          "page": 275,
+          "bboxPct": {
+            "x": 21.53,
+            "y": 82.34,
+            "w": 7.46,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Wette",
+          "art": "die",
+          "en": "bet",
+          "pos": "noun",
+          "page": 275,
+          "bboxPct": {
+            "x": 36.05,
+            "y": 82.32,
+            "w": 8.39,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Kartenspiel",
+          "art": "das",
+          "en": "deck of cards",
+          "pos": "noun",
+          "page": 275,
+          "bboxPct": {
+            "x": 49.37,
+            "y": 82.34,
+            "w": 11.15,
+            "h": 5.33
+          }
+        },
+        {
+          "de": "das Spielergebnis",
+          "art": "das",
+          "en": "score",
+          "pos": "noun",
+          "page": 275,
+          "bboxPct": {
+            "x": 63.36,
+            "y": 82.33,
+            "w": 11.97,
+            "h": 5.33
+          }
+        },
+        {
+          "de": "Würfle.",
+          "art": null,
+          "en": "Roll the dice.",
+          "pos": "noun",
+          "page": 275,
+          "bboxPct": {
+            "x": 78.41,
+            "y": 82.33,
+            "w": 10.6,
+            "h": 3.45
+          }
+        }
+      ]
+    },
+    {
+      "slug": "arts-and-crafts",
+      "deTitle": "das Kunsthandwerk",
+      "enTitle": "arts and crafts",
+      "pages": [
+        {
+          "pdfPage": 276,
+          "bookPage": 274,
+          "image": "research/visual-dict/pages/p276.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 277,
+          "bookPage": 275,
+          "image": "research/visual-dict/pages/p277.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 278,
+          "bookPage": 276,
+          "image": "research/visual-dict/pages/p278.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 279,
+          "bookPage": 277,
+          "image": "research/visual-dict/pages/p279.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "die Künstlerin",
+          "art": "die",
+          "en": "artist",
+          "pos": "noun",
+          "page": 276,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 11.32,
+            "w": 10.93,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Gemälde",
+          "art": "das",
+          "en": "painting",
+          "pos": "noun",
+          "page": 276,
+          "bboxPct": {
+            "x": 26.02,
+            "y": 10.46,
+            "w": 10.55,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Staffelei",
+          "art": "die",
+          "en": "easel",
+          "pos": "noun",
+          "page": 276,
+          "bboxPct": {
+            "x": 59.76,
+            "y": 11.15,
+            "w": 9.38,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Leinwand",
+          "art": "die",
+          "en": "canvas",
+          "pos": "noun",
+          "page": 276,
+          "bboxPct": {
+            "x": 58.75,
+            "y": 18.05,
+            "w": 10.62,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Ölfarben",
+          "art": "die",
+          "en": "oil paints",
+          "pos": "noun",
+          "page": 276,
+          "bboxPct": {
+            "x": 77.3,
+            "y": 25.5,
+            "w": 10.79,
+            "h": 3.45
+          },
+          "subtopic": "die Farben"
+        },
+        {
+          "de": "der Pinsel",
+          "art": "der",
+          "en": "brush",
+          "pos": "noun",
+          "page": 276,
+          "bboxPct": {
+            "x": 62.05,
+            "y": 35.57,
+            "w": 7.94,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Aquarellfarbe",
+          "art": "die",
+          "en": "watercolor paint",
+          "pos": "noun",
+          "page": 276,
+          "bboxPct": {
+            "x": 75.21,
+            "y": 43.02,
+            "w": 14.98,
+            "h": 3.45
+          },
+          "subtopic": "die Farben"
+        },
+        {
+          "de": "die Palette",
+          "art": "die",
+          "en": "palette",
+          "pos": "noun",
+          "page": 276,
+          "bboxPct": {
+            "x": 64.43,
+            "y": 47.07,
+            "w": 6.05,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "die Malerei",
+          "art": "die",
+          "en": "painting",
+          "pos": "noun",
+          "page": 276,
+          "bboxPct": {
+            "x": 25.51,
+            "y": 56.82,
+            "w": 17.68,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "die Pastellstifte",
+          "art": "die",
+          "en": "pastels",
+          "pos": "noun",
+          "page": 276,
+          "bboxPct": {
+            "x": 75.93,
+            "y": 55.87,
+            "w": 13.53,
+            "h": 3.45
+          },
+          "subtopic": "die Farben"
+        },
+        {
+          "de": "rot",
+          "art": null,
+          "en": "red",
+          "pos": "other",
+          "page": 276,
+          "bboxPct": {
+            "x": 11.61,
+            "y": 69.61,
+            "w": 2.64,
+            "h": 3.45
+          },
+          "subtopic": "die Farben"
+        },
+        {
+          "de": "blau",
+          "art": null,
+          "en": "blue",
+          "pos": "other",
+          "page": 276,
+          "bboxPct": {
+            "x": 27.77,
+            "y": 69.66,
+            "w": 3.77,
+            "h": 3.45
+          },
+          "subtopic": "die Farben"
+        },
+        {
+          "de": "gelb",
+          "art": null,
+          "en": "yellow",
+          "pos": "other",
+          "page": 276,
+          "bboxPct": {
+            "x": 43.75,
+            "y": 69.61,
+            "w": 5.03,
+            "h": 3.45
+          },
+          "subtopic": "die Farben"
+        },
+        {
+          "de": "grün",
+          "art": null,
+          "en": "green",
+          "pos": "other",
+          "page": 276,
+          "bboxPct": {
+            "x": 60.96,
+            "y": 69.61,
+            "w": 4.61,
+            "h": 3.45
+          },
+          "subtopic": "die Farben"
+        },
+        {
+          "de": "die Acrylfarbe",
+          "art": "die",
+          "en": "acrylic paint",
+          "pos": "noun",
+          "page": 276,
+          "bboxPct": {
+            "x": 76.56,
+            "y": 71.56,
+            "w": 12.24,
+            "h": 3.45
+          },
+          "subtopic": "die Farben"
+        },
+        {
+          "de": "orange",
+          "art": null,
+          "en": "orange",
+          "pos": "other",
+          "page": 276,
+          "bboxPct": {
+            "x": 9.89,
+            "y": 79.61,
+            "w": 6.13,
+            "h": 3.45
+          },
+          "subtopic": "die Farben"
+        },
+        {
+          "de": "lila",
+          "art": null,
+          "en": "purple",
+          "pos": "other",
+          "page": 276,
+          "bboxPct": {
+            "x": 27.17,
+            "y": 79.61,
+            "w": 5.14,
+            "h": 3.45
+          },
+          "subtopic": "die Farben"
+        },
+        {
+          "de": "weiß",
+          "art": null,
+          "en": "white",
+          "pos": "other",
+          "page": 276,
+          "bboxPct": {
+            "x": 44.18,
+            "y": 79.61,
+            "w": 4.33,
+            "h": 3.45
+          },
+          "subtopic": "die Farben"
+        },
+        {
+          "de": "schwarz",
+          "art": null,
+          "en": "black",
+          "pos": "other",
+          "page": 276,
+          "bboxPct": {
+            "x": 59.56,
+            "y": 79.61,
+            "w": 7.29,
+            "h": 3.45
+          },
+          "subtopic": "die Farben"
+        },
+        {
+          "de": "grau",
+          "art": null,
+          "en": "gray",
+          "pos": "other",
+          "page": 276,
+          "bboxPct": {
+            "x": 11.24,
+            "y": 89.59,
+            "w": 3.94,
+            "h": 3.45
+          },
+          "subtopic": "die Farben"
+        },
+        {
+          "de": "rosa",
+          "art": null,
+          "en": "pink",
+          "pos": "other",
+          "page": 276,
+          "bboxPct": {
+            "x": 27.84,
+            "y": 89.59,
+            "w": 3.8,
+            "h": 3.45
+          },
+          "subtopic": "die Farben"
+        },
+        {
+          "de": "braun",
+          "art": null,
+          "en": "brown",
+          "pos": "other",
+          "page": 276,
+          "bboxPct": {
+            "x": 43.98,
+            "y": 89.59,
+            "w": 5.14,
+            "h": 3.45
+          },
+          "subtopic": "die Farben"
+        },
+        {
+          "de": "indigoblau",
+          "art": null,
+          "en": "indigo",
+          "pos": "other",
+          "page": 276,
+          "bboxPct": {
+            "x": 58.6,
+            "y": 89.59,
+            "w": 9.19,
+            "h": 3.45
+          },
+          "subtopic": "die Farben"
+        },
+        {
+          "de": "die Plakatfarbe",
+          "art": "die",
+          "en": "poster paint",
+          "pos": "noun",
+          "page": 276,
+          "bboxPct": {
+            "x": 76.04,
+            "y": 90.13,
+            "w": 13.29,
+            "h": 3.45
+          },
+          "subtopic": "die Farben"
+        },
+        {
+          "de": "die Skizze",
+          "art": "die",
+          "en": "sketch",
+          "pos": "noun",
+          "page": 277,
+          "bboxPct": {
+            "x": 30.49,
+            "y": 11.18,
+            "w": 8.07,
+            "h": 3.3
+          },
+          "subtopic": "andere Kunstfertigkeiten"
+        },
+        {
+          "de": "die Druckfarbe",
+          "art": "die",
+          "en": "ink",
+          "pos": "noun",
+          "page": 277,
+          "bboxPct": {
+            "x": 42.26,
+            "y": 11.11,
+            "w": 8.13,
+            "h": 5.18
+          },
+          "subtopic": "andere Kunstfertigkeiten"
+        },
+        {
+          "de": "der Skizzenblock",
+          "art": "der",
+          "en": "sketch pad",
+          "pos": "noun",
+          "page": 277,
+          "bboxPct": {
+            "x": 7.7,
+            "y": 12.96,
+            "w": 13.61,
+            "h": 3.3
+          },
+          "subtopic": "andere Kunstfertigkeiten"
+        },
+        {
+          "de": "der Bleistift",
+          "art": "der",
+          "en": "pencil",
+          "pos": "noun",
+          "page": 277,
+          "bboxPct": {
+            "x": 7.71,
+            "y": 19.37,
+            "w": 5.99,
+            "h": 5.18
+          },
+          "subtopic": "andere Kunstfertigkeiten"
+        },
+        {
+          "de": "der Kohlestift",
+          "art": "der",
+          "en": "charcoal",
+          "pos": "noun",
+          "page": 277,
+          "bboxPct": {
+            "x": 40.78,
+            "y": 24.45,
+            "w": 9.7,
+            "h": 3.25
+          },
+          "subtopic": "andere Kunstfertigkeiten"
+        },
+        {
+          "de": "das Zeichnen",
+          "art": "das",
+          "en": "drawing",
+          "pos": "noun",
+          "page": 277,
+          "bboxPct": {
+            "x": 19.31,
+            "y": 29.84,
+            "w": 19.97,
+            "h": 1.58
+          },
+          "subtopic": "andere Kunstfertigkeiten"
+        },
+        {
+          "de": "das Drucken",
+          "art": "das",
+          "en": "printing",
+          "pos": "noun",
+          "page": 277,
+          "bboxPct": {
+            "x": 56.34,
+            "y": 29.72,
+            "w": 11.14,
+            "h": 3.45
+          },
+          "subtopic": "andere Kunstfertigkeiten"
+        },
+        {
+          "de": "das Gravieren",
+          "art": "das",
+          "en": "engraving",
+          "pos": "noun",
+          "page": 277,
+          "bboxPct": {
+            "x": 78.11,
+            "y": 29.71,
+            "w": 12.23,
+            "h": 3.45
+          },
+          "subtopic": "andere Kunstfertigkeiten"
+        },
+        {
+          "de": "der Meißel",
+          "art": "der",
+          "en": "chisel",
+          "pos": "noun",
+          "page": 277,
+          "bboxPct": {
+            "x": 35.41,
+            "y": 32.79,
+            "w": 5.25,
+            "h": 5.18
+          },
+          "subtopic": "andere Kunstfertigkeiten"
+        },
+        {
+          "de": "das Holz",
+          "art": "das",
+          "en": "wood",
+          "pos": "noun",
+          "page": 277,
+          "bboxPct": {
+            "x": 45.33,
+            "y": 32.03,
+            "w": 6.96,
+            "h": 3.3
+          },
+          "subtopic": "andere Kunstfertigkeiten"
+        },
+        {
+          "de": "der Stein",
+          "art": "der",
+          "en": "stone",
+          "pos": "noun",
+          "page": 277,
+          "bboxPct": {
+            "x": 7.74,
+            "y": 35.02,
+            "w": 7.18,
+            "h": 3.3
+          },
+          "subtopic": "andere Kunstfertigkeiten"
+        },
+        {
+          "de": "der Schlegel",
+          "art": "der",
+          "en": "mallet",
+          "pos": "noun",
+          "page": 277,
+          "bboxPct": {
+            "x": 21.73,
+            "y": 35.19,
+            "w": 9.95,
+            "h": 3.3
+          },
+          "subtopic": "andere Kunstfertigkeiten"
+        },
+        {
+          "de": "das Modellierholz",
+          "art": "das",
+          "en": "modeling tool",
+          "pos": "noun",
+          "page": 277,
+          "bboxPct": {
+            "x": 76.36,
+            "y": 37.05,
+            "w": 14.06,
+            "h": 3.3
+          },
+          "subtopic": "andere Kunstfertigkeiten"
+        },
+        {
+          "de": "die Drehscheibe",
+          "art": "die",
+          "en": "potter’s wheel",
+          "pos": "noun",
+          "page": 277,
+          "bboxPct": {
+            "x": 81.19,
+            "y": 45.58,
+            "w": 12.91,
+            "h": 3.3
+          },
+          "subtopic": "andere Kunstfertigkeiten"
+        },
+        {
+          "de": "die Bildhauerei",
+          "art": "die",
+          "en": "sculpting",
+          "pos": "noun",
+          "page": 277,
+          "bboxPct": {
+            "x": 10.75,
+            "y": 52.52,
+            "w": 13.11,
+            "h": 3.45
+          },
+          "subtopic": "andere Kunstfertigkeiten"
+        },
+        {
+          "de": "die Holzarbeit",
+          "art": "die",
+          "en": "woodworking",
+          "pos": "noun",
+          "page": 277,
+          "bboxPct": {
+            "x": 33.76,
+            "y": 52.55,
+            "w": 12.2,
+            "h": 3.45
+          },
+          "subtopic": "andere Kunstfertigkeiten"
+        },
+        {
+          "de": "die Pappe",
+          "art": "die",
+          "en": "cardboard",
+          "pos": "noun",
+          "page": 277,
+          "bboxPct": {
+            "x": 43.26,
+            "y": 57.66,
+            "w": 8.1,
+            "h": 3.3
+          },
+          "subtopic": "andere Kunstfertigkeiten"
+        },
+        {
+          "de": "der Klebstoff",
+          "art": "der",
+          "en": "glue",
+          "pos": "noun",
+          "page": 277,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 60.33,
+            "w": 7.13,
+            "h": 5.18
+          },
+          "subtopic": "andere Kunstfertigkeiten"
+        },
+        {
+          "de": "der Ton",
+          "art": "der",
+          "en": "clay",
+          "pos": "noun",
+          "page": 277,
+          "bboxPct": {
+            "x": 87.71,
+            "y": 60.59,
+            "w": 5.97,
+            "h": 3.3
+          },
+          "subtopic": "andere Kunstfertigkeiten"
+        },
+        {
+          "de": "die Collage",
+          "art": "die",
+          "en": "collage",
+          "pos": "noun",
+          "page": 277,
+          "bboxPct": {
+            "x": 14.35,
+            "y": 70.98,
+            "w": 17.26,
+            "h": 1.58
+          },
+          "subtopic": "andere Kunstfertigkeiten"
+        },
+        {
+          "de": "die Töpferei",
+          "art": "die",
+          "en": "pottery",
+          "pos": "noun",
+          "page": 277,
+          "bboxPct": {
+            "x": 65.97,
+            "y": 71.07,
+            "w": 10.37,
+            "h": 3.45
+          },
+          "subtopic": "andere Kunstfertigkeiten"
+        },
+        {
+          "de": "die Juwelierarbeit",
+          "art": "die",
+          "en": "jewelry-making",
+          "pos": "noun",
+          "page": 277,
+          "bboxPct": {
+            "x": 9.5,
+            "y": 89.61,
+            "w": 15.58,
+            "h": 3.45
+          },
+          "subtopic": "andere Kunstfertigkeiten"
+        },
+        {
+          "de": "das Papiermaché",
+          "art": "das",
+          "en": "papier-mâché",
+          "pos": "noun",
+          "page": 277,
+          "bboxPct": {
+            "x": 33.39,
+            "y": 89.63,
+            "w": 15.37,
+            "h": 3.45
+          },
+          "subtopic": "andere Kunstfertigkeiten"
+        },
+        {
+          "de": "das Origami",
+          "art": "das",
+          "en": "origami",
+          "pos": "noun",
+          "page": 277,
+          "bboxPct": {
+            "x": 57.31,
+            "y": 89.6,
+            "w": 10.65,
+            "h": 3.45
+          },
+          "subtopic": "andere Kunstfertigkeiten"
+        },
+        {
+          "de": "der Modellbau",
+          "art": "der",
+          "en": "model-making",
+          "pos": "noun",
+          "page": 277,
+          "bboxPct": {
+            "x": 78.48,
+            "y": 89.61,
+            "w": 12.73,
+            "h": 3.45
+          },
+          "subtopic": "andere Kunstfertigkeiten"
+        },
+        {
+          "de": "der Fadenleiter",
+          "art": "der",
+          "en": "thread guide",
+          "pos": "noun",
+          "page": 278,
+          "bboxPct": {
+            "x": 8.31,
+            "y": 12.34,
+            "w": 12.02,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Spuler",
+          "art": "der",
+          "en": "thread reel",
+          "pos": "noun",
+          "page": 278,
+          "bboxPct": {
+            "x": 76.6,
+            "y": 12.8,
+            "w": 8.26,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Nadel",
+          "art": "die",
+          "en": "needle",
+          "pos": "noun",
+          "page": 278,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 25.1,
+            "w": 7.56,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Handrad",
+          "art": "das",
+          "en": "balance wheel",
+          "pos": "noun",
+          "page": 278,
+          "bboxPct": {
+            "x": 77.85,
+            "y": 24.9,
+            "w": 10.62,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Stoffdrücker",
+          "art": "der",
+          "en": "presser foot",
+          "pos": "noun",
+          "page": 278,
+          "bboxPct": {
+            "x": 37.81,
+            "y": 30.28,
+            "w": 12.97,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Stichwähler",
+          "art": "der",
+          "en": "stitch selector",
+          "pos": "noun",
+          "page": 278,
+          "bboxPct": {
+            "x": 77.4,
+            "y": 35.51,
+            "w": 12.43,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Stichplatte",
+          "art": "die",
+          "en": "needle plate",
+          "pos": "noun",
+          "page": 278,
+          "bboxPct": {
+            "x": 6.28,
+            "y": 43.11,
+            "w": 11.51,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "s",
+          "art": null,
+          "en": "ewing machine",
+          "pos": "other",
+          "page": 278,
+          "bboxPct": {
+            "x": 50.96,
+            "y": 48.58,
+            "w": 13.32,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "das Nadelkissen",
+          "art": "das",
+          "en": "pincushion",
+          "pos": "noun",
+          "page": 278,
+          "bboxPct": {
+            "x": 79.03,
+            "y": 52.68,
+            "w": 13.1,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Schere",
+          "art": "die",
+          "en": "scissors",
+          "pos": "noun",
+          "page": 278,
+          "bboxPct": {
+            "x": 8.86,
+            "y": 61.28,
+            "w": 9.38,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Schnittmuster",
+          "art": "das",
+          "en": "pattern",
+          "pos": "noun",
+          "page": 278,
+          "bboxPct": {
+            "x": 22.94,
+            "y": 61.29,
+            "w": 16.07,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Stecknadel",
+          "art": "die",
+          "en": "pin",
+          "pos": "noun",
+          "page": 278,
+          "bboxPct": {
+            "x": 71.21,
+            "y": 63.78,
+            "w": 11.83,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Zentimetermaß",
+          "art": "das",
+          "en": "tape measure",
+          "pos": "noun",
+          "page": 278,
+          "bboxPct": {
+            "x": 6.56,
+            "y": 74.14,
+            "w": 17.09,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Stoff",
+          "art": "der",
+          "en": "material",
+          "pos": "noun",
+          "page": 278,
+          "bboxPct": {
+            "x": 27.56,
+            "y": 74.14,
+            "w": 7.62,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Nähkorb",
+          "art": "der",
+          "en": "sewing basket",
+          "pos": "noun",
+          "page": 278,
+          "bboxPct": {
+            "x": 45.15,
+            "y": 76.89,
+            "w": 24.35,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "das Garn",
+          "art": "das",
+          "en": "thread",
+          "pos": "noun",
+          "page": 278,
+          "bboxPct": {
+            "x": 19.99,
+            "y": 79.23,
+            "w": 7.31,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Öse",
+          "art": "die",
+          "en": "eye",
+          "pos": "noun",
+          "page": 278,
+          "bboxPct": {
+            "x": 36.16,
+            "y": 79.62,
+            "w": 6.1,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Spule",
+          "art": "die",
+          "en": "bobbin",
+          "pos": "noun",
+          "page": 278,
+          "bboxPct": {
+            "x": 9.42,
+            "y": 88.39,
+            "w": 8.25,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Haken",
+          "art": "der",
+          "en": "hook",
+          "pos": "noun",
+          "page": 278,
+          "bboxPct": {
+            "x": 26.31,
+            "y": 88.31,
+            "w": 9.06,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Fingerhut",
+          "art": "der",
+          "en": "thimble",
+          "pos": "noun",
+          "page": 278,
+          "bboxPct": {
+            "x": 43.32,
+            "y": 88.4,
+            "w": 11.81,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Schneiderkreide",
+          "art": "die",
+          "en": "tailor’s chalk",
+          "pos": "noun",
+          "page": 278,
+          "bboxPct": {
+            "x": 59.37,
+            "y": 88.38,
+            "w": 14.25,
+            "h": 5.33
+          }
+        },
+        {
+          "de": "die Schneiderpuppe",
+          "art": "die",
+          "en": "tailor’s dummy",
+          "pos": "noun",
+          "page": 278,
+          "bboxPct": {
+            "x": 77.67,
+            "y": 88.4,
+            "w": 14.5,
+            "h": 5.33
+          }
+        },
+        {
+          "de": "der Stich",
+          "art": "der",
+          "en": "stitch",
+          "pos": "noun",
+          "page": 279,
+          "bboxPct": {
+            "x": 34.56,
+            "y": 7.06,
+            "w": 7.18,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "einfädeln",
+          "art": null,
+          "en": "thread (v)",
+          "pos": "verb",
+          "page": 279,
+          "bboxPct": {
+            "x": 11.07,
+            "y": 21.19,
+            "w": 8.03,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "nähen",
+          "art": null,
+          "en": "sew (v)",
+          "pos": "verb",
+          "page": 279,
+          "bboxPct": {
+            "x": 30.09,
+            "y": 21.15,
+            "w": 5.68,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "stopfen",
+          "art": null,
+          "en": "darn (v)",
+          "pos": "verb",
+          "page": 279,
+          "bboxPct": {
+            "x": 47.45,
+            "y": 21.19,
+            "w": 6.65,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "heften",
+          "art": null,
+          "en": "tack (v)",
+          "pos": "verb",
+          "page": 279,
+          "bboxPct": {
+            "x": 65.68,
+            "y": 21.16,
+            "w": 5.86,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "schneiden",
+          "art": null,
+          "en": "cut (v)",
+          "pos": "verb",
+          "page": 279,
+          "bboxPct": {
+            "x": 81.94,
+            "y": 21.18,
+            "w": 9.05,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Häkelhaken",
+          "art": "der",
+          "en": "crochet hook",
+          "pos": "noun",
+          "page": 279,
+          "bboxPct": {
+            "x": 42.3,
+            "y": 26.91,
+            "w": 9.79,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "die Tapisserie",
+          "art": "die",
+          "en": "needlepoint",
+          "pos": "noun",
+          "page": 279,
+          "bboxPct": {
+            "x": 9.03,
+            "y": 41.16,
+            "w": 12.08,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Stickerei",
+          "art": "die",
+          "en": "embroidery",
+          "pos": "noun",
+          "page": 279,
+          "bboxPct": {
+            "x": 27.48,
+            "y": 41.19,
+            "w": 10.86,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Häkeln",
+          "art": "das",
+          "en": "crochet",
+          "pos": "noun",
+          "page": 279,
+          "bboxPct": {
+            "x": 45.84,
+            "y": 41.16,
+            "w": 9.84,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Makramee",
+          "art": "das",
+          "en": "macramé",
+          "pos": "noun",
+          "page": 279,
+          "bboxPct": {
+            "x": 62.09,
+            "y": 41.16,
+            "w": 13.04,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Patchwork",
+          "art": "das",
+          "en": "patchwork",
+          "pos": "noun",
+          "page": 279,
+          "bboxPct": {
+            "x": 79.88,
+            "y": 41.17,
+            "w": 13.18,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Webstuhl",
+          "art": "der",
+          "en": "loom",
+          "pos": "noun",
+          "page": 279,
+          "bboxPct": {
+            "x": 43.05,
+            "y": 48.36,
+            "w": 10.59,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Klöppel",
+          "art": "der",
+          "en": "lace bobbin",
+          "pos": "noun",
+          "page": 279,
+          "bboxPct": {
+            "x": 31.09,
+            "y": 49.73,
+            "w": 9.22,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "auftrennen",
+          "art": null,
+          "en": "unpick (v)",
+          "pos": "verb",
+          "page": 279,
+          "bboxPct": {
+            "x": 62.8,
+            "y": 53.86,
+            "w": 9.4,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Nylon",
+          "art": "das",
+          "en": "nylon",
+          "pos": "noun",
+          "page": 279,
+          "bboxPct": {
+            "x": 78.93,
+            "y": 53.85,
+            "w": 8.82,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Stoff",
+          "art": "der",
+          "en": "fabric",
+          "pos": "noun",
+          "page": 279,
+          "bboxPct": {
+            "x": 62.8,
+            "y": 59.48,
+            "w": 7.62,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Seide",
+          "art": "die",
+          "en": "silk",
+          "pos": "noun",
+          "page": 279,
+          "bboxPct": {
+            "x": 78.93,
+            "y": 59.48,
+            "w": 8.22,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Baumwolle",
+          "art": "die",
+          "en": "cotton",
+          "pos": "noun",
+          "page": 279,
+          "bboxPct": {
+            "x": 62.8,
+            "y": 65.11,
+            "w": 9.72,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Modedesigner",
+          "art": "der",
+          "en": "designer",
+          "pos": "noun",
+          "page": 279,
+          "bboxPct": {
+            "x": 78.93,
+            "y": 65.11,
+            "w": 12.64,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Wattieren",
+          "art": "das",
+          "en": "quilting",
+          "pos": "noun",
+          "page": 279,
+          "bboxPct": {
+            "x": 9.33,
+            "y": 68.23,
+            "w": 12.12,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Spitzenklöppelei",
+          "art": "die",
+          "en": "lace-making",
+          "pos": "noun",
+          "page": 279,
+          "bboxPct": {
+            "x": 28.09,
+            "y": 68.29,
+            "w": 10.58,
+            "h": 5.33
+          }
+        },
+        {
+          "de": "die Weberei",
+          "art": "die",
+          "en": "weaving",
+          "pos": "noun",
+          "page": 279,
+          "bboxPct": {
+            "x": 45.6,
+            "y": 68.29,
+            "w": 10.44,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Leinen",
+          "art": "das",
+          "en": "linen",
+          "pos": "noun",
+          "page": 279,
+          "bboxPct": {
+            "x": 62.8,
+            "y": 72.62,
+            "w": 9.63,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Mode",
+          "art": "die",
+          "en": "fashion",
+          "pos": "noun",
+          "page": 279,
+          "bboxPct": {
+            "x": 78.93,
+            "y": 72.62,
+            "w": 8.29,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Polyester",
+          "art": "das",
+          "en": "polyester",
+          "pos": "noun",
+          "page": 279,
+          "bboxPct": {
+            "x": 62.8,
+            "y": 78.25,
+            "w": 8.24,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Reißverschluss",
+          "art": "der",
+          "en": "zipper",
+          "pos": "noun",
+          "page": 279,
+          "bboxPct": {
+            "x": 78.93,
+            "y": 78.24,
+            "w": 13.3,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Stricknadel",
+          "art": "die",
+          "en": "knitting needle",
+          "pos": "noun",
+          "page": 279,
+          "bboxPct": {
+            "x": 25.06,
+            "y": 81.2,
+            "w": 11.89,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Wolle",
+          "art": "die",
+          "en": "wool",
+          "pos": "noun",
+          "page": 279,
+          "bboxPct": {
+            "x": 52.69,
+            "y": 83.37,
+            "w": 7.34,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Stricken",
+          "art": "das",
+          "en": "knitting",
+          "pos": "noun",
+          "page": 279,
+          "bboxPct": {
+            "x": 7.68,
+            "y": 91.36,
+            "w": 18.45,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "der Strang",
+          "art": "der",
+          "en": "skein",
+          "pos": "noun",
+          "page": 279,
+          "bboxPct": {
+            "x": 38.72,
+            "y": 91.37,
+            "w": 15.08,
+            "h": 1.58
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6961 @@
+{
+  "slug": "transportation",
+  "enTitle": "Transportation",
+  "deTitle": "der Verkehr",
+  "icon": "🚆",
+  "a1Priority": "core",
+  "topics": [
+    {
+      "slug": "roads",
+      "deTitle": "die Straßen",
+      "enTitle": "roads",
+      "pages": [
+        {
+          "pdfPage": 196,
+          "bookPage": 194,
+          "image": "research/visual-dict/pages/p196.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 197,
+          "bookPage": 195,
+          "image": "research/visual-dict/pages/p197.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "die Autobahn",
+          "art": "die",
+          "en": "freeway",
+          "pos": "noun",
+          "page": 196,
+          "bboxPct": {
+            "x": 6.33,
+            "y": 11.32,
+            "w": 10.65,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die rechte Spur",
+          "art": "die",
+          "en": "right lane",
+          "pos": "noun",
+          "page": 196,
+          "bboxPct": {
+            "x": 80.07,
+            "y": 10.63,
+            "w": 12.23,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Mautstelle",
+          "art": "die",
+          "en": "toll booth",
+          "pos": "noun",
+          "page": 196,
+          "bboxPct": {
+            "x": 6.16,
+            "y": 20.19,
+            "w": 11.19,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die mittlere Spur",
+          "art": "die",
+          "en": "center lane",
+          "pos": "noun",
+          "page": 196,
+          "bboxPct": {
+            "x": 78.92,
+            "y": 20.92,
+            "w": 13.18,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Straßenmarkierungen",
+          "art": "die",
+          "en": "road markings",
+          "pos": "noun",
+          "page": 196,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 29.28,
+            "w": 10.89,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "die Überholspur",
+          "art": "die",
+          "en": "left lane",
+          "pos": "noun",
+          "page": 196,
+          "bboxPct": {
+            "x": 79.55,
+            "y": 31.57,
+            "w": 12.75,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Zufahrtsstraße",
+          "art": "die",
+          "en": "frontage road",
+          "pos": "noun",
+          "page": 196,
+          "bboxPct": {
+            "x": 6.18,
+            "y": 41.24,
+            "w": 11.59,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "die Ausfahrt",
+          "art": "die",
+          "en": "exit ramp",
+          "pos": "noun",
+          "page": 196,
+          "bboxPct": {
+            "x": 82.93,
+            "y": 43.42,
+            "w": 9.63,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "Einbahn-",
+          "art": null,
+          "en": "one-way",
+          "pos": "noun",
+          "page": 196,
+          "bboxPct": {
+            "x": 6.17,
+            "y": 52.73,
+            "w": 7.13,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Verkehr",
+          "art": "der",
+          "en": "traffic",
+          "pos": "noun",
+          "page": 196,
+          "bboxPct": {
+            "x": 83.07,
+            "y": 53.4,
+            "w": 9.12,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Verkehrsinsel",
+          "art": "die",
+          "en": "divider",
+          "pos": "noun",
+          "page": 196,
+          "bboxPct": {
+            "x": 6.24,
+            "y": 61.09,
+            "w": 13.49,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Überführung",
+          "art": "die",
+          "en": "overpass",
+          "pos": "noun",
+          "page": 196,
+          "bboxPct": {
+            "x": 82.19,
+            "y": 63.78,
+            "w": 10.44,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "die Kreuzung",
+          "art": "die",
+          "en": "interchange",
+          "pos": "noun",
+          "page": 196,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 69.04,
+            "w": 10.49,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Seitenstreifen",
+          "art": "der",
+          "en": "shoulder",
+          "pos": "noun",
+          "page": 196,
+          "bboxPct": {
+            "x": 78.28,
+            "y": 75.66,
+            "w": 14.02,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Verkehrsampel",
+          "art": "die",
+          "en": "traffic light",
+          "pos": "noun",
+          "page": 196,
+          "bboxPct": {
+            "x": 6.18,
+            "y": 79.42,
+            "w": 7.56,
+            "h": 7.06
+          }
+        },
+        {
+          "de": "der Lastwagen",
+          "art": "der",
+          "en": "truck",
+          "pos": "noun",
+          "page": 196,
+          "bboxPct": {
+            "x": 40.17,
+            "y": 85.47,
+            "w": 8.66,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Mittelstreifen",
+          "art": "der",
+          "en": "median strip",
+          "pos": "noun",
+          "page": 196,
+          "bboxPct": {
+            "x": 58.14,
+            "y": 86.83,
+            "w": 13.48,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Unterführung",
+          "art": "die",
+          "en": "underpass",
+          "pos": "noun",
+          "page": 196,
+          "bboxPct": {
+            "x": 78.89,
+            "y": 86.93,
+            "w": 13.42,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Notrufsäule",
+          "art": "die",
+          "en": "emergency phone",
+          "pos": "noun",
+          "page": 197,
+          "bboxPct": {
+            "x": 25.79,
+            "y": 22.6,
+            "w": 14.84,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Behindertenparkplatz",
+          "art": "der",
+          "en": "disabled parking",
+          "pos": "noun",
+          "page": 197,
+          "bboxPct": {
+            "x": 42.06,
+            "y": 22.62,
+            "w": 18.87,
+            "h": 5.33
+          }
+        },
+        {
+          "de": "der Fußgängerüberweg",
+          "art": "der",
+          "en": "crosswalk",
+          "pos": "noun",
+          "page": 197,
+          "bboxPct": {
+            "x": 7.71,
+            "y": 28.33,
+            "w": 17.08,
+            "h": 5.33
+          }
+        },
+        {
+          "de": "der Verkehrsstau",
+          "art": "der",
+          "en": "traffic jam",
+          "pos": "noun",
+          "page": 197,
+          "bboxPct": {
+            "x": 70.5,
+            "y": 28.29,
+            "w": 14.83,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Navi",
+          "art": "das",
+          "en": "satnav",
+          "pos": "noun",
+          "page": 197,
+          "bboxPct": {
+            "x": 7.76,
+            "y": 34.79,
+            "w": 6.93,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "parken",
+          "art": null,
+          "en": "park (v)",
+          "pos": "verb",
+          "page": 197,
+          "bboxPct": {
+            "x": 44.92,
+            "y": 38.19,
+            "w": 6.05,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Umleitung",
+          "art": "die",
+          "en": "detour",
+          "pos": "noun",
+          "page": 197,
+          "bboxPct": {
+            "x": 58.27,
+            "y": 38.19,
+            "w": 12.2,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Kreisverkehr",
+          "art": "der",
+          "en": "roundabout",
+          "pos": "noun",
+          "page": 197,
+          "bboxPct": {
+            "x": 75.41,
+            "y": 38.13,
+            "w": 14.45,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "überholen",
+          "art": null,
+          "en": "pass (v)",
+          "pos": "verb",
+          "page": 197,
+          "bboxPct": {
+            "x": 44.92,
+            "y": 43.82,
+            "w": 8.8,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Leitplanke",
+          "art": "die",
+          "en": "guardrail",
+          "pos": "noun",
+          "page": 197,
+          "bboxPct": {
+            "x": 58.27,
+            "y": 43.82,
+            "w": 12.34,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "Ist dies die Straße nach…?",
+          "art": null,
+          "en": "Is this the road to...?",
+          "pos": "phrase",
+          "page": 197,
+          "bboxPct": {
+            "x": 75.41,
+            "y": 43.76,
+            "w": 16.78,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "rückwärts fahren",
+          "art": null,
+          "en": "back up (v)",
+          "pos": "verb",
+          "page": 197,
+          "bboxPct": {
+            "x": 44.92,
+            "y": 49.45,
+            "w": 9.19,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Straßenbaustelle",
+          "art": "die",
+          "en": "road construction",
+          "pos": "noun",
+          "page": 197,
+          "bboxPct": {
+            "x": 58.27,
+            "y": 49.45,
+            "w": 14.78,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "Wo kann ich parken?",
+          "art": null,
+          "en": "Where can I park?",
+          "pos": "phrase",
+          "page": 197,
+          "bboxPct": {
+            "x": 75.41,
+            "y": 51.26,
+            "w": 14.92,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Parkuhr",
+          "art": "die",
+          "en": "parking meter",
+          "pos": "noun",
+          "page": 197,
+          "bboxPct": {
+            "x": 20.15,
+            "y": 55.45,
+            "w": 10.27,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "fahren",
+          "art": null,
+          "en": "drive (v)",
+          "pos": "verb",
+          "page": 197,
+          "bboxPct": {
+            "x": 44.92,
+            "y": 56.95,
+            "w": 6.23,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Schnellstraße",
+          "art": "die",
+          "en": "divided highway",
+          "pos": "noun",
+          "page": 197,
+          "bboxPct": {
+            "x": 58.27,
+            "y": 56.95,
+            "w": 13.1,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Verkehrspolizist",
+          "art": "der",
+          "en": "traffic policeman",
+          "pos": "noun",
+          "page": 197,
+          "bboxPct": {
+            "x": 27.74,
+            "y": 62.16,
+            "w": 13.83,
+            "h": 5.33
+          }
+        },
+        {
+          "de": "die abschleppen",
+          "art": "die",
+          "en": "tow away (v)",
+          "pos": "verb",
+          "page": 197,
+          "bboxPct": {
+            "x": 44.92,
+            "y": 62.58,
+            "w": 11.34,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "keine Einfahrt",
+          "art": null,
+          "en": "do not enter",
+          "pos": "other",
+          "page": 197,
+          "bboxPct": {
+            "x": 7.74,
+            "y": 86.35,
+            "w": 12.06,
+            "h": 3.45
+          },
+          "subtopic": "die Verkehrsschilder"
+        },
+        {
+          "de": "die Geschwindigkeitsbegrenzung",
+          "art": "die",
+          "en": "speed limit",
+          "pos": "noun",
+          "page": 197,
+          "bboxPct": {
+            "x": 23.69,
+            "y": 86.38,
+            "w": 15.93,
+            "h": 5.33
+          },
+          "subtopic": "die Verkehrsschilder"
+        },
+        {
+          "de": "Gefahr",
+          "art": null,
+          "en": "hazard",
+          "pos": "noun",
+          "page": 197,
+          "bboxPct": {
+            "x": 46.34,
+            "y": 86.35,
+            "w": 5.91,
+            "h": 3.45
+          },
+          "subtopic": "die Verkehrsschilder"
+        },
+        {
+          "de": "Halten verboten",
+          "art": null,
+          "en": "no stopping",
+          "pos": "other",
+          "page": 197,
+          "bboxPct": {
+            "x": 62.33,
+            "y": 86.33,
+            "w": 9.8,
+            "h": 5.33
+          },
+          "subtopic": "die Verkehrsschilder"
+        },
+        {
+          "de": "rechts abbiegen verboten",
+          "art": null,
+          "en": "no right turn",
+          "pos": "phrase",
+          "page": 197,
+          "bboxPct": {
+            "x": 78.78,
+            "y": 86.35,
+            "w": 14.73,
+            "h": 5.33
+          },
+          "subtopic": "die Verkehrsschilder"
+        }
+      ]
+    },
+    {
+      "slug": "bus",
+      "deTitle": "der Bus",
+      "enTitle": "bus",
+      "pages": [
+        {
+          "pdfPage": 198,
+          "bookPage": 196,
+          "image": "research/visual-dict/pages/p198.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 199,
+          "bookPage": 197,
+          "image": "research/visual-dict/pages/p199.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "der Fahrersitz",
+          "art": "der",
+          "en": "driver’s seat",
+          "pos": "noun",
+          "page": 198,
+          "bboxPct": {
+            "x": 6.21,
+            "y": 11.32,
+            "w": 8.83,
+            "h": 4.88
+          }
+        },
+        {
+          "de": "der Haltegriff",
+          "art": "der",
+          "en": "handrail",
+          "pos": "noun",
+          "page": 198,
+          "bboxPct": {
+            "x": 23.21,
+            "y": 11.33,
+            "w": 10.36,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Automatiktür",
+          "art": "die",
+          "en": "automatic door",
+          "pos": "noun",
+          "page": 198,
+          "bboxPct": {
+            "x": 39.06,
+            "y": 11.33,
+            "w": 13.19,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Gepäckfach",
+          "art": "das",
+          "en": "luggage hold",
+          "pos": "noun",
+          "page": 198,
+          "bboxPct": {
+            "x": 79.28,
+            "y": 11.32,
+            "w": 13.01,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Vorderrad",
+          "art": "das",
+          "en": "front wheel",
+          "pos": "noun",
+          "page": 198,
+          "bboxPct": {
+            "x": 57.13,
+            "y": 14.47,
+            "w": 11.19,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Tür",
+          "art": "die",
+          "en": "door",
+          "pos": "noun",
+          "page": 198,
+          "bboxPct": {
+            "x": 12.23,
+            "y": 52.86,
+            "w": 11.44,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "der Reisebus",
+          "art": "der",
+          "en": "long-distance bus",
+          "pos": "noun",
+          "page": 198,
+          "bboxPct": {
+            "x": 48.63,
+            "y": 52.86,
+            "w": 27.87,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "die Liniennummer",
+          "art": "die",
+          "en": "route number",
+          "pos": "noun",
+          "page": 198,
+          "bboxPct": {
+            "x": 27.9,
+            "y": 61.72,
+            "w": 14.21,
+            "h": 3.3
+          },
+          "subtopic": "die Bustypen"
+        },
+        {
+          "de": "der Obus",
+          "art": "der",
+          "en": "trolley bus",
+          "pos": "noun",
+          "page": 198,
+          "bboxPct": {
+            "x": 74.14,
+            "y": 75.77,
+            "w": 8.36,
+            "h": 3.45
+          },
+          "subtopic": "die Bustypen"
+        },
+        {
+          "de": "der Fahrer",
+          "art": "der",
+          "en": "driver",
+          "pos": "noun",
+          "page": 198,
+          "bboxPct": {
+            "x": 27.95,
+            "y": 80.59,
+            "w": 8.23,
+            "h": 3.3
+          },
+          "subtopic": "die Bustypen"
+        },
+        {
+          "de": "der Doppeldecker",
+          "art": "der",
+          "en": "double-decker bus",
+          "pos": "noun",
+          "page": 198,
+          "bboxPct": {
+            "x": 8.6,
+            "y": 89.29,
+            "w": 15.82,
+            "h": 3.45
+          },
+          "subtopic": "die Bustypen"
+        },
+        {
+          "de": "die Straßenbahn",
+          "art": "die",
+          "en": "tram",
+          "pos": "noun",
+          "page": 198,
+          "bboxPct": {
+            "x": 39.41,
+            "y": 89.29,
+            "w": 14.48,
+            "h": 3.45
+          },
+          "subtopic": "die Bustypen"
+        },
+        {
+          "de": "der Schulbus",
+          "art": "der",
+          "en": "school bus",
+          "pos": "noun",
+          "page": 198,
+          "bboxPct": {
+            "x": 64.9,
+            "y": 91.61,
+            "w": 22.2,
+            "h": 1.58
+          },
+          "subtopic": "die Bustypen"
+        },
+        {
+          "de": "das Fenster",
+          "art": "das",
+          "en": "window",
+          "pos": "noun",
+          "page": 199,
+          "bboxPct": {
+            "x": 24.52,
+            "y": 8.03,
+            "w": 9.41,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Halteknopf",
+          "art": "der",
+          "en": "stop button",
+          "pos": "noun",
+          "page": 199,
+          "bboxPct": {
+            "x": 36.32,
+            "y": 7.99,
+            "w": 11.79,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Hinterrad",
+          "art": "das",
+          "en": "rear wheel",
+          "pos": "noun",
+          "page": 199,
+          "bboxPct": {
+            "x": 9.73,
+            "y": 11.34,
+            "w": 10.81,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Fahrschein",
+          "art": "der",
+          "en": "bus ticket",
+          "pos": "noun",
+          "page": 199,
+          "bboxPct": {
+            "x": 32.56,
+            "y": 22.63,
+            "w": 13.15,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Klingel",
+          "art": "die",
+          "en": "bell",
+          "pos": "noun",
+          "page": 199,
+          "bboxPct": {
+            "x": 51.4,
+            "y": 22.61,
+            "w": 9.21,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Busbahnhof",
+          "art": "der",
+          "en": "bus station",
+          "pos": "noun",
+          "page": 199,
+          "bboxPct": {
+            "x": 72.95,
+            "y": 24.04,
+            "w": 14.09,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Fahrpreis",
+          "art": "der",
+          "en": "fare",
+          "pos": "noun",
+          "page": 199,
+          "bboxPct": {
+            "x": 50.99,
+            "y": 34.12,
+            "w": 11.7,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Rollstuhlzugang",
+          "art": "der",
+          "en": "wheelchair access",
+          "pos": "noun",
+          "page": 199,
+          "bboxPct": {
+            "x": 74.8,
+            "y": 34.12,
+            "w": 17.54,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Fahrplan",
+          "art": "der",
+          "en": "schedule",
+          "pos": "noun",
+          "page": 199,
+          "bboxPct": {
+            "x": 50.99,
+            "y": 39.74,
+            "w": 11.18,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Wartehäuschen",
+          "art": "das",
+          "en": "bus shelter",
+          "pos": "noun",
+          "page": 199,
+          "bboxPct": {
+            "x": 74.8,
+            "y": 39.74,
+            "w": 17.44,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "Halten Sie am…?",
+          "art": null,
+          "en": "Do you stop at…?",
+          "pos": "phrase",
+          "page": 199,
+          "bboxPct": {
+            "x": 51.02,
+            "y": 45.31,
+            "w": 15.24,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "Welcher Bus fährt nach…?",
+          "art": null,
+          "en": "Which bus goes to…?",
+          "pos": "phrase",
+          "page": 199,
+          "bboxPct": {
+            "x": 68.93,
+            "y": 45.33,
+            "w": 23.6,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Bushaltestelle",
+          "art": "die",
+          "en": "bus stop",
+          "pos": "noun",
+          "page": 199,
+          "bboxPct": {
+            "x": 32.55,
+            "y": 48.29,
+            "w": 12.36,
+            "h": 5.33
+          }
+        },
+        {
+          "de": "der Kleinbus",
+          "art": "der",
+          "en": "minibus",
+          "pos": "noun",
+          "page": 199,
+          "bboxPct": {
+            "x": 38.43,
+            "y": 72.51,
+            "w": 11.07,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Touristenbus",
+          "art": "der",
+          "en": "tour bus",
+          "pos": "noun",
+          "page": 199,
+          "bboxPct": {
+            "x": 19.16,
+            "y": 91.58,
+            "w": 23.15,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "der Zubringer",
+          "art": "der",
+          "en": "shuttle bus",
+          "pos": "noun",
+          "page": 199,
+          "bboxPct": {
+            "x": 66.12,
+            "y": 91.59,
+            "w": 22.59,
+            "h": 1.58
+          },
+          "subtopic": "Vokabular"
+        }
+      ]
+    },
+    {
+      "slug": "car",
+      "deTitle": "das Auto",
+      "enTitle": "car",
+      "pages": [
+        {
+          "pdfPage": 200,
+          "bookPage": 198,
+          "image": "research/visual-dict/pages/p200.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 201,
+          "bookPage": 199,
+          "image": "research/visual-dict/pages/p201.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 202,
+          "bookPage": 200,
+          "image": "research/visual-dict/pages/p202.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 203,
+          "bookPage": 201,
+          "image": "research/visual-dict/pages/p203.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 204,
+          "bookPage": 202,
+          "image": "research/visual-dict/pages/p204.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 205,
+          "bookPage": 203,
+          "image": "research/visual-dict/pages/p205.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "die Autotür",
+          "art": "die",
+          "en": "door",
+          "pos": "noun",
+          "page": 200,
+          "bboxPct": {
+            "x": 86.41,
+            "y": 12.34,
+            "w": 6.37,
+            "h": 5.18
+          },
+          "subtopic": "das Äußere"
+        },
+        {
+          "de": "der Rückspiegel",
+          "art": "der",
+          "en": "rear-view mirror",
+          "pos": "noun",
+          "page": 200,
+          "bboxPct": {
+            "x": 45.4,
+            "y": 12.75,
+            "w": 12.91,
+            "h": 3.3
+          },
+          "subtopic": "das Äußere"
+        },
+        {
+          "de": "der Scheibenwischer",
+          "art": "der",
+          "en": "windshield wiper",
+          "pos": "noun",
+          "page": 200,
+          "bboxPct": {
+            "x": 64.37,
+            "y": 12.76,
+            "w": 16.7,
+            "h": 3.3
+          },
+          "subtopic": "das Äußere"
+        },
+        {
+          "de": "der Seitenspiegel",
+          "art": "der",
+          "en": "side mirror",
+          "pos": "noun",
+          "page": 200,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 16.36,
+            "w": 10.7,
+            "h": 5.18
+          },
+          "subtopic": "das Äußere"
+        },
+        {
+          "de": "die Windschutzscheibe",
+          "art": "die",
+          "en": "windshield",
+          "pos": "noun",
+          "page": 200,
+          "bboxPct": {
+            "x": 21.3,
+            "y": 16.36,
+            "w": 12.75,
+            "h": 5.18
+          },
+          "subtopic": "das Äußere"
+        },
+        {
+          "de": "der Kofferraum",
+          "art": "der",
+          "en": "trunk",
+          "pos": "noun",
+          "page": 200,
+          "bboxPct": {
+            "x": 83.43,
+            "y": 22.31,
+            "w": 9.33,
+            "h": 5.18
+          },
+          "subtopic": "das Äußere"
+        },
+        {
+          "de": "die Motorhaube",
+          "art": "die",
+          "en": "hood",
+          "pos": "noun",
+          "page": 200,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 26.05,
+            "w": 9.68,
+            "h": 5.18
+          },
+          "subtopic": "das Äußere"
+        },
+        {
+          "de": "die Stoßstange",
+          "art": "die",
+          "en": "bumper",
+          "pos": "noun",
+          "page": 200,
+          "bboxPct": {
+            "x": 39.97,
+            "y": 57.76,
+            "w": 12.02,
+            "h": 3.3
+          },
+          "subtopic": "das Äußere"
+        },
+        {
+          "de": "der Blinker",
+          "art": "der",
+          "en": "turn signal",
+          "pos": "noun",
+          "page": 200,
+          "bboxPct": {
+            "x": 14.92,
+            "y": 59.81,
+            "w": 8.64,
+            "h": 3.3
+          },
+          "subtopic": "das Äußere"
+        },
+        {
+          "de": "der Scheinwerfer",
+          "art": "der",
+          "en": "headlight",
+          "pos": "noun",
+          "page": 200,
+          "bboxPct": {
+            "x": 60.32,
+            "y": 60.96,
+            "w": 10.89,
+            "h": 5.18
+          },
+          "subtopic": "das Äußere"
+        },
+        {
+          "de": "das Rad",
+          "art": "das",
+          "en": "wheel",
+          "pos": "noun",
+          "page": 200,
+          "bboxPct": {
+            "x": 75.7,
+            "y": 61.23,
+            "w": 6.64,
+            "h": 3.3
+          },
+          "subtopic": "das Äußere"
+        },
+        {
+          "de": "der Reifen",
+          "art": "der",
+          "en": "tire",
+          "pos": "noun",
+          "page": 200,
+          "bboxPct": {
+            "x": 87.25,
+            "y": 61.21,
+            "w": 5.54,
+            "h": 5.18
+          },
+          "subtopic": "das Äußere"
+        },
+        {
+          "de": "das Nummernschild",
+          "art": "das",
+          "en": "license plate",
+          "pos": "noun",
+          "page": 200,
+          "bboxPct": {
+            "x": 28.72,
+            "y": 62.49,
+            "w": 15.93,
+            "h": 3.3
+          },
+          "subtopic": "das Äußere"
+        },
+        {
+          "de": "das Gepäck",
+          "art": "das",
+          "en": "luggage",
+          "pos": "noun",
+          "page": 200,
+          "bboxPct": {
+            "x": 15.37,
+            "y": 68.37,
+            "w": 9.57,
+            "h": 3.3
+          },
+          "subtopic": "das Äußere"
+        },
+        {
+          "de": "der Dachgepäckträger",
+          "art": "der",
+          "en": "roof rack",
+          "pos": "noun",
+          "page": 200,
+          "bboxPct": {
+            "x": 5.91,
+            "y": 88.24,
+            "w": 19.73,
+            "h": 3.45
+          },
+          "subtopic": "das Äußere"
+        },
+        {
+          "de": "die Hecktür",
+          "art": "die",
+          "en": "tailgate",
+          "pos": "noun",
+          "page": 200,
+          "bboxPct": {
+            "x": 33.05,
+            "y": 88.25,
+            "w": 10.15,
+            "h": 3.45
+          },
+          "subtopic": "das Äußere"
+        },
+        {
+          "de": "der Sicherheitsgurt",
+          "art": "der",
+          "en": "seat belt",
+          "pos": "noun",
+          "page": 200,
+          "bboxPct": {
+            "x": 52.0,
+            "y": 88.24,
+            "w": 16.78,
+            "h": 3.45
+          },
+          "subtopic": "das Äußere"
+        },
+        {
+          "de": "der Kindersitz",
+          "art": "der",
+          "en": "car seat",
+          "pos": "noun",
+          "page": 200,
+          "bboxPct": {
+            "x": 76.58,
+            "y": 88.24,
+            "w": 12.23,
+            "h": 3.45
+          },
+          "subtopic": "das Äußere"
+        },
+        {
+          "de": "das Elektroauto",
+          "art": "das",
+          "en": "electric car",
+          "pos": "noun",
+          "page": 201,
+          "bboxPct": {
+            "x": 10.4,
+            "y": 19.73,
+            "w": 13.82,
+            "h": 3.45
+          },
+          "subtopic": "die Wagentypen"
+        },
+        {
+          "de": "die Fließhecklimousine",
+          "art": "die",
+          "en": "hatchback",
+          "pos": "noun",
+          "page": 201,
+          "bboxPct": {
+            "x": 29.21,
+            "y": 19.73,
+            "w": 20.05,
+            "h": 3.45
+          },
+          "subtopic": "die Wagentypen"
+        },
+        {
+          "de": "die Limousine",
+          "art": "die",
+          "en": "sedan",
+          "pos": "noun",
+          "page": 201,
+          "bboxPct": {
+            "x": 55.8,
+            "y": 19.73,
+            "w": 12.27,
+            "h": 3.45
+          },
+          "subtopic": "die Wagentypen"
+        },
+        {
+          "de": "der Kombiwagen",
+          "art": "der",
+          "en": "station wagon",
+          "pos": "noun",
+          "page": 201,
+          "bboxPct": {
+            "x": 76.73,
+            "y": 19.74,
+            "w": 14.97,
+            "h": 3.45
+          },
+          "subtopic": "die Wagentypen"
+        },
+        {
+          "de": "das Kabriolett",
+          "art": "das",
+          "en": "convertible",
+          "pos": "noun",
+          "page": 201,
+          "bboxPct": {
+            "x": 11.2,
+            "y": 36.85,
+            "w": 12.34,
+            "h": 3.45
+          },
+          "subtopic": "die Wagentypen"
+        },
+        {
+          "de": "das Sportkabriolett",
+          "art": "das",
+          "en": "sports car",
+          "pos": "noun",
+          "page": 201,
+          "bboxPct": {
+            "x": 31.17,
+            "y": 36.84,
+            "w": 16.88,
+            "h": 3.45
+          },
+          "subtopic": "die Wagentypen"
+        },
+        {
+          "de": "die Großraumlimousine",
+          "art": "die",
+          "en": "minivan",
+          "pos": "noun",
+          "page": 201,
+          "bboxPct": {
+            "x": 55.52,
+            "y": 36.84,
+            "w": 12.76,
+            "h": 5.33
+          },
+          "subtopic": "die Wagentypen"
+        },
+        {
+          "de": "der Geländewagen",
+          "art": "der",
+          "en": "four-wheel drive",
+          "pos": "noun",
+          "page": 201,
+          "bboxPct": {
+            "x": 76.44,
+            "y": 36.84,
+            "w": 16.59,
+            "h": 3.45
+          },
+          "subtopic": "die Wagentypen"
+        },
+        {
+          "de": "das Vorkriegsmodell",
+          "art": "das",
+          "en": "vintage",
+          "pos": "noun",
+          "page": 201,
+          "bboxPct": {
+            "x": 13.46,
+            "y": 54.17,
+            "w": 17.86,
+            "h": 3.45
+          },
+          "subtopic": "die Wagentypen"
+        },
+        {
+          "de": "die verlängerte Limousine",
+          "art": "die",
+          "en": "limousine",
+          "pos": "noun",
+          "page": 201,
+          "bboxPct": {
+            "x": 60.19,
+            "y": 54.17,
+            "w": 22.7,
+            "h": 3.45
+          },
+          "subtopic": "die Wagentypen"
+        },
+        {
+          "de": "das Benzin",
+          "art": "das",
+          "en": "gasoline",
+          "pos": "noun",
+          "page": 201,
+          "bboxPct": {
+            "x": 53.83,
+            "y": 62.52,
+            "w": 9.77,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "verbleit",
+          "art": null,
+          "en": "leaded",
+          "pos": "other",
+          "page": 201,
+          "bboxPct": {
+            "x": 64.67,
+            "y": 62.52,
+            "w": 6.48,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Autowaschanlage",
+          "art": "die",
+          "en": "carwash",
+          "pos": "noun",
+          "page": 201,
+          "bboxPct": {
+            "x": 72.45,
+            "y": 62.53,
+            "w": 18.88,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Zapfsäule",
+          "art": "die",
+          "en": "gas pump",
+          "pos": "noun",
+          "page": 201,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 64.09,
+            "w": 10.78,
+            "h": 3.3
+          },
+          "subtopic": "die Tankstelle"
+        },
+        {
+          "de": "der Benzinpreis",
+          "art": "der",
+          "en": "price",
+          "pos": "noun",
+          "page": 201,
+          "bboxPct": {
+            "x": 21.89,
+            "y": 64.06,
+            "w": 12.43,
+            "h": 3.3
+          },
+          "subtopic": "die Tankstelle"
+        },
+        {
+          "de": "bleifrei",
+          "art": null,
+          "en": "unleaded",
+          "pos": "other",
+          "page": 201,
+          "bboxPct": {
+            "x": 53.83,
+            "y": 68.15,
+            "w": 7.53,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Öl",
+          "art": "das",
+          "en": "oil",
+          "pos": "noun",
+          "page": 201,
+          "bboxPct": {
+            "x": 64.67,
+            "y": 68.15,
+            "w": 5.69,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Frostschutzmittel",
+          "art": "das",
+          "en": "antifreeze",
+          "pos": "noun",
+          "page": 201,
+          "bboxPct": {
+            "x": 72.45,
+            "y": 68.15,
+            "w": 18.99,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Werkstatt",
+          "art": "die",
+          "en": "garage",
+          "pos": "noun",
+          "page": 201,
+          "bboxPct": {
+            "x": 53.83,
+            "y": 73.78,
+            "w": 8.44,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Diesel",
+          "art": "der",
+          "en": "diesel",
+          "pos": "noun",
+          "page": 201,
+          "bboxPct": {
+            "x": 64.67,
+            "y": 73.78,
+            "w": 5.39,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Scheibenwaschanlage",
+          "art": "die",
+          "en": "screenwash",
+          "pos": "noun",
+          "page": 201,
+          "bboxPct": {
+            "x": 72.45,
+            "y": 73.78,
+            "w": 17.66,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "Voll tanken, bitte.",
+          "art": null,
+          "en": "Fill it up, please.",
+          "pos": "phrase",
+          "page": 201,
+          "bboxPct": {
+            "x": 53.85,
+            "y": 81.25,
+            "w": 15.2,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Tankstellenplatz",
+          "art": "der",
+          "en": "forecourt",
+          "pos": "noun",
+          "page": 201,
+          "bboxPct": {
+            "x": 10.52,
+            "y": 90.58,
+            "w": 15.89,
+            "h": 3.3
+          },
+          "subtopic": "die Tankstelle"
+        },
+        {
+          "de": "die Türverriegelung",
+          "art": "die",
+          "en": "door lock",
+          "pos": "noun",
+          "page": 202,
+          "bboxPct": {
+            "x": 65.21,
+            "y": 13.57,
+            "w": 12.82,
+            "h": 5.18
+          },
+          "subtopic": "die Innenausstattung"
+        },
+        {
+          "de": "der Rücksitz",
+          "art": "der",
+          "en": "back seat",
+          "pos": "noun",
+          "page": 202,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 15.46,
+            "w": 9.95,
+            "h": 3.3
+          },
+          "subtopic": "die Innenausstattung"
+        },
+        {
+          "de": "die Armstütze",
+          "art": "die",
+          "en": "armrest",
+          "pos": "noun",
+          "page": 202,
+          "bboxPct": {
+            "x": 23.7,
+            "y": 15.43,
+            "w": 11.03,
+            "h": 3.3
+          },
+          "subtopic": "die Innenausstattung"
+        },
+        {
+          "de": "die Kopfstütze",
+          "art": "die",
+          "en": "headrest",
+          "pos": "noun",
+          "page": 202,
+          "bboxPct": {
+            "x": 45.22,
+            "y": 15.4,
+            "w": 11.57,
+            "h": 3.3
+          },
+          "subtopic": "die Innenausstattung"
+        },
+        {
+          "de": "der Türgriff",
+          "art": "der",
+          "en": "handle",
+          "pos": "noun",
+          "page": 202,
+          "bboxPct": {
+            "x": 83.54,
+            "y": 15.43,
+            "w": 8.76,
+            "h": 3.3
+          },
+          "subtopic": "die Innenausstattung"
+        },
+        {
+          "de": "zweitürig",
+          "art": null,
+          "en": "two-door",
+          "pos": "other",
+          "page": 202,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 71.08,
+            "w": 7.92,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "viertürig",
+          "art": null,
+          "en": "four-door",
+          "pos": "other",
+          "page": 202,
+          "bboxPct": {
+            "x": 22.91,
+            "y": 71.08,
+            "w": 7.57,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Zündung",
+          "art": "die",
+          "en": "ignition",
+          "pos": "noun",
+          "page": 202,
+          "bboxPct": {
+            "x": 42.47,
+            "y": 71.08,
+            "w": 11.1,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Bremse",
+          "art": "die",
+          "en": "brake",
+          "pos": "noun",
+          "page": 202,
+          "bboxPct": {
+            "x": 60.06,
+            "y": 71.08,
+            "w": 9.98,
+            "h": 3.45
+          },
+          "subtopic": "die Innenausstattung"
+        },
+        {
+          "de": "das Gaspedal",
+          "art": "das",
+          "en": "accelerator",
+          "pos": "noun",
+          "page": 202,
+          "bboxPct": {
+            "x": 76.61,
+            "y": 71.08,
+            "w": 12.16,
+            "h": 3.45
+          },
+          "subtopic": "die Innenausstattung"
+        },
+        {
+          "de": "dreitürig",
+          "art": null,
+          "en": "hatchback",
+          "pos": "other",
+          "page": 202,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 76.71,
+            "w": 8.59,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "mit Handschaltung",
+          "art": null,
+          "en": "manual",
+          "pos": "other",
+          "page": 202,
+          "bboxPct": {
+            "x": 22.91,
+            "y": 76.71,
+            "w": 13.27,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "mit Automatik",
+          "art": null,
+          "en": "automatic",
+          "pos": "other",
+          "page": 202,
+          "bboxPct": {
+            "x": 42.47,
+            "y": 76.71,
+            "w": 8.94,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Kupplung",
+          "art": "die",
+          "en": "clutch",
+          "pos": "noun",
+          "page": 202,
+          "bboxPct": {
+            "x": 60.06,
+            "y": 76.71,
+            "w": 8.48,
+            "h": 5.33
+          },
+          "subtopic": "die Innenausstattung"
+        },
+        {
+          "de": "die Klimaanlage",
+          "art": "die",
+          "en": "air conditioning",
+          "pos": "noun",
+          "page": 202,
+          "bboxPct": {
+            "x": 76.61,
+            "y": 76.71,
+            "w": 14.03,
+            "h": 3.45
+          },
+          "subtopic": "die Innenausstattung"
+        },
+        {
+          "de": "Wie komme ich nach…?",
+          "art": null,
+          "en": "Can you tell me the way to…?",
+          "pos": "phrase",
+          "page": 202,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 84.17,
+            "w": 24.68,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "Wo ist hier ein Parkplatz?",
+          "art": null,
+          "en": "Where is the parking lot?",
+          "pos": "phrase",
+          "page": 202,
+          "bboxPct": {
+            "x": 40.75,
+            "y": 84.17,
+            "w": 22.49,
+            "h": 3.45
+          },
+          "subtopic": "die Innenausstattung"
+        },
+        {
+          "de": "Kann ich hier parken?",
+          "art": null,
+          "en": "Can I park here?",
+          "pos": "phrase",
+          "page": 202,
+          "bboxPct": {
+            "x": 71.38,
+            "y": 84.16,
+            "w": 19.27,
+            "h": 3.45
+          },
+          "subtopic": "die Innenausstattung"
+        },
+        {
+          "de": "das Lenkrad",
+          "art": "das",
+          "en": "steering wheel",
+          "pos": "noun",
+          "page": 203,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 9.95,
+            "w": 6.46,
+            "h": 7.06
+          },
+          "subtopic": "die Armaturen"
+        },
+        {
+          "de": "die Hupe",
+          "art": "die",
+          "en": "horn",
+          "pos": "noun",
+          "page": 203,
+          "bboxPct": {
+            "x": 18.04,
+            "y": 9.94,
+            "w": 7.18,
+            "h": 3.3
+          },
+          "subtopic": "die Armaturen"
+        },
+        {
+          "de": "das Armaturenbrett",
+          "art": "das",
+          "en": "dashboard",
+          "pos": "noun",
+          "page": 203,
+          "bboxPct": {
+            "x": 29.02,
+            "y": 9.93,
+            "w": 15.42,
+            "h": 3.3
+          },
+          "subtopic": "die Armaturen"
+        },
+        {
+          "de": "die Warnlichter",
+          "art": "die",
+          "en": "hazard lights",
+          "pos": "noun",
+          "page": 203,
+          "bboxPct": {
+            "x": 57.59,
+            "y": 9.95,
+            "w": 11.99,
+            "h": 3.3
+          },
+          "subtopic": "die Armaturen"
+        },
+        {
+          "de": "das GPS-System",
+          "art": "das",
+          "en": "satellite navigation",
+          "pos": "noun",
+          "page": 203,
+          "bboxPct": {
+            "x": 78.53,
+            "y": 9.92,
+            "w": 13.58,
+            "h": 3.3
+          },
+          "subtopic": "die Armaturen"
+        },
+        {
+          "de": "die Linkssteuerung",
+          "art": "die",
+          "en": "left-hand drive",
+          "pos": "noun",
+          "page": 203,
+          "bboxPct": {
+            "x": 35.78,
+            "y": 51.43,
+            "w": 29.98,
+            "h": 1.58
+          },
+          "subtopic": "die Armaturen"
+        },
+        {
+          "de": "die Temperaturanzeige",
+          "art": "die",
+          "en": "temperature gauge",
+          "pos": "noun",
+          "page": 203,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 55.35,
+            "w": 15.15,
+            "h": 5.18
+          },
+          "subtopic": "die Armaturen"
+        },
+        {
+          "de": "der Drehzahlmesser",
+          "art": "der",
+          "en": "tachometer",
+          "pos": "noun",
+          "page": 203,
+          "bboxPct": {
+            "x": 27.98,
+            "y": 55.35,
+            "w": 15.9,
+            "h": 3.3
+          },
+          "subtopic": "die Armaturen"
+        },
+        {
+          "de": "der Tachometer",
+          "art": "der",
+          "en": "speedometer",
+          "pos": "noun",
+          "page": 203,
+          "bboxPct": {
+            "x": 63.96,
+            "y": 55.37,
+            "w": 10.28,
+            "h": 5.18
+          },
+          "subtopic": "die Armaturen"
+        },
+        {
+          "de": "die Kraftstoffanzeige",
+          "art": "die",
+          "en": "fuel gauge",
+          "pos": "noun",
+          "page": 203,
+          "bboxPct": {
+            "x": 80.3,
+            "y": 55.37,
+            "w": 14.01,
+            "h": 5.18
+          },
+          "subtopic": "die Armaturen"
+        },
+        {
+          "de": "die Autostereoanlage",
+          "art": "die",
+          "en": "car stereo",
+          "pos": "noun",
+          "page": 203,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 64.07,
+            "w": 13.98,
+            "h": 5.18
+          },
+          "subtopic": "die Armaturen"
+        },
+        {
+          "de": "der Lichtschalter",
+          "art": "der",
+          "en": "light switch",
+          "pos": "noun",
+          "page": 203,
+          "bboxPct": {
+            "x": 80.45,
+            "y": 64.2,
+            "w": 13.39,
+            "h": 3.3
+          },
+          "subtopic": "die Armaturen"
+        },
+        {
+          "de": "der Kilometerzähler",
+          "art": "der",
+          "en": "odometer",
+          "pos": "noun",
+          "page": 203,
+          "bboxPct": {
+            "x": 81.46,
+            "y": 75.32,
+            "w": 12.86,
+            "h": 5.18
+          },
+          "subtopic": "die Armaturen"
+        },
+        {
+          "de": "der Heizungsregler",
+          "art": "der",
+          "en": "heater controls",
+          "pos": "noun",
+          "page": 203,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 79.46,
+            "w": 15.01,
+            "h": 3.3
+          },
+          "subtopic": "die Armaturen"
+        },
+        {
+          "de": "der Airbag",
+          "art": "der",
+          "en": "air bag",
+          "pos": "noun",
+          "page": 203,
+          "bboxPct": {
+            "x": 85.51,
+            "y": 85.82,
+            "w": 8.33,
+            "h": 3.3
+          },
+          "subtopic": "die Armaturen"
+        },
+        {
+          "de": "der Schalthebel",
+          "art": "der",
+          "en": "gearstick",
+          "pos": "noun",
+          "page": 203,
+          "bboxPct": {
+            "x": 7.67,
+            "y": 89.68,
+            "w": 12.49,
+            "h": 3.3
+          },
+          "subtopic": "die Armaturen"
+        },
+        {
+          "de": "die Rechtssteuerung",
+          "art": "die",
+          "en": "right-hand drive",
+          "pos": "noun",
+          "page": 203,
+          "bboxPct": {
+            "x": 37.27,
+            "y": 91.36,
+            "w": 32.69,
+            "h": 1.58
+          },
+          "subtopic": "die Armaturen"
+        },
+        {
+          "de": "der Scheibenputzmittelbehälter",
+          "art": "der",
+          "en": "screen wash reservoir",
+          "pos": "noun",
+          "page": 204,
+          "bboxPct": {
+            "x": 6.17,
+            "y": 14.86,
+            "w": 16.17,
+            "h": 5.18
+          },
+          "subtopic": "die Mechanik"
+        },
+        {
+          "de": "der Ölmessstab",
+          "art": "der",
+          "en": "dipstick",
+          "pos": "noun",
+          "page": 204,
+          "bboxPct": {
+            "x": 28.48,
+            "y": 15.47,
+            "w": 12.56,
+            "h": 3.3
+          },
+          "subtopic": "die Mechanik"
+        },
+        {
+          "de": "der Luftfilter",
+          "art": "der",
+          "en": "air filter",
+          "pos": "noun",
+          "page": 204,
+          "bboxPct": {
+            "x": 55.3,
+            "y": 15.46,
+            "w": 9.73,
+            "h": 3.3
+          },
+          "subtopic": "die Mechanik"
+        },
+        {
+          "de": "der Bremsflüssigkeitsbehälter",
+          "art": "der",
+          "en": "brake fluid reservoir",
+          "pos": "noun",
+          "page": 204,
+          "bboxPct": {
+            "x": 69.31,
+            "y": 15.43,
+            "w": 21.01,
+            "h": 5.18
+          },
+          "subtopic": "die Mechanik"
+        },
+        {
+          "de": "die Batterie",
+          "art": "die",
+          "en": "battery",
+          "pos": "noun",
+          "page": 204,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 31.42,
+            "w": 6.24,
+            "h": 5.18
+          },
+          "subtopic": "die Mechanik"
+        },
+        {
+          "de": "die Karosserie",
+          "art": "die",
+          "en": "bodywork",
+          "pos": "noun",
+          "page": 204,
+          "bboxPct": {
+            "x": 83.86,
+            "y": 35.15,
+            "w": 8.92,
+            "h": 5.18
+          },
+          "subtopic": "die Mechanik"
+        },
+        {
+          "de": "das Schiebedach",
+          "art": "das",
+          "en": "sunroof",
+          "pos": "noun",
+          "page": 204,
+          "bboxPct": {
+            "x": 81.93,
+            "y": 47.17,
+            "w": 10.86,
+            "h": 5.18
+          },
+          "subtopic": "die Mechanik"
+        },
+        {
+          "de": "der Kühlmittelbehälter",
+          "art": "der",
+          "en": "coolant reservoir",
+          "pos": "noun",
+          "page": 204,
+          "bboxPct": {
+            "x": 9.41,
+            "y": 49.74,
+            "w": 17.62,
+            "h": 3.3
+          },
+          "subtopic": "die Mechanik"
+        },
+        {
+          "de": "der Zylinderkopf",
+          "art": "der",
+          "en": "cylinder head",
+          "pos": "noun",
+          "page": 204,
+          "bboxPct": {
+            "x": 32.08,
+            "y": 49.72,
+            "w": 9.93,
+            "h": 5.18
+          },
+          "subtopic": "die Mechanik"
+        },
+        {
+          "de": "das Rohr",
+          "art": "das",
+          "en": "pipe",
+          "pos": "noun",
+          "page": 204,
+          "bboxPct": {
+            "x": 47.7,
+            "y": 49.74,
+            "w": 7.24,
+            "h": 3.3
+          },
+          "subtopic": "die Mechanik"
+        },
+        {
+          "de": "der Motor",
+          "art": "der",
+          "en": "engine",
+          "pos": "noun",
+          "page": 204,
+          "bboxPct": {
+            "x": 38.83,
+            "y": 58.01,
+            "w": 7.88,
+            "h": 3.3
+          },
+          "subtopic": "die Mechanik"
+        },
+        {
+          "de": "der Kühler",
+          "art": "der",
+          "en": "radiator",
+          "pos": "noun",
+          "page": 204,
+          "bboxPct": {
+            "x": 13.91,
+            "y": 58.31,
+            "w": 8.26,
+            "h": 3.3
+          },
+          "subtopic": "die Mechanik"
+        },
+        {
+          "de": "der Ventilator",
+          "art": "der",
+          "en": "fan",
+          "pos": "noun",
+          "page": 204,
+          "bboxPct": {
+            "x": 23.95,
+            "y": 61.38,
+            "w": 10.59,
+            "h": 3.3
+          },
+          "subtopic": "die Mechanik"
+        },
+        {
+          "de": "die Radkappe",
+          "art": "die",
+          "en": "hubcap",
+          "pos": "noun",
+          "page": 204,
+          "bboxPct": {
+            "x": 6.18,
+            "y": 87.7,
+            "w": 8.15,
+            "h": 5.18
+          },
+          "subtopic": "die Mechanik"
+        },
+        {
+          "de": "das Getriebe",
+          "art": "das",
+          "en": "gearbox",
+          "pos": "noun",
+          "page": 204,
+          "bboxPct": {
+            "x": 43.42,
+            "y": 87.75,
+            "w": 7.29,
+            "h": 5.18
+          },
+          "subtopic": "die Mechanik"
+        },
+        {
+          "de": "die Transmission",
+          "art": "die",
+          "en": "transmission",
+          "pos": "noun",
+          "page": 204,
+          "bboxPct": {
+            "x": 60.59,
+            "y": 87.72,
+            "w": 10.89,
+            "h": 5.18
+          },
+          "subtopic": "die Mechanik"
+        },
+        {
+          "de": "die Kardanwelle",
+          "art": "die",
+          "en": "driveshaft",
+          "pos": "noun",
+          "page": 204,
+          "bboxPct": {
+            "x": 75.13,
+            "y": 87.75,
+            "w": 9.77,
+            "h": 5.18
+          },
+          "subtopic": "die Mechanik"
+        },
+        {
+          "de": "das Ersatzrad",
+          "art": "das",
+          "en": "spare tire",
+          "pos": "noun",
+          "page": 205,
+          "bboxPct": {
+            "x": 7.77,
+            "y": 12.76,
+            "w": 11.0,
+            "h": 3.3
+          },
+          "subtopic": "die Reifenpanne"
+        },
+        {
+          "de": "der Autounfall",
+          "art": "der",
+          "en": "car accident",
+          "pos": "noun",
+          "page": 205,
+          "bboxPct": {
+            "x": 53.84,
+            "y": 12.79,
+            "w": 12.34,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Nockenriemen",
+          "art": "der",
+          "en": "cam belt",
+          "pos": "noun",
+          "page": 205,
+          "bboxPct": {
+            "x": 76.14,
+            "y": 12.79,
+            "w": 16.17,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Panne",
+          "art": "die",
+          "en": "breakdown",
+          "pos": "noun",
+          "page": 205,
+          "bboxPct": {
+            "x": 53.84,
+            "y": 18.42,
+            "w": 9.15,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Turbolader",
+          "art": "der",
+          "en": "turbocharger",
+          "pos": "noun",
+          "page": 205,
+          "bboxPct": {
+            "x": 76.14,
+            "y": 18.42,
+            "w": 12.86,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Versicherung",
+          "art": "die",
+          "en": "insurance",
+          "pos": "noun",
+          "page": 205,
+          "bboxPct": {
+            "x": 53.84,
+            "y": 24.05,
+            "w": 14.66,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Verteiler",
+          "art": "der",
+          "en": "distributor",
+          "pos": "noun",
+          "page": 205,
+          "bboxPct": {
+            "x": 76.14,
+            "y": 24.05,
+            "w": 10.58,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Abschleppwagen",
+          "art": "der",
+          "en": "tow truck",
+          "pos": "noun",
+          "page": 205,
+          "bboxPct": {
+            "x": 53.84,
+            "y": 29.68,
+            "w": 18.68,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Einstellung",
+          "art": "die",
+          "en": "timing",
+          "pos": "noun",
+          "page": 205,
+          "bboxPct": {
+            "x": 76.14,
+            "y": 29.67,
+            "w": 12.89,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Radschlüssel",
+          "art": "der",
+          "en": "tire iron",
+          "pos": "noun",
+          "page": 205,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 33.05,
+            "w": 13.74,
+            "h": 3.3
+          },
+          "subtopic": "die Reifenpanne"
+        },
+        {
+          "de": "der Mechaniker",
+          "art": "der",
+          "en": "mechanic",
+          "pos": "noun",
+          "page": 205,
+          "bboxPct": {
+            "x": 53.84,
+            "y": 35.31,
+            "w": 13.71,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Chassis",
+          "art": "das",
+          "en": "chassis",
+          "pos": "noun",
+          "page": 205,
+          "bboxPct": {
+            "x": 76.14,
+            "y": 35.3,
+            "w": 10.72,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Radmuttern",
+          "art": "die",
+          "en": "wheel nuts",
+          "pos": "noun",
+          "page": 205,
+          "bboxPct": {
+            "x": 16.77,
+            "y": 37.74,
+            "w": 12.37,
+            "h": 3.3
+          },
+          "subtopic": "die Reifenpanne"
+        },
+        {
+          "de": "der Wagenheber",
+          "art": "der",
+          "en": "jack",
+          "pos": "noun",
+          "page": 205,
+          "bboxPct": {
+            "x": 35.79,
+            "y": 36.65,
+            "w": 10.03,
+            "h": 5.18
+          },
+          "subtopic": "die Reifenpanne"
+        },
+        {
+          "de": "der Reifendruck",
+          "art": "der",
+          "en": "tire pressure",
+          "pos": "noun",
+          "page": 205,
+          "bboxPct": {
+            "x": 53.84,
+            "y": 40.94,
+            "w": 14.06,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Handbremse",
+          "art": "die",
+          "en": "parking brake",
+          "pos": "noun",
+          "page": 205,
+          "bboxPct": {
+            "x": 76.14,
+            "y": 40.93,
+            "w": 14.48,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "ein Rad wechseln",
+          "art": null,
+          "en": "change a tire (v)",
+          "pos": "verb",
+          "page": 205,
+          "bboxPct": {
+            "x": 21.62,
+            "y": 43.57,
+            "w": 15.6,
+            "h": 3.45
+          },
+          "subtopic": "die Reifenpanne"
+        },
+        {
+          "de": "der Sicherungskasten",
+          "art": "der",
+          "en": "fuse box",
+          "pos": "noun",
+          "page": 205,
+          "bboxPct": {
+            "x": 53.84,
+            "y": 46.57,
+            "w": 19.17,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Lichtmaschine",
+          "art": "die",
+          "en": "alternator",
+          "pos": "noun",
+          "page": 205,
+          "bboxPct": {
+            "x": 76.14,
+            "y": 46.56,
+            "w": 16.04,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Dach",
+          "art": "das",
+          "en": "roof",
+          "pos": "noun",
+          "page": 205,
+          "bboxPct": {
+            "x": 14.8,
+            "y": 50.07,
+            "w": 7.56,
+            "h": 3.3
+          },
+          "subtopic": "die Reifenpanne"
+        },
+        {
+          "de": "die Zündkerze",
+          "art": "die",
+          "en": "spark plug",
+          "pos": "noun",
+          "page": 205,
+          "bboxPct": {
+            "x": 53.84,
+            "y": 52.19,
+            "w": 12.55,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "Ich habe eine Panne.",
+          "art": null,
+          "en": "My car has broken down.",
+          "pos": "phrase",
+          "page": 205,
+          "bboxPct": {
+            "x": 76.16,
+            "y": 52.13,
+            "w": 15.73,
+            "h": 7.2
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Aufhängung",
+          "art": "die",
+          "en": "suspension",
+          "pos": "noun",
+          "page": 205,
+          "bboxPct": {
+            "x": 25.53,
+            "y": 52.64,
+            "w": 12.56,
+            "h": 3.3
+          },
+          "subtopic": "die Reifenpanne"
+        },
+        {
+          "de": "der Auspufftopf",
+          "art": "der",
+          "en": "muffler",
+          "pos": "noun",
+          "page": 205,
+          "bboxPct": {
+            "x": 36.8,
+            "y": 57.27,
+            "w": 12.43,
+            "h": 3.3
+          },
+          "subtopic": "die Reifenpanne"
+        },
+        {
+          "de": "der Keilriemen",
+          "art": "der",
+          "en": "fan belt",
+          "pos": "noun",
+          "page": 205,
+          "bboxPct": {
+            "x": 53.84,
+            "y": 57.82,
+            "w": 12.73,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "Mein Auto springt nicht an.",
+          "art": null,
+          "en": "My car won’t start.",
+          "pos": "phrase",
+          "page": 205,
+          "bboxPct": {
+            "x": 76.16,
+            "y": 61.51,
+            "w": 16.22,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Benzintank",
+          "art": "der",
+          "en": "gas tank",
+          "pos": "noun",
+          "page": 205,
+          "bboxPct": {
+            "x": 53.84,
+            "y": 63.45,
+            "w": 13.25,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Auspuff",
+          "art": "der",
+          "en": "exhaust pipe",
+          "pos": "noun",
+          "page": 205,
+          "bboxPct": {
+            "x": 28.08,
+            "y": 90.59,
+            "w": 9.5,
+            "h": 3.3
+          },
+          "subtopic": "die Reifenpanne"
+        }
+      ]
+    },
+    {
+      "slug": "motorcycle",
+      "deTitle": "das Motorrad",
+      "enTitle": "motorcycle",
+      "pages": [
+        {
+          "pdfPage": 206,
+          "bookPage": 204,
+          "image": "research/visual-dict/pages/p206.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 207,
+          "bookPage": 205,
+          "image": "research/visual-dict/pages/p207.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "der Motorradhelm",
+          "art": "der",
+          "en": "helmet",
+          "pos": "noun",
+          "page": 206,
+          "bboxPct": {
+            "x": 73.05,
+            "y": 6.86,
+            "w": 11.2,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Tachometer",
+          "art": "der",
+          "en": "speedometer",
+          "pos": "noun",
+          "page": 206,
+          "bboxPct": {
+            "x": 26.63,
+            "y": 11.88,
+            "w": 9.8,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Blinker",
+          "art": "der",
+          "en": "turn signal",
+          "pos": "noun",
+          "page": 206,
+          "bboxPct": {
+            "x": 7.83,
+            "y": 13.92,
+            "w": 8.64,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Bremse",
+          "art": "die",
+          "en": "brake",
+          "pos": "noun",
+          "page": 206,
+          "bboxPct": {
+            "x": 54.64,
+            "y": 17.88,
+            "w": 9.03,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Kupplung",
+          "art": "die",
+          "en": "clutch",
+          "pos": "noun",
+          "page": 206,
+          "bboxPct": {
+            "x": 6.17,
+            "y": 20.81,
+            "w": 10.61,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Hupe",
+          "art": "die",
+          "en": "horn",
+          "pos": "noun",
+          "page": 206,
+          "bboxPct": {
+            "x": 57.14,
+            "y": 23.58,
+            "w": 7.18,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Gashebel",
+          "art": "der",
+          "en": "throttle",
+          "pos": "noun",
+          "page": 206,
+          "bboxPct": {
+            "x": 55.83,
+            "y": 28.92,
+            "w": 10.65,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Gepäckträger",
+          "art": "der",
+          "en": "carrier",
+          "pos": "noun",
+          "page": 206,
+          "bboxPct": {
+            "x": 74.47,
+            "y": 31.19,
+            "w": 15.47,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Steuerung",
+          "art": "die",
+          "en": "controls",
+          "pos": "noun",
+          "page": 206,
+          "bboxPct": {
+            "x": 27.29,
+            "y": 34.03,
+            "w": 12.3,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Soziussitz",
+          "art": "der",
+          "en": "pillion",
+          "pos": "noun",
+          "page": 206,
+          "bboxPct": {
+            "x": 32.8,
+            "y": 39.36,
+            "w": 11.16,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Sitz",
+          "art": "der",
+          "en": "seat",
+          "pos": "noun",
+          "page": 206,
+          "bboxPct": {
+            "x": 51.79,
+            "y": 39.33,
+            "w": 6.1,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Motor",
+          "art": "der",
+          "en": "engine",
+          "pos": "noun",
+          "page": 206,
+          "bboxPct": {
+            "x": 63.86,
+            "y": 39.37,
+            "w": 7.88,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Kraftstofftank",
+          "art": "der",
+          "en": "fuel tank",
+          "pos": "noun",
+          "page": 206,
+          "bboxPct": {
+            "x": 77.86,
+            "y": 39.37,
+            "w": 10.82,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "das Katzenauge",
+          "art": "das",
+          "en": "reflector",
+          "pos": "noun",
+          "page": 206,
+          "bboxPct": {
+            "x": 7.06,
+            "y": 40.83,
+            "w": 12.84,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Bremslicht",
+          "art": "das",
+          "en": "taillight",
+          "pos": "noun",
+          "page": 206,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 56.55,
+            "w": 11.89,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Auspuffrohr",
+          "art": "das",
+          "en": "exhaust pipe",
+          "pos": "noun",
+          "page": 206,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 72.39,
+            "w": 12.72,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Auspufftopf",
+          "art": "der",
+          "en": "muffler",
+          "pos": "noun",
+          "page": 206,
+          "bboxPct": {
+            "x": 12.29,
+            "y": 86.76,
+            "w": 12.43,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Ölsumpf",
+          "art": "der",
+          "en": "oil tank",
+          "pos": "noun",
+          "page": 206,
+          "bboxPct": {
+            "x": 40.98,
+            "y": 86.93,
+            "w": 9.82,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Getriebe",
+          "art": "das",
+          "en": "gearbox",
+          "pos": "noun",
+          "page": 206,
+          "bboxPct": {
+            "x": 60.98,
+            "y": 86.91,
+            "w": 10.23,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Luftfilter",
+          "art": "der",
+          "en": "air filter",
+          "pos": "noun",
+          "page": 206,
+          "bboxPct": {
+            "x": 81.46,
+            "y": 86.92,
+            "w": 9.72,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Lederanzug",
+          "art": "der",
+          "en": "leathers",
+          "pos": "noun",
+          "page": 207,
+          "bboxPct": {
+            "x": 39.87,
+            "y": 8.07,
+            "w": 12.49,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Visier",
+          "art": "das",
+          "en": "visor",
+          "pos": "noun",
+          "page": 207,
+          "bboxPct": {
+            "x": 11.85,
+            "y": 9.41,
+            "w": 7.77,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Leuchtstreifen",
+          "art": "der",
+          "en": "reflector strap",
+          "pos": "noun",
+          "page": 207,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 17.03,
+            "w": 11.33,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Knieschützer",
+          "art": "der",
+          "en": "knee pad",
+          "pos": "noun",
+          "page": 207,
+          "bboxPct": {
+            "x": 41.65,
+            "y": 16.71,
+            "w": 10.82,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "die Rennmaschine",
+          "art": "die",
+          "en": "racing bike",
+          "pos": "noun",
+          "page": 207,
+          "bboxPct": {
+            "x": 62.64,
+            "y": 26.47,
+            "w": 26.81,
+            "h": 1.58
+          },
+          "subtopic": "die Typen"
+        },
+        {
+          "de": "die Windschutzscheibe",
+          "art": "die",
+          "en": "windshield",
+          "pos": "noun",
+          "page": 207,
+          "bboxPct": {
+            "x": 62.47,
+            "y": 30.15,
+            "w": 18.48,
+            "h": 3.3
+          },
+          "subtopic": "die Typen"
+        },
+        {
+          "de": "die Kleidung",
+          "art": "die",
+          "en": "clothing",
+          "pos": "noun",
+          "page": 207,
+          "bboxPct": {
+            "x": 19.73,
+            "y": 35.54,
+            "w": 18.98,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "der Scheinwerfer",
+          "art": "der",
+          "en": "headlight",
+          "pos": "noun",
+          "page": 207,
+          "bboxPct": {
+            "x": 26.71,
+            "y": 41.45,
+            "w": 13.55,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Aufhängung",
+          "art": "die",
+          "en": "suspension",
+          "pos": "noun",
+          "page": 207,
+          "bboxPct": {
+            "x": 31.31,
+            "y": 48.39,
+            "w": 10.09,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "das Schutzblech",
+          "art": "das",
+          "en": "mudguard",
+          "pos": "noun",
+          "page": 207,
+          "bboxPct": {
+            "x": 45.25,
+            "y": 48.44,
+            "w": 10.31,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Tourer",
+          "art": "der",
+          "en": "tourer",
+          "pos": "noun",
+          "page": 207,
+          "bboxPct": {
+            "x": 68.31,
+            "y": 49.14,
+            "w": 15.33,
+            "h": 1.58
+          },
+          "subtopic": "die Typen"
+        },
+        {
+          "de": "das Geländemotorrad",
+          "art": "das",
+          "en": "dirt bike",
+          "pos": "noun",
+          "page": 207,
+          "bboxPct": {
+            "x": 62.01,
+            "y": 67.81,
+            "w": 27.34,
+            "h": 1.58
+          },
+          "subtopic": "die Typen"
+        },
+        {
+          "de": "der Motorradständer",
+          "art": "der",
+          "en": "stand",
+          "pos": "noun",
+          "page": 207,
+          "bboxPct": {
+            "x": 58.28,
+            "y": 70.65,
+            "w": 8.63,
+            "h": 5.18
+          },
+          "subtopic": "die Typen"
+        },
+        {
+          "de": "das Bremspedal",
+          "art": "das",
+          "en": "brake pedal",
+          "pos": "noun",
+          "page": 207,
+          "bboxPct": {
+            "x": 9.73,
+            "y": 86.93,
+            "w": 12.98,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Reifen",
+          "art": "der",
+          "en": "tire",
+          "pos": "noun",
+          "page": 207,
+          "bboxPct": {
+            "x": 45.14,
+            "y": 88.16,
+            "w": 8.2,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Achse",
+          "art": "die",
+          "en": "axle",
+          "pos": "noun",
+          "page": 207,
+          "bboxPct": {
+            "x": 31.69,
+            "y": 89.19,
+            "w": 7.88,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Roller",
+          "art": "der",
+          "en": "scooter",
+          "pos": "noun",
+          "page": 207,
+          "bboxPct": {
+            "x": 67.69,
+            "y": 91.67,
+            "w": 16.31,
+            "h": 1.58
+          },
+          "subtopic": "die Typen"
+        }
+      ]
+    },
+    {
+      "slug": "bicycle",
+      "deTitle": "das Fahrrad",
+      "enTitle": "bicycle",
+      "pages": [
+        {
+          "pdfPage": 208,
+          "bookPage": 206,
+          "image": "research/visual-dict/pages/p208.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 209,
+          "bookPage": 207,
+          "image": "research/visual-dict/pages/p209.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "der Sattel",
+          "art": "der",
+          "en": "saddle",
+          "pos": "noun",
+          "page": 208,
+          "bboxPct": {
+            "x": 41.99,
+            "y": 9.82,
+            "w": 7.72,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Sattelstütze",
+          "art": "die",
+          "en": "seat post",
+          "pos": "noun",
+          "page": 208,
+          "bboxPct": {
+            "x": 49.76,
+            "y": 13.45,
+            "w": 12.36,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Wasserflasche",
+          "art": "die",
+          "en": "water bottle",
+          "pos": "noun",
+          "page": 208,
+          "bboxPct": {
+            "x": 76.7,
+            "y": 14.17,
+            "w": 11.56,
+            "h": 4.88
+          }
+        },
+        {
+          "de": "der Rahmen",
+          "art": "der",
+          "en": "frame",
+          "pos": "noun",
+          "page": 208,
+          "bboxPct": {
+            "x": 41.75,
+            "y": 19.73,
+            "w": 9.72,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Tandem",
+          "art": "das",
+          "en": "tandem",
+          "pos": "noun",
+          "page": 208,
+          "bboxPct": {
+            "x": 13.39,
+            "y": 24.78,
+            "w": 10.74,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Felgenbremse",
+          "art": "die",
+          "en": "brake",
+          "pos": "noun",
+          "page": 208,
+          "bboxPct": {
+            "x": 29.86,
+            "y": 29.81,
+            "w": 14.22,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Nabe",
+          "art": "die",
+          "en": "hub",
+          "pos": "noun",
+          "page": 208,
+          "bboxPct": {
+            "x": 29.91,
+            "y": 35.65,
+            "w": 7.15,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Rennrad",
+          "art": "das",
+          "en": "racing bike",
+          "pos": "noun",
+          "page": 208,
+          "bboxPct": {
+            "x": 10.49,
+            "y": 42.76,
+            "w": 11.25,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Gänge",
+          "art": "die",
+          "en": "gears",
+          "pos": "noun",
+          "page": 208,
+          "bboxPct": {
+            "x": 28.39,
+            "y": 42.85,
+            "w": 8.17,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Pedal",
+          "art": "das",
+          "en": "pedal",
+          "pos": "noun",
+          "page": 208,
+          "bboxPct": {
+            "x": 82.33,
+            "y": 52.14,
+            "w": 7.94,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Felge",
+          "art": "die",
+          "en": "rim",
+          "pos": "noun",
+          "page": 208,
+          "bboxPct": {
+            "x": 32.14,
+            "y": 54.15,
+            "w": 7.31,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Reifen",
+          "art": "der",
+          "en": "tire",
+          "pos": "noun",
+          "page": 208,
+          "bboxPct": {
+            "x": 35.79,
+            "y": 60.22,
+            "w": 8.2,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Zahnrad",
+          "art": "das",
+          "en": "cog",
+          "pos": "noun",
+          "page": 208,
+          "bboxPct": {
+            "x": 80.96,
+            "y": 59.85,
+            "w": 10.04,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Fahrradkette",
+          "art": "die",
+          "en": "chain",
+          "pos": "noun",
+          "page": 208,
+          "bboxPct": {
+            "x": 53.33,
+            "y": 62.09,
+            "w": 13.1,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Mountainbike",
+          "art": "das",
+          "en": "mountain bike",
+          "pos": "noun",
+          "page": 208,
+          "bboxPct": {
+            "x": 7.54,
+            "y": 65.58,
+            "w": 15.72,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Fahrradhelm",
+          "art": "der",
+          "en": "helmet",
+          "pos": "noun",
+          "page": 208,
+          "bboxPct": {
+            "x": 42.43,
+            "y": 70.31,
+            "w": 13.16,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Tourenfahrrad",
+          "art": "das",
+          "en": "touring bike",
+          "pos": "noun",
+          "page": 208,
+          "bboxPct": {
+            "x": 7.17,
+            "y": 88.41,
+            "w": 16.0,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Straßenrad",
+          "art": "das",
+          "en": "road bike",
+          "pos": "noun",
+          "page": 208,
+          "bboxPct": {
+            "x": 31.51,
+            "y": 88.4,
+            "w": 13.5,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Fahrradweg",
+          "art": "der",
+          "en": "cycle lane",
+          "pos": "noun",
+          "page": 208,
+          "bboxPct": {
+            "x": 64.05,
+            "y": 91.36,
+            "w": 23.65,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "die Stange",
+          "art": "die",
+          "en": "crossbar",
+          "pos": "noun",
+          "page": 209,
+          "bboxPct": {
+            "x": 10.5,
+            "y": 7.05,
+            "w": 8.55,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Lenkstange",
+          "art": "die",
+          "en": "handlebar",
+          "pos": "noun",
+          "page": 209,
+          "bboxPct": {
+            "x": 26.94,
+            "y": 6.93,
+            "w": 12.18,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Schalthebel",
+          "art": "der",
+          "en": "gear lever",
+          "pos": "noun",
+          "page": 209,
+          "bboxPct": {
+            "x": 30.43,
+            "y": 15.46,
+            "w": 12.5,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Reifenschlüssel",
+          "art": "der",
+          "en": "tire lever",
+          "pos": "noun",
+          "page": 209,
+          "bboxPct": {
+            "x": 46.02,
+            "y": 17.08,
+            "w": 15.59,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Bremsgriff",
+          "art": "der",
+          "en": "brake lever",
+          "pos": "noun",
+          "page": 209,
+          "bboxPct": {
+            "x": 24.9,
+            "y": 20.69,
+            "w": 11.35,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Flicken",
+          "art": "der",
+          "en": "patch",
+          "pos": "noun",
+          "page": 209,
+          "bboxPct": {
+            "x": 85.04,
+            "y": 20.71,
+            "w": 8.8,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Reparaturkasten",
+          "art": "der",
+          "en": "repair kit",
+          "pos": "noun",
+          "page": 209,
+          "bboxPct": {
+            "x": 60.0,
+            "y": 24.43,
+            "w": 26.64,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "die Gabel",
+          "art": "die",
+          "en": "fork",
+          "pos": "noun",
+          "page": 209,
+          "bboxPct": {
+            "x": 43.44,
+            "y": 27.13,
+            "w": 7.63,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Speiche",
+          "art": "die",
+          "en": "spoke",
+          "pos": "noun",
+          "page": 209,
+          "bboxPct": {
+            "x": 40.87,
+            "y": 32.61,
+            "w": 9.38,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Schlüssel",
+          "art": "der",
+          "en": "key",
+          "pos": "noun",
+          "page": 209,
+          "bboxPct": {
+            "x": 71.54,
+            "y": 31.89,
+            "w": 10.75,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Luftpumpe",
+          "art": "die",
+          "en": "pump",
+          "pos": "noun",
+          "page": 209,
+          "bboxPct": {
+            "x": 55.55,
+            "y": 39.91,
+            "w": 12.79,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Fahrradschloss",
+          "art": "das",
+          "en": "lock",
+          "pos": "noun",
+          "page": 209,
+          "bboxPct": {
+            "x": 76.35,
+            "y": 39.91,
+            "w": 17.3,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Rad",
+          "art": "das",
+          "en": "wheel",
+          "pos": "noun",
+          "page": 209,
+          "bboxPct": {
+            "x": 41.79,
+            "y": 48.39,
+            "w": 6.64,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Schlauch",
+          "art": "der",
+          "en": "inner tube",
+          "pos": "noun",
+          "page": 209,
+          "bboxPct": {
+            "x": 56.1,
+            "y": 59.88,
+            "w": 11.6,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Kindersitz",
+          "art": "der",
+          "en": "child seat",
+          "pos": "noun",
+          "page": 209,
+          "bboxPct": {
+            "x": 78.07,
+            "y": 59.88,
+            "w": 12.23,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Ventil",
+          "art": "das",
+          "en": "valve",
+          "pos": "noun",
+          "page": 209,
+          "bboxPct": {
+            "x": 5.46,
+            "y": 60.77,
+            "w": 7.72,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Reifenprofil",
+          "art": "das",
+          "en": "tread",
+          "pos": "noun",
+          "page": 209,
+          "bboxPct": {
+            "x": 36.73,
+            "y": 60.67,
+            "w": 12.5,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Rücklicht",
+          "art": "das",
+          "en": "rear light",
+          "pos": "noun",
+          "page": 209,
+          "bboxPct": {
+            "x": 9.24,
+            "y": 71.11,
+            "w": 11.99,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Stützräder",
+          "art": "die",
+          "en": "training wheels",
+          "pos": "noun",
+          "page": 209,
+          "bboxPct": {
+            "x": 24.36,
+            "y": 71.1,
+            "w": 12.41,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Kabel",
+          "art": "das",
+          "en": "cable",
+          "pos": "noun",
+          "page": 209,
+          "bboxPct": {
+            "x": 40.84,
+            "y": 71.1,
+            "w": 8.82,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Korb",
+          "art": "der",
+          "en": "basket",
+          "pos": "noun",
+          "page": 209,
+          "bboxPct": {
+            "x": 56.19,
+            "y": 71.1,
+            "w": 7.73,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Riemen",
+          "art": "der",
+          "en": "toe strap",
+          "pos": "noun",
+          "page": 209,
+          "bboxPct": {
+            "x": 69.79,
+            "y": 71.1,
+            "w": 10.12,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "bremsen",
+          "art": null,
+          "en": "brake (v)",
+          "pos": "verb",
+          "page": 209,
+          "bboxPct": {
+            "x": 82.73,
+            "y": 71.1,
+            "w": 7.64,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Fahrradlampe",
+          "art": "die",
+          "en": "headlight",
+          "pos": "noun",
+          "page": 209,
+          "bboxPct": {
+            "x": 9.24,
+            "y": 76.74,
+            "w": 12.22,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Fahrradständer",
+          "art": "der",
+          "en": "kickstand",
+          "pos": "noun",
+          "page": 209,
+          "bboxPct": {
+            "x": 24.36,
+            "y": 76.73,
+            "w": 13.48,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Bremsbacke",
+          "art": "die",
+          "en": "brake block",
+          "pos": "noun",
+          "page": 209,
+          "bboxPct": {
+            "x": 40.84,
+            "y": 76.73,
+            "w": 11.02,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Reifenpanne",
+          "art": "die",
+          "en": "ﬂat tire",
+          "pos": "noun",
+          "page": 209,
+          "bboxPct": {
+            "x": 56.19,
+            "y": 76.73,
+            "w": 11.06,
+            "h": 5.33
+          }
+        },
+        {
+          "de": "der Rennbügel",
+          "art": "der",
+          "en": "toe clip",
+          "pos": "noun",
+          "page": 209,
+          "bboxPct": {
+            "x": 69.79,
+            "y": 76.73,
+            "w": 9.47,
+            "h": 5.33
+          }
+        },
+        {
+          "de": "schalten",
+          "art": null,
+          "en": "change gears (v)",
+          "pos": "verb",
+          "page": 209,
+          "bboxPct": {
+            "x": 82.73,
+            "y": 76.73,
+            "w": 7.43,
+            "h": 5.33
+          }
+        },
+        {
+          "de": "der Rückstrahler",
+          "art": "der",
+          "en": "reﬂector",
+          "pos": "noun",
+          "page": 209,
+          "bboxPct": {
+            "x": 9.24,
+            "y": 84.24,
+            "w": 11.13,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Fahrradständer",
+          "art": "der",
+          "en": "bike rack",
+          "pos": "noun",
+          "page": 209,
+          "bboxPct": {
+            "x": 24.36,
+            "y": 84.23,
+            "w": 13.48,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Kettenzahnrad",
+          "art": "das",
+          "en": "sprocket",
+          "pos": "noun",
+          "page": 209,
+          "bboxPct": {
+            "x": 40.84,
+            "y": 84.23,
+            "w": 12.85,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Dynamo",
+          "art": "der",
+          "en": "dynamo",
+          "pos": "noun",
+          "page": 209,
+          "bboxPct": {
+            "x": 56.19,
+            "y": 84.23,
+            "w": 10.75,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "treten",
+          "art": null,
+          "en": "pedal (v)",
+          "pos": "verb",
+          "page": 209,
+          "bboxPct": {
+            "x": 69.79,
+            "y": 84.23,
+            "w": 6.83,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "Rad fahren",
+          "art": null,
+          "en": "cycle (v)",
+          "pos": "verb",
+          "page": 209,
+          "bboxPct": {
+            "x": 82.73,
+            "y": 84.23,
+            "w": 9.66,
+            "h": 3.45
+          }
+        }
+      ]
+    },
+    {
+      "slug": "train",
+      "deTitle": "der Zug",
+      "enTitle": "train",
+      "pages": [
+        {
+          "pdfPage": 210,
+          "bookPage": 208,
+          "image": "research/visual-dict/pages/p210.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 211,
+          "bookPage": 209,
+          "image": "research/visual-dict/pages/p211.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "der Wagen",
+          "art": "der",
+          "en": "car",
+          "pos": "noun",
+          "page": 210,
+          "bboxPct": {
+            "x": 6.19,
+            "y": 11.31,
+            "w": 5.48,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "die Gleisnummer",
+          "art": "die",
+          "en": "platform number",
+          "pos": "noun",
+          "page": 210,
+          "bboxPct": {
+            "x": 80.0,
+            "y": 12.63,
+            "w": 12.78,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Bahnsteig",
+          "art": "der",
+          "en": "platform",
+          "pos": "noun",
+          "page": 210,
+          "bboxPct": {
+            "x": 6.16,
+            "y": 18.96,
+            "w": 7.99,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Pendler",
+          "art": "der",
+          "en": "commuter",
+          "pos": "noun",
+          "page": 210,
+          "bboxPct": {
+            "x": 83.06,
+            "y": 24.9,
+            "w": 9.25,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Kofferkuli",
+          "art": "der",
+          "en": "cart",
+          "pos": "noun",
+          "page": 210,
+          "bboxPct": {
+            "x": 6.18,
+            "y": 27.81,
+            "w": 7.54,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Bahnhof",
+          "art": "der",
+          "en": "train station",
+          "pos": "noun",
+          "page": 210,
+          "bboxPct": {
+            "x": 36.04,
+            "y": 36.96,
+            "w": 21.99,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "der Führerstand",
+          "art": "der",
+          "en": "engineer’s cab",
+          "pos": "noun",
+          "page": 210,
+          "bboxPct": {
+            "x": 79.58,
+            "y": 41.2,
+            "w": 12.72,
+            "h": 3.3
+          },
+          "subtopic": "die Zugtypen"
+        },
+        {
+          "de": "die Lokomotive",
+          "art": "die",
+          "en": "engine",
+          "pos": "noun",
+          "page": 210,
+          "bboxPct": {
+            "x": 38.18,
+            "y": 43.51,
+            "w": 9.77,
+            "h": 5.18
+          },
+          "subtopic": "die Zugtypen"
+        },
+        {
+          "de": "die Schiene",
+          "art": "die",
+          "en": "rail",
+          "pos": "noun",
+          "page": 210,
+          "bboxPct": {
+            "x": 82.98,
+            "y": 49.73,
+            "w": 9.31,
+            "h": 3.3
+          },
+          "subtopic": "die Zugtypen"
+        },
+        {
+          "de": "die Dampflokomotive",
+          "art": "die",
+          "en": "steam train",
+          "pos": "noun",
+          "page": 210,
+          "bboxPct": {
+            "x": 10.13,
+            "y": 56.83,
+            "w": 18.74,
+            "h": 3.45
+          },
+          "subtopic": "die Zugtypen"
+        },
+        {
+          "de": "die Diesellokomotive",
+          "art": "die",
+          "en": "diesel train",
+          "pos": "noun",
+          "page": 210,
+          "bboxPct": {
+            "x": 42.75,
+            "y": 59.75,
+            "w": 28.64,
+            "h": 1.58
+          },
+          "subtopic": "die Zugtypen"
+        },
+        {
+          "de": "die Elektrolokomotive",
+          "art": "die",
+          "en": "electric train",
+          "pos": "noun",
+          "page": 210,
+          "bboxPct": {
+            "x": 10.04,
+            "y": 73.23,
+            "w": 19.03,
+            "h": 3.45
+          },
+          "subtopic": "die Zugtypen"
+        },
+        {
+          "de": "der Hochgeschwindigkeitszug",
+          "art": "der",
+          "en": "high-speed train",
+          "pos": "noun",
+          "page": 210,
+          "bboxPct": {
+            "x": 35.95,
+            "y": 73.23,
+            "w": 26.53,
+            "h": 3.45
+          },
+          "subtopic": "die Zugtypen"
+        },
+        {
+          "de": "die Einschienenbahn",
+          "art": "die",
+          "en": "monorail",
+          "pos": "noun",
+          "page": 210,
+          "bboxPct": {
+            "x": 69.85,
+            "y": 73.23,
+            "w": 18.29,
+            "h": 3.45
+          },
+          "subtopic": "die Zugtypen"
+        },
+        {
+          "de": "die U-Bahn",
+          "art": "die",
+          "en": "subway",
+          "pos": "noun",
+          "page": 210,
+          "bboxPct": {
+            "x": 14.22,
+            "y": 89.64,
+            "w": 9.94,
+            "h": 3.45
+          },
+          "subtopic": "die Zugtypen"
+        },
+        {
+          "de": "die Straßenbahn",
+          "art": "die",
+          "en": "tram",
+          "pos": "noun",
+          "page": 210,
+          "bboxPct": {
+            "x": 41.99,
+            "y": 89.63,
+            "w": 14.48,
+            "h": 3.45
+          },
+          "subtopic": "die Zugtypen"
+        },
+        {
+          "de": "der Güterzug",
+          "art": "der",
+          "en": "freight train",
+          "pos": "noun",
+          "page": 210,
+          "bboxPct": {
+            "x": 73.17,
+            "y": 89.64,
+            "w": 11.53,
+            "h": 3.45
+          },
+          "subtopic": "die Zugtypen"
+        },
+        {
+          "de": "die Gepäckablage",
+          "art": "die",
+          "en": "luggage rack",
+          "pos": "noun",
+          "page": 211,
+          "bboxPct": {
+            "x": 42.57,
+            "y": 7.75,
+            "w": 14.44,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Zugfenster",
+          "art": "das",
+          "en": "window",
+          "pos": "noun",
+          "page": 211,
+          "bboxPct": {
+            "x": 43.8,
+            "y": 13.16,
+            "w": 12.02,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Gleis",
+          "art": "das",
+          "en": "track",
+          "pos": "noun",
+          "page": 211,
+          "bboxPct": {
+            "x": 49.55,
+            "y": 17.35,
+            "w": 7.4,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Tür",
+          "art": "die",
+          "en": "door",
+          "pos": "noun",
+          "page": 211,
+          "bboxPct": {
+            "x": 42.18,
+            "y": 22.71,
+            "w": 5.48,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Sitz",
+          "art": "der",
+          "en": "seat",
+          "pos": "noun",
+          "page": 211,
+          "bboxPct": {
+            "x": 49.96,
+            "y": 22.7,
+            "w": 6.1,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Eingangssperre",
+          "art": "die",
+          "en": "ticket gate",
+          "pos": "noun",
+          "page": 211,
+          "bboxPct": {
+            "x": 69.06,
+            "y": 24.03,
+            "w": 16.95,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Abteil",
+          "art": "das",
+          "en": "compartment",
+          "pos": "noun",
+          "page": 211,
+          "bboxPct": {
+            "x": 18.27,
+            "y": 29.76,
+            "w": 11.02,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Lautsprecher",
+          "art": "der",
+          "en": "public address system",
+          "pos": "noun",
+          "page": 211,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 34.09,
+            "w": 16.67,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Fahrplan",
+          "art": "der",
+          "en": "schedule",
+          "pos": "noun",
+          "page": 211,
+          "bboxPct": {
+            "x": 33.94,
+            "y": 33.08,
+            "w": 7.45,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "die Fahrkarte",
+          "art": "die",
+          "en": "ticket",
+          "pos": "noun",
+          "page": 211,
+          "bboxPct": {
+            "x": 44.95,
+            "y": 37.06,
+            "w": 11.64,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Speisewagen",
+          "art": "der",
+          "en": "dining car",
+          "pos": "noun",
+          "page": 211,
+          "bboxPct": {
+            "x": 65.13,
+            "y": 42.66,
+            "w": 24.85,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "das Schlafabteil",
+          "art": "das",
+          "en": "sleeping compartment",
+          "pos": "noun",
+          "page": 211,
+          "bboxPct": {
+            "x": 68.36,
+            "y": 61.1,
+            "w": 18.35,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Bahnhofshalle",
+          "art": "die",
+          "en": "concourse",
+          "pos": "noun",
+          "page": 211,
+          "bboxPct": {
+            "x": 20.12,
+            "y": 64.03,
+            "w": 25.95,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "das Bahnnetz",
+          "art": "das",
+          "en": "rail network",
+          "pos": "noun",
+          "page": 211,
+          "bboxPct": {
+            "x": 9.26,
+            "y": 71.11,
+            "w": 12.09,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der U-Bahnplan",
+          "art": "der",
+          "en": "subway map",
+          "pos": "noun",
+          "page": 211,
+          "bboxPct": {
+            "x": 28.07,
+            "y": 71.1,
+            "w": 13.92,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Fahrkartenschalter",
+          "art": "der",
+          "en": "ticket ofﬁce",
+          "pos": "noun",
+          "page": 211,
+          "bboxPct": {
+            "x": 49.65,
+            "y": 71.1,
+            "w": 19.95,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die stromführende Schiene",
+          "art": "die",
+          "en": "live rail",
+          "pos": "noun",
+          "page": 211,
+          "bboxPct": {
+            "x": 76.28,
+            "y": 71.09,
+            "w": 16.59,
+            "h": 5.33
+          }
+        },
+        {
+          "de": "der Intercity",
+          "art": "der",
+          "en": "express train",
+          "pos": "noun",
+          "page": 211,
+          "bboxPct": {
+            "x": 9.26,
+            "y": 76.74,
+            "w": 10.54,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Verspätung",
+          "art": "die",
+          "en": "delay",
+          "pos": "noun",
+          "page": 211,
+          "bboxPct": {
+            "x": 28.07,
+            "y": 76.73,
+            "w": 13.18,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Schaffner",
+          "art": "der",
+          "en": "ticket inspector",
+          "pos": "noun",
+          "page": 211,
+          "bboxPct": {
+            "x": 49.65,
+            "y": 76.73,
+            "w": 12.5,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Signal",
+          "art": "das",
+          "en": "signal",
+          "pos": "noun",
+          "page": 211,
+          "bboxPct": {
+            "x": 76.28,
+            "y": 78.59,
+            "w": 9.21,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Stoßzeit",
+          "art": "die",
+          "en": "rush hour",
+          "pos": "noun",
+          "page": 211,
+          "bboxPct": {
+            "x": 9.26,
+            "y": 82.37,
+            "w": 10.44,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Fahrpreis",
+          "art": "der",
+          "en": "fare",
+          "pos": "noun",
+          "page": 211,
+          "bboxPct": {
+            "x": 28.07,
+            "y": 82.36,
+            "w": 11.7,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "umsteigen",
+          "art": null,
+          "en": "change (v)",
+          "pos": "verb",
+          "page": 211,
+          "bboxPct": {
+            "x": 49.65,
+            "y": 82.36,
+            "w": 9.15,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Nothebel",
+          "art": "der",
+          "en": "emergency lever",
+          "pos": "noun",
+          "page": 211,
+          "bboxPct": {
+            "x": 76.28,
+            "y": 84.22,
+            "w": 13.42,
+            "h": 3.45
+          }
+        }
+      ]
+    },
+    {
+      "slug": "aircraft",
+      "deTitle": "das Flugzeug",
+      "enTitle": "aircraft",
+      "pages": [
+        {
+          "pdfPage": 212,
+          "bookPage": 210,
+          "image": "research/visual-dict/pages/p212.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 213,
+          "bookPage": 211,
+          "image": "research/visual-dict/pages/p213.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "der Bug",
+          "art": "der",
+          "en": "nose",
+          "pos": "noun",
+          "page": 212,
+          "bboxPct": {
+            "x": 8.01,
+            "y": 15.03,
+            "w": 6.35,
+            "h": 3.3
+          },
+          "subtopic": "das Verkehrsflugzeug"
+        },
+        {
+          "de": "das Cockpit",
+          "art": "das",
+          "en": "cockpit",
+          "pos": "noun",
+          "page": 212,
+          "bboxPct": {
+            "x": 18.63,
+            "y": 15.03,
+            "w": 9.6,
+            "h": 3.3
+          },
+          "subtopic": "das Verkehrsflugzeug"
+        },
+        {
+          "de": "das Triebwerk",
+          "art": "das",
+          "en": "engine",
+          "pos": "noun",
+          "page": 212,
+          "bboxPct": {
+            "x": 31.25,
+            "y": 15.03,
+            "w": 11.13,
+            "h": 3.3
+          },
+          "subtopic": "das Verkehrsflugzeug"
+        },
+        {
+          "de": "der Rumpf",
+          "art": "der",
+          "en": "fuselage",
+          "pos": "noun",
+          "page": 212,
+          "bboxPct": {
+            "x": 54.67,
+            "y": 15.05,
+            "w": 8.42,
+            "h": 3.3
+          },
+          "subtopic": "das Verkehrsflugzeug"
+        },
+        {
+          "de": "die Tragfläche",
+          "art": "die",
+          "en": "wing",
+          "pos": "noun",
+          "page": 212,
+          "bboxPct": {
+            "x": 67.96,
+            "y": 15.06,
+            "w": 11.2,
+            "h": 3.3
+          },
+          "subtopic": "das Verkehrsflugzeug"
+        },
+        {
+          "de": "das Heck",
+          "art": "das",
+          "en": "tail",
+          "pos": "noun",
+          "page": 212,
+          "bboxPct": {
+            "x": 84.78,
+            "y": 15.02,
+            "w": 7.5,
+            "h": 3.3
+          },
+          "subtopic": "das Verkehrsflugzeug"
+        },
+        {
+          "de": "das Seitenruder",
+          "art": "das",
+          "en": "rudder",
+          "pos": "noun",
+          "page": 212,
+          "bboxPct": {
+            "x": 82.01,
+            "y": 24.51,
+            "w": 9.2,
+            "h": 5.18
+          },
+          "subtopic": "das Verkehrsflugzeug"
+        },
+        {
+          "de": "der Ausgang",
+          "art": "der",
+          "en": "exit",
+          "pos": "noun",
+          "page": 212,
+          "bboxPct": {
+            "x": 21.99,
+            "y": 37.86,
+            "w": 10.14,
+            "h": 3.3
+          },
+          "subtopic": "das Verkehrsflugzeug"
+        },
+        {
+          "de": "das Seitenleitwerk",
+          "art": "das",
+          "en": "fin",
+          "pos": "noun",
+          "page": 212,
+          "bboxPct": {
+            "x": 60.63,
+            "y": 40.18,
+            "w": 8.9,
+            "h": 5.18
+          },
+          "subtopic": "das Verkehrsflugzeug"
+        },
+        {
+          "de": "das Höhenleitwerk",
+          "art": "das",
+          "en": "tailplane",
+          "pos": "noun",
+          "page": 212,
+          "bboxPct": {
+            "x": 74.05,
+            "y": 40.21,
+            "w": 9.09,
+            "h": 5.18
+          },
+          "subtopic": "das Verkehrsflugzeug"
+        },
+        {
+          "de": "das Bugfahrwerk",
+          "art": "das",
+          "en": "nosewheel",
+          "pos": "noun",
+          "page": 212,
+          "bboxPct": {
+            "x": 15.42,
+            "y": 41.59,
+            "w": 10.6,
+            "h": 5.18
+          },
+          "subtopic": "das Verkehrsflugzeug"
+        },
+        {
+          "de": "das Querruder",
+          "art": "das",
+          "en": "aileron",
+          "pos": "noun",
+          "page": 212,
+          "bboxPct": {
+            "x": 48.72,
+            "y": 41.63,
+            "w": 8.05,
+            "h": 5.18
+          },
+          "subtopic": "das Verkehrsflugzeug"
+        },
+        {
+          "de": "das Hauptfahrwerk",
+          "art": "das",
+          "en": "landing gear",
+          "pos": "noun",
+          "page": 212,
+          "bboxPct": {
+            "x": 31.08,
+            "y": 43.55,
+            "w": 15.14,
+            "h": 3.3
+          },
+          "subtopic": "das Verkehrsflugzeug"
+        },
+        {
+          "de": "die Flugbegleiterin",
+          "art": "die",
+          "en": "flight attendant",
+          "pos": "noun",
+          "page": 212,
+          "bboxPct": {
+            "x": 48.72,
+            "y": 51.67,
+            "w": 14.72,
+            "h": 3.3
+          },
+          "subtopic": "die Kabine"
+        },
+        {
+          "de": "das Gepäckfach",
+          "art": "das",
+          "en": "overhead bin",
+          "pos": "noun",
+          "page": 212,
+          "bboxPct": {
+            "x": 75.62,
+            "y": 51.67,
+            "w": 13.01,
+            "h": 3.3
+          },
+          "subtopic": "die Kabine"
+        },
+        {
+          "de": "der Notausgang",
+          "art": "der",
+          "en": "emergency exit",
+          "pos": "noun",
+          "page": 212,
+          "bboxPct": {
+            "x": 12.74,
+            "y": 53.57,
+            "w": 12.78,
+            "h": 3.3
+          },
+          "subtopic": "die Kabine"
+        },
+        {
+          "de": "die Luftdüse",
+          "art": "die",
+          "en": "air vent",
+          "pos": "noun",
+          "page": 212,
+          "bboxPct": {
+            "x": 82.39,
+            "y": 59.32,
+            "w": 9.92,
+            "h": 3.3
+          },
+          "subtopic": "die Kabine"
+        },
+        {
+          "de": "das Fenster",
+          "art": "das",
+          "en": "window",
+          "pos": "noun",
+          "page": 212,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 61.61,
+            "w": 9.41,
+            "h": 3.3
+          },
+          "subtopic": "die Kabine"
+        },
+        {
+          "de": "die Leselampe",
+          "art": "die",
+          "en": "reading light",
+          "pos": "noun",
+          "page": 212,
+          "bboxPct": {
+            "x": 80.7,
+            "y": 66.95,
+            "w": 11.61,
+            "h": 3.3
+          },
+          "subtopic": "die Kabine"
+        },
+        {
+          "de": "der Sitz",
+          "art": "der",
+          "en": "seat",
+          "pos": "noun",
+          "page": 212,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 80.22,
+            "w": 6.1,
+            "h": 3.3
+          },
+          "subtopic": "die Kabine"
+        },
+        {
+          "de": "die Reihe",
+          "art": "die",
+          "en": "row",
+          "pos": "noun",
+          "page": 212,
+          "bboxPct": {
+            "x": 84.84,
+            "y": 80.22,
+            "w": 7.47,
+            "h": 3.3
+          },
+          "subtopic": "die Kabine"
+        },
+        {
+          "de": "der Klapptisch",
+          "art": "der",
+          "en": "tray-table",
+          "pos": "noun",
+          "page": 212,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 89.6,
+            "w": 11.6,
+            "h": 3.3
+          },
+          "subtopic": "die Kabine"
+        },
+        {
+          "de": "die Armlehne",
+          "art": "die",
+          "en": "armrest",
+          "pos": "noun",
+          "page": 212,
+          "bboxPct": {
+            "x": 23.97,
+            "y": 89.58,
+            "w": 10.49,
+            "h": 3.3
+          },
+          "subtopic": "die Kabine"
+        },
+        {
+          "de": "der Gang",
+          "art": "der",
+          "en": "aisle",
+          "pos": "noun",
+          "page": 212,
+          "bboxPct": {
+            "x": 47.26,
+            "y": 89.57,
+            "w": 7.4,
+            "h": 3.3
+          },
+          "subtopic": "die Kabine"
+        },
+        {
+          "de": "die Rückenlehne",
+          "art": "die",
+          "en": "seat back",
+          "pos": "noun",
+          "page": 212,
+          "bboxPct": {
+            "x": 72.73,
+            "y": 89.6,
+            "w": 13.26,
+            "h": 3.3
+          },
+          "subtopic": "die Kabine"
+        },
+        {
+          "de": "das Ultraleichtflugzeug",
+          "art": "das",
+          "en": "ultralight",
+          "pos": "noun",
+          "page": 213,
+          "bboxPct": {
+            "x": 35.44,
+            "y": 19.72,
+            "w": 16.44,
+            "h": 5.33
+          }
+        },
+        {
+          "de": "das Segelflugzeug",
+          "art": "das",
+          "en": "glider",
+          "pos": "noun",
+          "page": 213,
+          "bboxPct": {
+            "x": 54.73,
+            "y": 19.77,
+            "w": 16.21,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Doppeldecker",
+          "art": "der",
+          "en": "biplane",
+          "pos": "noun",
+          "page": 213,
+          "bboxPct": {
+            "x": 76.32,
+            "y": 19.76,
+            "w": 15.82,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Propeller",
+          "art": "der",
+          "en": "propeller",
+          "pos": "noun",
+          "page": 213,
+          "bboxPct": {
+            "x": 30.92,
+            "y": 28.4,
+            "w": 10.27,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Heißluftballon",
+          "art": "der",
+          "en": "hot-air balloon",
+          "pos": "noun",
+          "page": 213,
+          "bboxPct": {
+            "x": 9.52,
+            "y": 36.87,
+            "w": 15.57,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Leichtflugzeug",
+          "art": "das",
+          "en": "light aircraft",
+          "pos": "noun",
+          "page": 213,
+          "bboxPct": {
+            "x": 48.15,
+            "y": 36.82,
+            "w": 16.67,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Wasserflugzeug",
+          "art": "das",
+          "en": "sea plane",
+          "pos": "noun",
+          "page": 213,
+          "bboxPct": {
+            "x": 75.35,
+            "y": 36.85,
+            "w": 17.76,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Rakete",
+          "art": "die",
+          "en": "missile",
+          "pos": "noun",
+          "page": 213,
+          "bboxPct": {
+            "x": 66.1,
+            "y": 41.38,
+            "w": 8.52,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Privatjet",
+          "art": "der",
+          "en": "private jet",
+          "pos": "noun",
+          "page": 213,
+          "bboxPct": {
+            "x": 19.34,
+            "y": 53.95,
+            "w": 10.68,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Jagdflugzeug",
+          "art": "das",
+          "en": "fighter plane",
+          "pos": "noun",
+          "page": 213,
+          "bboxPct": {
+            "x": 63.71,
+            "y": 53.97,
+            "w": 15.65,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Rotorblatt",
+          "art": "das",
+          "en": "rotor blade",
+          "pos": "noun",
+          "page": 213,
+          "bboxPct": {
+            "x": 41.68,
+            "y": 56.51,
+            "w": 11.41,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Hubschrauber",
+          "art": "der",
+          "en": "helicopter",
+          "pos": "noun",
+          "page": 213,
+          "bboxPct": {
+            "x": 14.05,
+            "y": 69.63,
+            "w": 15.93,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Bombenflugzeug",
+          "art": "das",
+          "en": "bomber",
+          "pos": "noun",
+          "page": 213,
+          "bboxPct": {
+            "x": 54.57,
+            "y": 69.63,
+            "w": 18.71,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Pilot",
+          "art": "der",
+          "en": "pilot",
+          "pos": "noun",
+          "page": 213,
+          "bboxPct": {
+            "x": 9.23,
+            "y": 79.65,
+            "w": 7.41,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "starten",
+          "art": null,
+          "en": "take off (v)",
+          "pos": "verb",
+          "page": 213,
+          "bboxPct": {
+            "x": 25.1,
+            "y": 79.65,
+            "w": 8.34,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "landen",
+          "art": null,
+          "en": "land (v)",
+          "pos": "verb",
+          "page": 213,
+          "bboxPct": {
+            "x": 39.71,
+            "y": 79.65,
+            "w": 5.91,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Economyclass",
+          "art": "die",
+          "en": "economy class",
+          "pos": "noun",
+          "page": 213,
+          "bboxPct": {
+            "x": 53.67,
+            "y": 79.66,
+            "w": 16.03,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Handgepäck",
+          "art": "das",
+          "en": "carry-on luggage",
+          "pos": "noun",
+          "page": 213,
+          "bboxPct": {
+            "x": 75.77,
+            "y": 79.65,
+            "w": 14.94,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Kopilot",
+          "art": "der",
+          "en": "copilot",
+          "pos": "noun",
+          "page": 213,
+          "bboxPct": {
+            "x": 9.23,
+            "y": 85.28,
+            "w": 9.73,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "fliegen",
+          "art": null,
+          "en": "ﬂy (v)",
+          "pos": "verb",
+          "page": 213,
+          "bboxPct": {
+            "x": 25.1,
+            "y": 85.28,
+            "w": 5.85,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Höhe",
+          "art": "die",
+          "en": "altitude",
+          "pos": "noun",
+          "page": 213,
+          "bboxPct": {
+            "x": 39.71,
+            "y": 85.28,
+            "w": 7.9,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Businessclass",
+          "art": "die",
+          "en": "business class",
+          "pos": "noun",
+          "page": 213,
+          "bboxPct": {
+            "x": 53.67,
+            "y": 85.29,
+            "w": 15.79,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Sicherheitsgurt",
+          "art": "der",
+          "en": "seat belt",
+          "pos": "noun",
+          "page": 213,
+          "bboxPct": {
+            "x": 75.77,
+            "y": 85.28,
+            "w": 16.77,
+            "h": 3.45
+          }
+        }
+      ]
+    },
+    {
+      "slug": "airport",
+      "deTitle": "der Flughafen",
+      "enTitle": "airport",
+      "pages": [
+        {
+          "pdfPage": 214,
+          "bookPage": 212,
+          "image": "research/visual-dict/pages/p214.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 215,
+          "bookPage": 213,
+          "image": "research/visual-dict/pages/p215.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "das Vorfeld",
+          "art": "das",
+          "en": "apron",
+          "pos": "noun",
+          "page": 214,
+          "bboxPct": {
+            "x": 79.28,
+            "y": 12.5,
+            "w": 8.96,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Gepäckanhänger",
+          "art": "der",
+          "en": "baggage trailer",
+          "pos": "noun",
+          "page": 214,
+          "bboxPct": {
+            "x": 74.7,
+            "y": 18.9,
+            "w": 14.07,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Terminal",
+          "art": "der",
+          "en": "terminal",
+          "pos": "noun",
+          "page": 214,
+          "bboxPct": {
+            "x": 78.47,
+            "y": 30.61,
+            "w": 9.79,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Versorgungsfahrzeug",
+          "art": "das",
+          "en": "service vehicle",
+          "pos": "noun",
+          "page": 214,
+          "bboxPct": {
+            "x": 67.97,
+            "y": 40.53,
+            "w": 20.27,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Fluggastbrücke",
+          "art": "die",
+          "en": "walkway",
+          "pos": "noun",
+          "page": 214,
+          "bboxPct": {
+            "x": 72.95,
+            "y": 52.47,
+            "w": 15.3,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Verkehrsflugzeug",
+          "art": "das",
+          "en": "airliner",
+          "pos": "noun",
+          "page": 214,
+          "bboxPct": {
+            "x": 22.5,
+            "y": 55.5,
+            "w": 25.71,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "das Gepäckband",
+          "art": "das",
+          "en": "carousel",
+          "pos": "noun",
+          "page": 214,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 62.54,
+            "w": 15.05,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Flugnummer",
+          "art": "die",
+          "en": "ﬂight number",
+          "pos": "noun",
+          "page": 214,
+          "bboxPct": {
+            "x": 27.87,
+            "y": 62.54,
+            "w": 14.27,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Start- und Landebahn",
+          "art": "die",
+          "en": "runway",
+          "pos": "noun",
+          "page": 214,
+          "bboxPct": {
+            "x": 46.14,
+            "y": 62.53,
+            "w": 22.58,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Urlaub",
+          "art": "der",
+          "en": "vacation",
+          "pos": "noun",
+          "page": 214,
+          "bboxPct": {
+            "x": 74.58,
+            "y": 62.54,
+            "w": 9.27,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Auslandsflug",
+          "art": "der",
+          "en": "international ﬂight",
+          "pos": "noun",
+          "page": 214,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 68.17,
+            "w": 14.84,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Passkontrolle",
+          "art": "die",
+          "en": "immigration",
+          "pos": "noun",
+          "page": 214,
+          "bboxPct": {
+            "x": 27.87,
+            "y": 68.17,
+            "w": 15.15,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Sicherheitsvorkehrungen",
+          "art": "die",
+          "en": "security",
+          "pos": "noun",
+          "page": 214,
+          "bboxPct": {
+            "x": 46.14,
+            "y": 68.16,
+            "w": 25.12,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "einen Flug buchen",
+          "art": null,
+          "en": "book a ﬂight (v)",
+          "pos": "verb",
+          "page": 214,
+          "bboxPct": {
+            "x": 74.58,
+            "y": 68.17,
+            "w": 16.26,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Inlandsflug",
+          "art": "der",
+          "en": "domestic ﬂight",
+          "pos": "noun",
+          "page": 214,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 73.8,
+            "w": 13.11,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Zoll",
+          "art": "der",
+          "en": "customs",
+          "pos": "noun",
+          "page": 214,
+          "bboxPct": {
+            "x": 27.87,
+            "y": 73.8,
+            "w": 7.04,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Gepäckröntgenmaschine",
+          "art": "die",
+          "en": "X-ray machine",
+          "pos": "noun",
+          "page": 214,
+          "bboxPct": {
+            "x": 46.14,
+            "y": 73.79,
+            "w": 25.26,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "einchecken",
+          "art": null,
+          "en": "check in (v)",
+          "pos": "verb",
+          "page": 214,
+          "bboxPct": {
+            "x": 74.58,
+            "y": 73.8,
+            "w": 10.03,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Flugverbindung",
+          "art": "die",
+          "en": "connection",
+          "pos": "noun",
+          "page": 214,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 79.43,
+            "w": 16.95,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Übergepäck",
+          "art": "das",
+          "en": "excess baggage",
+          "pos": "noun",
+          "page": 214,
+          "bboxPct": {
+            "x": 27.87,
+            "y": 79.43,
+            "w": 14.52,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Urlaubsprospekt",
+          "art": "der",
+          "en": "travel brochure",
+          "pos": "noun",
+          "page": 214,
+          "bboxPct": {
+            "x": 46.14,
+            "y": 79.42,
+            "w": 18.04,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Kontrollturm",
+          "art": "der",
+          "en": "control tower",
+          "pos": "noun",
+          "page": 214,
+          "bboxPct": {
+            "x": 74.58,
+            "y": 79.43,
+            "w": 14.34,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Visum",
+          "art": "das",
+          "en": "visa",
+          "pos": "noun",
+          "page": 215,
+          "bboxPct": {
+            "x": 84.48,
+            "y": 8.63,
+            "w": 8.28,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Handgepäck",
+          "art": "das",
+          "en": "carry-on luggage",
+          "pos": "noun",
+          "page": 215,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 12.75,
+            "w": 10.09,
+            "h": 7.06
+          }
+        },
+        {
+          "de": "der Pass",
+          "art": "der",
+          "en": "passport",
+          "pos": "noun",
+          "page": 215,
+          "bboxPct": {
+            "x": 60.18,
+            "y": 18.39,
+            "w": 16.55,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "die Bordkarte",
+          "art": "die",
+          "en": "boarding pass",
+          "pos": "noun",
+          "page": 215,
+          "bboxPct": {
+            "x": 79.58,
+            "y": 21.31,
+            "w": 10.82,
+            "h": 3.31
+          }
+        },
+        {
+          "de": "das Gepäck",
+          "art": "das",
+          "en": "luggage",
+          "pos": "noun",
+          "page": 215,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 27.71,
+            "w": 9.57,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Kofferkuli",
+          "art": "der",
+          "en": "cart",
+          "pos": "noun",
+          "page": 215,
+          "bboxPct": {
+            "x": 7.77,
+            "y": 36.41,
+            "w": 10.68,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Abfertigungsschalter",
+          "art": "der",
+          "en": "check-in desk",
+          "pos": "noun",
+          "page": 215,
+          "bboxPct": {
+            "x": 24.74,
+            "y": 39.76,
+            "w": 21.74,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Passkontrolle",
+          "art": "die",
+          "en": "passport control",
+          "pos": "noun",
+          "page": 215,
+          "bboxPct": {
+            "x": 54.35,
+            "y": 39.77,
+            "w": 15.15,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Flugticket",
+          "art": "das",
+          "en": "ticket",
+          "pos": "noun",
+          "page": 215,
+          "bboxPct": {
+            "x": 78.01,
+            "y": 39.77,
+            "w": 12.45,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Gatenummer",
+          "art": "die",
+          "en": "gate number",
+          "pos": "noun",
+          "page": 215,
+          "bboxPct": {
+            "x": 36.11,
+            "y": 45.49,
+            "w": 13.26,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Reiseziel",
+          "art": "das",
+          "en": "destination",
+          "pos": "noun",
+          "page": 215,
+          "bboxPct": {
+            "x": 80.51,
+            "y": 46.58,
+            "w": 10.49,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Ankunft",
+          "art": "die",
+          "en": "arrivals",
+          "pos": "noun",
+          "page": 215,
+          "bboxPct": {
+            "x": 81.72,
+            "y": 57.95,
+            "w": 9.09,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Abflug",
+          "art": "der",
+          "en": "departures",
+          "pos": "noun",
+          "page": 215,
+          "bboxPct": {
+            "x": 37.06,
+            "y": 63.47,
+            "w": 8.29,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Abflughalle",
+          "art": "die",
+          "en": "departure lounge",
+          "pos": "noun",
+          "page": 215,
+          "bboxPct": {
+            "x": 13.56,
+            "y": 66.84,
+            "w": 13.95,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Fluginformationsanzeige",
+          "art": "die",
+          "en": "information screen",
+          "pos": "noun",
+          "page": 215,
+          "bboxPct": {
+            "x": 52.75,
+            "y": 66.84,
+            "w": 24.8,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Duty-free-Shop",
+          "art": "der",
+          "en": "duty-free shop",
+          "pos": "noun",
+          "page": 215,
+          "bboxPct": {
+            "x": 8.86,
+            "y": 86.8,
+            "w": 16.98,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Gepäckausgabe",
+          "art": "die",
+          "en": "baggage claim",
+          "pos": "noun",
+          "page": 215,
+          "bboxPct": {
+            "x": 30.82,
+            "y": 86.82,
+            "w": 17.59,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Taxistand",
+          "art": "der",
+          "en": "taxi stand",
+          "pos": "noun",
+          "page": 215,
+          "bboxPct": {
+            "x": 56.04,
+            "y": 86.8,
+            "w": 11.86,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Autoverleih",
+          "art": "der",
+          "en": "car rental",
+          "pos": "noun",
+          "page": 215,
+          "bboxPct": {
+            "x": 77.55,
+            "y": 86.82,
+            "w": 13.36,
+            "h": 3.45
+          }
+        }
+      ]
+    },
+    {
+      "slug": "ship",
+      "deTitle": "das Schiff",
+      "enTitle": "ship",
+      "pages": [
+        {
+          "pdfPage": 216,
+          "bookPage": 214,
+          "image": "research/visual-dict/pages/p216.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 217,
+          "bookPage": 215,
+          "image": "research/visual-dict/pages/p217.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "der Schornstein",
+          "art": "der",
+          "en": "funnel",
+          "pos": "noun",
+          "page": 216,
+          "bboxPct": {
+            "x": 66.86,
+            "y": 8.71,
+            "w": 12.65,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Funkantenne",
+          "art": "die",
+          "en": "radio antenna",
+          "pos": "noun",
+          "page": 216,
+          "bboxPct": {
+            "x": 40.76,
+            "y": 9.89,
+            "w": 13.26,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Radar",
+          "art": "der",
+          "en": "radar",
+          "pos": "noun",
+          "page": 216,
+          "bboxPct": {
+            "x": 18.32,
+            "y": 14.08,
+            "w": 7.91,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Achterdeck",
+          "art": "das",
+          "en": "quarterdeck",
+          "pos": "noun",
+          "page": 216,
+          "bboxPct": {
+            "x": 81.49,
+            "y": 13.96,
+            "w": 9.07,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Bug",
+          "art": "der",
+          "en": "prow",
+          "pos": "noun",
+          "page": 216,
+          "bboxPct": {
+            "x": 7.99,
+            "y": 16.3,
+            "w": 6.35,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Deck",
+          "art": "das",
+          "en": "deck",
+          "pos": "noun",
+          "page": 216,
+          "bboxPct": {
+            "x": 52.32,
+            "y": 16.82,
+            "w": 7.5,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Höchsttlademarke",
+          "art": "die",
+          "en": "load line",
+          "pos": "noun",
+          "page": 216,
+          "bboxPct": {
+            "x": 5.39,
+            "y": 38.87,
+            "w": 10.28,
+            "h": 7.06
+          }
+        },
+        {
+          "de": "das Rettungsboot",
+          "art": "das",
+          "en": "lifeboat",
+          "pos": "noun",
+          "page": 216,
+          "bboxPct": {
+            "x": 49.9,
+            "y": 39.31,
+            "w": 10.85,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "die Schiffsschraube",
+          "art": "die",
+          "en": "propeller",
+          "pos": "noun",
+          "page": 216,
+          "bboxPct": {
+            "x": 74.73,
+            "y": 39.24,
+            "w": 12.8,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "das Bullauge",
+          "art": "das",
+          "en": "porthole",
+          "pos": "noun",
+          "page": 216,
+          "bboxPct": {
+            "x": 19.79,
+            "y": 41.14,
+            "w": 10.36,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Rumpf",
+          "art": "der",
+          "en": "hull",
+          "pos": "noun",
+          "page": 216,
+          "bboxPct": {
+            "x": 34.52,
+            "y": 40.79,
+            "w": 8.42,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Kiel",
+          "art": "der",
+          "en": "keel",
+          "pos": "noun",
+          "page": 216,
+          "bboxPct": {
+            "x": 64.83,
+            "y": 40.67,
+            "w": 6.1,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Ozeandampfer",
+          "art": "der",
+          "en": "ocean liner",
+          "pos": "noun",
+          "page": 216,
+          "bboxPct": {
+            "x": 37.28,
+            "y": 45.4,
+            "w": 16.41,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Dock",
+          "art": "das",
+          "en": "dock",
+          "pos": "noun",
+          "page": 216,
+          "bboxPct": {
+            "x": 52.31,
+            "y": 54.01,
+            "w": 8.36,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Ankerwinde",
+          "art": "die",
+          "en": "windlass",
+          "pos": "noun",
+          "page": 216,
+          "bboxPct": {
+            "x": 76.89,
+            "y": 54.01,
+            "w": 13.6,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Hafen",
+          "art": "der",
+          "en": "port",
+          "pos": "noun",
+          "page": 216,
+          "bboxPct": {
+            "x": 52.31,
+            "y": 59.64,
+            "w": 8.64,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Kapitän",
+          "art": "der",
+          "en": "captain",
+          "pos": "noun",
+          "page": 216,
+          "bboxPct": {
+            "x": 76.89,
+            "y": 59.64,
+            "w": 10.22,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Landungsbrücke",
+          "art": "die",
+          "en": "gangway",
+          "pos": "noun",
+          "page": 216,
+          "bboxPct": {
+            "x": 52.31,
+            "y": 65.27,
+            "w": 18.01,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Rennboot",
+          "art": "das",
+          "en": "speedboat",
+          "pos": "noun",
+          "page": 216,
+          "bboxPct": {
+            "x": 76.89,
+            "y": 65.27,
+            "w": 12.4,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Kommandobrücke",
+          "art": "die",
+          "en": "bridge",
+          "pos": "noun",
+          "page": 216,
+          "bboxPct": {
+            "x": 6.05,
+            "y": 66.86,
+            "w": 19.48,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Maschinenraum",
+          "art": "der",
+          "en": "engine room",
+          "pos": "noun",
+          "page": 216,
+          "bboxPct": {
+            "x": 29.32,
+            "y": 66.85,
+            "w": 17.51,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Anker",
+          "art": "der",
+          "en": "anchor",
+          "pos": "noun",
+          "page": 216,
+          "bboxPct": {
+            "x": 52.31,
+            "y": 70.9,
+            "w": 8.57,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Ruderboot",
+          "art": "das",
+          "en": "rowboat",
+          "pos": "noun",
+          "page": 216,
+          "bboxPct": {
+            "x": 76.89,
+            "y": 70.9,
+            "w": 13.14,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Poller",
+          "art": "der",
+          "en": "bollard",
+          "pos": "noun",
+          "page": 216,
+          "bboxPct": {
+            "x": 52.31,
+            "y": 76.53,
+            "w": 8.5,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Kanu",
+          "art": "das",
+          "en": "canoe",
+          "pos": "noun",
+          "page": 216,
+          "bboxPct": {
+            "x": 76.89,
+            "y": 76.53,
+            "w": 8.32,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Kabine",
+          "art": "die",
+          "en": "cabin",
+          "pos": "noun",
+          "page": 216,
+          "bboxPct": {
+            "x": 11.08,
+            "y": 89.67,
+            "w": 9.38,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Kombüse",
+          "art": "die",
+          "en": "galley",
+          "pos": "noun",
+          "page": 216,
+          "bboxPct": {
+            "x": 32.26,
+            "y": 89.68,
+            "w": 11.63,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Außenbordmotor",
+          "art": "der",
+          "en": "outboard motor",
+          "pos": "noun",
+          "page": 217,
+          "bboxPct": {
+            "x": 50.98,
+            "y": 9.94,
+            "w": 13.46,
+            "h": 5.18
+          },
+          "subtopic": "andere Schiffe"
+        },
+        {
+          "de": "die Fähre",
+          "art": "die",
+          "en": "ferry",
+          "pos": "noun",
+          "page": 217,
+          "bboxPct": {
+            "x": 24.35,
+            "y": 24.85,
+            "w": 8.22,
+            "h": 3.45
+          },
+          "subtopic": "andere Schiffe"
+        },
+        {
+          "de": "das Schlauchboot",
+          "art": "das",
+          "en": "inflatable dinghy",
+          "pos": "noun",
+          "page": 217,
+          "bboxPct": {
+            "x": 53.86,
+            "y": 24.86,
+            "w": 15.96,
+            "h": 3.45
+          },
+          "subtopic": "andere Schiffe"
+        },
+        {
+          "de": "das Tragflügelboot",
+          "art": "das",
+          "en": "hydrofoil",
+          "pos": "noun",
+          "page": 217,
+          "bboxPct": {
+            "x": 76.02,
+            "y": 24.86,
+            "w": 16.42,
+            "h": 3.45
+          },
+          "subtopic": "andere Schiffe"
+        },
+        {
+          "de": "die Jacht",
+          "art": "die",
+          "en": "yacht",
+          "pos": "noun",
+          "page": 217,
+          "bboxPct": {
+            "x": 13.25,
+            "y": 41.13,
+            "w": 8.11,
+            "h": 3.45
+          },
+          "subtopic": "andere Schiffe"
+        },
+        {
+          "de": "der Katamaran",
+          "art": "der",
+          "en": "catamaran",
+          "pos": "noun",
+          "page": 217,
+          "bboxPct": {
+            "x": 33.1,
+            "y": 41.13,
+            "w": 13.04,
+            "h": 3.45
+          },
+          "subtopic": "andere Schiffe"
+        },
+        {
+          "de": "der Schleppdampfer",
+          "art": "der",
+          "en": "tugboat",
+          "pos": "noun",
+          "page": 217,
+          "bboxPct": {
+            "x": 52.9,
+            "y": 41.12,
+            "w": 18.04,
+            "h": 3.45
+          },
+          "subtopic": "andere Schiffe"
+        },
+        {
+          "de": "das Luftkissenboot",
+          "art": "das",
+          "en": "hovercraft",
+          "pos": "noun",
+          "page": 217,
+          "bboxPct": {
+            "x": 75.81,
+            "y": 41.12,
+            "w": 16.84,
+            "h": 3.45
+          },
+          "subtopic": "andere Schiffe"
+        },
+        {
+          "de": "die Takelung",
+          "art": "die",
+          "en": "rigging",
+          "pos": "noun",
+          "page": 217,
+          "bboxPct": {
+            "x": 61.51,
+            "y": 47.04,
+            "w": 10.03,
+            "h": 3.3
+          },
+          "subtopic": "andere Schiffe"
+        },
+        {
+          "de": "der Frachtraum",
+          "art": "der",
+          "en": "hold",
+          "pos": "noun",
+          "page": 217,
+          "bboxPct": {
+            "x": 84.71,
+            "y": 47.01,
+            "w": 9.61,
+            "h": 5.18
+          },
+          "subtopic": "andere Schiffe"
+        },
+        {
+          "de": "das Containerschiff",
+          "art": "das",
+          "en": "container ship",
+          "pos": "noun",
+          "page": 217,
+          "bboxPct": {
+            "x": 19.92,
+            "y": 71.09,
+            "w": 17.09,
+            "h": 3.45
+          },
+          "subtopic": "andere Schiffe"
+        },
+        {
+          "de": "das Segelboot",
+          "art": "das",
+          "en": "sailboat",
+          "pos": "noun",
+          "page": 217,
+          "bboxPct": {
+            "x": 55.54,
+            "y": 71.09,
+            "w": 12.76,
+            "h": 3.45
+          },
+          "subtopic": "andere Schiffe"
+        },
+        {
+          "de": "das Frachtschiff",
+          "art": "das",
+          "en": "freighter",
+          "pos": "noun",
+          "page": 217,
+          "bboxPct": {
+            "x": 77.14,
+            "y": 71.09,
+            "w": 14.17,
+            "h": 3.45
+          },
+          "subtopic": "andere Schiffe"
+        },
+        {
+          "de": "der Kommandoturm",
+          "art": "der",
+          "en": "conning tower",
+          "pos": "noun",
+          "page": 217,
+          "bboxPct": {
+            "x": 73.4,
+            "y": 76.22,
+            "w": 12.85,
+            "h": 5.18
+          },
+          "subtopic": "andere Schiffe"
+        },
+        {
+          "de": "der Öltanker",
+          "art": "der",
+          "en": "oil tanker",
+          "pos": "noun",
+          "page": 217,
+          "bboxPct": {
+            "x": 11.86,
+            "y": 89.68,
+            "w": 10.9,
+            "h": 3.45
+          },
+          "subtopic": "andere Schiffe"
+        },
+        {
+          "de": "der Flugzeugträger",
+          "art": "der",
+          "en": "aircraft carrier",
+          "pos": "noun",
+          "page": 217,
+          "bboxPct": {
+            "x": 31.26,
+            "y": 89.68,
+            "w": 16.71,
+            "h": 3.45
+          },
+          "subtopic": "andere Schiffe"
+        },
+        {
+          "de": "das Kriegsschiff",
+          "art": "das",
+          "en": "battleship",
+          "pos": "noun",
+          "page": 217,
+          "bboxPct": {
+            "x": 54.86,
+            "y": 89.68,
+            "w": 14.13,
+            "h": 3.45
+          },
+          "subtopic": "andere Schiffe"
+        },
+        {
+          "de": "das U-Boot",
+          "art": "das",
+          "en": "submarine",
+          "pos": "noun",
+          "page": 217,
+          "bboxPct": {
+            "x": 79.17,
+            "y": 89.68,
+            "w": 10.12,
+            "h": 3.45
+          },
+          "subtopic": "andere Schiffe"
+        }
+      ]
+    },
+    {
+      "slug": "port",
+      "deTitle": "der Hafen",
+      "enTitle": "port",
+      "pages": [
+        {
+          "pdfPage": 218,
+          "bookPage": 216,
+          "image": "research/visual-dict/pages/p218.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 219,
+          "bookPage": 217,
+          "image": "research/visual-dict/pages/p219.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "das Warenlager",
+          "art": "das",
+          "en": "warehouse",
+          "pos": "noun",
+          "page": 218,
+          "bboxPct": {
+            "x": 6.19,
+            "y": 11.36,
+            "w": 8.98,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Kran",
+          "art": "der",
+          "en": "crane",
+          "pos": "noun",
+          "page": 218,
+          "bboxPct": {
+            "x": 17.99,
+            "y": 11.36,
+            "w": 6.86,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Gabelstapler",
+          "art": "der",
+          "en": "forklift truck",
+          "pos": "noun",
+          "page": 218,
+          "bboxPct": {
+            "x": 28.99,
+            "y": 11.35,
+            "w": 13.26,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Zufahrtßsstraße",
+          "art": "die",
+          "en": "access road",
+          "pos": "noun",
+          "page": 218,
+          "bboxPct": {
+            "x": 50.51,
+            "y": 11.36,
+            "w": 15.52,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Zollamt",
+          "art": "das",
+          "en": "customs house",
+          "pos": "noun",
+          "page": 218,
+          "bboxPct": {
+            "x": 79.1,
+            "y": 11.35,
+            "w": 11.41,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Dock",
+          "art": "das",
+          "en": "dock",
+          "pos": "noun",
+          "page": 218,
+          "bboxPct": {
+            "x": 7.9,
+            "y": 53.31,
+            "w": 7.56,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Kai",
+          "art": "der",
+          "en": "dock",
+          "pos": "noun",
+          "page": 218,
+          "bboxPct": {
+            "x": 34.33,
+            "y": 54.9,
+            "w": 5.68,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Fracht",
+          "art": "die",
+          "en": "cargo",
+          "pos": "noun",
+          "page": 218,
+          "bboxPct": {
+            "x": 42.54,
+            "y": 55.01,
+            "w": 8.04,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Container",
+          "art": "der",
+          "en": "container",
+          "pos": "noun",
+          "page": 218,
+          "bboxPct": {
+            "x": 20.5,
+            "y": 56.3,
+            "w": 10.87,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Fährterminal",
+          "art": "der",
+          "en": "ferry terminal",
+          "pos": "noun",
+          "page": 218,
+          "bboxPct": {
+            "x": 61.22,
+            "y": 56.76,
+            "w": 13.1,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Fähre",
+          "art": "die",
+          "en": "ferry",
+          "pos": "noun",
+          "page": 218,
+          "bboxPct": {
+            "x": 82.84,
+            "y": 56.78,
+            "w": 7.44,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Fahrkartenschalter",
+          "art": "der",
+          "en": "ticket office",
+          "pos": "noun",
+          "page": 218,
+          "bboxPct": {
+            "x": 63.86,
+            "y": 63.57,
+            "w": 15.38,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Passagier",
+          "art": "der",
+          "en": "passenger",
+          "pos": "noun",
+          "page": 218,
+          "bboxPct": {
+            "x": 84.48,
+            "y": 63.54,
+            "w": 8.31,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Containerhafen",
+          "art": "der",
+          "en": "container port",
+          "pos": "noun",
+          "page": 218,
+          "bboxPct": {
+            "x": 16.4,
+            "y": 91.15,
+            "w": 29.94,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "der Passagierhafen",
+          "art": "der",
+          "en": "passenger port",
+          "pos": "noun",
+          "page": 218,
+          "bboxPct": {
+            "x": 60.4,
+            "y": 91.15,
+            "w": 31.04,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "das Netz",
+          "art": "das",
+          "en": "net",
+          "pos": "noun",
+          "page": 219,
+          "bboxPct": {
+            "x": 12.13,
+            "y": 7.07,
+            "w": 7.05,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Fischerboot",
+          "art": "das",
+          "en": "fishing boat",
+          "pos": "noun",
+          "page": 219,
+          "bboxPct": {
+            "x": 27.99,
+            "y": 7.05,
+            "w": 12.91,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Verankerung",
+          "art": "die",
+          "en": "mooring",
+          "pos": "noun",
+          "page": 219,
+          "bboxPct": {
+            "x": 47.48,
+            "y": 7.07,
+            "w": 12.88,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Marina",
+          "art": "die",
+          "en": "marina",
+          "pos": "noun",
+          "page": 219,
+          "bboxPct": {
+            "x": 72.68,
+            "y": 24.06,
+            "w": 9.28,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Fischereihafen",
+          "art": "der",
+          "en": "fishing port",
+          "pos": "noun",
+          "page": 219,
+          "bboxPct": {
+            "x": 24.77,
+            "y": 41.18,
+            "w": 16.28,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Hafen",
+          "art": "der",
+          "en": "harbor",
+          "pos": "noun",
+          "page": 219,
+          "bboxPct": {
+            "x": 73.26,
+            "y": 41.15,
+            "w": 8.64,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Pier",
+          "art": "der",
+          "en": "pier",
+          "pos": "noun",
+          "page": 219,
+          "bboxPct": {
+            "x": 17.5,
+            "y": 61.21,
+            "w": 6.92,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Landungssteg",
+          "art": "der",
+          "en": "jetty",
+          "pos": "noun",
+          "page": 219,
+          "bboxPct": {
+            "x": 42.71,
+            "y": 61.18,
+            "w": 15.96,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Werft",
+          "art": "die",
+          "en": "shipyard",
+          "pos": "noun",
+          "page": 219,
+          "bboxPct": {
+            "x": 76.47,
+            "y": 61.24,
+            "w": 7.97,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Laterne",
+          "art": "die",
+          "en": "lamp",
+          "pos": "noun",
+          "page": 219,
+          "bboxPct": {
+            "x": 23.4,
+            "y": 66.29,
+            "w": 8.99,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Küstenwache",
+          "art": "die",
+          "en": "coastguard",
+          "pos": "noun",
+          "page": 219,
+          "bboxPct": {
+            "x": 44.92,
+            "y": 71.11,
+            "w": 15.15,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "festmachen",
+          "art": null,
+          "en": "moor (v)",
+          "pos": "verb",
+          "page": 219,
+          "bboxPct": {
+            "x": 63.0,
+            "y": 71.1,
+            "w": 10.28,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "an Bord gehen",
+          "art": null,
+          "en": "board (v)",
+          "pos": "verb",
+          "page": 219,
+          "bboxPct": {
+            "x": 78.36,
+            "y": 71.1,
+            "w": 12.99,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Hafenmeister",
+          "art": "der",
+          "en": "harbor master",
+          "pos": "noun",
+          "page": 219,
+          "bboxPct": {
+            "x": 44.92,
+            "y": 76.74,
+            "w": 15.15,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "anlegen",
+          "art": null,
+          "en": "dock (v)",
+          "pos": "verb",
+          "page": 219,
+          "bboxPct": {
+            "x": 63.0,
+            "y": 76.72,
+            "w": 6.94,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "von Bord gehen",
+          "art": null,
+          "en": "disembark (v)",
+          "pos": "verb",
+          "page": 219,
+          "bboxPct": {
+            "x": 78.36,
+            "y": 76.73,
+            "w": 14.04,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Trockendock",
+          "art": "das",
+          "en": "dry dock",
+          "pos": "noun",
+          "page": 219,
+          "bboxPct": {
+            "x": 44.92,
+            "y": 82.36,
+            "w": 15.08,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "den Ankerwerfen",
+          "art": null,
+          "en": "drop anchor (v)",
+          "pos": "verb",
+          "page": 219,
+          "bboxPct": {
+            "x": 63.0,
+            "y": 82.35,
+            "w": 12.32,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "auslaufen",
+          "art": null,
+          "en": "set sail (v)",
+          "pos": "verb",
+          "page": 219,
+          "bboxPct": {
+            "x": 78.36,
+            "y": 82.36,
+            "w": 8.49,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Leuchtturm",
+          "art": "der",
+          "en": "lighthouse",
+          "pos": "noun",
+          "page": 219,
+          "bboxPct": {
+            "x": 8.32,
+            "y": 89.82,
+            "w": 13.53,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Boje",
+          "art": "die",
+          "en": "buoy",
+          "pos": "noun",
+          "page": 219,
+          "bboxPct": {
+            "x": 29.34,
+            "y": 89.8,
+            "w": 7.23,
+            "h": 3.45
+          }
+        }
+      ]
+    }
+  ]
+}

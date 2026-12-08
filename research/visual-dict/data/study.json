@@ -1,0 +1,2968 @@
+{
+  "slug": "study",
+  "enTitle": "Study",
+  "deTitle": "das Lernen",
+  "icon": "📚",
+  "a1Priority": "useful",
+  "topics": [
+    {
+      "slug": "school",
+      "deTitle": "die Schule",
+      "enTitle": "school",
+      "pages": [
+        {
+          "pdfPage": 164,
+          "bookPage": 162,
+          "image": "research/visual-dict/pages/p164.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 165,
+          "bookPage": 163,
+          "image": "research/visual-dict/pages/p165.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "die Tafel",
+          "art": "die",
+          "en": "blackboard",
+          "pos": "noun",
+          "page": 164,
+          "bboxPct": {
+            "x": 9.6,
+            "y": 11.15,
+            "w": 8.28,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Lehrerin",
+          "art": "die",
+          "en": "teacher",
+          "pos": "noun",
+          "page": 164,
+          "bboxPct": {
+            "x": 29.85,
+            "y": 11.15,
+            "w": 9.41,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Schultasche",
+          "art": "die",
+          "en": "schoolbag",
+          "pos": "noun",
+          "page": 164,
+          "bboxPct": {
+            "x": 51.65,
+            "y": 19.4,
+            "w": 12.72,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Schüler",
+          "art": "der",
+          "en": "student",
+          "pos": "noun",
+          "page": 164,
+          "bboxPct": {
+            "x": 51.33,
+            "y": 33.58,
+            "w": 9.15,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Pult",
+          "art": "das",
+          "en": "desk",
+          "pos": "noun",
+          "page": 164,
+          "bboxPct": {
+            "x": 53.94,
+            "y": 44.3,
+            "w": 6.54,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Kreide",
+          "art": "die",
+          "en": "chalk",
+          "pos": "noun",
+          "page": 164,
+          "bboxPct": {
+            "x": 52.41,
+            "y": 48.59,
+            "w": 8.07,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Schulmädchen",
+          "art": "das",
+          "en": "schoolgirl",
+          "pos": "noun",
+          "page": 164,
+          "bboxPct": {
+            "x": 59.06,
+            "y": 53.22,
+            "w": 16.88,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Schuljunge",
+          "art": "der",
+          "en": "schoolboy",
+          "pos": "noun",
+          "page": 164,
+          "bboxPct": {
+            "x": 77.12,
+            "y": 53.22,
+            "w": 13.21,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Klassenzimmer",
+          "art": "das",
+          "en": "classroom",
+          "pos": "noun",
+          "page": 164,
+          "bboxPct": {
+            "x": 13.45,
+            "y": 54.31,
+            "w": 27.15,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "die Literatur",
+          "art": "die",
+          "en": "literature",
+          "pos": "noun",
+          "page": 164,
+          "bboxPct": {
+            "x": 8.04,
+            "y": 61.87,
+            "w": 10.61,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Kunst",
+          "art": "die",
+          "en": "art",
+          "pos": "noun",
+          "page": 164,
+          "bboxPct": {
+            "x": 21.13,
+            "y": 61.86,
+            "w": 8.36,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Physik",
+          "art": "die",
+          "en": "physics",
+          "pos": "noun",
+          "page": 164,
+          "bboxPct": {
+            "x": 35.74,
+            "y": 61.87,
+            "w": 9.07,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Sprachen",
+          "art": "die",
+          "en": "languages",
+          "pos": "noun",
+          "page": 164,
+          "bboxPct": {
+            "x": 8.04,
+            "y": 67.5,
+            "w": 11.67,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Musik",
+          "art": "die",
+          "en": "music",
+          "pos": "noun",
+          "page": 164,
+          "bboxPct": {
+            "x": 21.13,
+            "y": 67.49,
+            "w": 8.5,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Chemie",
+          "art": "die",
+          "en": "chemistry",
+          "pos": "noun",
+          "page": 164,
+          "bboxPct": {
+            "x": 35.74,
+            "y": 67.5,
+            "w": 9.94,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Erdkunde",
+          "art": "die",
+          "en": "geography",
+          "pos": "noun",
+          "page": 164,
+          "bboxPct": {
+            "x": 8.04,
+            "y": 73.12,
+            "w": 11.67,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Mathematik",
+          "art": "die",
+          "en": "math",
+          "pos": "noun",
+          "page": 164,
+          "bboxPct": {
+            "x": 21.13,
+            "y": 73.12,
+            "w": 13.23,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Biologie",
+          "art": "die",
+          "en": "biology",
+          "pos": "noun",
+          "page": 164,
+          "bboxPct": {
+            "x": 35.74,
+            "y": 73.13,
+            "w": 10.4,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "lesen",
+          "art": null,
+          "en": "read (v)",
+          "pos": "verb",
+          "page": 164,
+          "bboxPct": {
+            "x": 52.44,
+            "y": 74.25,
+            "w": 12.23,
+            "h": 1.58
+          },
+          "subtopic": "die Aktivitäten"
+        },
+        {
+          "de": "schreiben",
+          "art": null,
+          "en": "write (v)",
+          "pos": "verb",
+          "page": 164,
+          "bboxPct": {
+            "x": 74.56,
+            "y": 74.25,
+            "w": 16.45,
+            "h": 1.58
+          },
+          "subtopic": "die Aktivitäten"
+        },
+        {
+          "de": "die Geschichte",
+          "art": "die",
+          "en": "history",
+          "pos": "noun",
+          "page": 164,
+          "bboxPct": {
+            "x": 8.04,
+            "y": 78.75,
+            "w": 9.93,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Naturwissenschaft",
+          "art": "die",
+          "en": "science",
+          "pos": "noun",
+          "page": 164,
+          "bboxPct": {
+            "x": 21.13,
+            "y": 78.75,
+            "w": 12.73,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Sport",
+          "art": "der",
+          "en": "physical education",
+          "pos": "noun",
+          "page": 164,
+          "bboxPct": {
+            "x": 35.74,
+            "y": 78.75,
+            "w": 8.29,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "buchstabieren",
+          "art": null,
+          "en": "spell (v)",
+          "pos": "verb",
+          "page": 164,
+          "bboxPct": {
+            "x": 54.16,
+            "y": 89.83,
+            "w": 12.53,
+            "h": 3.45
+          },
+          "subtopic": "die Aktivitäten"
+        },
+        {
+          "de": "zeichnen",
+          "art": null,
+          "en": "draw (v)",
+          "pos": "verb",
+          "page": 164,
+          "bboxPct": {
+            "x": 78.8,
+            "y": 89.83,
+            "w": 7.85,
+            "h": 3.45
+          },
+          "subtopic": "die Aktivitäten"
+        },
+        {
+          "de": "die Feder",
+          "art": "die",
+          "en": "nib",
+          "pos": "noun",
+          "page": 165,
+          "bboxPct": {
+            "x": 42.47,
+            "y": 10.04,
+            "w": 7.53,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Buntstift",
+          "art": "der",
+          "en": "colored pencil",
+          "pos": "noun",
+          "page": 165,
+          "bboxPct": {
+            "x": 83.48,
+            "y": 11.93,
+            "w": 10.36,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Spitzer",
+          "art": "der",
+          "en": "pencil sharpener",
+          "pos": "noun",
+          "page": 165,
+          "bboxPct": {
+            "x": 85.14,
+            "y": 17.36,
+            "w": 9.18,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Digitalprojektor",
+          "art": "der",
+          "en": "digital projector",
+          "pos": "noun",
+          "page": 165,
+          "bboxPct": {
+            "x": 10.39,
+            "y": 25.65,
+            "w": 16.91,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Füller",
+          "art": "der",
+          "en": "pen",
+          "pos": "noun",
+          "page": 165,
+          "bboxPct": {
+            "x": 32.62,
+            "y": 25.65,
+            "w": 8.32,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Bleistift",
+          "art": "der",
+          "en": "pencil",
+          "pos": "noun",
+          "page": 165,
+          "bboxPct": {
+            "x": 56.89,
+            "y": 25.65,
+            "w": 10.09,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Heft",
+          "art": "das",
+          "en": "notebook",
+          "pos": "noun",
+          "page": 165,
+          "bboxPct": {
+            "x": 27.59,
+            "y": 31.22,
+            "w": 7.03,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Radiergummi",
+          "art": "der",
+          "en": "eraser",
+          "pos": "noun",
+          "page": 165,
+          "bboxPct": {
+            "x": 76.19,
+            "y": 32.78,
+            "w": 15.19,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Federmäppchen",
+          "art": "das",
+          "en": "pencil case",
+          "pos": "noun",
+          "page": 165,
+          "bboxPct": {
+            "x": 52.83,
+            "y": 52.75,
+            "w": 18.18,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Lineal",
+          "art": "das",
+          "en": "ruler",
+          "pos": "noun",
+          "page": 165,
+          "bboxPct": {
+            "x": 79.67,
+            "y": 52.75,
+            "w": 9.0,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Schulbuch",
+          "art": "das",
+          "en": "textbook",
+          "pos": "noun",
+          "page": 165,
+          "bboxPct": {
+            "x": 17.53,
+            "y": 54.62,
+            "w": 21.87,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "der Schulleiter",
+          "art": "der",
+          "en": "principal",
+          "pos": "noun",
+          "page": 165,
+          "bboxPct": {
+            "x": 53.85,
+            "y": 61.84,
+            "w": 12.73,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Antwort",
+          "art": "die",
+          "en": "answer",
+          "pos": "noun",
+          "page": 165,
+          "bboxPct": {
+            "x": 68.34,
+            "y": 61.84,
+            "w": 10.15,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Note",
+          "art": "die",
+          "en": "grade",
+          "pos": "noun",
+          "page": 165,
+          "bboxPct": {
+            "x": 81.68,
+            "y": 61.84,
+            "w": 7.44,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Stunde",
+          "art": "die",
+          "en": "lesson",
+          "pos": "noun",
+          "page": 165,
+          "bboxPct": {
+            "x": 53.85,
+            "y": 67.47,
+            "w": 9.52,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Aufsatz",
+          "art": "der",
+          "en": "essay",
+          "pos": "noun",
+          "page": 165,
+          "bboxPct": {
+            "x": 68.34,
+            "y": 67.47,
+            "w": 10.05,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Klasse",
+          "art": "die",
+          "en": "year",
+          "pos": "noun",
+          "page": 165,
+          "bboxPct": {
+            "x": 81.68,
+            "y": 67.47,
+            "w": 9.1,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Frage",
+          "art": "die",
+          "en": "question",
+          "pos": "noun",
+          "page": 165,
+          "bboxPct": {
+            "x": 53.85,
+            "y": 73.1,
+            "w": 8.29,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Prüfung",
+          "art": "die",
+          "en": "test",
+          "pos": "noun",
+          "page": 165,
+          "bboxPct": {
+            "x": 68.34,
+            "y": 73.1,
+            "w": 10.19,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Lexikon",
+          "art": "das",
+          "en": "encyclopedia",
+          "pos": "noun",
+          "page": 165,
+          "bboxPct": {
+            "x": 81.68,
+            "y": 73.1,
+            "w": 10.77,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "fragen",
+          "art": null,
+          "en": "question (v)",
+          "pos": "verb",
+          "page": 165,
+          "bboxPct": {
+            "x": 12.65,
+            "y": 74.15,
+            "w": 9.38,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "antworten",
+          "art": null,
+          "en": "answer (v)",
+          "pos": "verb",
+          "page": 165,
+          "bboxPct": {
+            "x": 33.57,
+            "y": 74.14,
+            "w": 8.84,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "Notizen machen",
+          "art": null,
+          "en": "take notes (v)",
+          "pos": "verb",
+          "page": 165,
+          "bboxPct": {
+            "x": 53.85,
+            "y": 78.72,
+            "w": 10.88,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Hausaufgabe",
+          "art": "die",
+          "en": "homework",
+          "pos": "noun",
+          "page": 165,
+          "bboxPct": {
+            "x": 68.34,
+            "y": 78.73,
+            "w": 11.65,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Wörterbuch",
+          "art": "das",
+          "en": "dictionary",
+          "pos": "noun",
+          "page": 165,
+          "bboxPct": {
+            "x": 81.68,
+            "y": 78.73,
+            "w": 10.32,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "diskutieren",
+          "art": null,
+          "en": "discuss (v)",
+          "pos": "verb",
+          "page": 165,
+          "bboxPct": {
+            "x": 12.51,
+            "y": 89.82,
+            "w": 9.64,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "lernen",
+          "art": null,
+          "en": "learn (v)",
+          "pos": "verb",
+          "page": 165,
+          "bboxPct": {
+            "x": 36.26,
+            "y": 89.82,
+            "w": 6.35,
+            "h": 3.45
+          }
+        }
+      ]
+    },
+    {
+      "slug": "maths",
+      "deTitle": "die Mathematik",
+      "enTitle": "maths",
+      "pages": [
+        {
+          "pdfPage": 166,
+          "bookPage": 164,
+          "image": "research/visual-dict/pages/p166.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 167,
+          "bookPage": 165,
+          "image": "research/visual-dict/pages/p167.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "der Bogen",
+          "art": "der",
+          "en": "arc",
+          "pos": "noun",
+          "page": 166,
+          "bboxPct": {
+            "x": 15.06,
+            "y": 16.93,
+            "w": 8.33,
+            "h": 3.3
+          },
+          "subtopic": "die Formen"
+        },
+        {
+          "de": "die Diagonale",
+          "art": "die",
+          "en": "diagonal",
+          "pos": "noun",
+          "page": 166,
+          "bboxPct": {
+            "x": 48.39,
+            "y": 16.89,
+            "w": 10.9,
+            "h": 3.3
+          },
+          "subtopic": "die Formen"
+        },
+        {
+          "de": "der Umfang",
+          "art": "der",
+          "en": "circumference",
+          "pos": "noun",
+          "page": 166,
+          "bboxPct": {
+            "x": 32.96,
+            "y": 18.46,
+            "w": 10.41,
+            "h": 3.3
+          },
+          "subtopic": "die Formen"
+        },
+        {
+          "de": "der Mittelpunkt",
+          "art": "der",
+          "en": "center",
+          "pos": "noun",
+          "page": 166,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 21.58,
+            "w": 8.97,
+            "h": 5.18
+          },
+          "subtopic": "die Formen"
+        },
+        {
+          "de": "das Quadrat",
+          "art": "das",
+          "en": "square",
+          "pos": "noun",
+          "page": 166,
+          "bboxPct": {
+            "x": 60.09,
+            "y": 23.6,
+            "w": 10.9,
+            "h": 3.45
+          },
+          "subtopic": "die Formen"
+        },
+        {
+          "de": "das Rechteck",
+          "art": "das",
+          "en": "rectangle",
+          "pos": "noun",
+          "page": 166,
+          "bboxPct": {
+            "x": 78.66,
+            "y": 23.59,
+            "w": 12.09,
+            "h": 3.45
+          },
+          "subtopic": "die Formen"
+        },
+        {
+          "de": "der Durchmesser",
+          "art": "der",
+          "en": "diameter",
+          "pos": "noun",
+          "page": 166,
+          "bboxPct": {
+            "x": 41.02,
+            "y": 25.81,
+            "w": 11.02,
+            "h": 5.18
+          },
+          "subtopic": "die Formen"
+        },
+        {
+          "de": "die Hypotenuse",
+          "art": "die",
+          "en": "hypotenuse",
+          "pos": "noun",
+          "page": 166,
+          "bboxPct": {
+            "x": 67.84,
+            "y": 32.73,
+            "w": 12.49,
+            "h": 3.3
+          },
+          "subtopic": "die Formen"
+        },
+        {
+          "de": "der Winkel",
+          "art": "der",
+          "en": "angle",
+          "pos": "noun",
+          "page": 166,
+          "bboxPct": {
+            "x": 50.5,
+            "y": 33.42,
+            "w": 5.31,
+            "h": 5.18
+          },
+          "subtopic": "die Formen"
+        },
+        {
+          "de": "der Radius",
+          "art": "der",
+          "en": "radius",
+          "pos": "noun",
+          "page": 166,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 38.65,
+            "w": 5.51,
+            "h": 5.18
+          },
+          "subtopic": "die Formen"
+        },
+        {
+          "de": "das Oval",
+          "art": "das",
+          "en": "oval",
+          "pos": "noun",
+          "page": 166,
+          "bboxPct": {
+            "x": 40.56,
+            "y": 44.98,
+            "w": 7.73,
+            "h": 3.45
+          },
+          "subtopic": "die Formen"
+        },
+        {
+          "de": "das Dreieck",
+          "art": "das",
+          "en": "triangle",
+          "pos": "noun",
+          "page": 166,
+          "bboxPct": {
+            "x": 60.78,
+            "y": 44.98,
+            "w": 10.44,
+            "h": 3.45
+          },
+          "subtopic": "die Formen"
+        },
+        {
+          "de": "das Parallelogramm",
+          "art": "das",
+          "en": "parallelogram",
+          "pos": "noun",
+          "page": 166,
+          "bboxPct": {
+            "x": 76.51,
+            "y": 44.99,
+            "w": 13.77,
+            "h": 5.33
+          },
+          "subtopic": "die Formen"
+        },
+        {
+          "de": "der Kreis",
+          "art": "der",
+          "en": "circle",
+          "pos": "noun",
+          "page": 166,
+          "bboxPct": {
+            "x": 20.48,
+            "y": 47.84,
+            "w": 7.9,
+            "h": 3.45
+          },
+          "subtopic": "die Formen"
+        },
+        {
+          "de": "der Rhombus",
+          "art": "der",
+          "en": "rhombus",
+          "pos": "noun",
+          "page": 166,
+          "bboxPct": {
+            "x": 6.69,
+            "y": 64.97,
+            "w": 11.91,
+            "h": 3.45
+          },
+          "subtopic": "die Formen"
+        },
+        {
+          "de": "das Trapez",
+          "art": "das",
+          "en": "trapezium",
+          "pos": "noun",
+          "page": 166,
+          "bboxPct": {
+            "x": 26.54,
+            "y": 64.95,
+            "w": 9.63,
+            "h": 3.45
+          },
+          "subtopic": "die Formen"
+        },
+        {
+          "de": "das Fünfeck",
+          "art": "das",
+          "en": "pentagon",
+          "pos": "noun",
+          "page": 166,
+          "bboxPct": {
+            "x": 43.81,
+            "y": 64.96,
+            "w": 10.82,
+            "h": 3.45
+          },
+          "subtopic": "die Formen"
+        },
+        {
+          "de": "das Sechseck",
+          "art": "das",
+          "en": "hexagon",
+          "pos": "noun",
+          "page": 166,
+          "bboxPct": {
+            "x": 60.91,
+            "y": 64.96,
+            "w": 12.34,
+            "h": 3.45
+          },
+          "subtopic": "die Formen"
+        },
+        {
+          "de": "das Achteck",
+          "art": "das",
+          "en": "octagon",
+          "pos": "noun",
+          "page": 166,
+          "bboxPct": {
+            "x": 79.44,
+            "y": 64.96,
+            "w": 10.97,
+            "h": 3.45
+          },
+          "subtopic": "die Formen"
+        },
+        {
+          "de": "die Seite",
+          "art": "die",
+          "en": "side",
+          "pos": "noun",
+          "page": 166,
+          "bboxPct": {
+            "x": 56.98,
+            "y": 75.48,
+            "w": 6.96,
+            "h": 3.3
+          },
+          "subtopic": "die Körper"
+        },
+        {
+          "de": "die Spitze",
+          "art": "die",
+          "en": "apex",
+          "pos": "noun",
+          "page": 166,
+          "bboxPct": {
+            "x": 70.64,
+            "y": 75.12,
+            "w": 7.91,
+            "h": 3.3
+          },
+          "subtopic": "die Körper"
+        },
+        {
+          "de": "die Grundfläche",
+          "art": "die",
+          "en": "base",
+          "pos": "noun",
+          "page": 166,
+          "bboxPct": {
+            "x": 16.11,
+            "y": 79.52,
+            "w": 10.22,
+            "h": 5.18
+          },
+          "subtopic": "die Körper"
+        },
+        {
+          "de": "der Kegel",
+          "art": "der",
+          "en": "cone",
+          "pos": "noun",
+          "page": 166,
+          "bboxPct": {
+            "x": 7.14,
+            "y": 90.46,
+            "w": 8.47,
+            "h": 3.45
+          },
+          "subtopic": "die Körper"
+        },
+        {
+          "de": "der Zylinder",
+          "art": "der",
+          "en": "cylinder",
+          "pos": "noun",
+          "page": 166,
+          "bboxPct": {
+            "x": 25.56,
+            "y": 90.47,
+            "w": 10.54,
+            "h": 3.45
+          },
+          "subtopic": "die Körper"
+        },
+        {
+          "de": "der Würfel",
+          "art": "der",
+          "en": "cube",
+          "pos": "noun",
+          "page": 166,
+          "bboxPct": {
+            "x": 44.09,
+            "y": 90.48,
+            "w": 9.1,
+            "h": 3.45
+          },
+          "subtopic": "die Körper"
+        },
+        {
+          "de": "die Pyramide",
+          "art": "die",
+          "en": "pyramid",
+          "pos": "noun",
+          "page": 166,
+          "bboxPct": {
+            "x": 61.04,
+            "y": 90.46,
+            "w": 11.56,
+            "h": 3.45
+          },
+          "subtopic": "die Körper"
+        },
+        {
+          "de": "die Kugel",
+          "art": "die",
+          "en": "sphere",
+          "pos": "noun",
+          "page": 166,
+          "bboxPct": {
+            "x": 79.88,
+            "y": 90.46,
+            "w": 8.29,
+            "h": 3.45
+          },
+          "subtopic": "die Körper"
+        },
+        {
+          "de": "gerade",
+          "art": null,
+          "en": "straight",
+          "pos": "other",
+          "page": 167,
+          "bboxPct": {
+            "x": 12.05,
+            "y": 16.46,
+            "w": 6.13,
+            "h": 3.45
+          },
+          "subtopic": "die Linien"
+        },
+        {
+          "de": "parallel",
+          "art": null,
+          "en": "parallel",
+          "pos": "other",
+          "page": 167,
+          "bboxPct": {
+            "x": 31.39,
+            "y": 16.46,
+            "w": 6.37,
+            "h": 3.45
+          },
+          "subtopic": "die Linien"
+        },
+        {
+          "de": "senkrecht",
+          "art": null,
+          "en": "perpendicular",
+          "pos": "other",
+          "page": 167,
+          "bboxPct": {
+            "x": 50.8,
+            "y": 16.46,
+            "w": 11.16,
+            "h": 3.45
+          },
+          "subtopic": "die Linien"
+        },
+        {
+          "de": "gekrümmt",
+          "art": null,
+          "en": "curved",
+          "pos": "other",
+          "page": 167,
+          "bboxPct": {
+            "x": 79.0,
+            "y": 16.46,
+            "w": 8.9,
+            "h": 3.45
+          },
+          "subtopic": "die Linien"
+        },
+        {
+          "de": "die Breite",
+          "art": "die",
+          "en": "width",
+          "pos": "noun",
+          "page": 167,
+          "bboxPct": {
+            "x": 68.15,
+            "y": 26.9,
+            "w": 7.63,
+            "h": 3.3
+          },
+          "subtopic": "die Maße"
+        },
+        {
+          "de": "die Länge",
+          "art": "die",
+          "en": "length",
+          "pos": "noun",
+          "page": 167,
+          "bboxPct": {
+            "x": 85.05,
+            "y": 27.0,
+            "w": 7.85,
+            "h": 3.3
+          },
+          "subtopic": "die Maße"
+        },
+        {
+          "de": "der Zähler",
+          "art": "der",
+          "en": "numerator",
+          "pos": "noun",
+          "page": 167,
+          "bboxPct": {
+            "x": 35.86,
+            "y": 30.76,
+            "w": 8.13,
+            "h": 3.3
+          },
+          "subtopic": "die Maße"
+        },
+        {
+          "de": "die Höhe",
+          "art": "die",
+          "en": "height",
+          "pos": "noun",
+          "page": 167,
+          "bboxPct": {
+            "x": 65.88,
+            "y": 35.21,
+            "w": 7.15,
+            "h": 3.3
+          },
+          "subtopic": "die Maße"
+        },
+        {
+          "de": "der Nenner",
+          "art": "der",
+          "en": "denominator",
+          "pos": "noun",
+          "page": 167,
+          "bboxPct": {
+            "x": 33.83,
+            "y": 37.29,
+            "w": 9.33,
+            "h": 3.3
+          },
+          "subtopic": "die Maße"
+        },
+        {
+          "de": "die Tiefe",
+          "art": "die",
+          "en": "depth",
+          "pos": "noun",
+          "page": 167,
+          "bboxPct": {
+            "x": 69.66,
+            "y": 41.74,
+            "w": 6.83,
+            "h": 3.3
+          },
+          "subtopic": "die Maße"
+        },
+        {
+          "de": "das Volumen",
+          "art": "das",
+          "en": "volume",
+          "pos": "noun",
+          "page": 167,
+          "bboxPct": {
+            "x": 8.21,
+            "y": 43.56,
+            "w": 11.31,
+            "h": 3.45
+          },
+          "subtopic": "die Maße"
+        },
+        {
+          "de": "der Bruch",
+          "art": "der",
+          "en": "fraction",
+          "pos": "noun",
+          "page": 167,
+          "bboxPct": {
+            "x": 25.65,
+            "y": 43.55,
+            "w": 8.71,
+            "h": 3.45
+          },
+          "subtopic": "die Maße"
+        },
+        {
+          "de": "die Abmessungen",
+          "art": "die",
+          "en": "dimensions",
+          "pos": "noun",
+          "page": 167,
+          "bboxPct": {
+            "x": 45.58,
+            "y": 43.56,
+            "w": 15.82,
+            "h": 3.45
+          },
+          "subtopic": "die Maße"
+        },
+        {
+          "de": "die Fläche",
+          "art": "die",
+          "en": "area",
+          "pos": "noun",
+          "page": 167,
+          "bboxPct": {
+            "x": 81.94,
+            "y": 43.55,
+            "w": 9.1,
+            "h": 3.45
+          },
+          "subtopic": "die Maße"
+        },
+        {
+          "de": "das Zeichendreieck",
+          "art": "das",
+          "en": "square",
+          "pos": "noun",
+          "page": 167,
+          "bboxPct": {
+            "x": 8.02,
+            "y": 67.79,
+            "w": 13.45,
+            "h": 5.33
+          },
+          "subtopic": "die Ausrüstung"
+        },
+        {
+          "de": "der Winkelmesser",
+          "art": "der",
+          "en": "protractor",
+          "pos": "noun",
+          "page": 167,
+          "bboxPct": {
+            "x": 25.32,
+            "y": 67.8,
+            "w": 15.75,
+            "h": 3.45
+          },
+          "subtopic": "die Ausrüstung"
+        },
+        {
+          "de": "das Lineal",
+          "art": "das",
+          "en": "ruler",
+          "pos": "noun",
+          "page": 167,
+          "bboxPct": {
+            "x": 46.48,
+            "y": 67.79,
+            "w": 9.0,
+            "h": 3.45
+          },
+          "subtopic": "die Ausrüstung"
+        },
+        {
+          "de": "der Zirkel",
+          "art": "der",
+          "en": "compass",
+          "pos": "noun",
+          "page": 167,
+          "bboxPct": {
+            "x": 64.19,
+            "y": 67.79,
+            "w": 8.33,
+            "h": 3.45
+          },
+          "subtopic": "die Ausrüstung"
+        },
+        {
+          "de": "der Taschenrechner",
+          "art": "der",
+          "en": "calculator",
+          "pos": "noun",
+          "page": 167,
+          "bboxPct": {
+            "x": 77.66,
+            "y": 67.79,
+            "w": 13.92,
+            "h": 5.33
+          },
+          "subtopic": "die Ausrüstung"
+        },
+        {
+          "de": "die Geometrie",
+          "art": "die",
+          "en": "geometry",
+          "pos": "noun",
+          "page": 167,
+          "bboxPct": {
+            "x": 9.23,
+            "y": 79.65,
+            "w": 12.41,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "plus",
+          "art": null,
+          "en": "plus",
+          "pos": "other",
+          "page": 167,
+          "bboxPct": {
+            "x": 23.63,
+            "y": 79.66,
+            "w": 3.7,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "mal",
+          "art": null,
+          "en": "times",
+          "pos": "other",
+          "page": 167,
+          "bboxPct": {
+            "x": 30.95,
+            "y": 79.65,
+            "w": 4.4,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "gleich",
+          "art": null,
+          "en": "equals",
+          "pos": "other",
+          "page": 167,
+          "bboxPct": {
+            "x": 43.99,
+            "y": 79.66,
+            "w": 5.35,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "addieren",
+          "art": null,
+          "en": "add (v)",
+          "pos": "verb",
+          "page": 167,
+          "bboxPct": {
+            "x": 53.03,
+            "y": 79.66,
+            "w": 7.67,
+            "h": 3.45
+          },
+          "subtopic": "die Ausrüstung"
+        },
+        {
+          "de": "multiplizieren",
+          "art": null,
+          "en": "multiply (v)",
+          "pos": "verb",
+          "page": 167,
+          "bboxPct": {
+            "x": 66.04,
+            "y": 79.66,
+            "w": 11.61,
+            "h": 3.45
+          },
+          "subtopic": "die Ausrüstung"
+        },
+        {
+          "de": "die Gleichung",
+          "art": "die",
+          "en": "equation",
+          "pos": "noun",
+          "page": 167,
+          "bboxPct": {
+            "x": 79.65,
+            "y": 79.66,
+            "w": 12.13,
+            "h": 3.45
+          },
+          "subtopic": "die Ausrüstung"
+        },
+        {
+          "de": "die Arithmetik",
+          "art": "die",
+          "en": "arithmetic",
+          "pos": "noun",
+          "page": 167,
+          "bboxPct": {
+            "x": 9.23,
+            "y": 85.28,
+            "w": 12.19,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "minus",
+          "art": null,
+          "en": "minus",
+          "pos": "other",
+          "page": 167,
+          "bboxPct": {
+            "x": 23.63,
+            "y": 85.29,
+            "w": 5.28,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "geteilt durch",
+          "art": null,
+          "en": "divided by",
+          "pos": "other",
+          "page": 167,
+          "bboxPct": {
+            "x": 30.95,
+            "y": 85.28,
+            "w": 11.03,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "zählen",
+          "art": null,
+          "en": "count (v)",
+          "pos": "verb",
+          "page": 167,
+          "bboxPct": {
+            "x": 43.99,
+            "y": 85.29,
+            "w": 6.97,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "subtrahieren",
+          "art": null,
+          "en": "subtract (v)",
+          "pos": "verb",
+          "page": 167,
+          "bboxPct": {
+            "x": 53.03,
+            "y": 85.28,
+            "w": 10.98,
+            "h": 3.45
+          },
+          "subtopic": "die Ausrüstung"
+        },
+        {
+          "de": "dividieren",
+          "art": null,
+          "en": "divide (v)",
+          "pos": "verb",
+          "page": 167,
+          "bboxPct": {
+            "x": 66.04,
+            "y": 85.29,
+            "w": 8.52,
+            "h": 3.45
+          },
+          "subtopic": "die Ausrüstung"
+        },
+        {
+          "de": "der Prozentsatz",
+          "art": "der",
+          "en": "percentage",
+          "pos": "noun",
+          "page": 167,
+          "bboxPct": {
+            "x": 79.65,
+            "y": 85.29,
+            "w": 10.38,
+            "h": 5.33
+          },
+          "subtopic": "die Ausrüstung"
+        }
+      ]
+    },
+    {
+      "slug": "science",
+      "deTitle": "die Wissenschaft",
+      "enTitle": "science",
+      "pages": [
+        {
+          "pdfPage": 168,
+          "bookPage": 166,
+          "image": "research/visual-dict/pages/p168.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 169,
+          "bookPage": 167,
+          "image": "research/visual-dict/pages/p169.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "der Tiegel",
+          "art": "der",
+          "en": "crucible",
+          "pos": "noun",
+          "page": 168,
+          "bboxPct": {
+            "x": 64.84,
+            "y": 10.76,
+            "w": 7.91,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Gewicht",
+          "art": "das",
+          "en": "weight",
+          "pos": "noun",
+          "page": 168,
+          "bboxPct": {
+            "x": 46.15,
+            "y": 19.41,
+            "w": 6.52,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Bunsenbrenner",
+          "art": "der",
+          "en": "bunsen burner",
+          "pos": "noun",
+          "page": 168,
+          "bboxPct": {
+            "x": 63.48,
+            "y": 21.23,
+            "w": 12.13,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "das Labor",
+          "art": "das",
+          "en": "laboratory",
+          "pos": "noun",
+          "page": 168,
+          "bboxPct": {
+            "x": 11.15,
+            "y": 32.77,
+            "w": 8.89,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Laborwaage",
+          "art": "die",
+          "en": "scales",
+          "pos": "noun",
+          "page": 168,
+          "bboxPct": {
+            "x": 30.29,
+            "y": 32.78,
+            "w": 14.14,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Federwaage",
+          "art": "die",
+          "en": "spring balance",
+          "pos": "noun",
+          "page": 168,
+          "bboxPct": {
+            "x": 50.93,
+            "y": 32.78,
+            "w": 14.1,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Dreifuß",
+          "art": "der",
+          "en": "tripod",
+          "pos": "noun",
+          "page": 168,
+          "bboxPct": {
+            "x": 77.81,
+            "y": 32.79,
+            "w": 9.77,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Stativ",
+          "art": "das",
+          "en": "lamp stand",
+          "pos": "noun",
+          "page": 168,
+          "bboxPct": {
+            "x": 45.24,
+            "y": 39.85,
+            "w": 8.29,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Reagenzglas",
+          "art": "das",
+          "en": "test tube",
+          "pos": "noun",
+          "page": 168,
+          "bboxPct": {
+            "x": 69.09,
+            "y": 40.7,
+            "w": 13.64,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Glasflasche",
+          "art": "die",
+          "en": "glass bottle",
+          "pos": "noun",
+          "page": 168,
+          "bboxPct": {
+            "x": 20.63,
+            "y": 42.7,
+            "w": 12.21,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Gestell",
+          "art": "das",
+          "en": "rack",
+          "pos": "noun",
+          "page": 168,
+          "bboxPct": {
+            "x": 77.67,
+            "y": 55.59,
+            "w": 9.88,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Klammer",
+          "art": "die",
+          "en": "clamp",
+          "pos": "noun",
+          "page": 168,
+          "bboxPct": {
+            "x": 39.97,
+            "y": 64.04,
+            "w": 10.04,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Trichter",
+          "art": "der",
+          "en": "funnel",
+          "pos": "noun",
+          "page": 168,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 66.31,
+            "w": 9.09,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Stöpsel",
+          "art": "der",
+          "en": "stopper",
+          "pos": "noun",
+          "page": 168,
+          "bboxPct": {
+            "x": 60.83,
+            "y": 67.74,
+            "w": 9.15,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Zeitmesser",
+          "art": "der",
+          "en": "timer",
+          "pos": "noun",
+          "page": 168,
+          "bboxPct": {
+            "x": 76.09,
+            "y": 71.28,
+            "w": 13.22,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Kolben",
+          "art": "der",
+          "en": "flask",
+          "pos": "noun",
+          "page": 168,
+          "bboxPct": {
+            "x": 6.15,
+            "y": 77.6,
+            "w": 8.74,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Petrischale",
+          "art": "die",
+          "en": "petri dish",
+          "pos": "noun",
+          "page": 168,
+          "bboxPct": {
+            "x": 75.68,
+            "y": 89.83,
+            "w": 13.05,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Versuch",
+          "art": "der",
+          "en": "experiment",
+          "pos": "noun",
+          "page": 168,
+          "bboxPct": {
+            "x": 40.59,
+            "y": 92.58,
+            "w": 21.13,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "das Thermometer",
+          "art": "das",
+          "en": "thermometer",
+          "pos": "noun",
+          "page": 169,
+          "bboxPct": {
+            "x": 9.51,
+            "y": 11.37,
+            "w": 15.58,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Pinzette",
+          "art": "die",
+          "en": "tweezers",
+          "pos": "noun",
+          "page": 169,
+          "bboxPct": {
+            "x": 56.72,
+            "y": 11.4,
+            "w": 10.4,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Skalpell",
+          "art": "das",
+          "en": "scalpel",
+          "pos": "noun",
+          "page": 169,
+          "bboxPct": {
+            "x": 79.23,
+            "y": 11.37,
+            "w": 10.68,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Spritze",
+          "art": "die",
+          "en": "syringe",
+          "pos": "noun",
+          "page": 169,
+          "bboxPct": {
+            "x": 34.91,
+            "y": 11.41,
+            "w": 9.41,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Tropfer",
+          "art": "der",
+          "en": "dropper",
+          "pos": "noun",
+          "page": 169,
+          "bboxPct": {
+            "x": 12.48,
+            "y": 24.22,
+            "w": 9.66,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Zange",
+          "art": "die",
+          "en": "forceps",
+          "pos": "noun",
+          "page": 169,
+          "bboxPct": {
+            "x": 30.0,
+            "y": 24.32,
+            "w": 16.45,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "die Greifzange",
+          "art": "die",
+          "en": "tongs",
+          "pos": "noun",
+          "page": 169,
+          "bboxPct": {
+            "x": 55.58,
+            "y": 24.23,
+            "w": 12.72,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Spatel",
+          "art": "der",
+          "en": "spatula",
+          "pos": "noun",
+          "page": 169,
+          "bboxPct": {
+            "x": 79.7,
+            "y": 24.22,
+            "w": 9.06,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Keule",
+          "art": "die",
+          "en": "pestle",
+          "pos": "noun",
+          "page": 169,
+          "bboxPct": {
+            "x": 21.86,
+            "y": 28.72,
+            "w": 7.43,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Okular",
+          "art": "das",
+          "en": "eyepiece",
+          "pos": "noun",
+          "page": 169,
+          "bboxPct": {
+            "x": 7.64,
+            "y": 36.3,
+            "w": 8.61,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Mörser",
+          "art": "der",
+          "en": "mortar",
+          "pos": "noun",
+          "page": 169,
+          "bboxPct": {
+            "x": 34.79,
+            "y": 38.7,
+            "w": 9.66,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Filterpapier",
+          "art": "das",
+          "en": "filter paper",
+          "pos": "noun",
+          "page": 169,
+          "bboxPct": {
+            "x": 54.33,
+            "y": 38.7,
+            "w": 13.75,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Schutzbrille",
+          "art": "die",
+          "en": "safety goggles",
+          "pos": "noun",
+          "page": 169,
+          "bboxPct": {
+            "x": 77.45,
+            "y": 38.69,
+            "w": 13.57,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Einstellknopf",
+          "art": "der",
+          "en": "focusing knob",
+          "pos": "noun",
+          "page": 169,
+          "bboxPct": {
+            "x": 7.69,
+            "y": 42.49,
+            "w": 10.49,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "das Glasstäbchen",
+          "art": "das",
+          "en": "glass stirrer",
+          "pos": "noun",
+          "page": 169,
+          "bboxPct": {
+            "x": 69.7,
+            "y": 46.38,
+            "w": 14.34,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Objektivlinse",
+          "art": "die",
+          "en": "objective lens",
+          "pos": "noun",
+          "page": 169,
+          "bboxPct": {
+            "x": 36.25,
+            "y": 49.6,
+            "w": 10.67,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "die Pipette",
+          "art": "die",
+          "en": "pipette",
+          "pos": "noun",
+          "page": 169,
+          "bboxPct": {
+            "x": 60.27,
+            "y": 58.45,
+            "w": 9.52,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Becherglas",
+          "art": "das",
+          "en": "beaker",
+          "pos": "noun",
+          "page": 169,
+          "bboxPct": {
+            "x": 77.41,
+            "y": 58.45,
+            "w": 13.68,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Tisch",
+          "art": "der",
+          "en": "stage",
+          "pos": "noun",
+          "page": 169,
+          "bboxPct": {
+            "x": 39.04,
+            "y": 61.57,
+            "w": 7.4,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Magnet",
+          "art": "der",
+          "en": "magnet",
+          "pos": "noun",
+          "page": 169,
+          "bboxPct": {
+            "x": 56.91,
+            "y": 71.28,
+            "w": 10.12,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Krokodilklemme",
+          "art": "die",
+          "en": "alligator clip",
+          "pos": "noun",
+          "page": 169,
+          "bboxPct": {
+            "x": 75.51,
+            "y": 71.29,
+            "w": 17.44,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "der Objektträger",
+          "art": "der",
+          "en": "slide",
+          "pos": "noun",
+          "page": 169,
+          "bboxPct": {
+            "x": 36.16,
+            "y": 74.62,
+            "w": 13.07,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Spiegel",
+          "art": "der",
+          "en": "mirror",
+          "pos": "noun",
+          "page": 169,
+          "bboxPct": {
+            "x": 35.19,
+            "y": 79.21,
+            "w": 9.06,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die positive Elektrode",
+          "art": "die",
+          "en": "positive electrode",
+          "pos": "noun",
+          "page": 169,
+          "bboxPct": {
+            "x": 84.69,
+            "y": 83.18,
+            "w": 9.63,
+            "h": 7.06
+          }
+        },
+        {
+          "de": "die negative Elektrode",
+          "art": "die",
+          "en": "negative electrode",
+          "pos": "noun",
+          "page": 169,
+          "bboxPct": {
+            "x": 41.53,
+            "y": 85.24,
+            "w": 17.77,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Mikroskop",
+          "art": "das",
+          "en": "microscope",
+          "pos": "noun",
+          "page": 169,
+          "bboxPct": {
+            "x": 9.5,
+            "y": 90.94,
+            "w": 24.16,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "die Batterie",
+          "art": "die",
+          "en": "battery",
+          "pos": "noun",
+          "page": 169,
+          "bboxPct": {
+            "x": 62.55,
+            "y": 91.36,
+            "w": 17.4,
+            "h": 1.58
+          }
+        }
+      ]
+    },
+    {
+      "slug": "college",
+      "deTitle": "die Hochschule",
+      "enTitle": "college",
+      "pages": [
+        {
+          "pdfPage": 170,
+          "bookPage": 168,
+          "image": "research/visual-dict/pages/p170.webp",
+          "width": 1000,
+          "height": 1206
+        },
+        {
+          "pdfPage": 171,
+          "bookPage": 169,
+          "image": "research/visual-dict/pages/p171.webp",
+          "width": 1000,
+          "height": 1206
+        }
+      ],
+      "items": [
+        {
+          "de": "das Sekretariat",
+          "art": "das",
+          "en": "admissions office",
+          "pos": "noun",
+          "page": 170,
+          "bboxPct": {
+            "x": 6.24,
+            "y": 18.45,
+            "w": 12.75,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Sportplatz",
+          "art": "der",
+          "en": "sports field",
+          "pos": "noun",
+          "page": 170,
+          "bboxPct": {
+            "x": 84.1,
+            "y": 24.25,
+            "w": 8.69,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "die Mensa",
+          "art": "die",
+          "en": "cafeteria",
+          "pos": "noun",
+          "page": 170,
+          "bboxPct": {
+            "x": 6.24,
+            "y": 31.19,
+            "w": 8.26,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "das Studentenheim",
+          "art": "das",
+          "en": "residence hall",
+          "pos": "noun",
+          "page": 170,
+          "bboxPct": {
+            "x": 82.2,
+            "y": 33.49,
+            "w": 10.59,
+            "h": 7.06
+          }
+        },
+        {
+          "de": "die Gesundheitsfürsorge",
+          "art": "die",
+          "en": "clinic",
+          "pos": "noun",
+          "page": 170,
+          "bboxPct": {
+            "x": 6.21,
+            "y": 44.87,
+            "w": 14.09,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "der Campus",
+          "art": "der",
+          "en": "campus",
+          "pos": "noun",
+          "page": 170,
+          "bboxPct": {
+            "x": 21.42,
+            "y": 54.28,
+            "w": 18.95,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "die Bibliothekarin",
+          "art": "die",
+          "en": "librarian",
+          "pos": "noun",
+          "page": 170,
+          "bboxPct": {
+            "x": 61.22,
+            "y": 55.46,
+            "w": 13.86,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Ausleihe",
+          "art": "die",
+          "en": "circulation desk",
+          "pos": "noun",
+          "page": 170,
+          "bboxPct": {
+            "x": 50.99,
+            "y": 59.88,
+            "w": 11.54,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Leserausweis",
+          "art": "der",
+          "en": "library card",
+          "pos": "noun",
+          "page": 170,
+          "bboxPct": {
+            "x": 7.74,
+            "y": 62.5,
+            "w": 15.44,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Auskunft",
+          "art": "die",
+          "en": "helpdesk",
+          "pos": "noun",
+          "page": 170,
+          "bboxPct": {
+            "x": 24.42,
+            "y": 62.51,
+            "w": 11.03,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "verlängern",
+          "art": null,
+          "en": "renew (v)",
+          "pos": "verb",
+          "page": 170,
+          "bboxPct": {
+            "x": 36.76,
+            "y": 62.52,
+            "w": 9.29,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Lesesaal",
+          "art": "der",
+          "en": "reading room",
+          "pos": "noun",
+          "page": 170,
+          "bboxPct": {
+            "x": 7.74,
+            "y": 68.13,
+            "w": 11.22,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "ausleihen",
+          "art": null,
+          "en": "borrow (v)",
+          "pos": "verb",
+          "page": 170,
+          "bboxPct": {
+            "x": 24.42,
+            "y": 68.14,
+            "w": 8.35,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Buch",
+          "art": "das",
+          "en": "book",
+          "pos": "noun",
+          "page": 170,
+          "bboxPct": {
+            "x": 36.76,
+            "y": 68.15,
+            "w": 8.36,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Bücherregal",
+          "art": "das",
+          "en": "bookshelf",
+          "pos": "noun",
+          "page": 170,
+          "bboxPct": {
+            "x": 49.14,
+            "y": 68.79,
+            "w": 9.6,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "die Literaturliste",
+          "art": "die",
+          "en": "reading list",
+          "pos": "noun",
+          "page": 170,
+          "bboxPct": {
+            "x": 7.74,
+            "y": 73.76,
+            "w": 14.2,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "vorbestellen",
+          "art": null,
+          "en": "reserve (v)",
+          "pos": "verb",
+          "page": 170,
+          "bboxPct": {
+            "x": 24.42,
+            "y": 73.77,
+            "w": 10.74,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Titel",
+          "art": "der",
+          "en": "title",
+          "pos": "noun",
+          "page": 170,
+          "bboxPct": {
+            "x": 36.76,
+            "y": 73.77,
+            "w": 7.2,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "das Periodikum",
+          "art": "das",
+          "en": "periodical",
+          "pos": "noun",
+          "page": 170,
+          "bboxPct": {
+            "x": 49.19,
+            "y": 74.81,
+            "w": 9.01,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "das Rückgabedatum",
+          "art": "das",
+          "en": "due date",
+          "pos": "noun",
+          "page": 170,
+          "bboxPct": {
+            "x": 7.74,
+            "y": 79.39,
+            "w": 14.5,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Ausleihe",
+          "art": "die",
+          "en": "loan",
+          "pos": "noun",
+          "page": 170,
+          "bboxPct": {
+            "x": 24.42,
+            "y": 79.39,
+            "w": 7.47,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Gang",
+          "art": "der",
+          "en": "aisle",
+          "pos": "noun",
+          "page": 170,
+          "bboxPct": {
+            "x": 36.76,
+            "y": 79.4,
+            "w": 8.18,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Zeitschrift",
+          "art": "die",
+          "en": "journal",
+          "pos": "noun",
+          "page": 170,
+          "bboxPct": {
+            "x": 49.08,
+            "y": 81.85,
+            "w": 7.99,
+            "h": 5.18
+          }
+        },
+        {
+          "de": "die Bibliothek",
+          "art": "die",
+          "en": "library",
+          "pos": "noun",
+          "page": 170,
+          "bboxPct": {
+            "x": 66.63,
+            "y": 91.37,
+            "w": 18.49,
+            "h": 1.58
+          }
+        },
+        {
+          "de": "der Student",
+          "art": "der",
+          "en": "undergraduate",
+          "pos": "noun",
+          "page": 171,
+          "bboxPct": {
+            "x": 7.68,
+            "y": 6.5,
+            "w": 10.85,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Dozent",
+          "art": "der",
+          "en": "professor",
+          "pos": "noun",
+          "page": 171,
+          "bboxPct": {
+            "x": 37.86,
+            "y": 6.52,
+            "w": 8.77,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Graduierte",
+          "art": "die",
+          "en": "graduate",
+          "pos": "noun",
+          "page": 171,
+          "bboxPct": {
+            "x": 61.33,
+            "y": 6.57,
+            "w": 11.35,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "die Robe",
+          "art": "die",
+          "en": "gown",
+          "pos": "noun",
+          "page": 171,
+          "bboxPct": {
+            "x": 83.35,
+            "y": 6.49,
+            "w": 7.18,
+            "h": 3.3
+          }
+        },
+        {
+          "de": "der Hörsaal",
+          "art": "der",
+          "en": "lecture hall",
+          "pos": "noun",
+          "page": 171,
+          "bboxPct": {
+            "x": 23.32,
+            "y": 29.93,
+            "w": 10.19,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "die Graduierungsfeier",
+          "art": "die",
+          "en": "graduation ceremony",
+          "pos": "noun",
+          "page": 171,
+          "bboxPct": {
+            "x": 63.6,
+            "y": 29.91,
+            "w": 18.99,
+            "h": 3.45
+          }
+        },
+        {
+          "de": "das Model",
+          "art": "das",
+          "en": "model",
+          "pos": "noun",
+          "page": 171,
+          "bboxPct": {
+            "x": 26.61,
+            "y": 42.68,
+            "w": 8.39,
+            "h": 3.3
+          },
+          "subtopic": "die Fachhochschulen"
+        },
+        {
+          "de": "die Kunsthochschule",
+          "art": "die",
+          "en": "art college",
+          "pos": "noun",
+          "page": 171,
+          "bboxPct": {
+            "x": 8.06,
+            "y": 52.74,
+            "w": 18.46,
+            "h": 3.45
+          },
+          "subtopic": "die Fachhochschulen"
+        },
+        {
+          "de": "die Musikhochschule",
+          "art": "die",
+          "en": "music school",
+          "pos": "noun",
+          "page": 171,
+          "bboxPct": {
+            "x": 41.57,
+            "y": 52.73,
+            "w": 18.61,
+            "h": 3.45
+          },
+          "subtopic": "die Fachhochschulen"
+        },
+        {
+          "de": "die Tanzakademie",
+          "art": "die",
+          "en": "dance academy",
+          "pos": "noun",
+          "page": 171,
+          "bboxPct": {
+            "x": 72.61,
+            "y": 52.75,
+            "w": 15.81,
+            "h": 3.45
+          },
+          "subtopic": "die Fachhochschulen"
+        },
+        {
+          "de": "das Stipendium",
+          "art": "das",
+          "en": "scholarship",
+          "pos": "noun",
+          "page": 171,
+          "bboxPct": {
+            "x": 9.28,
+            "y": 62.53,
+            "w": 13.78,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Forschung",
+          "art": "die",
+          "en": "research",
+          "pos": "noun",
+          "page": 171,
+          "bboxPct": {
+            "x": 28.22,
+            "y": 62.52,
+            "w": 12.62,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Examensarbeit",
+          "art": "die",
+          "en": "dissertation",
+          "pos": "noun",
+          "page": 171,
+          "bboxPct": {
+            "x": 44.69,
+            "y": 62.52,
+            "w": 16.35,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Medizin",
+          "art": "die",
+          "en": "medicine",
+          "pos": "noun",
+          "page": 171,
+          "bboxPct": {
+            "x": 64.96,
+            "y": 62.51,
+            "w": 10.12,
+            "h": 3.45
+          },
+          "subtopic": "die Fachhochschulen"
+        },
+        {
+          "de": "die Philosophie",
+          "art": "die",
+          "en": "philosophy",
+          "pos": "noun",
+          "page": 171,
+          "bboxPct": {
+            "x": 79.71,
+            "y": 62.51,
+            "w": 13.48,
+            "h": 3.45
+          },
+          "subtopic": "die Fachhochschulen"
+        },
+        {
+          "de": "postgraduiert",
+          "art": null,
+          "en": "postgraduate",
+          "pos": "other",
+          "page": 171,
+          "bboxPct": {
+            "x": 9.28,
+            "y": 68.16,
+            "w": 11.83,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Magister",
+          "art": "der",
+          "en": "master’s",
+          "pos": "noun",
+          "page": 171,
+          "bboxPct": {
+            "x": 28.22,
+            "y": 68.14,
+            "w": 11.14,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Fachbereich",
+          "art": "der",
+          "en": "department",
+          "pos": "noun",
+          "page": 171,
+          "bboxPct": {
+            "x": 44.69,
+            "y": 68.15,
+            "w": 14.31,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Zoologie",
+          "art": "die",
+          "en": "zoology",
+          "pos": "noun",
+          "page": 171,
+          "bboxPct": {
+            "x": 64.96,
+            "y": 68.14,
+            "w": 10.93,
+            "h": 3.45
+          },
+          "subtopic": "die Fachhochschulen"
+        },
+        {
+          "de": "die Politologie",
+          "art": "die",
+          "en": "politics",
+          "pos": "noun",
+          "page": 171,
+          "bboxPct": {
+            "x": 79.71,
+            "y": 68.14,
+            "w": 12.55,
+            "h": 3.45
+          },
+          "subtopic": "die Fachhochschulen"
+        },
+        {
+          "de": "das Diplom",
+          "art": "das",
+          "en": "diploma",
+          "pos": "noun",
+          "page": 171,
+          "bboxPct": {
+            "x": 9.28,
+            "y": 73.79,
+            "w": 10.01,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Promotion",
+          "art": "die",
+          "en": "doctorate",
+          "pos": "noun",
+          "page": 171,
+          "bboxPct": {
+            "x": 28.22,
+            "y": 73.77,
+            "w": 12.37,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "der Maschinenbau",
+          "art": "der",
+          "en": "engineering",
+          "pos": "noun",
+          "page": 171,
+          "bboxPct": {
+            "x": 44.69,
+            "y": 73.78,
+            "w": 16.88,
+            "h": 3.45
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Physik",
+          "art": "die",
+          "en": "physics",
+          "pos": "noun",
+          "page": 171,
+          "bboxPct": {
+            "x": 64.96,
+            "y": 73.77,
+            "w": 9.07,
+            "h": 3.45
+          },
+          "subtopic": "die Fachhochschulen"
+        },
+        {
+          "de": "die Literatur",
+          "art": "die",
+          "en": "literature",
+          "pos": "noun",
+          "page": 171,
+          "bboxPct": {
+            "x": 79.71,
+            "y": 73.77,
+            "w": 10.61,
+            "h": 3.45
+          },
+          "subtopic": "die Fachhochschulen"
+        },
+        {
+          "de": "der akademische Grad",
+          "art": "der",
+          "en": "degree",
+          "pos": "noun",
+          "page": 171,
+          "bboxPct": {
+            "x": 9.28,
+            "y": 79.41,
+            "w": 15.65,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Dissertation",
+          "art": "die",
+          "en": "thesis",
+          "pos": "noun",
+          "page": 171,
+          "bboxPct": {
+            "x": 28.22,
+            "y": 79.4,
+            "w": 10.53,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Kunstgeschichte",
+          "art": "die",
+          "en": "art history",
+          "pos": "noun",
+          "page": 171,
+          "bboxPct": {
+            "x": 44.69,
+            "y": 79.41,
+            "w": 14.72,
+            "h": 5.33
+          },
+          "subtopic": "Vokabular"
+        },
+        {
+          "de": "die Rechtswissenschaft",
+          "art": "die",
+          "en": "law",
+          "pos": "noun",
+          "page": 171,
+          "bboxPct": {
+            "x": 64.96,
+            "y": 79.4,
+            "w": 20.9,
+            "h": 3.45
+          },
+          "subtopic": "die Fachhochschulen"
+        },
+        {
+          "de": "die Wirtschaftswissenschaft",
+          "art": "die",
+          "en": "economics",
+          "pos": "noun",
+          "page": 171,
+          "bboxPct": {
+            "x": 64.96,
+            "y": 85.03,
+            "w": 24.69,
+            "h": 3.45
+          },
+          "subtopic": "die Fachhochschulen"
+        }
+      ]
+    }
+  ]
+}

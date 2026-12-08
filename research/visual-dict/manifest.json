@@ -1,0 +1,1595 @@
+{
+  "title": "DK German-English Bilingual Visual Dictionary",
+  "totalThemes": 15,
+  "totalTopics": 142,
+  "totalItems": 6279,
+  "totalPages": 284,
+  "themes": [
+    {
+      "slug": "people",
+      "enTitle": "People",
+      "deTitle": "die Menschen",
+      "icon": "👨‍👩‍👧‍👦",
+      "a1Priority": "core",
+      "topicCount": 12,
+      "itemCount": 315,
+      "topics": [
+        {
+          "slug": "body",
+          "enTitle": "body",
+          "deTitle": "der Körper",
+          "pdfPages": [
+            14,
+            15
+          ],
+          "itemCount": 34
+        },
+        {
+          "slug": "face",
+          "enTitle": "face",
+          "deTitle": "das Gesicht",
+          "pdfPages": [
+            16
+          ],
+          "itemCount": 16
+        },
+        {
+          "slug": "hand",
+          "enTitle": "hand",
+          "deTitle": "die Hand",
+          "pdfPages": [
+            17
+          ],
+          "itemCount": 15
+        },
+        {
+          "slug": "foot",
+          "enTitle": "foot",
+          "deTitle": "der Fuß",
+          "pdfPages": [
+            17
+          ],
+          "itemCount": 11
+        },
+        {
+          "slug": "muscles",
+          "enTitle": "muscles",
+          "deTitle": "die Muskeln",
+          "pdfPages": [
+            18
+          ],
+          "itemCount": 14
+        },
+        {
+          "slug": "skeleton",
+          "enTitle": "skeleton",
+          "deTitle": "das Skelett",
+          "pdfPages": [
+            19
+          ],
+          "itemCount": 26
+        },
+        {
+          "slug": "internal-organs",
+          "enTitle": "internal organs",
+          "deTitle": "die inneren Organe",
+          "pdfPages": [
+            20,
+            21
+          ],
+          "itemCount": 37
+        },
+        {
+          "slug": "reproductive-organs",
+          "enTitle": "reproductive organs",
+          "deTitle": "die Fortpflanzungsorgane",
+          "pdfPages": [
+            22,
+            23
+          ],
+          "itemCount": 39
+        },
+        {
+          "slug": "family",
+          "enTitle": "family",
+          "deTitle": "die Familie",
+          "pdfPages": [
+            24,
+            25
+          ],
+          "itemCount": 46
+        },
+        {
+          "slug": "relationships",
+          "enTitle": "relationships",
+          "deTitle": "die Beziehungen",
+          "pdfPages": [
+            26
+          ],
+          "itemCount": 17
+        },
+        {
+          "slug": "emotions",
+          "enTitle": "emotions",
+          "deTitle": "die Gefühle",
+          "pdfPages": [
+            27
+          ],
+          "itemCount": 24
+        },
+        {
+          "slug": "life-events",
+          "enTitle": "life events",
+          "deTitle": "die Ereignisse des Lebens",
+          "pdfPages": [
+            28,
+            29
+          ],
+          "itemCount": 36
+        }
+      ]
+    },
+    {
+      "slug": "appearance",
+      "enTitle": "Appearance",
+      "deTitle": "die äußere Erscheinung",
+      "icon": "👕",
+      "a1Priority": "core",
+      "topicCount": 6,
+      "itemCount": 281,
+      "topics": [
+        {
+          "slug": "children-s-clothing",
+          "enTitle": "children’s clothing",
+          "deTitle": "die Kinderkleidung",
+          "pdfPages": [
+            32,
+            33
+          ],
+          "itemCount": 45
+        },
+        {
+          "slug": "men-s-clothing",
+          "enTitle": "men’s clothing",
+          "deTitle": "die Herrenkleidung",
+          "pdfPages": [
+            34,
+            35
+          ],
+          "itemCount": 41
+        },
+        {
+          "slug": "women-s-clothing",
+          "enTitle": "women’s clothing",
+          "deTitle": "die Damenkleidung",
+          "pdfPages": [
+            36,
+            37
+          ],
+          "itemCount": 40
+        },
+        {
+          "slug": "accessories",
+          "enTitle": "accessories",
+          "deTitle": "die Accessoires",
+          "pdfPages": [
+            38,
+            39
+          ],
+          "itemCount": 52
+        },
+        {
+          "slug": "hair",
+          "enTitle": "hair",
+          "deTitle": "das Haar",
+          "pdfPages": [
+            40,
+            41
+          ],
+          "itemCount": 55
+        },
+        {
+          "slug": "beauty",
+          "enTitle": "beauty",
+          "deTitle": "die Schönheit",
+          "pdfPages": [
+            42,
+            43
+          ],
+          "itemCount": 48
+        }
+      ]
+    },
+    {
+      "slug": "health",
+      "enTitle": "Health",
+      "deTitle": "die Gesundheit",
+      "icon": "🩺",
+      "a1Priority": "core",
+      "topicCount": 10,
+      "itemCount": 273,
+      "topics": [
+        {
+          "slug": "illness",
+          "enTitle": "illness",
+          "deTitle": "die Krankheit",
+          "pdfPages": [
+            46
+          ],
+          "itemCount": 31
+        },
+        {
+          "slug": "doctor",
+          "enTitle": "doctor",
+          "deTitle": "der Arzt",
+          "pdfPages": [
+            47
+          ],
+          "itemCount": 16
+        },
+        {
+          "slug": "injury",
+          "enTitle": "injury",
+          "deTitle": "die Verletzung",
+          "pdfPages": [
+            48
+          ],
+          "itemCount": 25
+        },
+        {
+          "slug": "first-aid",
+          "enTitle": "first aid",
+          "deTitle": "die erste Hilfe",
+          "pdfPages": [
+            49
+          ],
+          "itemCount": 23
+        },
+        {
+          "slug": "hospital",
+          "enTitle": "hospital",
+          "deTitle": "das Krankenhaus",
+          "pdfPages": [
+            50,
+            51
+          ],
+          "itemCount": 46
+        },
+        {
+          "slug": "dentist",
+          "enTitle": "dentist",
+          "deTitle": "der Zahnarzt",
+          "pdfPages": [
+            52
+          ],
+          "itemCount": 27
+        },
+        {
+          "slug": "optometrist",
+          "enTitle": "optometrist",
+          "deTitle": "der Augenoptiker",
+          "pdfPages": [
+            53
+          ],
+          "itemCount": 27
+        },
+        {
+          "slug": "pregnancy",
+          "enTitle": "pregnancy",
+          "deTitle": "die Schwangerschaft",
+          "pdfPages": [
+            54
+          ],
+          "itemCount": 32
+        },
+        {
+          "slug": "childbirth",
+          "enTitle": "childbirth",
+          "deTitle": "die Geburt",
+          "pdfPages": [
+            55
+          ],
+          "itemCount": 16
+        },
+        {
+          "slug": "alternative-therapy",
+          "enTitle": "alternative therapy",
+          "deTitle": "die Alternativtherapien",
+          "pdfPages": [
+            56,
+            57
+          ],
+          "itemCount": 30
+        }
+      ]
+    },
+    {
+      "slug": "home",
+      "enTitle": "Home",
+      "deTitle": "das Haus",
+      "icon": "🏠",
+      "a1Priority": "core",
+      "topicCount": 17,
+      "itemCount": 721,
+      "topics": [
+        {
+          "slug": "house",
+          "enTitle": "house",
+          "deTitle": "das Haus",
+          "pdfPages": [
+            60,
+            61
+          ],
+          "itemCount": 47
+        },
+        {
+          "slug": "internal-systems",
+          "enTitle": "internal systems",
+          "deTitle": "die Hausanschlüsse",
+          "pdfPages": [
+            62,
+            63
+          ],
+          "itemCount": 58
+        },
+        {
+          "slug": "living-room",
+          "enTitle": "living room",
+          "deTitle": "das Wohnzimmer",
+          "pdfPages": [
+            64,
+            65
+          ],
+          "itemCount": 21
+        },
+        {
+          "slug": "dining-room",
+          "enTitle": "dining room",
+          "deTitle": "das Esszimmer",
+          "pdfPages": [
+            66,
+            67
+          ],
+          "itemCount": 50
+        },
+        {
+          "slug": "kitchen",
+          "enTitle": "kitchen",
+          "deTitle": "die Küche",
+          "pdfPages": [
+            68,
+            69
+          ],
+          "itemCount": 47
+        },
+        {
+          "slug": "kitchenware",
+          "enTitle": "kitchenware",
+          "deTitle": "die Küchengeräte",
+          "pdfPages": [
+            70,
+            71
+          ],
+          "itemCount": 54
+        },
+        {
+          "slug": "bedroom",
+          "enTitle": "bedroom",
+          "deTitle": "das Schlafzimmer",
+          "pdfPages": [
+            72,
+            73
+          ],
+          "itemCount": 39
+        },
+        {
+          "slug": "bathroom",
+          "enTitle": "bathroom",
+          "deTitle": "das Badezimmer",
+          "pdfPages": [
+            74,
+            75
+          ],
+          "itemCount": 44
+        },
+        {
+          "slug": "nursery",
+          "enTitle": "nursery",
+          "deTitle": "das Kinderzimmer",
+          "pdfPages": [
+            76,
+            77
+          ],
+          "itemCount": 40
+        },
+        {
+          "slug": "utility-room",
+          "enTitle": "utility room",
+          "deTitle": "der Allzweckraum",
+          "pdfPages": [
+            78,
+            79
+          ],
+          "itemCount": 41
+        },
+        {
+          "slug": "workshop",
+          "enTitle": "workshop",
+          "deTitle": "die Heimwerkstatt",
+          "pdfPages": [
+            80,
+            81
+          ],
+          "itemCount": 42
+        },
+        {
+          "slug": "toolbox",
+          "enTitle": "toolbox",
+          "deTitle": "der Werkzeugkasten",
+          "pdfPages": [
+            82,
+            83
+          ],
+          "itemCount": 47
+        },
+        {
+          "slug": "decorating",
+          "enTitle": "decorating",
+          "deTitle": "das Tapezieren",
+          "pdfPages": [
+            84,
+            85
+          ],
+          "itemCount": 48
+        },
+        {
+          "slug": "garden",
+          "enTitle": "garden",
+          "deTitle": "der Garten",
+          "pdfPages": [
+            86,
+            87
+          ],
+          "itemCount": 32
+        },
+        {
+          "slug": "garden-plants",
+          "enTitle": "garden plants",
+          "deTitle": "die Gartenpflanzen",
+          "pdfPages": [
+            88,
+            89
+          ],
+          "itemCount": 27
+        },
+        {
+          "slug": "garden-tools",
+          "enTitle": "garden tools",
+          "deTitle": "die Gartengeräte",
+          "pdfPages": [
+            90,
+            91
+          ],
+          "itemCount": 43
+        },
+        {
+          "slug": "gardening",
+          "enTitle": "gardening",
+          "deTitle": "die Gartenarbeit",
+          "pdfPages": [
+            92,
+            93
+          ],
+          "itemCount": 41
+        }
+      ]
+    },
+    {
+      "slug": "services",
+      "enTitle": "Services",
+      "deTitle": "die Dienstleistungen",
+      "icon": "🏦",
+      "a1Priority": "useful",
+      "topicCount": 4,
+      "itemCount": 194,
+      "topics": [
+        {
+          "slug": "emergency-services",
+          "enTitle": "emergency services",
+          "deTitle": "die Notdienste",
+          "pdfPages": [
+            96,
+            97
+          ],
+          "itemCount": 47
+        },
+        {
+          "slug": "bank",
+          "enTitle": "bank",
+          "deTitle": "die Bank",
+          "pdfPages": [
+            98,
+            99
+          ],
+          "itemCount": 57
+        },
+        {
+          "slug": "communications",
+          "enTitle": "communications",
+          "deTitle": "die Kommunikation",
+          "pdfPages": [
+            100,
+            101
+          ],
+          "itemCount": 56
+        },
+        {
+          "slug": "hotel",
+          "enTitle": "hotel",
+          "deTitle": "das Hotel",
+          "pdfPages": [
+            102,
+            103
+          ],
+          "itemCount": 34
+        }
+      ]
+    },
+    {
+      "slug": "shopping",
+      "enTitle": "Shopping",
+      "deTitle": "der Einkauf",
+      "icon": "🛒",
+      "a1Priority": "core",
+      "topicCount": 8,
+      "itemCount": 225,
+      "topics": [
+        {
+          "slug": "shopping-center",
+          "enTitle": "shopping center",
+          "deTitle": "das Einkaufszentrum",
+          "pdfPages": [
+            106
+          ],
+          "itemCount": 19
+        },
+        {
+          "slug": "department-store",
+          "enTitle": "department store",
+          "deTitle": "das Kaufhaus",
+          "pdfPages": [
+            107
+          ],
+          "itemCount": 16
+        },
+        {
+          "slug": "supermarket",
+          "enTitle": "supermarket",
+          "deTitle": "der Supermarkt",
+          "pdfPages": [
+            108,
+            109
+          ],
+          "itemCount": 34
+        },
+        {
+          "slug": "pharmacy",
+          "enTitle": "pharmacy",
+          "deTitle": "die Apotheke",
+          "pdfPages": [
+            110,
+            111
+          ],
+          "itemCount": 54
+        },
+        {
+          "slug": "florist",
+          "enTitle": "florist",
+          "deTitle": "das Blumengeschäft",
+          "pdfPages": [
+            112,
+            113
+          ],
+          "itemCount": 36
+        },
+        {
+          "slug": "newsstand",
+          "enTitle": "newsstand",
+          "deTitle": "der Zeitungshändler",
+          "pdfPages": [
+            114
+          ],
+          "itemCount": 13
+        },
+        {
+          "slug": "confectionery",
+          "enTitle": "confectionery",
+          "deTitle": "der Konditor",
+          "pdfPages": [
+            115
+          ],
+          "itemCount": 24
+        },
+        {
+          "slug": "other-stores",
+          "enTitle": "other stores",
+          "deTitle": "andere Geschäfte",
+          "pdfPages": [
+            116,
+            117
+          ],
+          "itemCount": 29
+        }
+      ]
+    },
+    {
+      "slug": "food",
+      "enTitle": "Food",
+      "deTitle": "die Nahrungsmittel",
+      "icon": "🍎",
+      "a1Priority": "core",
+      "topicCount": 12,
+      "itemCount": 638,
+      "topics": [
+        {
+          "slug": "meat",
+          "enTitle": "meat",
+          "deTitle": "das Fleisch",
+          "pdfPages": [
+            120,
+            121
+          ],
+          "itemCount": 51
+        },
+        {
+          "slug": "fish",
+          "enTitle": "fish",
+          "deTitle": "der Fisch",
+          "pdfPages": [
+            122,
+            123
+          ],
+          "itemCount": 50
+        },
+        {
+          "slug": "vegetables",
+          "enTitle": "vegetables",
+          "deTitle": "das Gemüse",
+          "pdfPages": [
+            124,
+            125,
+            126,
+            127
+          ],
+          "itemCount": 92
+        },
+        {
+          "slug": "fruit",
+          "enTitle": "fruit",
+          "deTitle": "das Obst",
+          "pdfPages": [
+            128,
+            129,
+            130,
+            131
+          ],
+          "itemCount": 105
+        },
+        {
+          "slug": "grains-and-legumes",
+          "enTitle": "grains and legumes",
+          "deTitle": "die Getreidearten und die Hülsenfrüchte",
+          "pdfPages": [
+            132,
+            133
+          ],
+          "itemCount": 46
+        },
+        {
+          "slug": "herbs-and-spices",
+          "enTitle": "herbs and spices",
+          "deTitle": "die Kräuter und Gewürze",
+          "pdfPages": [
+            134,
+            135
+          ],
+          "itemCount": 40
+        },
+        {
+          "slug": "bottled-foods",
+          "enTitle": "bottled foods",
+          "deTitle": "die Nahrungsmittel in Flaschen",
+          "pdfPages": [
+            136,
+            137
+          ],
+          "itemCount": 41
+        },
+        {
+          "slug": "dairy-produce",
+          "enTitle": "dairy produce",
+          "deTitle": "die Milchprodukte",
+          "pdfPages": [
+            138,
+            139
+          ],
+          "itemCount": 47
+        },
+        {
+          "slug": "breads-and-flours",
+          "enTitle": "breads and flours",
+          "deTitle": "das Brot und das Mehl",
+          "pdfPages": [
+            140,
+            141
+          ],
+          "itemCount": 42
+        },
+        {
+          "slug": "cakes-and-desserts",
+          "enTitle": "cakes and desserts",
+          "deTitle": "Kuchen und Nachspeisen",
+          "pdfPages": [
+            142,
+            143
+          ],
+          "itemCount": 41
+        },
+        {
+          "slug": "delicatessen",
+          "enTitle": "delicatessen",
+          "deTitle": "die Feinkost",
+          "pdfPages": [
+            144,
+            145
+          ],
+          "itemCount": 41
+        },
+        {
+          "slug": "drinks",
+          "enTitle": "drinks",
+          "deTitle": "die Getränke",
+          "pdfPages": [
+            146,
+            147
+          ],
+          "itemCount": 42
+        }
+      ]
+    },
+    {
+      "slug": "eating-out",
+      "enTitle": "Eating Out",
+      "deTitle": "auswärts essen",
+      "icon": "🍽️",
+      "a1Priority": "core",
+      "topicCount": 6,
+      "itemCount": 236,
+      "topics": [
+        {
+          "slug": "cafe",
+          "enTitle": "café",
+          "deTitle": "das Café",
+          "pdfPages": [
+            150,
+            151
+          ],
+          "itemCount": 38
+        },
+        {
+          "slug": "bar",
+          "enTitle": "bar",
+          "deTitle": "die Bar",
+          "pdfPages": [
+            152,
+            153
+          ],
+          "itemCount": 41
+        },
+        {
+          "slug": "restaurant",
+          "enTitle": "restaurant",
+          "deTitle": "das Restaurant",
+          "pdfPages": [
+            154,
+            155
+          ],
+          "itemCount": 42
+        },
+        {
+          "slug": "fast-food",
+          "enTitle": "fast food",
+          "deTitle": "der Schnellimbiss",
+          "pdfPages": [
+            156,
+            157
+          ],
+          "itemCount": 44
+        },
+        {
+          "slug": "breakfast",
+          "enTitle": "breakfast",
+          "deTitle": "das Frühstück",
+          "pdfPages": [
+            158,
+            159
+          ],
+          "itemCount": 38
+        },
+        {
+          "slug": "dinner",
+          "enTitle": "dinner",
+          "deTitle": "die Hauptmahlzeit",
+          "pdfPages": [
+            160,
+            161
+          ],
+          "itemCount": 33
+        }
+      ]
+    },
+    {
+      "slug": "study",
+      "enTitle": "Study",
+      "deTitle": "das Lernen",
+      "icon": "📚",
+      "a1Priority": "useful",
+      "topicCount": 4,
+      "itemCount": 211,
+      "topics": [
+        {
+          "slug": "school",
+          "enTitle": "school",
+          "deTitle": "die Schule",
+          "pdfPages": [
+            164,
+            165
+          ],
+          "itemCount": 52
+        },
+        {
+          "slug": "maths",
+          "enTitle": "maths",
+          "deTitle": "die Mathematik",
+          "pdfPages": [
+            166,
+            167
+          ],
+          "itemCount": 60
+        },
+        {
+          "slug": "science",
+          "enTitle": "science",
+          "deTitle": "die Wissenschaft",
+          "pdfPages": [
+            168,
+            169
+          ],
+          "itemCount": 45
+        },
+        {
+          "slug": "college",
+          "enTitle": "college",
+          "deTitle": "die Hochschule",
+          "pdfPages": [
+            170,
+            171
+          ],
+          "itemCount": 54
+        }
+      ]
+    },
+    {
+      "slug": "work",
+      "enTitle": "Work",
+      "deTitle": "die Arbeit",
+      "icon": "💼",
+      "a1Priority": "core",
+      "topicCount": 7,
+      "itemCount": 403,
+      "topics": [
+        {
+          "slug": "office",
+          "enTitle": "office",
+          "deTitle": "das Büro",
+          "pdfPages": [
+            174,
+            175,
+            176,
+            177
+          ],
+          "itemCount": 80
+        },
+        {
+          "slug": "computer",
+          "enTitle": "computer",
+          "deTitle": "der Computer",
+          "pdfPages": [
+            178,
+            179
+          ],
+          "itemCount": 52
+        },
+        {
+          "slug": "media",
+          "enTitle": "media",
+          "deTitle": "die Medien",
+          "pdfPages": [
+            180,
+            181
+          ],
+          "itemCount": 42
+        },
+        {
+          "slug": "law",
+          "enTitle": "law",
+          "deTitle": "das Recht",
+          "pdfPages": [
+            182,
+            183
+          ],
+          "itemCount": 43
+        },
+        {
+          "slug": "farm",
+          "enTitle": "farm",
+          "deTitle": "der Bauernhof",
+          "pdfPages": [
+            184,
+            185,
+            186,
+            187
+          ],
+          "itemCount": 78
+        },
+        {
+          "slug": "construction",
+          "enTitle": "construction",
+          "deTitle": "der Bau",
+          "pdfPages": [
+            188,
+            189
+          ],
+          "itemCount": 38
+        },
+        {
+          "slug": "professions",
+          "enTitle": "professions",
+          "deTitle": "die Berufe",
+          "pdfPages": [
+            190,
+            191,
+            192,
+            193
+          ],
+          "itemCount": 70
+        }
+      ]
+    },
+    {
+      "slug": "transportation",
+      "enTitle": "Transportation",
+      "deTitle": "der Verkehr",
+      "icon": "🚆",
+      "a1Priority": "core",
+      "topicCount": 10,
+      "itemCount": 495,
+      "topics": [
+        {
+          "slug": "roads",
+          "enTitle": "roads",
+          "deTitle": "die Straßen",
+          "pdfPages": [
+            196,
+            197
+          ],
+          "itemCount": 42
+        },
+        {
+          "slug": "bus",
+          "enTitle": "bus",
+          "deTitle": "der Bus",
+          "pdfPages": [
+            198,
+            199
+          ],
+          "itemCount": 29
+        },
+        {
+          "slug": "car",
+          "enTitle": "car",
+          "deTitle": "das Auto",
+          "pdfPages": [
+            200,
+            201,
+            202,
+            203,
+            204,
+            205
+          ],
+          "itemCount": 121
+        },
+        {
+          "slug": "motorcycle",
+          "enTitle": "motorcycle",
+          "deTitle": "das Motorrad",
+          "pdfPages": [
+            206,
+            207
+          ],
+          "itemCount": 37
+        },
+        {
+          "slug": "bicycle",
+          "enTitle": "bicycle",
+          "deTitle": "das Fahrrad",
+          "pdfPages": [
+            208,
+            209
+          ],
+          "itemCount": 54
+        },
+        {
+          "slug": "train",
+          "enTitle": "train",
+          "deTitle": "der Zug",
+          "pdfPages": [
+            210,
+            211
+          ],
+          "itemCount": 42
+        },
+        {
+          "slug": "aircraft",
+          "enTitle": "aircraft",
+          "deTitle": "das Flugzeug",
+          "pdfPages": [
+            212,
+            213
+          ],
+          "itemCount": 48
+        },
+        {
+          "slug": "airport",
+          "enTitle": "airport",
+          "deTitle": "der Flughafen",
+          "pdfPages": [
+            214,
+            215
+          ],
+          "itemCount": 41
+        },
+        {
+          "slug": "ship",
+          "enTitle": "ship",
+          "deTitle": "das Schiff",
+          "pdfPages": [
+            216,
+            217
+          ],
+          "itemCount": 45
+        },
+        {
+          "slug": "port",
+          "enTitle": "port",
+          "deTitle": "der Hafen",
+          "pdfPages": [
+            218,
+            219
+          ],
+          "itemCount": 36
+        }
+      ]
+    },
+    {
+      "slug": "sports",
+      "enTitle": "Sports",
+      "deTitle": "der Sport",
+      "icon": "⚽",
+      "a1Priority": "useful",
+      "topicCount": 18,
+      "itemCount": 647,
+      "topics": [
+        {
+          "slug": "football",
+          "enTitle": "football",
+          "deTitle": "der Football",
+          "pdfPages": [
+            222
+          ],
+          "itemCount": 24
+        },
+        {
+          "slug": "rugby",
+          "enTitle": "rugby",
+          "deTitle": "das Rugby",
+          "pdfPages": [
+            223
+          ],
+          "itemCount": 16
+        },
+        {
+          "slug": "soccer",
+          "enTitle": "soccer",
+          "deTitle": "der Fußball",
+          "pdfPages": [
+            224,
+            225
+          ],
+          "itemCount": 45
+        },
+        {
+          "slug": "hockey",
+          "enTitle": "hockey",
+          "deTitle": "das Hockey",
+          "pdfPages": [
+            226
+          ],
+          "itemCount": 19
+        },
+        {
+          "slug": "cricket",
+          "enTitle": "cricket",
+          "deTitle": "das Kricket",
+          "pdfPages": [
+            227
+          ],
+          "itemCount": 18
+        },
+        {
+          "slug": "basketball",
+          "enTitle": "basketball",
+          "deTitle": "der Basketball",
+          "pdfPages": [
+            228,
+            229
+          ],
+          "itemCount": 35
+        },
+        {
+          "slug": "baseball",
+          "enTitle": "baseball",
+          "deTitle": "der Baseball",
+          "pdfPages": [
+            230,
+            231
+          ],
+          "itemCount": 35
+        },
+        {
+          "slug": "tennis",
+          "enTitle": "tennis",
+          "deTitle": "das Tennis",
+          "pdfPages": [
+            232,
+            233
+          ],
+          "itemCount": 47
+        },
+        {
+          "slug": "golf",
+          "enTitle": "golf",
+          "deTitle": "das Golf",
+          "pdfPages": [
+            234,
+            235
+          ],
+          "itemCount": 41
+        },
+        {
+          "slug": "track",
+          "enTitle": "track",
+          "deTitle": "die Leichtathletik",
+          "pdfPages": [
+            236,
+            237
+          ],
+          "itemCount": 47
+        },
+        {
+          "slug": "combat-sports",
+          "enTitle": "combat sports",
+          "deTitle": "der Kampfsport",
+          "pdfPages": [
+            238,
+            239
+          ],
+          "itemCount": 40
+        },
+        {
+          "slug": "swimming",
+          "enTitle": "swimming",
+          "deTitle": "der Schwimmsport",
+          "pdfPages": [
+            240,
+            241
+          ],
+          "itemCount": 42
+        },
+        {
+          "slug": "sailing",
+          "enTitle": "sailing",
+          "deTitle": "der Segelsport",
+          "pdfPages": [
+            242,
+            243
+          ],
+          "itemCount": 49
+        },
+        {
+          "slug": "horse-riding",
+          "enTitle": "horse riding",
+          "deTitle": "der Reitsport",
+          "pdfPages": [
+            244,
+            245
+          ],
+          "itemCount": 44
+        },
+        {
+          "slug": "fishing",
+          "enTitle": "fishing",
+          "deTitle": "der Angelsport",
+          "pdfPages": [
+            246,
+            247
+          ],
+          "itemCount": 36
+        },
+        {
+          "slug": "skiing",
+          "enTitle": "skiing",
+          "deTitle": "der Skisport",
+          "pdfPages": [
+            248,
+            249
+          ],
+          "itemCount": 36
+        },
+        {
+          "slug": "other-sports",
+          "enTitle": "other sports",
+          "deTitle": "die anderen Sportarten",
+          "pdfPages": [
+            250,
+            251
+          ],
+          "itemCount": 36
+        },
+        {
+          "slug": "fitness",
+          "enTitle": "fitness",
+          "deTitle": "die Fitness",
+          "pdfPages": [
+            252,
+            253
+          ],
+          "itemCount": 37
+        }
+      ]
+    },
+    {
+      "slug": "leisure",
+      "enTitle": "Leisure",
+      "deTitle": "die Freizeit",
+      "icon": "🎭",
+      "a1Priority": "core",
+      "topicCount": 11,
+      "itemCount": 516,
+      "topics": [
+        {
+          "slug": "theater",
+          "enTitle": "theater",
+          "deTitle": "das Theater",
+          "pdfPages": [
+            256,
+            257
+          ],
+          "itemCount": 54
+        },
+        {
+          "slug": "orchestra",
+          "enTitle": "orchestra",
+          "deTitle": "das Orchester",
+          "pdfPages": [
+            258,
+            259
+          ],
+          "itemCount": 49
+        },
+        {
+          "slug": "concert",
+          "enTitle": "concert",
+          "deTitle": "das Konzert",
+          "pdfPages": [
+            260,
+            261
+          ],
+          "itemCount": 33
+        },
+        {
+          "slug": "sightseeing",
+          "enTitle": "sightseeing",
+          "deTitle": "die Besichtigungstour",
+          "pdfPages": [
+            262,
+            263
+          ],
+          "itemCount": 40
+        },
+        {
+          "slug": "outdoor-activities",
+          "enTitle": "outdoor activities",
+          "deTitle": "die Aktivitäten im Freien",
+          "pdfPages": [
+            264,
+            265
+          ],
+          "itemCount": 28
+        },
+        {
+          "slug": "beach",
+          "enTitle": "beach",
+          "deTitle": "der Strand",
+          "pdfPages": [
+            266,
+            267
+          ],
+          "itemCount": 26
+        },
+        {
+          "slug": "camping",
+          "enTitle": "camping",
+          "deTitle": "das Camping",
+          "pdfPages": [
+            268,
+            269
+          ],
+          "itemCount": 42
+        },
+        {
+          "slug": "home-entertainment",
+          "enTitle": "home entertainment",
+          "deTitle": "die Privatunterhaltung",
+          "pdfPages": [
+            270,
+            271
+          ],
+          "itemCount": 48
+        },
+        {
+          "slug": "photography",
+          "enTitle": "photography",
+          "deTitle": "die Fotografie",
+          "pdfPages": [
+            272,
+            273
+          ],
+          "itemCount": 38
+        },
+        {
+          "slug": "games",
+          "enTitle": "games",
+          "deTitle": "die Spiele",
+          "pdfPages": [
+            274,
+            275
+          ],
+          "itemCount": 56
+        },
+        {
+          "slug": "arts-and-crafts",
+          "enTitle": "arts and crafts",
+          "deTitle": "das Kunsthandwerk",
+          "pdfPages": [
+            276,
+            277,
+            278,
+            279
+          ],
+          "itemCount": 102
+        }
+      ]
+    },
+    {
+      "slug": "environment",
+      "enTitle": "Environment",
+      "deTitle": "die Umwelt",
+      "icon": "🌍",
+      "a1Priority": "useful",
+      "topicCount": 10,
+      "itemCount": 450,
+      "topics": [
+        {
+          "slug": "space",
+          "enTitle": "space",
+          "deTitle": "der Weltraum",
+          "pdfPages": [
+            282,
+            283
+          ],
+          "itemCount": 44
+        },
+        {
+          "slug": "earth",
+          "enTitle": "Earth",
+          "deTitle": "die Erde",
+          "pdfPages": [
+            284,
+            285
+          ],
+          "itemCount": 37
+        },
+        {
+          "slug": "landscape",
+          "enTitle": "landscape",
+          "deTitle": "die Landschaft",
+          "pdfPages": [
+            286,
+            287
+          ],
+          "itemCount": 28
+        },
+        {
+          "slug": "weather",
+          "enTitle": "weather",
+          "deTitle": "das Wetter",
+          "pdfPages": [
+            288,
+            289
+          ],
+          "itemCount": 46
+        },
+        {
+          "slug": "rocks",
+          "enTitle": "rocks",
+          "deTitle": "das Gestein",
+          "pdfPages": [
+            290
+          ],
+          "itemCount": 27
+        },
+        {
+          "slug": "minerals",
+          "enTitle": "minerals",
+          "deTitle": "die Mineralien",
+          "pdfPages": [
+            291
+          ],
+          "itemCount": 20
+        },
+        {
+          "slug": "animals",
+          "enTitle": "animals",
+          "deTitle": "die Tiere",
+          "pdfPages": [
+            292,
+            293,
+            294,
+            295,
+            296,
+            297
+          ],
+          "itemCount": 139
+        },
+        {
+          "slug": "plants",
+          "enTitle": "plants",
+          "deTitle": "die Pflanzen",
+          "pdfPages": [
+            298,
+            299
+          ],
+          "itemCount": 42
+        },
+        {
+          "slug": "town",
+          "enTitle": "town",
+          "deTitle": "die Stadt",
+          "pdfPages": [
+            300,
+            301
+          ],
+          "itemCount": 35
+        },
+        {
+          "slug": "architecture",
+          "enTitle": "architecture",
+          "deTitle": "die Architektur",
+          "pdfPages": [
+            302,
+            303
+          ],
+          "itemCount": 32
+        }
+      ]
+    },
+    {
+      "slug": "reference",
+      "enTitle": "Reference",
+      "deTitle": "die Information",
+      "icon": "🔢",
+      "a1Priority": "core",
+      "topicCount": 7,
+      "itemCount": 674,
+      "topics": [
+        {
+          "slug": "time",
+          "enTitle": "time",
+          "deTitle": "die Uhrzeit",
+          "pdfPages": [
+            306,
+            307
+          ],
+          "itemCount": 48
+        },
+        {
+          "slug": "calendar",
+          "enTitle": "calendar",
+          "deTitle": "der Kalender",
+          "pdfPages": [
+            308,
+            309
+          ],
+          "itemCount": 52
+        },
+        {
+          "slug": "numbers",
+          "enTitle": "numbers",
+          "deTitle": "die Zahlen",
+          "pdfPages": [
+            310,
+            311
+          ],
+          "itemCount": 79
+        },
+        {
+          "slug": "weights-and-measures",
+          "enTitle": "weights and measures",
+          "deTitle": "die Maße und Gewichte",
+          "pdfPages": [
+            312,
+            313
+          ],
+          "itemCount": 43
+        },
+        {
+          "slug": "world-map",
+          "enTitle": "world map",
+          "deTitle": "die Weltkarte",
+          "pdfPages": [
+            314,
+            315,
+            316,
+            317,
+            318,
+            319,
+            320,
+            321
+          ],
+          "itemCount": 239
+        },
+        {
+          "slug": "particles-and-antonyms",
+          "enTitle": "particles and antonyms",
+          "deTitle": "Partikeln und Antonyme",
+          "pdfPages": [
+            322,
+            323
+          ],
+          "itemCount": 116
+        },
+        {
+          "slug": "useful-phrases",
+          "enTitle": "useful phrases",
+          "deTitle": "praktische Redewendungen",
+          "pdfPages": [
+            324,
+            325
+          ],
+          "itemCount": 97
+        }
+      ]
+    }
+  ]
+}
